@@ -53,3 +53,11 @@ Graham's rulings on `DREAMS_AND_SHADOWS_UNRESOLVED.md` U1–U8, then Block 1 (Ch
   - Audit findings A1, A8, A9, A10 and A12 are withdrawn.
   - Block audits read from the corrected copy.
 - **Rulings recorded:** U1–U5 (see `DREAMS_AND_SHADOWS_UNRESOLVED.md`). Shadow Initiate is renamed Shadow Ethereal and Silent Pursuit is renamed Silent Hunt in the matrix.
+
+## Session 1, continued — 11 December 2026: Block 1 built (0.1.0)
+
+- **Rulings:** Q1–Q5 (see `docs/blocks/BLOCK1_AUDIT.md`); Undying keeps two bonus skills; the Wilder's random spells come only from the Core Rulebook; Agonising Anguish and Explode Head have no warps; Dreamscapes green-lit.
+- **Core:** branch `fix/fall-halving-declaration` from `main` dcb3b33, version 3.721.42 (R-0101 fall halving; R-0102 the Aid received boost). Q4's racial HP register proved unnecessary: `registerPPGrant` with `stat: "hp"` already serves heritages.
+- **Module 0.1.0:** 59 documents in 7 packs, 11 skill actions, 2 check reactions with their steps, the Goblin Defiance offer, the Jury-Rig timer. Build tooling copied from Echoes of Steel 0.21.0, with the land-speed key corrected.
+- **Harness:** `tools/verify-block1.mjs`, 736 checks, all green. Three deliberate breaks (a heritage's value, a line of book text, a rule's number) were each caught.
+- **Not yet done:** the live test in the Test world (needs Graham's go-ahead to install). Nothing is pushed.

@@ -1,0 +1,66 @@
+{
+  "_id": "mEM4B8FA8YVEOu8d",
+  "name": "Skavrik",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "heritage",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Heritage",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>Skavrik are Goblins who have elevated scavenging into something approaching a cultural philosophy.</p>\n<p>To a Skavrik, very little is truly useless. A broken sword is metal. A damaged shield is a cooking surface. A cracked mechanism contains springs, screws and at least three things that will probably be useful later. An object has only become worthless when every possible new purpose has been exhausted.</p>\n<p>Skavrik communities commonly arise around abandoned settlements, battlefields, industrial districts, refuse pits and great ruins. Their homes and workshops are dense with repaired tools, stripped mechanisms, half-finished inventions and objects whose original function nobody remembers.</p>\n<p>Their craftsmanship can appear crude, but Skavrik place far more importance upon whether something works than whether it looks elegant. Many develop considerable skill at emergency repair, particularly when the alternative is admitting that an object is actually broken.</p>\n<p>You gain Scavenger Lore as an additional specialist skill.</p>\n<p>You gain a +1 racial bonus to Crafting checks made to repair an item.</p>\n<p>Furthermore, you gain Jury-Rig.</p>\n<p><em>Granted: Scavenger Lore and Jury-Rig.</em></p>\n<p><em>Offered as a tick box: +1 to Crafting checks made to repair an item.</em></p>",
+    "sourceRace": "Goblin",
+    "abilityModifiers": "",
+    "grantedFeats": "",
+    "grantedSpells": "",
+    "grantedWeapons": "",
+    "racialAbilities": "Jury-Rig",
+    "removedAbilities": "",
+    "loyalties": "",
+    "specialistSkills": "Scavenger Lore",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Skavrik",
+          "scope": "Crafting checks made to repair an item",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "subjects": [
+              "crafting"
+            ]
+          },
+          "value": 1,
+          "type": "race"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!mEM4B8FA8YVEOu8d"
+}

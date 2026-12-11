@@ -1,0 +1,99 @@
+{
+  "_id": "YJRHbURAJ8pDtE9f",
+  "name": "Fruga",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "heritage",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Heritage",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>Fruga resemble rooks and tend to possess heavier bodies, thicker beaks and broad wings. They are intensely social even by Corveth standards and traditionally live in large, interconnected communities known as Roosts.</p>\n<p>Fruga philosophy holds that intelligence becomes more valuable when shared. Problems are discussed openly; tasks are performed communally and asking for assistance carries none of the embarrassment found in some other cultures.</p>\n<p>Fruga adventurers often become the social glue holding otherwise incompatible groups together.</p>\n<p>You gain a +1 racial bonus to checks made as part of an Aid action.</p>\n<p>Furthermore, when another creature successfully uses Aid to assist one of your skill checks, increase the circumstance bonus you receive from that Aid by 1. This increase does not stack if multiple creatures Aid the same check.</p>\n<p><em>Applied automatically: +1 racial bonus to your Aid checks; and when another creature's Aid on your skill check is a Success or better, the circumstance bonus you receive is 1 higher (TRG Prime 3.721.42). Circumstance bonuses already take the highest, so several Aids on one check still give the +1 once.</em></p>",
+    "sourceRace": "Corveth",
+    "abilityModifiers": "",
+    "grantedFeats": "",
+    "grantedSpells": "",
+    "grantedWeapons": "",
+    "racialAbilities": "",
+    "removedAbilities": "",
+    "loyalties": "",
+    "specialistSkills": "",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": ""
+  },
+  "effects": [
+    {
+      "_id": "wdsO2NPXDQfDwm9l",
+      "name": "Fruga: receiving Aid",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true,
+          "aidReceivedBoost": {
+            "label": "Fruga",
+            "value": 1
+          }
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "+1 to the circumstance bonus received from a successful Aid (does not stack).",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.42",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!YJRHbURAJ8pDtE9f.wdsO2NPXDQfDwm9l"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Fruga",
+          "scope": "Checks made as part of an Aid action",
+          "auto": true,
+          "when": {
+            "actions": [
+              "aidAnother"
+            ]
+          },
+          "value": 1,
+          "type": "race"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!YJRHbURAJ8pDtE9f"
+}

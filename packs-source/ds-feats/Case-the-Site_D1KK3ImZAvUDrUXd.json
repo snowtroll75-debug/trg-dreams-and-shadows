@@ -1,0 +1,45 @@
+{
+  "_id": "D1KK3ImZAvUDrUXd",
+  "name": "Case the Site",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Perception 1 rank",
+    "active": true,
+    "description": "<p><em>You do not look at a guarded building and see a wall. You see routines, blind angles and the moment somebody will leave a door unattended.</em></p>\n<p><strong>Prerequisites</strong> Perception 1 rank</p>\n<p>When you use Surveillance, a Success reveals three useful pieces of information rather than two, and one may be an observable security weakness where such a weakness exists. A Critical reveals two subtle weaknesses, anomalies or unusual behaviours rather than one.</p>\n<p>After a Success or Critical, choose one piece of information learned through the surveillance. You gain a +2-circumstance bonus to the first Deception, Stealth, Thievery or Climbing check you make within the next 24 hours that directly exploits that information.</p>\n<p><em>Read by Surveillance: a Success gives three pieces of information (one may be a security weakness) and a Critical two subtle weaknesses; the card says so.</em></p>\n<p><em>Offered as a tick box for 24 hours after a Success or Critical: +2 circumstance to the first Deception, Stealth, Thievery or Climbing check that exploits what you learned.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!D1KK3ImZAvUDrUXd"
+}

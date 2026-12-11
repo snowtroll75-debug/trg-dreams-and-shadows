@@ -1,0 +1,65 @@
+{
+  "_id": "kmiUKDBnoXUFiuCG",
+  "name": "Oneiric Mind",
+  "img": "icons/svg/aura.svg",
+  "type": "ability",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>You gain a +1 racial bonus to Will saving throws against effects with the Dream, Mental or Sleep trait.</p>\n<p><em>Applied automatically: +1 racial bonus to Will saves against effects with the Dream, Mental or Sleep trait.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Somnari",
+    "sourceClass": "",
+    "traits": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Oneiric Mind",
+          "scope": "Will saves against Dream, Mental or Sleep effects",
+          "auto": true,
+          "when": {
+            "checkTypes": [
+              "save"
+            ],
+            "subjects": [
+              "will"
+            ],
+            "traits": [
+              "dream",
+              "mental",
+              "sleep"
+            ]
+          },
+          "value": 1,
+          "type": "race"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!kmiUKDBnoXUFiuCG"
+}

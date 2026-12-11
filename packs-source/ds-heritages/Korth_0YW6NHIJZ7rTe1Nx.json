@@ -1,0 +1,84 @@
+{
+  "_id": "0YW6NHIJZ7rTe1Nx",
+  "name": "Korth",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "heritage",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Heritage",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>Korth are the largest and most physically robust Felinaris. Their heavy frames, powerful musculature and thick coats commonly resemble lions, tigers and other great cats.</p>\n<p>A Korth born into a Felinaris community is traditionally regarded as a fortunate omen. This does not necessarily mean the individual is destined for greatness, though generations of Korth children have undoubtedly been reminded of this expectation whenever they were caught misbehaving.</p>\n<p>Korth often become guardians, hunters and warriors, although their reputation for physical strength has also produced more than a few scholars determined to demonstrate that broad shoulders and a powerful jaw do not preclude intellectual pursuits.</p>\n<p>You gain a +2 per level racial modifier to HP.</p>\n<p>Furthermore, your thick hide grants you Base DR 1.</p>\n<p><em>Applied automatically: +2 Hit Points per level (kept up to date as you level) and Base DR 1.</em></p>",
+    "sourceRace": "Felinaris",
+    "abilityModifiers": "",
+    "grantedFeats": "",
+    "grantedSpells": "",
+    "grantedWeapons": "",
+    "racialAbilities": "",
+    "removedAbilities": "",
+    "loyalties": "",
+    "specialistSkills": "",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": ""
+  },
+  "effects": [
+    {
+      "_id": "wwtgMsYHbEuireYq",
+      "name": "Korth: Base DR 1",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.combat.naturalArmourBase.natural",
+          "mode": 5,
+          "value": "1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Thick hide: Base DR 1 (natural armour; scaled by your BDB like any Base DR).",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.42",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!0YW6NHIJZ7rTe1Nx.wwtgMsYHbEuireYq"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!0YW6NHIJZ7rTe1Nx"
+}

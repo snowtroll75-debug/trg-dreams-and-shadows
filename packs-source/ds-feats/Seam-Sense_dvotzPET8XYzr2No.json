@@ -1,0 +1,45 @@
+{
+  "_id": "dvotzPET8XYzr2No",
+  "name": "Seam Sense",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Occultism 1 rank or Perception 1 rank",
+    "active": true,
+    "description": "<p><strong>CONCENTRATE</strong></p>\n<p><em>You notice the pressure of places where reality does not quite meet itself cleanly.</em></p>\n<p><strong>Prerequisites</strong> Occultism 1 rank or Perception 1 rank</p>\n<p>The first time you come within 30 feet of an active Dreamscape, Shadescape or other planar boundary that is producing a present supernatural distortion, the GM makes a Secret Perception check for you against the boundary's Level DC. You can benefit from Seam Sense only once per boundary or affected area each hour.</p>\n<p><strong>Critical</strong> You sense that a supernatural boundary is nearby and know its general direction.</p>\n<p><strong>Success</strong> You sense that reality is behaving abnormally nearby, but do not know the boundary's direction or nature.</p>\n<p><strong>Partial</strong> You feel an unexplained unease and gain a +2-circumstance bonus to your next Find the Seam check in the area.</p>\n<p><strong>Failure</strong> You notice nothing unusual.</p>\n<p><strong>Fumble</strong> You notice nothing unusual.</p>\n<p>Once Seam Sense has alerted you to a boundary, Find the Seam takes 1 minute rather than 10 minutes for that boundary. Seam Sense does not identify the boundary, reveal what lies beyond it or grant passage.</p>\n<p><em>Coming in Block 2b (Shadescape boundaries): the GM's Secret Perception check when you come within 30 feet of an active boundary. Until then the GM rolls it by hand.</em></p>\n<p><em>Read by Find the Seam once a boundary has alerted you: 1 minute rather than 10.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Concentrate",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!dvotzPET8XYzr2No"
+}

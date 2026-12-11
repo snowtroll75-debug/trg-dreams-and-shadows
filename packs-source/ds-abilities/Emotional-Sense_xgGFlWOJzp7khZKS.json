@@ -1,0 +1,52 @@
+{
+  "_id": "xgGFlWOJzp7khZKS",
+  "name": "Emotional Sense",
+  "img": "icons/svg/aura.svg",
+  "type": "ability",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>You can sense powerful emotions emanating from creatures within range. This sense allows you to determine the broad dominant emotion of a creature you can perceive, such as anger, fear, grief, joy or affection.</p>\n<p>A creature attempting deliberately to conceal its emotional state may make an appropriate Deception check opposed by your Sense Motive DC.</p>\n<p><em>Shown with your senses: a tertiary sense at the core's tertiary range (Graham, 11 December 2026).</em></p>\n<p><em>By hand: the GM tells you the dominant emotion; a creature hiding it opposes your Sense Motive DC with Deception.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Somnari",
+    "sourceClass": "",
+    "traits": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "creatureAbility": {
+        "derives": {
+          "sense": {
+            "category": "tertiary",
+            "special": true,
+            "modality": "emotion",
+            "modalityFrom": "Emotional Sense (Dreams & Shadows)"
+          }
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!xgGFlWOJzp7khZKS"
+}

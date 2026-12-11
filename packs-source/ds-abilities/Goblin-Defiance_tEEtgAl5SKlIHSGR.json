@@ -1,0 +1,43 @@
+{
+  "_id": "tEEtgAl5SKlIHSGR",
+  "name": "Goblin Defiance",
+  "img": "icons/svg/aura.svg",
+  "type": "ability",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>EMOTION FOCUS</p>\n<p><strong>Action</strong> 0 AP; <strong>Trigger</strong> A creature larger than you successfully inflicts damage upon you.</p>\n<p>Your fear rapidly turns into furious indignation. You gain a +1-circumstance bonus to AB against the triggering creature until the end of your next turn.</p>\n<p><em>Offered automatically: when a creature larger than you damages you, a card asks whether to use Goblin Defiance (0 AP, Focus). Accepted, you gain +1 circumstance to Attack checks against that creature until the end of your next turn.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "Goblin",
+    "sourceClass": "",
+    "traits": "Emotion, Focus"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "dsGoblinDefiance": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!tEEtgAl5SKlIHSGR"
+}

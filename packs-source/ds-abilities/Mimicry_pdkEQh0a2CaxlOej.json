@@ -1,0 +1,57 @@
+{
+  "_id": "pdkEQh0a2CaxlOej",
+  "name": "Mimicry",
+  "img": "icons/svg/aura.svg",
+  "type": "ability",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>After listening to a particular voice or relatively simple sound for at least 1 minute, you may attempt to reproduce it. When using Mimicry to deceive another creature, make a Bluff (Deception) check opposed by the observer's appropriate Sense Motive DC. You gain a +2 racial bonus to Bluff (Deception) checks made specifically to imitate voices or sounds. Mimicry does not grant knowledge of a language. You may reproduce words or phrases you have heard without understanding them but cannot spontaneously converse in a language you do not know. Extremely complicated noises, magical sounds or sounds physically impossible for your vocal apparatus remain beyond this ability at the GM's discretion.</p>\n<p><em>Offered as a tick box on Bluff (Deception): +2 racial bonus when the Bluff imitates a voice or sound you have listened to for 1 minute (a Corvi: 3 AP, and +3 in all). The GM rules on sounds beyond your voice.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Corveth",
+    "sourceClass": "",
+    "traits": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Mimicry",
+          "scope": "Bluff (Deception) checks made to imitate a voice or sound",
+          "auto": false,
+          "when": {
+            "actions": [
+              "bluff"
+            ]
+          },
+          "value": 2,
+          "type": "race"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!pdkEQh0a2CaxlOej"
+}

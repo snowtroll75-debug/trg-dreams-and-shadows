@@ -1,0 +1,90 @@
+{
+  "_id": "HHFa8TynxWeTrZci",
+  "name": "Sylari",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "heritage",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Heritage",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>Sylari are sometimes called Heart Dreamers. Their subconscious minds respond instinctively to strong emotions around them, producing fleeting impressions of fear, anger, grief, affection and other powerful feelings.</p>\n<p>They cannot read thoughts, despite widespread superstition to the contrary. A Sylari merely senses emotion with the same instinct that another creature might detect a change in temperature or hear raised voices.</p>\n<p>Sylari commonly become counsellors, diplomats, negotiators and performers. Less scrupulous individuals find their abilities equally useful for manipulation.</p>\n<p>You gain a +1 racial bonus to Diplomacy and Sense Motive checks.</p>\n<p>Furthermore, you gain Emotional Sense as a tertiary sense.</p>\n<p><em>Applied automatically: +1 racial bonus to Diplomacy and Sense Motive.</em></p>\n<p><em>Granted: Emotional Sense.</em></p>",
+    "sourceRace": "Somnari",
+    "abilityModifiers": "",
+    "grantedFeats": "",
+    "grantedSpells": "",
+    "grantedWeapons": "",
+    "racialAbilities": "Emotional Sense",
+    "removedAbilities": "",
+    "loyalties": "",
+    "specialistSkills": "",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": ""
+  },
+  "effects": [
+    {
+      "_id": "333WSFwqrKiNZO3y",
+      "name": "Sylari: skill bonuses",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.skills.diplomacy.racial",
+          "mode": 2,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.skills.senseMotive.racial",
+          "mode": 2,
+          "value": "1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "+1 racial bonus to Diplomacy and Sense Motive checks.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.42",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!HHFa8TynxWeTrZci.333WSFwqrKiNZO3y"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!HHFa8TynxWeTrZci"
+}

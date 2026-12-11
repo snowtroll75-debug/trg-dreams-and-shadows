@@ -1,0 +1,45 @@
+{
+  "_id": "pVgpC7OijUJyyNOm",
+  "name": "Prepared Expedition",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Survival 1 rank",
+    "active": true,
+    "description": "<p><em>Heroes remember the ruin. You remember who packed the rope, where the spare lantern is and why the camp is not in the flood channel.</em></p>\n<p><strong>Prerequisites</strong> Survival 1 rank</p>\n<p>When you use Secure Campsite and possess ordinary travelling equipment appropriate to the environment, the action takes 1 minute rather than 10 minutes.</p>\n<p>On a Success, the campsite gains both Shelter and Security rather than only the benefit you selected. A Critical result functions normally.</p>\n<p>When you use Chart Route, the action takes 30 minutes rather than 1 hour. This reduction stacks with no other feat that reduces the time of Chart Route; use the fastest applicable time.</p>\n<p><em>Read by Secure Campsite (1 minute with travelling equipment; a Success gives both Shelter and Security) and Chart Route (30 minutes).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!pVgpC7OijUJyyNOm"
+}

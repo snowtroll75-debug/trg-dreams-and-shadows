@@ -1,0 +1,97 @@
+{
+  "_id": "0x8E9OagT01ZaRIL",
+  "name": "Locksmith",
+  "img": "icons/svg/book.svg",
+  "type": "background",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Background",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>A lock is a conversation between the person who wanted something protected and the person trying to understand how they protected it.</p>\n<p>You trained in the construction, repair and examination of locks, catches, safes and other small mechanisms. You may have worked honestly for households and merchants, inspected secure buildings or developed your abilities under considerably less respectable circumstances.</p>\n<p>Unlike someone who simply learns to pick locks, you understand why mechanisms work. Wear marks, tool scratches, an incorrectly seated pin or an unusual key profile can tell you almost as much as opening the lock itself.</p>\n<p><strong>Bonus feat:</strong> Fine Mechanisms.</p>\n<p><strong>Skill bonuses:</strong> +1 class bonus to Crafting, Perception, Thievery.</p>\n<p><strong>Specialist skill:</strong> Locks & Mechanisms.</p>",
+    "grantedFeats": "Fine Mechanisms",
+    "grantedSpells": "",
+    "skillBonuses": "Crafting, Perception, Thievery",
+    "specialistSkill": "Locks & Mechanisms",
+    "special": "",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": "",
+    "wealth": "1"
+  },
+  "effects": [
+    {
+      "_id": "wJKhruEG8nEo7bQN",
+      "name": "Locksmith: skill bonuses",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.skills.crafting.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.skills.perception.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.skills.thievery.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "+1 class bonus to Crafting, Perception, Thievery.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.42",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!0x8E9OagT01ZaRIL.wJKhruEG8nEo7bQN"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "grantedSpecialistSkills": "Locks & Mechanisms"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!0x8E9OagT01ZaRIL"
+}

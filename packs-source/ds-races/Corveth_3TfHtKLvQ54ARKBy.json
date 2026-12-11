@@ -1,0 +1,145 @@
+{
+  "_id": "3TfHtKLvQ54ARKBy",
+  "name": "Corveth",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "race",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Race",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>“Nothing is worthless. Sometimes you simply haven't discovered the story yet.”</p>\n<p><em>The Corveth are an avian people descended from creatures resembling crows, ravens, rooks, magpies and jackdaws. Quick-witted, observant and relentlessly curious, they have built a culture in which information, stories and unusual objects frequently carry more value than coin.</em></p>\n<p>Outsiders often describe Corveth as thieves. Corveth generally consider this unfair. They prefer collectors. The distinction can become somewhat academic when the object in question previously belonged to somebody else.</p>\n<p>Despite this reputation, Corveth culture contains clear concepts of ownership. Taking something deliberately guarded or personally treasured without permission is theft. Recovering an object discarded in a ruin, forgotten beneath a floorboard or abandoned beside a road is simply preventing something interesting from being wasted.</p>\n<p>More important than the object itself is usually its history. A Corveth might ignore an expensive silver necklace displayed in a merchant's window but become fascinated by a worthless copper ring recovered from the skeleton of an unknown traveller. The first has value. The second has a question attached to it. Questions are considerably more interesting.</p>\n<p>This curiosity extends equally to people. Corveth settlements are noisy places filled with conversation, argument, storytelling and gossip. Visitors are usually welcomed enthusiastically, partly from hospitality and partly because a traveller almost certainly knows something the settlement does not.</p>\n<p>News functions almost as a secondary currency. A Corveth might repay a meal with the location of a safe mountain crossing, the name of a dishonest merchant or an entertaining account of how a local noble became trapped inside their own privy.</p>\n<p>Information deliberately entrusted to a Corveth is another matter. Revealing a confidence given freely is considered a serious betrayal. Corveth distinguish sharply between discovering a secret and being given one. The former demonstrates talent. The latter creates responsibility.</p>\n<p>Corveth adventurers are extremely common. Ruins contain forgotten objects. Cities contain secrets. Wilderness contains places nobody has investigated. Adventuring combines virtually everything their culture finds interesting into one exceptionally dangerous profession.</p>\n<p>Corveth are feathered humanoids standing between approximately 4½ and 6 feet tall. Their bodies are lean and relatively light, with long dexterous fingers ending in small claw-like nails and powerful avian feet.</p>\n<p>Most possess feathers in shades of black, charcoal, grey and white, although blue, violet, green and bronze iridescence is common. Some lineages display striking white patches or contrasting markings across the face, wings or chest.</p>\n<p>Their heads combine humanoid and corvid features. Corveth possess pronounced beaks of varying length, highly mobile eyes and expressive feathers around the brow and crown. Their voices range from surprisingly melodious to harsh and rasping, but virtually every Corveth possesses exceptional control over tone and pitch.</p>\n<p>A pair of broad feathered wings emerges from the shoulders behind their arms. These wings are strong enough to slow a fall, carry the Corveth across significant horizontal distances and produce powerful bursts of movement, but the average Corveth is too heavy for sustained natural flight.</p>\n<p>Their feathers require considerable maintenance. Preening is an ordinary part of Corveth social life, and close friends frequently assist one another with feathers that cannot easily be reached.</p>\n<p>Corveth reach adulthood at approximately 12 years of age and generally live between 80 and 110 years. A starting Corveth character has an initial age of 12+2d6 years.</p>\n<p><strong>Ability Modifiers</strong> Str -1, Dex +1, Int +1, Cha +1</p>\n<p><strong>Size</strong> Medium; Speed 25 feet; Power Points +0</p>\n<p>LANGUAGES</p>\n<p><strong>Core Languages:</strong> Low Tongue, Corven</p>\n<p><strong>Additional Languages:</strong> Choose from any common or regional language.</p>\n<p>SPECIALIST SKILLS</p>\n<p>You gain Corveth Lore as a specialist skill.</p>\n<p>OTHER ABILITIES</p>\n<p><strong>Keen Eyes:</strong> You gain a +1 racial bonus to visual Perception checks.</p>\n<p><strong>Mimicry:</strong> After listening to a particular voice or relatively simple sound for at least 1 minute, you may attempt to reproduce it. When using Mimicry to deceive another creature, make a Bluff (Deception) check opposed by the observer's appropriate Sense Motive DC. You gain a +2 racial bonus to Bluff (Deception) checks made specifically to imitate voices or sounds. Mimicry does not grant knowledge of a language. You may reproduce words or phrases you have heard without understanding them but cannot spontaneously converse in a language you do not know. Extremely complicated noises, magical sounds or sounds physically impossible for your vocal apparatus remain beyond this ability at the GM's discretion.</p>\n<p><strong>Winged Descent:</strong> Whenever you fall and are capable of freely spreading your wings, treat the distance fallen as half its actual distance when calculating falling damage or other consequences. You may move horizontally through the air by up to half the actual distance you descend and may choose the direction of this movement as you fall. You cannot use Winged Descent to gain altitude. You cannot use Winged Descent while Immobilised, unconscious or otherwise unable to spread your wings.</p>\n<p>This is a free action</p>\n<p>For example, a Corveth falling 40 feet may move horizontally up to 20 feet before landing and treats the fall as a 20-foot fall when determining its consequences.</p>\n<p><em>Granted when the race is added: Corveth Lore; Keen Eyes, Mimicry and Winged Descent as ability items.</em></p>",
+    "abilityModifiers": "Str -1, Dex +1, Int +1, Cha +1",
+    "maximumSize": "",
+    "languages": "Core: Low Tongue, Corven. Additional: common, regional.",
+    "coreLanguages": "Low Tongue, Corven",
+    "additionalLanguages": "common, regional",
+    "languageChoices": "",
+    "grantedFeats": "",
+    "racialAbilities": "Keen Eyes, Mimicry, Winged Descent",
+    "grantedWeapons": "",
+    "grantedSpells": "",
+    "specialistSkills": "Corveth Lore"
+  },
+  "effects": [
+    {
+      "_id": "KwwSMy0sx5TwNBSo",
+      "name": "Corveth: ability modifiers",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.attributes.strength.racial",
+          "mode": 2,
+          "value": "-1",
+          "priority": 20
+        },
+        {
+          "key": "system.attributes.dexterity.racial",
+          "mode": 2,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.attributes.intelligence.racial",
+          "mode": 2,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.attributes.charisma.racial",
+          "mode": 2,
+          "value": "1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Str -1, Dex +1, Int +1, Cha +1",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.42",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!3TfHtKLvQ54ARKBy.KwwSMy0sx5TwNBSo"
+    },
+    {
+      "_id": "RSlbAqlPEyKIkljy",
+      "name": "Corveth: size and speed",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.identity.size",
+          "mode": 5,
+          "value": "medium",
+          "priority": 10
+        },
+        {
+          "key": "system.combat.movement.land.base",
+          "mode": 5,
+          "value": "25",
+          "priority": 10
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Medium size and a base land speed of 25 feet.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.42",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!3TfHtKLvQ54ARKBy.RSlbAqlPEyKIkljy"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!3TfHtKLvQ54ARKBy"
+}

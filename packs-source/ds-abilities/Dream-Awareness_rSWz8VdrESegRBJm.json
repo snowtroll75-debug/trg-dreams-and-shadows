@@ -1,0 +1,70 @@
+{
+  "_id": "rSWz8VdrESegRBJm",
+  "name": "Dream Awareness",
+  "img": "icons/svg/aura.svg",
+  "type": "ability",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>You always know whether you are awake, experiencing an ordinary dream or present within a supernatural Dreamscape. Whenever you enter a supernatural Dreamscape, you automatically become Lucid. An effect specifically designed to conceal the nature of a dream may overcome both this awareness and the automatic Lucidity if its rules state that it does so. If that concealment ends or is overcome, you immediately recognise the Dreamscape and become Lucid. Furthermore, you gain a +1 racial bonus to checks made to recognise, understand or navigate dreams and supernatural Dreamscapes.</p>\n<p><em>Applied automatically: +1 racial bonus to Interpret Dream. Offered as a tick box on Find the Seam when the boundary is a Dreamscape's.</em></p>\n<p><em>Coming in Block 2a (the Dreamscape rules): the +1 on Discern Dream Law and Dream Route navigation, and (the Dreamscape rules): the +1 on Discern Dream Law and Dream Route navigation, and becoming Lucid automatically on entering a Dreamscape.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Somnari",
+    "sourceClass": "",
+    "traits": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Dream Awareness",
+          "scope": "Interpret Dream: understanding a dream",
+          "auto": true,
+          "when": {
+            "actions": [
+              "dsInterpretDream"
+            ]
+          },
+          "value": 1,
+          "type": "race"
+        },
+        {
+          "kind": "modifier",
+          "label": "Dream Awareness",
+          "scope": "Find the Seam, when the boundary is a Dreamscape's",
+          "auto": false,
+          "when": {
+            "actions": [
+              "dsFindTheSeam"
+            ]
+          },
+          "value": 1,
+          "type": "race"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!rSWz8VdrESegRBJm"
+}

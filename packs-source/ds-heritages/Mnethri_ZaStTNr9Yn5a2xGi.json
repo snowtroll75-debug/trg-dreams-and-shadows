@@ -1,0 +1,66 @@
+{
+  "_id": "ZaStTNr9Yn5a2xGi",
+  "name": "Mnethri",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "heritage",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Heritage",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>Mnethri possess an extraordinarily strong connection between memory and dreaming. Their dreams frequently recreate past experiences with remarkable precision, sometimes revealing details their waking consciousness failed to notice.</p>\n<p>Mnethri are disproportionately represented among historians, investigators, archivists and witnesses. Many Dream Archives employ them specifically to compare modern accounts with records written generations earlier.</p>\n<p>You gain a +1 racial bonus to Culture checks made to Recall Knowledge.</p>\n<p>Furthermore, you gain Perfect Recollection.</p>\n<p><em>Applied automatically: +1 racial bonus to Recall Knowledge with Culture.</em></p>\n<p><em>Granted: Perfect Recollection.</em></p>",
+    "sourceRace": "Somnari",
+    "abilityModifiers": "",
+    "grantedFeats": "",
+    "grantedSpells": "",
+    "grantedWeapons": "",
+    "racialAbilities": "Perfect Recollection",
+    "removedAbilities": "",
+    "loyalties": "",
+    "specialistSkills": "",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Mnethri",
+          "scope": "Culture checks made to Recall Knowledge",
+          "auto": true,
+          "when": {
+            "actions": [
+              "recallKnowledge"
+            ],
+            "subjects": [
+              "culture"
+            ]
+          },
+          "value": 1,
+          "type": "race"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!ZaStTNr9Yn5a2xGi"
+}

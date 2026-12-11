@@ -1,0 +1,45 @@
+{
+  "_id": "CfvQujXK7NghKEmx",
+  "name": "Rumour Network",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Deception 1 rank, Diplomacy 1 rank or Linguistics 1 rank",
+    "active": true,
+    "description": "<p><em>Information travels through people long before it reaches official records. You know which people to ask without making the question sound important.</em></p>\n<p><strong>Prerequisites</strong> Deception 1 rank, Diplomacy 1 rank or Linguistics 1 rank</p>\n<p>After spending at least one day in a settlement establishing contacts, you may use Deception instead of Diplomacy to Gather Information there. If you possess the Information Networks specialist skill, you may use that skill instead.</p>\n<p>For a topic that could reasonably be known by your contacts, Gather Information takes 10 minutes rather than the normal minimum of 1 hour. You may use this reduced time only once per topic between Daily Preparations; further attempts use the normal time.</p>\n<p>Rumour Network cannot reveal information that is not known within the community or network you are consulting.</p>\n<p><em>Applied automatically: Gather Information may be rolled with Deception instead of Diplomacy (or Information Networks from the Skills tab).</em></p>\n<p><em>By hand: the one day spent establishing contacts, and the 10-minute version once per topic between Daily Preparations.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!CfvQujXK7NghKEmx"
+}

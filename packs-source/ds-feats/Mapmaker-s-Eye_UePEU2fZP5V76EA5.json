@@ -1,0 +1,45 @@
+{
+  "_id": "UePEU2fZP5V76EA5",
+  "name": "Mapmaker's Eye",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Survival 1 rank",
+    "active": true,
+    "description": "<p><em>A road remembered is useful. A road recorded correctly can save the people who come after you.</em></p>\n<p><strong>Prerequisites</strong> Survival 1 rank</p>\n<p>When you use Chart Route for a route that you have personally travelled or surveyed, the action takes 10 minutes rather than 1 hour.</p>\n<p>On a Success, you also record one significant hazard, bottleneck, shortcut or useful landmark that you could reasonably have observed, as though you had achieved a Critical result. On a Critical, the map grants a +3-circumstance bonus to Sense Direction while following the route instead of the normal +2.</p>\n<p><em>Read by Chart Route: 10 minutes for a route you travelled or surveyed; a Success records the Critical's extra hazard or landmark; a Critical's map gives +3 rather than +2.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!UePEU2fZP5V76EA5"
+}

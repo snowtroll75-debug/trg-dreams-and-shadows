@@ -1,0 +1,97 @@
+{
+  "_id": "t2dGyBPeHyjSCV5N",
+  "name": "Dream Scribe",
+  "img": "icons/svg/book.svg",
+  "type": "background",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Background",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>Dreams disappear quickly after waking. You learned to catch them before they were lost.</p>\n<p>You may have served within a Somnari Dream Archive, worked for a scholar investigating supernatural dreams or simply spent years collecting accounts from sleepers whose experiences appeared too significant to dismiss. You have learned to record dreams without immediately assuming what they mean, separating recurring imagery, remembered detail and emotional interpretation from genuine supernatural influence.</p>\n<p>A Dream Scribe is not necessarily a diviner. Your expertise lies in recording, comparing and interpreting dreams, particularly when several accounts contain details that should not logically correspond.</p>\n<p><strong>Bonus feat:</strong> Dream Analyst.</p>\n<p><strong>Skill bonuses:</strong> +1 class bonus to Culture, Linguistics, Occultism.</p>\n<p><strong>Specialist skill:</strong> Dream Archive Lore.</p>",
+    "grantedFeats": "Dream Analyst",
+    "grantedSpells": "",
+    "skillBonuses": "Culture, Linguistics, Occultism",
+    "specialistSkill": "Dream Archive Lore",
+    "special": "",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": "",
+    "wealth": "1"
+  },
+  "effects": [
+    {
+      "_id": "Ch3gGJkgya9KDjWi",
+      "name": "Dream Scribe: skill bonuses",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.skills.culture.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.skills.linguistics.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.skills.occultism.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "+1 class bonus to Culture, Linguistics, Occultism.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.42",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!t2dGyBPeHyjSCV5N.Ch3gGJkgya9KDjWi"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "grantedSpecialistSkills": "Dream Archive Lore"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!t2dGyBPeHyjSCV5N"
+}

@@ -1,0 +1,79 @@
+{
+  "_id": "FVmO9jCxzNCrFnuf",
+  "name": "Pica",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "heritage",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Heritage",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>Pica are commonly associated with magpies and possess striking black-and-white plumage, often accompanied by brilliant iridescent greens, blues or purples.</p>\n<p>Their fascination with unusual objects exceeds even that of other Corveth. Pica collect coins, mechanisms, jewellery, fragments of ancient pottery, keys without known locks and almost anything else possessing an interesting appearance or history.</p>\n<p>The most respected Pica collections are not necessarily the most valuable. They are the ones accompanied by the best stories.</p>\n<p>You gain Curio Lore as an additional specialist skill.</p>\n<p>Furthermore, you gain a +1 racial bonus to Search (Perception) checks made to locate small objects, hidden compartments or deliberately concealed physical items.</p>\n<p>Finally, when examining a mundane object for at least 1 minute, you gain a +1 racial bonus to checks made to determine its purpose, approximate age, origin or method of construction.</p>\n<p><em>Granted: Curio Lore.</em></p>\n<p><em>Offered as tick boxes: the +1 on Search for small or concealed objects, and the +1 after examining a mundane object for a minute.</em></p>",
+    "sourceRace": "Corveth",
+    "abilityModifiers": "",
+    "grantedFeats": "",
+    "grantedSpells": "",
+    "grantedWeapons": "",
+    "racialAbilities": "",
+    "removedAbilities": "",
+    "loyalties": "",
+    "specialistSkills": "Curio Lore",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Pica",
+          "scope": "Search (Perception) for small objects, hidden compartments or concealed physical items",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "subjects": [
+              "perception"
+            ]
+          },
+          "value": 1,
+          "type": "race"
+        },
+        {
+          "kind": "modifier",
+          "label": "Pica",
+          "scope": "Checks to determine a mundane object's purpose, age, origin or construction after examining it for 1 minute",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ]
+          },
+          "value": 1,
+          "type": "race"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!FVmO9jCxzNCrFnuf"
+}

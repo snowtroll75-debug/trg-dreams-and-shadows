@@ -1,0 +1,97 @@
+{
+  "_id": "k9yV6YnoUtUtllvS",
+  "name": "Threshold Surveyor",
+  "img": "icons/svg/book.svg",
+  "type": "background",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Background",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>You have stood in places where the world did not fit together properly.</p>\n<p>Threshold Surveyors investigate locations where reality appears unstable: buildings repeatedly appearing in unrelated dreams, shadows falling in impossible directions, rooms that seem larger inside than outside, paths that cannot be retraced or places where the waking world appears unusually close to a Dreamscape, the Shadescape or another supernatural boundary.</p>\n<p>You were trained to document these disturbances rather than immediately assuming their cause. You measure, observe, compare accounts and identify the point at which ordinary explanations cease to be sufficient.</p>\n<p>That experience has made you unusually comfortable travelling toward places most sensible people leave alone.</p>\n<p><strong>Bonus feat:</strong> Seam Sense.</p>\n<p><strong>Skill bonuses:</strong> +1 class bonus to Occultism, Perception, Survival.</p>\n<p><strong>Specialist skill:</strong> Threshold Lore.</p>",
+    "grantedFeats": "Seam Sense",
+    "grantedSpells": "",
+    "skillBonuses": "Occultism, Perception, Survival",
+    "specialistSkill": "Threshold Lore",
+    "special": "",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": "",
+    "wealth": "1"
+  },
+  "effects": [
+    {
+      "_id": "1xoyRNiNbBg83FR5",
+      "name": "Threshold Surveyor: skill bonuses",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.skills.occultism.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.skills.perception.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.skills.survival.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "+1 class bonus to Occultism, Perception, Survival.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.42",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!k9yV6YnoUtUtllvS.1xoyRNiNbBg83FR5"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "grantedSpecialistSkills": "Threshold Lore"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!k9yV6YnoUtUtllvS"
+}

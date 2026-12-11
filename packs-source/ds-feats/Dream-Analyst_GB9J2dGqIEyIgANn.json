@@ -1,0 +1,45 @@
+{
+  "_id": "GB9J2dGqIEyIgANn",
+  "name": "Dream Analyst",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Occultism 1 rank",
+    "active": true,
+    "description": "<p><strong>DREAM</strong></p>\n<p><em>You have learned to separate symbolism from interference and coincidence from the fingerprints of something outside the sleeper's own mind.</em></p>\n<p><strong>Prerequisites</strong> Occultism 1 rank</p>\n<p>You may perform Interpret Dream in 1 minute rather than 10 minutes.</p>\n<p>If the account or record you are analysing was created within 1 hour of the dreamer waking and is sufficiently detailed, you gain a +2-circumstance bonus to the check.</p>\n<p>On a Success, you also identify one significant feature that may help identify the supernatural source, as described under the Critical result of Interpret Dream. On a Critical, if you have previously analysed another relevant dream, you may also determine whether the two appear to share the same supernatural source where the available evidence permits that conclusion.</p>\n<p><em>Read by Interpret Dream: 1 minute rather than 10; a +2 tick box for a record made within an hour of waking; the extra on a Success and a Critical printed on the card.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Dream",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!GB9J2dGqIEyIgANn"
+}

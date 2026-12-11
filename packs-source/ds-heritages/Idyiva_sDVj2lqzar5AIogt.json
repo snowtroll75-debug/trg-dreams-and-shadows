@@ -1,0 +1,90 @@
+{
+  "_id": "sDVj2lqzar5AIogt",
+  "name": "Idyiva",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "heritage",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Heritage",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>Idyiva are the most numerous and widespread Felinaris and are sometimes simply called Cats by other peoples. They frequently establish small communities on the outskirts of settlements belonging to other races, maintaining their independence while taking advantage of trade and contact with the wider world.</p>\n<p>Idyiva are typically lanky and lean, often resembling domestic cats, wildcats or other smaller feline species. Their builds favour speed over raw physical resilience, and they are usually the most socially comfortable Felinaris when dealing with outsiders.</p>\n<p>Your land Speed increases by 5 feet.</p>\n<p>Furthermore, your racial Charisma modifier increases by 1, changing it from -1 to +0.</p>\n<p><em>Applied automatically: Speed +5 feet and Charisma +1.</em></p>",
+    "sourceRace": "Felinaris",
+    "abilityModifiers": "",
+    "grantedFeats": "",
+    "grantedSpells": "",
+    "grantedWeapons": "",
+    "racialAbilities": "",
+    "removedAbilities": "",
+    "loyalties": "",
+    "specialistSkills": "",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": ""
+  },
+  "effects": [
+    {
+      "_id": "mUl11zH60POz9fUn",
+      "name": "Idyiva: Speed and Charisma",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.combat.movement.land.base",
+          "mode": 2,
+          "value": "5",
+          "priority": 20
+        },
+        {
+          "key": "system.attributes.charisma.racial",
+          "mode": 2,
+          "value": "1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Land Speed +5 feet; racial Charisma modifier +1 (−1 becomes +0).",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.42",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!sDVj2lqzar5AIogt.mUl11zH60POz9fUn"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!sDVj2lqzar5AIogt"
+}

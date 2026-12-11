@@ -1,0 +1,71 @@
+{
+  "_id": "BDFrXxr23BGtyEn4",
+  "name": "Shared Dream",
+  "img": "icons/svg/aura.svg",
+  "type": "ability",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>When you sleep within 30 feet of one or more willing sleeping creatures, you may invite them into a shared dream. Every participant must willingly accept. This creates a Shared Dreamscape using Mental Entry. Participants are aware that they are sharing a dream and count as Lucid while within it. They may see, hear, speak and interact with one another as though sharing the same physical space.</p>\n<p>- Shared Dream grants no participant Dream Authority and does not permit the Shape the Dream action.</p>\n<p>- It does not use dream combat, Dream HP, Dream Defeat, Nightmare Backlash, Dream Routes or Dream Connections unless another ability or effect specifically introduces those rules.</p>\n<p>- It cannot compel another creature to reveal information or access thoughts or memories that a participant does not deliberately share.</p>\n<p>- It cannot inflict damage or conditions, transport creatures or objects, or reproduce spells and other supernatural abilities.</p>\n<p>- It cannot replace spells or abilities that permit communication across distance; all participants must still meet the normal 30-foot requirement when the Shared Dream begins.</p>\n<p>- It ends for a participant immediately if that creature wakes.</p>\n<p>Unless another ability alters it, the contents of a Shared Dream are shaped collectively by the participants' imaginations and have no direct mechanical effect upon the waking world. Chapter 7 does not grant additional capabilities merely because this ability is classified as a Shared Dreamscape.</p>\n<p><em>Coming in Block 2a (the Dreamscape rules): the Shared Dream as a Shared Dreamscape through Mental Entry. Until then the table runs it as printed.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Somnari",
+    "sourceClass": "",
+    "traits": ""
+  },
+  "effects": [
+    {
+      "_id": "AfAE3VejimtH1lVe",
+      "name": "Shared Dream: Block 2a",
+      "img": "icons/svg/book.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featNote": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Shared Dream is run by hand until the Dreamscape rules land in Block 2a.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.42",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!BDFrXxr23BGtyEn4.AfAE3VejimtH1lVe"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!BDFrXxr23BGtyEn4"
+}

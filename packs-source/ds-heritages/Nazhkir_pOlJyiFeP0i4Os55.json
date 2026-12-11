@@ -1,0 +1,98 @@
+{
+  "_id": "pOlJyiFeP0i4Os55",
+  "name": "Nazhkir",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "heritage",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Heritage",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>Nazhkir, sometimes known as Gloom Goblins, are descended from communities that traditionally dwell in ruined cities, old catacombs, deep forests and other places where daylight rarely reaches.</p>\n<p>Their skin is commonly dark green, charcoal, brown or almost black, while their eyes tend towards deep amber, crimson or violet. Nazhkir culture places great value upon patience, silence and knowing when not to be noticed.</p>\n<p>Other Goblins sometimes find them unnerving. Nazhkir children are taught to remain completely motionless when hiding, and many adults retain the habit of standing silently in dark corners during conversations without considering this unusual.</p>\n<p>To a Nazhkir, darkness is not frightening. Darkness is shelter.</p>\n<p>You gain a +1 racial bonus to Stealth checks while in Dim Light or Darkness.</p>\n<p>Furthermore, when you successfully use Nimble Escape while in Dim Light or Darkness, you may immediately attempt to Sneak as part of the same reaction, provided you satisfy the normal requirements for doing so.</p>\n<p><em>Offered as a tick box: +1 to Stealth in Dim Light or Darkness.</em></p>\n<p><em>By hand: the Sneak after a Nimble Escape in Dim Light or Darkness (use Sneak from the Skills tab; it costs no further reaction).</em></p>",
+    "sourceRace": "Goblin",
+    "abilityModifiers": "",
+    "grantedFeats": "",
+    "grantedSpells": "",
+    "grantedWeapons": "",
+    "racialAbilities": "",
+    "removedAbilities": "",
+    "loyalties": "",
+    "specialistSkills": "",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": ""
+  },
+  "effects": [
+    {
+      "_id": "dZDBG0CH3Uu0MugI",
+      "name": "Nazhkir: Nimble Escape",
+      "img": "icons/svg/book.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featNote": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "When you use Nimble Escape in Dim Light or Darkness, you may also attempt to Sneak as part of the same reaction, if you meet its requirements.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.42",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!pOlJyiFeP0i4Os55.dZDBG0CH3Uu0MugI"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Nazhkir",
+          "scope": "Stealth checks while in Dim Light or Darkness",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "subjects": [
+              "stealth"
+            ]
+          },
+          "value": 1,
+          "type": "race"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!pOlJyiFeP0i4Os55"
+}

@@ -1,0 +1,98 @@
+{
+  "_id": "2p4GXzXRDCHirwn0",
+  "name": "Rukkar",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "heritage",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Heritage",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>Rukkar are Goblins whose communities have lived alongside wolves, wargs and other pack hunters for countless generations. Their name is often translated as Pack-Bonded, though the concept carries considerably greater meaning in Wargle than the simple translation suggests.</p>\n<p>To a Rukkar, these creatures are not pets. They are companions, hunting partners, guardians and, in some settlements, effectively members of the extended family.</p>\n<p>Rukkar tribes are often mobile, following prey and seasonal hunting grounds alongside their packs. Their clothing and equipment frequently incorporate fur, teeth, bone and carved tokens commemorating animals that once travelled with the community.</p>\n<p>Young Rukkar learn to read canine posture and behaviour almost as naturally as they learn Goblin expressions. Many become skilled riders, scouts and hunters, while others simply develop an instinctive comfort around creatures that outsiders find intimidating.</p>\n<p>You gain Canine Lore as an additional specialist skill.</p>\n<p>You gain a +2 racial bonus to Handle Animal checks involving wolves, dogs, wargs and similar canine creatures.</p>\n<p>Furthermore, wolves, dogs and non-hostile creatures of similar kind begin with an attitude one step better towards you than they otherwise would.</p>\n<p>Finally, you suffer no circumstance penalties caused solely by riding a canine creature that is at least one size category larger than you and physically capable of carrying you.</p>\n<p><em>Granted: Canine Lore.</em></p>\n<p><em>Offered as a tick box: +2 to Handle Animal with canines.</em></p>\n<p><em>By hand: the better starting attitude, and no riding penalty on a large enough canine.</em></p>",
+    "sourceRace": "Goblin",
+    "abilityModifiers": "",
+    "grantedFeats": "",
+    "grantedSpells": "",
+    "grantedWeapons": "",
+    "racialAbilities": "",
+    "removedAbilities": "",
+    "loyalties": "",
+    "specialistSkills": "Canine Lore",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": ""
+  },
+  "effects": [
+    {
+      "_id": "CkGhdU0OFFNhrf8v",
+      "name": "Rukkar: canines",
+      "img": "icons/svg/book.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featNote": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Wolves, dogs and similar non-hostile creatures start one attitude step better towards you. No circumstance penalties caused solely by riding a canine at least one size larger than you that can carry you.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.42",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!2p4GXzXRDCHirwn0.CkGhdU0OFFNhrf8v"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Rukkar",
+          "scope": "Handle Animal checks involving wolves, dogs, wargs and similar canines",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "subjects": [
+              "handleAnimal"
+            ]
+          },
+          "value": 2,
+          "type": "race"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!2p4GXzXRDCHirwn0"
+}

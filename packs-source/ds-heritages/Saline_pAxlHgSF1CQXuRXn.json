@@ -1,0 +1,153 @@
+{
+  "_id": "pAxlHgSF1CQXuRXn",
+  "name": "Saline",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "heritage",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Heritage",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>Saline are Felinaris adapted to arctic regions, high mountains and other frozen environments. Their coats are commonly white or pale grey, while red, pale blue or unusually light-coloured eyes are frequent.</p>\n<p>Other Felinaris sometimes describe the Saline as slightly insane. Saline generally object to the description while simultaneously demonstrating an alarming willingness to leap between icy ledges, descend dangerous slopes or investigate blizzards simply because something interesting might be on the other side.</p>\n<p>Life in environments where a minor mistake can quickly become fatal has nevertheless made the Saline exceptional survivalists.</p>\n<p>You gain a +2 racial bonus to Survival checks.</p>\n<p>Furthermore, you gain Resistance to Cold. You are also immune to the harmful effects of ordinary environmental cold, although magically or supernaturally generated cold affects you normally unless negated by your Resistance.</p>\n<p><em>Applied automatically: +2 racial bonus to Survival and Resistance to Cold.</em></p>\n<p><em>By hand: immunity to ordinary environmental cold.</em></p>",
+    "sourceRace": "Felinaris",
+    "abilityModifiers": "",
+    "grantedFeats": "",
+    "grantedSpells": "",
+    "grantedWeapons": "",
+    "racialAbilities": "",
+    "removedAbilities": "",
+    "loyalties": "",
+    "specialistSkills": "",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": ""
+  },
+  "effects": [
+    {
+      "_id": "D1CnqcqhCLewo2vF",
+      "name": "Saline: skill bonuses",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.skills.survival.racial",
+          "mode": 2,
+          "value": "2",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "+2 racial bonus to Survival checks.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.42",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!pAxlHgSF1CQXuRXn.D1CnqcqhCLewo2vF"
+    },
+    {
+      "_id": "P5rj3EAaFvmBM02B",
+      "name": "Saline: resistances",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.combat.resistances",
+          "mode": 2,
+          "value": ", cold",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Resistance to cold.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.42",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!pAxlHgSF1CQXuRXn.P5rj3EAaFvmBM02B"
+    },
+    {
+      "_id": "3jmyPCkoDI7taMOu",
+      "name": "Saline: ordinary cold",
+      "img": "icons/svg/book.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featNote": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Immune to the harmful effects of ordinary environmental cold; magical or supernatural cold affects you normally (less your Cold Resistance).",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.42",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!pAxlHgSF1CQXuRXn.3jmyPCkoDI7taMOu"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!pAxlHgSF1CQXuRXn"
+}

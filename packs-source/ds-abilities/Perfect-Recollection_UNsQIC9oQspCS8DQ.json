@@ -1,0 +1,70 @@
+{
+  "_id": "UNsQIC9oQspCS8DQ",
+  "name": "Perfect Recollection",
+  "img": "icons/svg/aura.svg",
+  "type": "ability",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>Your memory retains details with extraordinary clarity. When you use the Study Target action on a creature, location or object that you can personally observe, you gain a +2 racial bonus to the check.</p>\n<p>Furthermore, when you successfully use Study Target, you retain an exceptionally detailed recollection of everything you personally perceived while studying it. You may later recall its ordinary visible features, arrangement, appearance and other observable details without requiring a check.</p>\n<p>This recollection does not reveal anything that you could not originally perceive. It cannot reproduce an entire book, magical formula, spell, map or similarly complex body of information word-for-word unless another ability would normally allow you to do so.</p>\n<p>When accurate recollection of one of your Studied Targets is directly relevant to a skill check, you gain a +2-circumstance bonus to that check.</p>\n<p>A target must remain within your normal allocation of Studied Targets to gain the mechanical benefits of Perfect Recollection.</p>\n<p><em>Applied automatically: +2 racial bonus to Study Target.</em></p>\n<p><em>Offered as a tick box on skill checks: +2 circumstance when accurate recollection of a Studied Target is directly relevant.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Somnari",
+    "sourceClass": "",
+    "traits": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Perfect Recollection",
+          "scope": "Study Target",
+          "auto": true,
+          "when": {
+            "actions": [
+              "studyTarget"
+            ]
+          },
+          "value": 2,
+          "type": "race"
+        },
+        {
+          "kind": "modifier",
+          "label": "Perfect Recollection",
+          "scope": "Skill checks where your recollection of a Studied Target is directly relevant",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ]
+          },
+          "value": 2,
+          "type": "circumstance"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!UNsQIC9oQspCS8DQ"
+}

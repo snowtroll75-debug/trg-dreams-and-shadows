@@ -1,0 +1,80 @@
+{
+  "_id": "GophV40tpIWMqZUY",
+  "name": "Corvi",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "heritage",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Heritage",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>Corvi are the archetypal crow-like Corveth: adaptable, bold and remarkably comfortable within the settlements of other races.</p>\n<p>They flourish in towns and cities where rooftops, alleyways, markets and towers provide endless opportunities for observation. Corvi often become traders, performers, spies, messengers and professional intermediaries.</p>\n<p>Their voices are particularly versatile, and some can reproduce an unfamiliar speaker after hearing only a few sentences.</p>\n<p>You gain a +1 racial bonus to Deception and Stealth checks while within an urban settlement.</p>\n<p>Furthermore, you need hear a voice or sound for only 3 AP before you can reproduce it using Mimicry rather than the normal 1 minute. Your racial bonus to Bluff (Deception) checks when using Mimicry increases from +2 to +3.</p>\n<p><em>Offered as a tick box: +1 to Deception and Stealth within an urban settlement.</em></p>\n<p><em>Offered as a tick box beside Mimicry's: +1 more on a Bluff that imitates a voice (+3 in all). Your Mimicry needs only 3 AP of listening, not 1 minute.</em></p>",
+    "sourceRace": "Corveth",
+    "abilityModifiers": "",
+    "grantedFeats": "",
+    "grantedSpells": "",
+    "grantedWeapons": "",
+    "racialAbilities": "",
+    "removedAbilities": "",
+    "loyalties": "",
+    "specialistSkills": "",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Corvi",
+          "scope": "Deception and Stealth checks within an urban settlement",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "subjects": [
+              "deception",
+              "stealth"
+            ]
+          },
+          "value": 1,
+          "type": "race"
+        },
+        {
+          "kind": "modifier",
+          "label": "Corvi",
+          "scope": "Mimicry: a Bluff made to imitate a voice or sound (the racial bonus rises from +2 to +3)",
+          "auto": false,
+          "when": {
+            "actions": [
+              "bluff"
+            ]
+          },
+          "value": 1,
+          "type": "race"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!GophV40tpIWMqZUY"
+}

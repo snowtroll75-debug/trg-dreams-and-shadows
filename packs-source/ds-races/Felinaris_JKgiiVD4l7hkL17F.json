@@ -1,0 +1,145 @@
+{
+  "_id": "JKgiiVD4l7hkL17F",
+  "name": "Felinaris",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "race",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Race",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>Felinaris are a race of feline humanoids possessed of an almost instinctive desire to travel, hunt and discover. They are thoughtful creatures who can spend hours in quiet contemplation, yet possess an equally powerful appreciation for physical exertion, competition and the thrill of the hunt. This unusual marriage of patience and restless curiosity has made adventurers of Felinaris for countless generations.</p>\n<p>Their origins are uncertain. Felinaris tradition teaches that their people were born beneath the gaze of Lynxara, an ancient feline divinity whose spirit still watches over hunters and wanderers. Other scholars offer a less reverent explanation, arguing that the first Felinaris were created through magical experimentation thousands of years ago. Neither account has ever been conclusively proven, and most Felinaris are considerably more interested in where they are going than in arguments concerning where their distant ancestors came from.</p>\n<p>Felinaris possess a deep appreciation for the natural world, particularly wilderness in which predator and prey exist in a visible balance. Their communities are usually relatively small, consisting of extended families and closely bonded clans rather than sprawling cities. A community is commonly guided by an experienced Matriarch or Patriarch whose authority rests upon wisdom and respect rather than absolute rule.</p>\n<p>Independence is prized highly. Young Felinaris are encouraged to explore beyond the territory of their family and experience the world for themselves. Some eventually return, bringing stories, knowledge and skills gathered during their travels. Others remain wanderers throughout their lives.</p>\n<p>This independence should not be mistaken for isolation. Felinaris form powerful emotional attachments and often extend the concept of family to trusted travelling companions. Once accepted into such a bond, an outsider can expect extraordinary loyalty - although frequently accompanied by unsolicited advice, unannounced visits and the occasional dead animal left somewhere that was presumably intended as a gift.</p>\n<p>Felinaris adventurers are common. Exploration satisfies their natural curiosity; dangerous ruins appeal to their predatory instincts and few Felinaris can resist the possibility that something interesting might be waiting beyond the next hill.</p>\n<p>Felinaris are feline humanoids with slender but muscular builds designed for speed, balance and sudden bursts of physical power. Females average approximately 5 feet 7 inches in height, while males average around 6 feet. Most weigh between 120 and 180 pounds.</p>\n<p>Their bodies are covered in sleek fur displaying an enormous variety of colours and patterns. Earthy browns, blacks, greys, oranges and whites are common, while rarer individuals possess silver or unusually vivid markings. Some resemble domestic or wild cats while others show clear similarities to lions, tigers, lynxes, leopards and other great felines.</p>\n<p>Felinaris possess large almond-shaped eyes, commonly green, gold or blue, together with pointed mobile ears capable of revealing considerably more emotion than many Felinaris would prefer.</p>\n<p>Their fingers end in sharp retractable claws. A long expressive tail assists with balance and acts as an unconscious indicator of mood and intent. Felinaris who have spent considerable time among tailless races are frequently amused by how much information outsiders fail to notice.</p>\n<p>Felinaris reach adulthood at approximately 20 years of age and commonly live for up to 150 years.</p>\n<p>A starting Felinaris character has an initial age of 18+2d4 years.</p>\n<p><strong>Ability Modifiers</strong> Str +1, Dex +1, Wis +1, Cha -1</p>\n<p><strong>Size</strong> Medium; <strong>Speed</strong> 30 feet; <strong>Power Points</strong> +0</p>\n<p>LANGUAGES</p>\n<p><strong>Core Languages:</strong> Low Tongue, Mesnic</p>\n<p><strong>Additional Languages:</strong> Choose from any common language or Faechant.</p>\n<p>SPECIALIST SKILLS</p>\n<p>You gain Felinaris Lore as a specialist skill.</p>\n<p>OTHER ABILITIES</p>\n<p><strong>Nightvision:</strong> You can see in dim light as though it were bright light, allowing you to ignore the concealed condition caused solely by dim light.</p>\n<p><strong>Cat's Landing:</strong> You may use the Catfall (Acrobatics) action even if you are not trained in Acrobatics. Furthermore, before resolving Catfall or determining damage and other consequences from a fall, treat the total distance fallen as half its actual distance. You always land upon your feet after a fall.</p>\n<p><strong>Cat's Claws:</strong> Your hands possess sharp retractable claws which can be extended as natural weapons.</p>\n<p><strong>Claws - Damage</strong> 1d6 S; <strong>FDC</strong> 5; <strong>Traits</strong> Agile, Finesse, Unarmed</p>\n<p><em>Granted when the race is added: Felinaris Lore; Nightvision, Cat's Landing and Cat's Claws as ability items; the Claws (Felinaris) natural attack.</em></p>",
+    "abilityModifiers": "Str +1, Dex +1, Wis +1, Cha -1",
+    "maximumSize": "",
+    "languages": "Core: Low Tongue, Mesnic. Additional: common, Faechant.",
+    "coreLanguages": "Low Tongue, Mesnic",
+    "additionalLanguages": "common, Faechant",
+    "languageChoices": "",
+    "grantedFeats": "",
+    "racialAbilities": "Nightvision, Cat's Landing, Cat's Claws",
+    "grantedWeapons": "Claws (Felinaris)",
+    "grantedSpells": "",
+    "specialistSkills": "Felinaris Lore"
+  },
+  "effects": [
+    {
+      "_id": "cPcVs5kz1wgC7tXB",
+      "name": "Felinaris: ability modifiers",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.attributes.strength.racial",
+          "mode": 2,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.attributes.dexterity.racial",
+          "mode": 2,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.attributes.wisdom.racial",
+          "mode": 2,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.attributes.charisma.racial",
+          "mode": 2,
+          "value": "-1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Str +1, Dex +1, Wis +1, Cha -1",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.42",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!JKgiiVD4l7hkL17F.cPcVs5kz1wgC7tXB"
+    },
+    {
+      "_id": "XEOmaZHgGGY1qlhF",
+      "name": "Felinaris: size and speed",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.identity.size",
+          "mode": 5,
+          "value": "medium",
+          "priority": 10
+        },
+        {
+          "key": "system.combat.movement.land.base",
+          "mode": 5,
+          "value": "30",
+          "priority": 10
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Medium size and a base land speed of 30 feet.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.42",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!JKgiiVD4l7hkL17F.XEOmaZHgGGY1qlhF"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!JKgiiVD4l7hkL17F"
+}

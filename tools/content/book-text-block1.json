@@ -1,0 +1,852 @@
+{
+ "races": {
+  "Corveth": {
+   "intro": [
+    "“Nothing is worthless. Sometimes you simply haven't discovered the story yet.”",
+    "*The Corveth are an avian people descended from creatures resembling crows, ravens, rooks, magpies and jackdaws. Quick-witted, observant and relentlessly curious, they have built a culture in which information, stories and unusual objects frequently carry more value than coin.*",
+    "Outsiders often describe Corveth as thieves. Corveth generally consider this unfair. They prefer collectors. The distinction can become somewhat academic when the object in question previously belonged to somebody else.",
+    "Despite this reputation, Corveth culture contains clear concepts of ownership. Taking something deliberately guarded or personally treasured without permission is theft. Recovering an object discarded in a ruin, forgotten beneath a floorboard or abandoned beside a road is simply preventing something interesting from being wasted.",
+    "More important than the object itself is usually its history. A Corveth might ignore an expensive silver necklace displayed in a merchant's window but become fascinated by a worthless copper ring recovered from the skeleton of an unknown traveller. The first has value. The second has a question attached to it. Questions are considerably more interesting.",
+    "This curiosity extends equally to people. Corveth settlements are noisy places filled with conversation, argument, storytelling and gossip. Visitors are usually welcomed enthusiastically, partly from hospitality and partly because a traveller almost certainly knows something the settlement does not.",
+    "News functions almost as a secondary currency. A Corveth might repay a meal with the location of a safe mountain crossing, the name of a dishonest merchant or an entertaining account of how a local noble became trapped inside their own privy.",
+    "Information deliberately entrusted to a Corveth is another matter. Revealing a confidence given freely is considered a serious betrayal. Corveth distinguish sharply between discovering a secret and being given one. The former demonstrates talent. The latter creates responsibility.",
+    "Corveth adventurers are extremely common. Ruins contain forgotten objects. Cities contain secrets. Wilderness contains places nobody has investigated. Adventuring combines virtually everything their culture finds interesting into one exceptionally dangerous profession.",
+    "Corveth are feathered humanoids standing between approximately 4½ and 6 feet tall. Their bodies are lean and relatively light, with long dexterous fingers ending in small claw-like nails and powerful avian feet.",
+    "Most possess feathers in shades of black, charcoal, grey and white, although blue, violet, green and bronze iridescence is common. Some lineages display striking white patches or contrasting markings across the face, wings or chest.",
+    "Their heads combine humanoid and corvid features. Corveth possess pronounced beaks of varying length, highly mobile eyes and expressive feathers around the brow and crown. Their voices range from surprisingly melodious to harsh and rasping, but virtually every Corveth possesses exceptional control over tone and pitch.",
+    "A pair of broad feathered wings emerges from the shoulders behind their arms. These wings are strong enough to slow a fall, carry the Corveth across significant horizontal distances and produce powerful bursts of movement, but the average Corveth is too heavy for sustained natural flight.",
+    "Their feathers require considerable maintenance. Preening is an ordinary part of Corveth social life, and close friends frequently assist one another with feathers that cannot easily be reached.",
+    "Corveth reach adulthood at approximately 12 years of age and generally live between 80 and 110 years. A starting Corveth character has an initial age of 12+2d6 years."
+   ],
+   "mechanics": [
+    "**Ability Modifiers** Str -1, Dex +1, Int +1, Cha +1",
+    "**Size** Medium; Speed 25 feet; Power Points +0",
+    "LANGUAGES",
+    "**Core Languages:** Low Tongue, Corven",
+    "**Additional Languages:** Choose from any common or regional language.",
+    "SPECIALIST SKILLS",
+    "You gain Corveth Lore as a specialist skill.",
+    "OTHER ABILITIES",
+    "**Keen Eyes:** You gain a +1 racial bonus to visual Perception checks.",
+    "**Mimicry:** After listening to a particular voice or relatively simple sound for at least 1 minute, you may attempt to reproduce it. When using Mimicry to deceive another creature, make a Bluff (Deception) check opposed by the observer's appropriate Sense Motive DC. You gain a +2 racial bonus to Bluff (Deception) checks made specifically to imitate voices or sounds. Mimicry does not grant knowledge of a language. You may reproduce words or phrases you have heard without understanding them but cannot spontaneously converse in a language you do not know. Extremely complicated noises, magical sounds or sounds physically impossible for your vocal apparatus remain beyond this ability at the GM's discretion.",
+    "**Winged Descent:** Whenever you fall and are capable of freely spreading your wings, treat the distance fallen as half its actual distance when calculating falling damage or other consequences. You may move horizontally through the air by up to half the actual distance you descend and may choose the direction of this movement as you fall. You cannot use Winged Descent to gain altitude. You cannot use Winged Descent while Immobilised, unconscious or otherwise unable to spread your wings.",
+    "This is a free action",
+    "For example, a Corveth falling 40 feet may move horizontally up to 20 feet before landing and treats the fall as a 20-foot fall when determining its consequences."
+   ],
+   "abilities": {
+    "Keen Eyes": [
+     "You gain a +1 racial bonus to visual Perception checks."
+    ],
+    "Mimicry": [
+     "After listening to a particular voice or relatively simple sound for at least 1 minute, you may attempt to reproduce it. When using Mimicry to deceive another creature, make a Bluff (Deception) check opposed by the observer's appropriate Sense Motive DC. You gain a +2 racial bonus to Bluff (Deception) checks made specifically to imitate voices or sounds. Mimicry does not grant knowledge of a language. You may reproduce words or phrases you have heard without understanding them but cannot spontaneously converse in a language you do not know. Extremely complicated noises, magical sounds or sounds physically impossible for your vocal apparatus remain beyond this ability at the GM's discretion."
+    ],
+    "Winged Descent": [
+     "Whenever you fall and are capable of freely spreading your wings, treat the distance fallen as half its actual distance when calculating falling damage or other consequences. You may move horizontally through the air by up to half the actual distance you descend and may choose the direction of this movement as you fall. You cannot use Winged Descent to gain altitude. You cannot use Winged Descent while Immobilised, unconscious or otherwise unable to spread your wings.",
+     "This is a free action",
+     "For example, a Corveth falling 40 feet may move horizontally up to 20 feet before landing and treats the fall as a 20-foot fall when determining its consequences."
+    ]
+   }
+  },
+  "Felinaris": {
+   "intro": [
+    "Felinaris are a race of feline humanoids possessed of an almost instinctive desire to travel, hunt and discover. They are thoughtful creatures who can spend hours in quiet contemplation, yet possess an equally powerful appreciation for physical exertion, competition and the thrill of the hunt. This unusual marriage of patience and restless curiosity has made adventurers of Felinaris for countless generations.",
+    "Their origins are uncertain. Felinaris tradition teaches that their people were born beneath the gaze of Lynxara, an ancient feline divinity whose spirit still watches over hunters and wanderers. Other scholars offer a less reverent explanation, arguing that the first Felinaris were created through magical experimentation thousands of years ago. Neither account has ever been conclusively proven, and most Felinaris are considerably more interested in where they are going than in arguments concerning where their distant ancestors came from.",
+    "Felinaris possess a deep appreciation for the natural world, particularly wilderness in which predator and prey exist in a visible balance. Their communities are usually relatively small, consisting of extended families and closely bonded clans rather than sprawling cities. A community is commonly guided by an experienced Matriarch or Patriarch whose authority rests upon wisdom and respect rather than absolute rule.",
+    "Independence is prized highly. Young Felinaris are encouraged to explore beyond the territory of their family and experience the world for themselves. Some eventually return, bringing stories, knowledge and skills gathered during their travels. Others remain wanderers throughout their lives.",
+    "This independence should not be mistaken for isolation. Felinaris form powerful emotional attachments and often extend the concept of family to trusted travelling companions. Once accepted into such a bond, an outsider can expect extraordinary loyalty - although frequently accompanied by unsolicited advice, unannounced visits and the occasional dead animal left somewhere that was presumably intended as a gift.",
+    "Felinaris adventurers are common. Exploration satisfies their natural curiosity; dangerous ruins appeal to their predatory instincts and few Felinaris can resist the possibility that something interesting might be waiting beyond the next hill.",
+    "Felinaris are feline humanoids with slender but muscular builds designed for speed, balance and sudden bursts of physical power. Females average approximately 5 feet 7 inches in height, while males average around 6 feet. Most weigh between 120 and 180 pounds.",
+    "Their bodies are covered in sleek fur displaying an enormous variety of colours and patterns. Earthy browns, blacks, greys, oranges and whites are common, while rarer individuals possess silver or unusually vivid markings. Some resemble domestic or wild cats while others show clear similarities to lions, tigers, lynxes, leopards and other great felines.",
+    "Felinaris possess large almond-shaped eyes, commonly green, gold or blue, together with pointed mobile ears capable of revealing considerably more emotion than many Felinaris would prefer.",
+    "Their fingers end in sharp retractable claws. A long expressive tail assists with balance and acts as an unconscious indicator of mood and intent. Felinaris who have spent considerable time among tailless races are frequently amused by how much information outsiders fail to notice.",
+    "Felinaris reach adulthood at approximately 20 years of age and commonly live for up to 150 years.",
+    "A starting Felinaris character has an initial age of 18+2d4 years."
+   ],
+   "mechanics": [
+    "**Ability Modifiers** Str +1, Dex +1, Wis +1, Cha -1",
+    "**Size** Medium; **Speed** 30 feet; **Power Points** +0",
+    "LANGUAGES",
+    "**Core Languages:** Low Tongue, Mesnic",
+    "**Additional Languages:** Choose from any common language or Faechant.",
+    "SPECIALIST SKILLS",
+    "You gain Felinaris Lore as a specialist skill.",
+    "OTHER ABILITIES",
+    "**Nightvision:** You can see in dim light as though it were bright light, allowing you to ignore the concealed condition caused solely by dim light.",
+    "**Cat's Landing:** You may use the Catfall (Acrobatics) action even if you are not trained in Acrobatics. Furthermore, before resolving Catfall or determining damage and other consequences from a fall, treat the total distance fallen as half its actual distance. You always land upon your feet after a fall.",
+    "**Cat's Claws:** Your hands possess sharp retractable claws which can be extended as natural weapons.",
+    "**Claws - Damage** 1d6 S; **FDC** 5; **Traits** Agile, Finesse, Unarmed"
+   ],
+   "abilities": {
+    "Nightvision": [
+     "You can see in dim light as though it were bright light, allowing you to ignore the concealed condition caused solely by dim light."
+    ],
+    "Cat's Landing": [
+     "You may use the Catfall (Acrobatics) action even if you are not trained in Acrobatics. Furthermore, before resolving Catfall or determining damage and other consequences from a fall, treat the total distance fallen as half its actual distance. You always land upon your feet after a fall."
+    ],
+    "Cat's Claws": [
+     "Your hands possess sharp retractable claws which can be extended as natural weapons."
+    ]
+   }
+  },
+  "Goblin": {
+   "intro": [
+    "Goblins are small goblinoids renowned for their cunning, adaptability and almost indestructible enthusiasm for things that more sensible people would leave alone.",
+    "They thrive wherever larger races leave gaps in civilisation: caves, forgotten tunnels, abandoned ruins, city sewers, rubbish-strewn outskirts and settlements assembled from whatever could be salvaged, stolen or persuaded to remain upright.",
+    "For generations Goblins have suffered from a reputation as little more than vermin, raiders and troublesome scavengers. Some have earned that reputation enthusiastically, but Goblin culture is considerably more varied than outsiders generally realise. Goblin warrens can be sophisticated communities with their own trades, laws, rituals and alliances. What appears chaotic to an outsider is often held together by a complicated network of favours, family loyalties, personal reputation and the universally understood principle that anything left unattended for long enough probably belongs to whoever notices it first.",
+    "Goblins are natural survivors. They possess little of the physical strength of their larger goblinoid relatives, but compensate with speed, nerve and an uncanny instinct for getting out of danger. A Goblin rarely considers retreat dishonourable. Surviving long enough to return with more friends, a larger weapon or a substantially better plan is simply common sense.",
+    "Their curiosity is equally important. Goblins investigate things. They dismantle objects merely to discover what is inside, explore tunnels because nobody else has returned from them and experiment with substances based largely upon whether the resulting explosion might be entertaining. This inquisitiveness produces a surprising number of talented craftspeople, scouts, explorers and alchemists.",
+    "The disciplined Drazhkarin frequently regard Goblins as an embarrassing example of goblinoid potential squandered through disorder. Goblins generally consider the Drazhkarin to be Goblins who became tall and then forgot how to enjoy themselves.",
+    "Goblin adventurers are extremely common. Some seek wealth, others flee enemies or restrictive warrens, while many simply discover that adventuring provides an unusually reliable supply of dangerous places containing interesting things.",
+    "Goblins are wiry humanoids with disproportionately large heads, long pointed ears and broad mouths filled with sharp teeth. Most stand between 3 and 4 feet tall and weigh between 35 and 60 pounds.",
+    "Their skin varies considerably between populations, ranging through shades of green, grey, brown, ochre and muddy yellow. Their large eyes are commonly red, amber or yellow and are exceptionally well adapted to darkness.",
+    "Goblin clothing is usually practical, heavily repaired and frequently assembled from several completely unrelated garments. Goblins rarely discard something merely because it is broken; broken objects have simply entered the exciting stage in which they can be converted into something else.",
+    "Goblins mature rapidly, reaching adulthood at approximately 10 years of age. Most live between 50 and 70 years, although Goblins fortunate - or cautious - enough to avoid violence and accidents occasionally live considerably longer.",
+    "A starting Goblin character has an initial age of 8+1d6 years."
+   ],
+   "mechanics": [
+    "**Ability Modifiers** Str -1, Con +1, Dex +2, Int -1, Cha +1",
+    "**Size** Small; Speed 20 feet; Power Points +0",
+    "The above ability modifiers already include the normal modifiers associated with being Small. Before applying size modifiers, a Goblin has Str +0 and Dex +1.",
+    "LANGUAGES",
+    "**Core Languages:** Low Tongue, Wargle; **Additional Languages:** Choose from any common or regional language.",
+    "SPECIALIST SKILLS",
+    "You gain Goblin Lore as a specialist skill.",
+    "OTHER ABILITIES",
+    "**Darkvision:** You can see in darkness without the need for a light source, though your vision in complete darkness is in black and white.",
+    "**Nimble Escape** R; **Trigger** A creature ends a move action which leaves them adjacent. You may use the Step action."
+   ],
+   "abilities": {
+    "Darkvision": [
+     "You can see in darkness without the need for a light source, though your vision in complete darkness is in black and white."
+    ],
+    "Nimble Escape": [
+     "R; **Trigger** A creature ends a move action which leaves them adjacent. You may use the Step action."
+    ]
+   }
+  },
+  "Somnari": {
+   "intro": [
+    "“Everyone dreams. We simply remember where we went.”",
+    "*The Somnari are a contemplative humanoid people whose minds never entirely separate from the world of dreams. Even while awake, their consciousness remains unusually sensitive to emotion, memory and the subtle disturbances created when thought brushes against the Ethereal.*",
+    "To a Somnari, dreaming is not simply the confused activity of a sleeping mind - it is another aspect of existence, one every thinking creature visits but few learn to understand. This does not mean that Somnari believe every dream to be prophetic. Quite the opposite. Their scholars distinguish carefully between ordinary dreams born from memory and imagination, psychic echoes created by powerful emotions, genuine supernatural visitations and deliberate intrusions into another creature's sleeping mind. Entire schools of Somnari philosophy are devoted to arguing over those distinctions.",
+    "The origin of the Somnari is uncertain. Their oldest stories describe a people who once became lost within a vast shared dream and eventually awakened changed. Ethereal scholars instead theorise that their ancestors inhabited a region where the boundary between the mortal and Ethereal worlds became extraordinarily thin. Some Somnari reject both explanations and maintain that their abilities developed naturally through generations of disciplined meditation and exploration of the sleeping mind.",
+    "Whatever the truth, dreams occupy a central place within Somnari culture.",
+    "Important dreams are commonly recorded shortly after waking. Many communities maintain vast Dream Archives, containing generations of such accounts alongside births, deaths, wars, migrations and other historical events. A dream recorded centuries ago may suddenly acquire new importance when a modern event eerily resembles its imagery.",
+    "Professional dream interpreters are respected but treated with healthy scepticism. Somnari culture considers certainty about the future dangerous, and an interpreter who declares every nightmare an omen will quickly lose credibility.",
+    "Memory is equally sacred. Somnari believe that a person dies twice: once when their body ceases to live and again when the last memory of them disappears. Stories, memories and dreams of the dead are therefore preserved with considerable care.",
+    "Despite their introspective reputation, Somnari are not universally quiet or solemn. Their emotions can be powerful, and their unusual sensitivity to the moods of others often produces gifted performers, diplomats, counsellors and storytellers. Somnari humour frequently relies upon absurd associations and dream logic that outsiders find either ingenious or completely incomprehensible.",
+    "Somnari adventurers commonly seek unusual experiences precisely because dreams reflect the experiences of the waking mind. To dream only of familiar things, an old Somnari saying claims, is to have lived too little.",
+    "Somnari are humanoid in general appearance, standing between approximately 5 and 6½ feet tall. Their builds vary as widely as those of humans, although they tend towards relatively fine features and expressive faces.",
+    "Their most distinctive characteristic is their eyes. Rather than possessing a conventional iris, a Somnari eye contains several concentric rings of colour. These rings slowly contract, expand and shift hue according to emotion, becoming particularly vivid during sleep, intense concentration or the use of psychic abilities.",
+    "Somnari skin occurs across a broad range of mortal tones, although subtle blue, violet, silver or grey undertones are common. Many possess natural markings around the temples, eyes, forehead or hands resembling delicate lines of ink beneath the skin. These markings often shift slightly while the Somnari dreams.",
+    "Hair colours include the normal human range alongside silver, pale blue, violet and deep midnight shades.",
+    "A sleeping Somnari is rarely completely still. Their eyes move beneath closed lids, their markings subtly shift and they occasionally speak fragments of sentences in languages they know.",
+    "Somnari reach adulthood at approximately 18 years of age and commonly live between 160 and 200 years. A starting Somnari character has an initial age of 18+2d6 years."
+   ],
+   "mechanics": [
+    "**Ability Modifiers** Int +1, Wis +1, Cha +1, Con -1",
+    "**Size** Medium; Speed 25 feet; Power Points +1",
+    "LANGUAGES",
+    "**Core Languages:** Low Tongue, Somnic",
+    "**Additional Languages:** Choose from any common or regional language.",
+    "SPECIALIST SKILLS",
+    "You gain Dream Lore and Somnari Lore as specialist skills.",
+    "OTHER ABILITIES",
+    "**Dream Awareness:** You always know whether you are awake, experiencing an ordinary dream or present within a supernatural Dreamscape. Whenever you enter a supernatural Dreamscape, you automatically become Lucid. An effect specifically designed to conceal the nature of a dream may overcome both this awareness and the automatic Lucidity if its rules state that it does so. If that concealment ends or is overcome, you immediately recognise the Dreamscape and become Lucid. Furthermore, you gain a +1 racial bonus to checks made to recognise, understand or navigate dreams and supernatural Dreamscapes.",
+    "**Oneiric Mind:** You gain a +1 racial bonus to Will saving throws against effects with the Dream, Mental or Sleep trait.",
+    "**Shared Dream:** When you sleep within 30 feet of one or more willing sleeping creatures, you may invite them into a shared dream. Every participant must willingly accept. This creates a Shared Dreamscape using Mental Entry. Participants are aware that they are sharing a dream and count as Lucid while within it. They may see, hear, speak and interact with one another as though sharing the same physical space.",
+    "- Shared Dream grants no participant Dream Authority and does not permit the Shape the Dream action.",
+    "- It does not use dream combat, Dream HP, Dream Defeat, Nightmare Backlash, Dream Routes or Dream Connections unless another ability or effect specifically introduces those rules.",
+    "- It cannot compel another creature to reveal information or access thoughts or memories that a participant does not deliberately share.",
+    "- It cannot inflict damage or conditions, transport creatures or objects, or reproduce spells and other supernatural abilities.",
+    "- It cannot replace spells or abilities that permit communication across distance; all participants must still meet the normal 30-foot requirement when the Shared Dream begins.",
+    "- It ends for a participant immediately if that creature wakes.",
+    "Unless another ability alters it, the contents of a Shared Dream are shaped collectively by the participants' imaginations and have no direct mechanical effect upon the waking world. Chapter 7 does not grant additional capabilities merely because this ability is classified as a Shared Dreamscape."
+   ],
+   "abilities": {
+    "Dream Awareness": [
+     "You always know whether you are awake, experiencing an ordinary dream or present within a supernatural Dreamscape. Whenever you enter a supernatural Dreamscape, you automatically become Lucid. An effect specifically designed to conceal the nature of a dream may overcome both this awareness and the automatic Lucidity if its rules state that it does so. If that concealment ends or is overcome, you immediately recognise the Dreamscape and become Lucid. Furthermore, you gain a +1 racial bonus to checks made to recognise, understand or navigate dreams and supernatural Dreamscapes."
+    ],
+    "Oneiric Mind": [
+     "You gain a +1 racial bonus to Will saving throws against effects with the Dream, Mental or Sleep trait."
+    ],
+    "Shared Dream": [
+     "When you sleep within 30 feet of one or more willing sleeping creatures, you may invite them into a shared dream. Every participant must willingly accept. This creates a Shared Dreamscape using Mental Entry. Participants are aware that they are sharing a dream and count as Lucid while within it. They may see, hear, speak and interact with one another as though sharing the same physical space.",
+     "- Shared Dream grants no participant Dream Authority and does not permit the Shape the Dream action.",
+     "- It does not use dream combat, Dream HP, Dream Defeat, Nightmare Backlash, Dream Routes or Dream Connections unless another ability or effect specifically introduces those rules.",
+     "- It cannot compel another creature to reveal information or access thoughts or memories that a participant does not deliberately share.",
+     "- It cannot inflict damage or conditions, transport creatures or objects, or reproduce spells and other supernatural abilities.",
+     "- It cannot replace spells or abilities that permit communication across distance; all participants must still meet the normal 30-foot requirement when the Shared Dream begins.",
+     "- It ends for a participant immediately if that creature wakes.",
+     "Unless another ability alters it, the contents of a Shared Dream are shaped collectively by the participants' imaginations and have no direct mechanical effect upon the waking world. Chapter 7 does not grant additional capabilities merely because this ability is classified as a Shared Dreamscape."
+    ]
+   }
+  }
+ },
+ "heritages": {
+  "Corax": {
+   "race": "Corveth",
+   "text": [
+    "Corax are the dark-feathered Corveth most commonly associated with ravens. Their feathers frequently possess blue or violet iridescence, while their eyes are commonly unusually pale.",
+    "Corax possess a reputation for appearing shortly before disaster. This has produced considerable superstition among other races, although the Corax themselves offer a much simpler explanation: they are simply particularly good at noticing that something is about to go wrong.",
+    "Many become scouts, occultists, investigators and battlefield observers.",
+    "You gain a +1 racial bonus to Occultism checks.",
+    "Furthermore, you gain a +10 racial bonus to Initiative checks. Corax tradition calls this instinct Reading the Omen, though no actual supernatural prophecy is necessarily involved."
+   ]
+  },
+  "Pica": {
+   "race": "Corveth",
+   "text": [
+    "Pica are commonly associated with magpies and possess striking black-and-white plumage, often accompanied by brilliant iridescent greens, blues or purples.",
+    "Their fascination with unusual objects exceeds even that of other Corveth. Pica collect coins, mechanisms, jewellery, fragments of ancient pottery, keys without known locks and almost anything else possessing an interesting appearance or history.",
+    "The most respected Pica collections are not necessarily the most valuable. They are the ones accompanied by the best stories.",
+    "You gain Curio Lore as an additional specialist skill.",
+    "Furthermore, you gain a +1 racial bonus to Search (Perception) checks made to locate small objects, hidden compartments or deliberately concealed physical items.",
+    "Finally, when examining a mundane object for at least 1 minute, you gain a +1 racial bonus to checks made to determine its purpose, approximate age, origin or method of construction."
+   ]
+  },
+  "Fruga": {
+   "race": "Corveth",
+   "text": [
+    "Fruga resemble rooks and tend to possess heavier bodies, thicker beaks and broad wings. They are intensely social even by Corveth standards and traditionally live in large, interconnected communities known as Roosts.",
+    "Fruga philosophy holds that intelligence becomes more valuable when shared. Problems are discussed openly; tasks are performed communally and asking for assistance carries none of the embarrassment found in some other cultures.",
+    "Fruga adventurers often become the social glue holding otherwise incompatible groups together.",
+    "You gain a +1 racial bonus to checks made as part of an Aid action.",
+    "Furthermore, when another creature successfully uses Aid to assist one of your skill checks, increase the circumstance bonus you receive from that Aid by 1. This increase does not stack if multiple creatures Aid the same check."
+   ]
+  },
+  "Corvi": {
+   "race": "Corveth",
+   "text": [
+    "Corvi are the archetypal crow-like Corveth: adaptable, bold and remarkably comfortable within the settlements of other races.",
+    "They flourish in towns and cities where rooftops, alleyways, markets and towers provide endless opportunities for observation. Corvi often become traders, performers, spies, messengers and professional intermediaries.",
+    "Their voices are particularly versatile, and some can reproduce an unfamiliar speaker after hearing only a few sentences.",
+    "You gain a +1 racial bonus to Deception and Stealth checks while within an urban settlement.",
+    "Furthermore, you need hear a voice or sound for only 3 AP before you can reproduce it using Mimicry rather than the normal 1 minute. Your racial bonus to Bluff (Deception) checks when using Mimicry increases from +2 to +3."
+   ]
+  },
+  "Moned": {
+   "race": "Corveth",
+   "text": [
+    "Moned are smaller Corveth related to jackdaws and similar birds. Their feathers often contain substantial grey or silver colouring around the neck and face, and their builds are noticeably lighter than those of most other Corveth.",
+    "They are exceptional climbers and fearless explorers of towers, cliffs, rooftops and ruins. Moned settlements frequently occupy places requiring substantial vertical movement, where stairs are considered an optional convenience rather than a necessity.",
+    "You gain a Climb Speed of 15 feet.",
+    "Furthermore, when using Winged Descent, you may move horizontally by a distance equal to the actual distance you descend rather than half that distance. You still cannot gain altitude or remain airborne indefinitely."
+   ]
+  },
+  "Aerune": {
+   "race": "Felinaris",
+   "text": [
+    "Aerune are commonly called Jungle Cats, reflecting the humid forests and dense jungles in which their communities traditionally reside. They generally live in small family groups rather than large settlements, travelling through extensive hunting territories in search of prey, useful plants and whatever happens to have attracted their curiosity.",
+    "Aerune tend towards patterned coats that break up their outline amongst leaves and shadow. Spots, rosettes and dark stripes are particularly common.",
+    "You ignore natural difficult terrain created by vegetation while moving through forests and jungles.",
+    "Furthermore, you gain a +1 racial bonus to Stealth and Survival checks while within forest or jungle environments."
+   ]
+  },
+  "Idyiva": {
+   "race": "Felinaris",
+   "text": [
+    "Idyiva are the most numerous and widespread Felinaris and are sometimes simply called Cats by other peoples. They frequently establish small communities on the outskirts of settlements belonging to other races, maintaining their independence while taking advantage of trade and contact with the wider world.",
+    "Idyiva are typically lanky and lean, often resembling domestic cats, wildcats or other smaller feline species. Their builds favour speed over raw physical resilience, and they are usually the most socially comfortable Felinaris when dealing with outsiders.",
+    "Your land Speed increases by 5 feet.",
+    "Furthermore, your racial Charisma modifier increases by 1, changing it from -1 to +0."
+   ]
+  },
+  "Morasha": {
+   "race": "Felinaris",
+   "text": [
+    "Morasha are mysterious Felinaris rarely encountered in large numbers. Most possess black or exceptionally dark fur and favour isolated communities far from the settlements of other peoples.",
+    "Morasha tradition claims that their lineage remains unusually close to Lynxara and to the supernatural forces that first shaped the Felinaris. Whether this is true or not, their affinity for magic is undeniable.",
+    "Morasha frequently become spellcasters, spirit-speakers and custodians of ancient Felinaris traditions, although many leave their secluded communities specifically to discover whether the beliefs taught to them during childhood survive contact with the wider world.",
+    "Your racial Power Point modifier increases from +0 to +1.",
+    "Furthermore, you gain a +1 racial bonus to your Spell Save DCs."
+   ]
+  },
+  "Korth": {
+   "race": "Felinaris",
+   "text": [
+    "Korth are the largest and most physically robust Felinaris. Their heavy frames, powerful musculature and thick coats commonly resemble lions, tigers and other great cats.",
+    "A Korth born into a Felinaris community is traditionally regarded as a fortunate omen. This does not necessarily mean the individual is destined for greatness, though generations of Korth children have undoubtedly been reminded of this expectation whenever they were caught misbehaving.",
+    "Korth often become guardians, hunters and warriors, although their reputation for physical strength has also produced more than a few scholars determined to demonstrate that broad shoulders and a powerful jaw do not preclude intellectual pursuits.",
+    "You gain a +2 per level racial modifier to HP.",
+    "Furthermore, your thick hide grants you Base DR 1."
+   ]
+  },
+  "Saline": {
+   "race": "Felinaris",
+   "text": [
+    "Saline are Felinaris adapted to arctic regions, high mountains and other frozen environments. Their coats are commonly white or pale grey, while red, pale blue or unusually light-coloured eyes are frequent.",
+    "Other Felinaris sometimes describe the Saline as slightly insane. Saline generally object to the description while simultaneously demonstrating an alarming willingness to leap between icy ledges, descend dangerous slopes or investigate blizzards simply because something interesting might be on the other side.",
+    "Life in environments where a minor mistake can quickly become fatal has nevertheless made the Saline exceptional survivalists.",
+    "You gain a +2 racial bonus to Survival checks.",
+    "Furthermore, you gain Resistance to Cold. You are also immune to the harmful effects of ordinary environmental cold, although magically or supernaturally generated cold affects you normally unless negated by your Resistance."
+   ]
+  },
+  "Gharvok": {
+   "race": "Goblin",
+   "text": [
+    "Gharvok are larger, broader and significantly more aggressive than most Goblins. Their name is often translated loosely as Boldblood or War-Blood, reflecting their reputation for confronting dangers that other Goblins would prefer to approach from considerably farther away.",
+    "Gharvok communities prize audacity, personal courage and the willingness to stand against stronger opponents. Warriors often decorate themselves with red cloth, paint, feathers or dyed hair before battle, a custom that has produced countless stories concerning its origin. Most contradict one another.",
+    "Unlike many Goblins, a Gharvok may respond to intimidation not by fleeing, but by becoming offended that anyone believed intimidation would work.",
+    "Their confidence should not be mistaken for stupidity. Gharvok still understand the traditional Goblin principle that survival is more important than pride. They simply tend to wait a little longer before deciding that running away is the clever option.",
+    "Your racial Strength penalty is removed, changing your racial Strength modifier from -1 to +0.",
+    "Furthermore, you gain a +1 racial bonus to saving throws against Fear effects.",
+    "Finally, you gain Goblin Defiance."
+   ]
+  },
+  "Nazhkir": {
+   "race": "Goblin",
+   "text": [
+    "Nazhkir, sometimes known as Gloom Goblins, are descended from communities that traditionally dwell in ruined cities, old catacombs, deep forests and other places where daylight rarely reaches.",
+    "Their skin is commonly dark green, charcoal, brown or almost black, while their eyes tend towards deep amber, crimson or violet. Nazhkir culture places great value upon patience, silence and knowing when not to be noticed.",
+    "Other Goblins sometimes find them unnerving. Nazhkir children are taught to remain completely motionless when hiding, and many adults retain the habit of standing silently in dark corners during conversations without considering this unusual.",
+    "To a Nazhkir, darkness is not frightening. Darkness is shelter.",
+    "You gain a +1 racial bonus to Stealth checks while in Dim Light or Darkness.",
+    "Furthermore, when you successfully use Nimble Escape while in Dim Light or Darkness, you may immediately attempt to Sneak as part of the same reaction, provided you satisfy the normal requirements for doing so."
+   ]
+  },
+  "Rukkar": {
+   "race": "Goblin",
+   "text": [
+    "Rukkar are Goblins whose communities have lived alongside wolves, wargs and other pack hunters for countless generations. Their name is often translated as Pack-Bonded, though the concept carries considerably greater meaning in Wargle than the simple translation suggests.",
+    "To a Rukkar, these creatures are not pets. They are companions, hunting partners, guardians and, in some settlements, effectively members of the extended family.",
+    "Rukkar tribes are often mobile, following prey and seasonal hunting grounds alongside their packs. Their clothing and equipment frequently incorporate fur, teeth, bone and carved tokens commemorating animals that once travelled with the community.",
+    "Young Rukkar learn to read canine posture and behaviour almost as naturally as they learn Goblin expressions. Many become skilled riders, scouts and hunters, while others simply develop an instinctive comfort around creatures that outsiders find intimidating.",
+    "You gain Canine Lore as an additional specialist skill.",
+    "You gain a +2 racial bonus to Handle Animal checks involving wolves, dogs, wargs and similar canine creatures.",
+    "Furthermore, wolves, dogs and non-hostile creatures of similar kind begin with an attitude one step better towards you than they otherwise would.",
+    "Finally, you suffer no circumstance penalties caused solely by riding a canine creature that is at least one size category larger than you and physically capable of carrying you."
+   ]
+  },
+  "Zhulgrik": {
+   "race": "Goblin",
+   "text": [
+    "Zhulgrik, sometimes called Deep Goblins by outsiders, inhabit subterranean warrens, abandoned mines and natural cave systems far beneath the settlements of other peoples. Generations spent navigating cramped tunnels and broken stone have made them unusually comfortable underground.",
+    "Zhulgrik tend to possess pale green, grey or yellowish skin and particularly large eyes. Their communities often grow through existing cave networks rather than being deliberately planned, producing settlements of narrow passages, low chambers and hidden connecting routes that outsiders find almost impossible to navigate.",
+    "Open skies can make some Zhulgrik uneasy, though this is cultural rather than physiological. To them, a ceiling overhead is reassuring and a tunnel with three exits is preferable to an open field with nowhere to hide.",
+    "You gain Underground Lore as an additional specialist skill.",
+    "Furthermore, you ignore difficult terrain caused by natural stone, rubble and uneven ground while underground.",
+    "Finally, when you Squeeze through a space suitable for a creature one size category smaller than you, you may move at half your Speed rather than the normal rate for the action."
+   ]
+  },
+  "Skavrik": {
+   "race": "Goblin",
+   "text": [
+    "Skavrik are Goblins who have elevated scavenging into something approaching a cultural philosophy.",
+    "To a Skavrik, very little is truly useless. A broken sword is metal. A damaged shield is a cooking surface. A cracked mechanism contains springs, screws and at least three things that will probably be useful later. An object has only become worthless when every possible new purpose has been exhausted.",
+    "Skavrik communities commonly arise around abandoned settlements, battlefields, industrial districts, refuse pits and great ruins. Their homes and workshops are dense with repaired tools, stripped mechanisms, half-finished inventions and objects whose original function nobody remembers.",
+    "Their craftsmanship can appear crude, but Skavrik place far more importance upon whether something works than whether it looks elegant. Many develop considerable skill at emergency repair, particularly when the alternative is admitting that an object is actually broken.",
+    "You gain Scavenger Lore as an additional specialist skill.",
+    "You gain a +1 racial bonus to Crafting checks made to repair an item.",
+    "Furthermore, you gain Jury-Rig."
+   ]
+  },
+  "Aelun": {
+   "race": "Somnari",
+   "text": [
+    "Aelun are the most accomplished lucid dreamers among the Somnari. All Somnari possess an instinctive awareness of supernatural Dreamscapes, but an Aelun learns to turn that awareness into deliberate control. Even as children they practise holding a dream steady, recognising outside influence and imposing disciplined intent upon environments that would otherwise shift according to instinct and symbolism.",
+    "Aelun philosophers teach that consciousness is a fortress whose doors should only ever open from within.",
+    "Your racial bonus from Oneiric Mind increases to +2 against effects with the Dream or Sleep trait and against Mental effects that directly alter, suppress or control your consciousness. Furthermore, you gain a +1 racial bonus to Mental Focus checks made to Shape the Dream. This bonus does not grant Dream Authority and does not allow you to attempt Fundamental alterations unless another rule permits them.",
+    "Furthermore, you gain Lucid Awakening."
+   ]
+  },
+  "Mnethri": {
+   "race": "Somnari",
+   "text": [
+    "Mnethri possess an extraordinarily strong connection between memory and dreaming. Their dreams frequently recreate past experiences with remarkable precision, sometimes revealing details their waking consciousness failed to notice.",
+    "Mnethri are disproportionately represented among historians, investigators, archivists and witnesses. Many Dream Archives employ them specifically to compare modern accounts with records written generations earlier.",
+    "You gain a +1 racial bonus to Culture checks made to Recall Knowledge.",
+    "Furthermore, you gain Perfect Recollection."
+   ]
+  },
+  "Sylari": {
+   "race": "Somnari",
+   "text": [
+    "Sylari are sometimes called Heart Dreamers. Their subconscious minds respond instinctively to strong emotions around them, producing fleeting impressions of fear, anger, grief, affection and other powerful feelings.",
+    "They cannot read thoughts, despite widespread superstition to the contrary. A Sylari merely senses emotion with the same instinct that another creature might detect a change in temperature or hear raised voices.",
+    "Sylari commonly become counsellors, diplomats, negotiators and performers. Less scrupulous individuals find their abilities equally useful for manipulation.",
+    "You gain a +1 racial bonus to Diplomacy and Sense Motive checks.",
+    "Furthermore, you gain Emotional Sense as a tertiary sense."
+   ]
+  },
+  "Naruun": {
+   "race": "Somnari",
+   "text": [
+    "Naruun possess an affinity for the darker regions of the subconscious. Their dreams are intense, vivid and frequently frightening, yet generations of exposure to nightmare have made them extraordinarily difficult to intimidate.",
+    "Naruun do not consider themselves cursed. Fear, they argue, exists to teach the mind what matters. A nightmare confronted is a lesson; a nightmare avoided becomes a master.",
+    "They frequently serve as guardians, interrogators, soldiers and hunters of creatures that prey upon sleeping minds.",
+    "You gain a +1 racial bonus to Intimidate checks.",
+    "Furthermore, you gain a +2 racial bonus to saving throws against Fear effects. Finally, whenever you successfully save against a Fear effect, you become temporarily immune to that same creature's Fear effects for 10 minutes."
+   ]
+  },
+  "Eidrin": {
+   "race": "Somnari",
+   "text": [
+    "Eidrin are sometimes called Veil Dreamers because their sleeping minds drift unusually close to the Ethereal. Their dreams frequently contain spirits, disembodied voices and impressions from places in which the boundary between worlds has weakened.",
+    "Many Eidrin become mediums, occult scholars and Mindweavers, although their sensitivity can be equally valuable to investigators and explorers. Their eyes frequently possess pale silver outer rings that glow faintly in the presence of strong Ethereal disturbances.",
+    "You gain a +1 racial bonus to Occultism and Perception checks made to notice or identify Ethereal, incorporeal or psychic phenomena whenever an existing sense, action or rule already permits such a check. This bonus does not by itself allow you to detect dormant Psychic Imprints, concealed Mental effects or other phenomena that are not normally perceptible.",
+    "Furthermore, you gain Ethereal Awareness as a tertiary sense."
+   ]
+  }
+ },
+ "abilities": {
+  "Goblin Defiance": [
+   "EMOTION FOCUS",
+   "**Action** 0 AP; **Trigger** A creature larger than you successfully inflicts damage upon you.",
+   "Your fear rapidly turns into furious indignation. You gain a +1-circumstance bonus to AB against the triggering creature until the end of your next turn."
+  ],
+  "Jury-Rig": [
+   "CONCENTRATE",
+   "**Action** 2 AP",
+   "**Requirements** You possess appropriate tools and access to suitable scrap materials.",
+   "You perform an extremely quick temporary repair upon a damaged mundane item. Make an appropriate Crafting check against the normal DC required to repair the item.",
+   "**Critical** The item is repaired normally.",
+   "**Success** The item functions normally for 1 hour, after which it returns to its previous damaged state.",
+   "**Partial** The item functions normally for 10 minutes, after which it returns to its previous damaged state.",
+   "**Failure** You fail to repair the item.",
+   "**Fumble** Your repairs make matters considerably worse. The GM determines an appropriate additional consequence.",
+   "An item temporarily repaired using Jury-Rig cannot benefit from Jury-Rig again until it has received a proper Repair."
+  ],
+  "Lucid Awakening": [
+   "DREAM FOCUS MENTAL",
+   "**Action** R; **Trigger** You fail a saving throw against a Dream or Sleep effect, or against another effect originating within a Dreamscape.",
+   "Your consciousness recoils from the intrusion. Reroll the triggering saving throw and use the new result."
+  ],
+  "Perfect Recollection": [
+   "Your memory retains details with extraordinary clarity. When you use the Study Target action on a creature, location or object that you can personally observe, you gain a +2 racial bonus to the check.",
+   "Furthermore, when you successfully use Study Target, you retain an exceptionally detailed recollection of everything you personally perceived while studying it. You may later recall its ordinary visible features, arrangement, appearance and other observable details without requiring a check.",
+   "This recollection does not reveal anything that you could not originally perceive. It cannot reproduce an entire book, magical formula, spell, map or similarly complex body of information word-for-word unless another ability would normally allow you to do so.",
+   "When accurate recollection of one of your Studied Targets is directly relevant to a skill check, you gain a +2-circumstance bonus to that check.",
+   "A target must remain within your normal allocation of Studied Targets to gain the mechanical benefits of Perfect Recollection."
+  ],
+  "Emotional Sense": [
+   "You can sense powerful emotions emanating from creatures within range. This sense allows you to determine the broad dominant emotion of a creature you can perceive, such as anger, fear, grief, joy or affection.",
+   "A creature attempting deliberately to conceal its emotional state may make an appropriate Deception check opposed by your Sense Motive DC."
+  ],
+  "Ethereal Awareness": [
+   "You can detect the presence of an incorporeal or Ethereal creature, provided that creature is not specifically concealed from supernatural senses. You know that such a presence exists and its general direction, but you do not automatically know its exact location, identity, creature type, intentions or whether it is hostile.",
+   "If you can already perceive the creature normally, Ethereal Awareness grants no additional information beyond identifying that something supernatural is present."
+  ]
+ },
+ "backgrounds": {
+  "Cartographer": {
+   "text": [
+    "A road remembered is useful. A road accurately recorded can save a hundred lives.",
+    "You were trained to produce maps, route surveys and accurate records of unfamiliar terrain. Your work may have taken you through wilderness, ruins, cities, mines or territories where the existing maps consisted largely of hopeful guesses made by people who had never actually been there.",
+    "You understand scale, elevation, landmarks, route notation and the practical problem of reducing a complicated landscape to something another traveller can actually follow. Adventuring has simply provided you with increasingly unusual things to map."
+   ],
+   "feat": "Mapmaker's Eye",
+   "skills": "Crafting, Linguistics, Survival",
+   "specialist": "Cartography"
+  },
+  "Cipher Courier": {
+   "text": [
+    "Delivering a message is easy. Delivering it unread, unaltered and without revealing who sent it is considerably harder.",
+    "You once carried information that other people were prepared to steal, intercept or kill for. Perhaps you worked for a noble household, intelligence service, criminal organisation, merchant consortium, military command or clandestine resistance. You learned codes, covert routes, recognition signals and the careful use of dead drops.",
+    "A Cipher Courier is taught that the safest messenger is often one who knows only part of what they are carrying."
+   ],
+   "feat": "Dead Drop",
+   "skills": "Linguistics, Stealth, Survival",
+   "specialist": "Codes & Ciphers"
+  },
+  "Dream Scribe": {
+   "text": [
+    "Dreams disappear quickly after waking. You learned to catch them before they were lost.",
+    "You may have served within a Somnari Dream Archive, worked for a scholar investigating supernatural dreams or simply spent years collecting accounts from sleepers whose experiences appeared too significant to dismiss. You have learned to record dreams without immediately assuming what they mean, separating recurring imagery, remembered detail and emotional interpretation from genuine supernatural influence.",
+    "A Dream Scribe is not necessarily a diviner. Your expertise lies in recording, comparing and interpreting dreams, particularly when several accounts contain details that should not logically correspond."
+   ],
+   "feat": "Dream Analyst",
+   "skills": "Culture, Linguistics, Occultism",
+   "specialist": "Dream Archive Lore"
+  },
+  "Dreamscarred": {
+   "text": [
+    "You learned that waking up does not always mean the nightmare has ended.",
+    "At some point in your life, your dreams became dangerous. You may have suffered recurring supernatural nightmares, become trapped within a Dreamscape, attracted the attention of a psychic creature or simply endured an experience that returned night after night whenever you closed your eyes.",
+    "You survived. More importantly, you learned methods for anchoring your thoughts, recognising intrusion and separating your own fears from influences imposed upon you.",
+    "Some Dreamscarred characters avoid sleep whenever possible. Others deliberately study the phenomenon that once terrified them."
+   ],
+   "feat": "Wakeful Mind",
+   "skills": "Mental Focus, Occultism, Sense Motive",
+   "specialist": "Nightmare Lore"
+  },
+  "Expedition Quartermaster": {
+   "text": [
+    "Heroes remember the ruin. You remember who packed the rope.",
+    "Before you became an adventurer, you were responsible for keeping other people alive in places where supplies could not easily be replaced. You organised provisions, tools, medicine, camp equipment, pack animals and emergency stores for expeditions, caravans, military surveys or other long journeys.",
+    "You learned that successful exploration begins before anybody leaves home. A spare waterskin in the correct pack can matter more than an expensive sword, and an expedition whose equipment is badly distributed can be defeated without meeting a single enemy."
+   ],
+   "feat": "Prepared Expedition",
+   "skills": "Crafting, Medicine, Survival",
+   "specialist": "Expedition Logistics"
+  },
+  "Infiltrator": {
+   "text": [
+    "Some people learn how to guard important places. You learned how those places fail.",
+    "You have been trained to enter buildings, organisations or restricted areas without drawing unnecessary attention. Perhaps you worked as a spy, military scout, private agent, investigator or professional thief. Whatever the circumstances, infiltration taught you that getting through a locked door is often less important than making certain nobody asks why you were standing beside it.",
+    "You understand guard routines, sight lines, plausible cover stories, servant entrances, overlooked windows and the subtle behavioural cues that distinguish someone who belongs from someone merely pretending to."
+   ],
+   "feat": "Case the Site",
+   "skills": "Deception, Perception, Stealth",
+   "specialist": "Infiltration Lore"
+  },
+  "Information Broker": {
+   "text": [
+    "You discovered early that information becomes valuable when one person knows something another person needs.",
+    "You have spent years collecting rumours, maintaining contacts and deciding which stories are worth believing. Perhaps you sold information professionally, acted as an intermediary between people who could not safely meet, maintained a network of informants or simply became the person others approached when they needed to know what was happening behind closed doors.",
+    "Good information brokers do more than accumulate secrets. They learn who can be trusted, which sources exaggerate, how information changes as it travels and when knowing something is considerably safer than admitting that you know it."
+   ],
+   "feat": "Rumour Network",
+   "skills": "Deception, Linguistics, Sense Motive",
+   "specialist": "Information Networks"
+  },
+  "Locksmith": {
+   "text": [
+    "A lock is a conversation between the person who wanted something protected and the person trying to understand how they protected it.",
+    "You trained in the construction, repair and examination of locks, catches, safes and other small mechanisms. You may have worked honestly for households and merchants, inspected secure buildings or developed your abilities under considerably less respectable circumstances.",
+    "Unlike someone who simply learns to pick locks, you understand why mechanisms work. Wear marks, tool scratches, an incorrectly seated pin or an unusual key profile can tell you almost as much as opening the lock itself."
+   ],
+   "feat": "Fine Mechanisms",
+   "skills": "Crafting, Perception, Thievery",
+   "specialist": "Locks & Mechanisms"
+  },
+  "Threshold Surveyor": {
+   "text": [
+    "You have stood in places where the world did not fit together properly.",
+    "Threshold Surveyors investigate locations where reality appears unstable: buildings repeatedly appearing in unrelated dreams, shadows falling in impossible directions, rooms that seem larger inside than outside, paths that cannot be retraced or places where the waking world appears unusually close to a Dreamscape, the Shadescape or another supernatural boundary.",
+    "You were trained to document these disturbances rather than immediately assuming their cause. You measure, observe, compare accounts and identify the point at which ordinary explanations cease to be sufficient.",
+    "That experience has made you unusually comfortable travelling toward places most sensible people leave alone."
+   ],
+   "feat": "Seam Sense",
+   "skills": "Occultism, Perception, Survival",
+   "specialist": "Threshold Lore"
+  }
+ },
+ "feats": {
+  "Case the Site": [
+   "*You do not look at a guarded building and see a wall. You see routines, blind angles and the moment somebody will leave a door unattended.*",
+   "**Prerequisites** Perception 1 rank",
+   "When you use Surveillance, a Success reveals three useful pieces of information rather than two, and one may be an observable security weakness where such a weakness exists. A Critical reveals two subtle weaknesses, anomalies or unusual behaviours rather than one.",
+   "After a Success or Critical, choose one piece of information learned through the surveillance. You gain a +2-circumstance bonus to the first Deception, Stealth, Thievery or Climbing check you make within the next 24 hours that directly exploits that information."
+  ],
+  "Dead Drop": [
+   "**SECRET**",
+   "*The safest message is the one that never needs a messenger to meet its recipient.*",
+   "**Prerequisites** Stealth 1 rank or Thievery 1 rank",
+   "**Action** 10 minutes",
+   "**Requirements** You have a Tiny or smaller object or message and access to a plausible hiding place.",
+   "Choose Stealth or Thievery and make a Secret check against a difficulty determined by the GM. You conceal the object and may establish a simple recognition sign, mark or instruction that allows an intended recipient who knows the arrangement to retrieve it without searching.",
+   "**Critical** The drop is exceptionally well concealed. Deliberate Search checks made by creatures that do not know the arrangement are one difficulty step harder than normal.",
+   "**Success** The drop is concealed. A creature that does not know the arrangement must Search successfully against your Stealth or Thievery DC to locate it.",
+   "**Partial** The object is hidden, but you leave a subtle clue that something has been concealed here. Search checks against it gain a +2-circumstance bonus.",
+   "**Failure** You fail to create a reliable dead drop and retain the object.",
+   "**Fumble** The hiding place is conspicuous or compromised; the GM may determine that an observer notices your preparation."
+  ],
+  "Dream Analyst": [
+   "**DREAM**",
+   "*You have learned to separate symbolism from interference and coincidence from the fingerprints of something outside the sleeper's own mind.*",
+   "**Prerequisites** Occultism 1 rank",
+   "You may perform Interpret Dream in 1 minute rather than 10 minutes.",
+   "If the account or record you are analysing was created within 1 hour of the dreamer waking and is sufficiently detailed, you gain a +2-circumstance bonus to the check.",
+   "On a Success, you also identify one significant feature that may help identify the supernatural source, as described under the Critical result of Interpret Dream. On a Critical, if you have previously analysed another relevant dream, you may also determine whether the two appear to share the same supernatural source where the available evidence permits that conclusion."
+  ],
+  "Fine Mechanisms": [
+   "*A lock tells you how it was made before it tells you how to open it.*",
+   "**Prerequisites** Crafting 1 rank, Thievery 1 rank",
+   "You may use Crafting instead of Thievery for Pick Lock and Disable a Device. You must still meet the normal rank, tool and access requirements of those actions.",
+   "After examining a specific mundane lock or mechanical device for at least 1 minute, you learn whether it is simple or unusually complex, how many successful attempts are required to disable it where that is relevant, and gain a +2-circumstance bonus to your next Pick Lock or Disable a Device check against it made within 10 minutes.",
+   "Fine Mechanisms does not automatically identify magical traps, curses or supernatural components."
+  ],
+  "Mapmaker's Eye": [
+   "*A road remembered is useful. A road recorded correctly can save the people who come after you.*",
+   "**Prerequisites** Survival 1 rank",
+   "When you use Chart Route for a route that you have personally travelled or surveyed, the action takes 10 minutes rather than 1 hour.",
+   "On a Success, you also record one significant hazard, bottleneck, shortcut or useful landmark that you could reasonably have observed, as though you had achieved a Critical result. On a Critical, the map grants a +3-circumstance bonus to Sense Direction while following the route instead of the normal +2."
+  ],
+  "Prepared Expedition": [
+   "*Heroes remember the ruin. You remember who packed the rope, where the spare lantern is and why the camp is not in the flood channel.*",
+   "**Prerequisites** Survival 1 rank",
+   "When you use Secure Campsite and possess ordinary travelling equipment appropriate to the environment, the action takes 1 minute rather than 10 minutes.",
+   "On a Success, the campsite gains both Shelter and Security rather than only the benefit you selected. A Critical result functions normally.",
+   "When you use Chart Route, the action takes 30 minutes rather than 1 hour. This reduction stacks with no other feat that reduces the time of Chart Route; use the fastest applicable time."
+  ],
+  "Rumour Network": [
+   "*Information travels through people long before it reaches official records. You know which people to ask without making the question sound important.*",
+   "**Prerequisites** Deception 1 rank, Diplomacy 1 rank or Linguistics 1 rank",
+   "After spending at least one day in a settlement establishing contacts, you may use Deception instead of Diplomacy to Gather Information there. If you possess the Information Networks specialist skill, you may use that skill instead.",
+   "For a topic that could reasonably be known by your contacts, Gather Information takes 10 minutes rather than the normal minimum of 1 hour. You may use this reduced time only once per topic between Daily Preparations; further attempts use the normal time.",
+   "Rumour Network cannot reveal information that is not known within the community or network you are consulting."
+  ],
+  "Seam Sense": [
+   "**CONCENTRATE**",
+   "*You notice the pressure of places where reality does not quite meet itself cleanly.*",
+   "**Prerequisites** Occultism 1 rank or Perception 1 rank",
+   "The first time you come within 30 feet of an active Dreamscape, Shadescape or other planar boundary that is producing a present supernatural distortion, the GM makes a Secret Perception check for you against the boundary's Level DC. You can benefit from Seam Sense only once per boundary or affected area each hour.",
+   "**Critical** You sense that a supernatural boundary is nearby and know its general direction.",
+   "**Success** You sense that reality is behaving abnormally nearby, but do not know the boundary's direction or nature.",
+   "**Partial** You feel an unexplained unease and gain a +2-circumstance bonus to your next Find the Seam check in the area.",
+   "**Failure** You notice nothing unusual.",
+   "**Fumble** You notice nothing unusual.",
+   "Once Seam Sense has alerted you to a boundary, Find the Seam takes 1 minute rather than 10 minutes for that boundary. Seam Sense does not identify the boundary, reveal what lies beyond it or grant passage."
+  ],
+  "Wakeful Mind": [
+   "**MENTAL**",
+   "*You learned to hold onto the idea of waking even when a hostile dream insists that no waking world exists.*",
+   "**Prerequisites** Mental Focus 1 rank",
+   "You gain a +2-circumstance bonus to Will saving throws made as part of Wake Yourself and to Will saving throws against Nightmare Backlash.",
+   "If you Fumble a Test the Dream check, you may attempt Test the Dream again after the end of your next turn rather than waiting 1 minute, provided you remain within the Dreamscape."
+  ]
+ },
+ "actions": {
+  "establishCover": {
+   "name": "Establish Cover",
+   "skill": "deception",
+   "traits": "CONCENTRATE SECRET",
+   "meta": [
+    "**Action** 1 hour"
+   ],
+   "text": [
+    "You construct a false identity that you intend to maintain for an extended period. This may involve rehearsing a name and history, learning local customs, acquiring suitable clothing, preparing supporting documents or developing plausible explanations for your presence.",
+    "Describe the identity you wish to establish and make a Deception check. The GM determines the difficulty according to how difficult the identity is to support. Pretending to be an itinerant labourer in an unfamiliar town might be relatively easy; claiming to be a named officer of a military regiment whose commander is present would be considerably harder."
+   ],
+   "outcomes": {
+    "critical": "Your cover is exceptionally convincing. You gain a +4-circumstance bonus to Bluff and Disguise checks made specifically to maintain this identity.",
+    "success": "Your preparations are convincing. You gain a +2-circumstance bonus to Bluff and Disguise checks made specifically to maintain this identity.",
+    "partial": "Your cover is plausible but contains weaknesses. You gain no bonus but may use the identity normally.",
+    "failure": "Your preparations contain obvious inconsistencies. You gain no benefit from Establish Cover, although you may still attempt to impersonate the identity normally.",
+    "fumble": "You overlook a serious contradiction. The GM secretly determines a flaw in your cover which may be discovered when the identity is scrutinised."
+   },
+   "after": [
+    "The bonus remains until the identity is exposed, deliberately abandoned or circumstances make the supporting information obsolete. Establish Cover does not replace Disguise.",
+    "Be aware that if your false identity requires you to alter your physical appearance, you must still use the normal Disguise action.",
+    "Mara Venn, a Human Dilettante with the Infiltrator background, needs access to a merchant counting house that is closed to the public. She decides to pose as a junior auditor sent by one of the company's creditors.",
+    "Mara spends 1 hour preparing her cover. She obtains respectable clothing, learns the creditor's name, memorises the names of two senior clerks and prepares an explanation for why her supposed superior has not accompanied her.",
+    "The GM decides that the identity is plausible but will need to withstand questioning and calls for an Establish Cover (Deception) check.",
+    "Mara achieves a Success.",
+    "Her false identity is now sufficiently prepared that she gains a +2-circumstance bonus to Bluff and Disguise checks made specifically to maintain the identity.",
+    "Later, a clerk asks why Mara's papers do not carry the usual blue seal. Mara explains that the documents were issued from the creditor's western office, where a different seal is used. She makes the appropriate Bluff check and includes the +2 bonus from Establish Cover."
+   ]
+  },
+  "mingle": {
+   "name": "Mingle",
+   "skill": "deception",
+   "traits": "CONCENTRATE SECRET",
+   "meta": [
+    "**Action** 2 AP",
+    "**Requirements** you are within a sufficiently large crowd or gathering in which your presence is plausible"
+   ],
+   "text": [
+    "You alter your pace, posture and behaviour to become just another face amongst the people around you. Make a Deception check against the Perception DC of a creature actively watching, pursuing or attempting to identify you. If several creatures are acting together to watch you, the GM may use the highest relevant Perception DC rather than resolving each observer separately."
+   ],
+   "outcomes": {
+    "critical": "You disappear naturally into the crowd. The observer loses track of you and cannot identify your precise location amongst the crowd without successfully using Search or another appropriate action. You gain a +2-circumstance bonus to your first Stealth or Deception check made against that observer before you leave the crowd.",
+    "success": "The observer loses track of your precise position amongst the crowd. It must successfully Search or otherwise reacquire you before it can continue deliberately following or observing you.",
+    "partial": "You do not completely disappear, but the observer becomes uncertain of your position. You gain a +2-circumstance bonus to your next check made to Hide, Sneak, Shadow Target or otherwise evade that observer before the end of your next turn.",
+    "failure": "The observer continues to track you normally.",
+    "fumble": "Your attempt to appear inconspicuous has the opposite effect. The observer gains a +2-circumstance bonus to Perception checks made to locate or follow you until you leave the current crowd."
+   },
+   "after": [
+    "Mingle does not make you Invisible or automatically Hidden during combat. Performing an obviously hostile, magical or otherwise conspicuous action immediately ends its benefits. A crowd must be substantial enough to plausibly obscure individual movement; three people standing in an empty room are not a crowd.",
+    "Vek Arrows, a Corveth Vexblade, has been followed through a crowded market by one of the city watch's plain-clothed investigators.",
+    "Vek knows that simply running would confirm the investigator's suspicions. Instead, he moves into a dense group of traders, customers and porters crossing the market square and uses Mingle.",
+    "Vek spends 2 AP and makes a Deception check against the investigator's Perception DC.",
+    "He achieves a Critical.",
+    "Rather than hiding behind an object, Vek changes his behaviour to match the people around him. He slows beside a spice stall, folds his wings close, joins a group arguing over the price of saffron and allows several passing labourers to move between himself and his pursuer.",
+    "The investigator loses track of Vek's precise position and must successfully Search or otherwise reacquire him before deliberately following him again.",
+    "Because Vek achieved a Critical result, he also gains a +2-circumstance bonus to his first Stealth or Deception check against that investigator before leaving the crowd.",
+    "Vek uses the opportunity to slip towards a narrow side street. If he subsequently attempts to Sneak away before the investigator finds him, that first check benefits from the +2 bonus.",
+    "Mingle has not made Vek invisible or automatically Hidden. He has simply become one anonymous figure among dozens, forcing his pursuer to find him again.",
+    "Occultism can be used to examine supernatural dreams and disturbances in the boundary between the waking world, Dreamscapes and the Shadescape."
+   ]
+  },
+  "interpretDream": {
+   "name": "Interpret Dream",
+   "skill": "occultism",
+   "traits": "CONCENTRATE DREAM MENTAL SECRET",
+   "meta": [
+    "**Action** 10 minutes",
+    "**Requirements** you possess a detailed account or sufficiently accurate record of the dream"
+   ],
+   "text": [
+    "You examine the structure, imagery and unusual features of a remembered dream for signs of supernatural interference. If the dream was created or altered by a supernatural effect, make an Occultism check against the Level DC of the creature or effect responsible. If no level is available, the GM determines an appropriate difficulty. A character with Dream Lore may use that specialist skill instead."
+   ],
+   "outcomes": {
+    "critical": "You determine whether the dream was ordinary or supernatural. If supernatural, you also determine its broad origin, such as a spell, Dreamscape, psychic phenomenon or creature ability, its approximate strength and one significant feature that may help identify its source.",
+    "success": "You determine whether the dream was ordinary or supernatural. If supernatural, you determine its broad nature.",
+    "partial": "You identify one feature of the dream that is genuinely unusual, recurring or inconsistent with an ordinary dream, but cannot determine its cause.",
+    "failure": "You cannot draw a reliable conclusion.",
+    "fumble": "You mistake an ordinary feature for something significant or misunderstand the nature of genuine supernatural interference. The GM may provide a misleading interpretation."
+   },
+   "after": [
+    "Interpret Dream does not reveal thoughts or memories that the dreamer has not described, identify a specific creature automatically, predict future events or determine a dream's definitive meaning.",
+    "Sereth Vael, a Somnari Mindweaver with the Dream Scribe background, is asked to examine a recurring nightmare experienced by a local magistrate. For four nights, the magistrate has dreamed of standing beneath an unfamiliar black tower while somebody knocks from inside his own shadow.",
+    "Sereth spends 10 minutes questioning him carefully and comparing the account with notes he made immediately after waking. Because she possesses Dream Lore, she chooses to use that specialist skill instead of Occultism.",
+    "The GM knows that the dream is being caused by a supernatural Dreamscape effect created by a level 6 creature, so Sereth makes her check against the appropriate Level DC.",
+    "She achieves a Critical.",
+    "Sereth determines that this is not an ordinary dream. The imagery is being imposed by an external supernatural influence associated with a Dreamscape, and the strength of the disturbance suggests something considerably more powerful than an ordinary nightmare. She also notices that the knocking always occurs immediately before the magistrate sees the tower door open, indicating that the shadow may represent the point through which the influence is entering the dream.",
+    "Sereth has not learned who created the Dreamscape, what the tower contains or what the magistrate is secretly thinking. Interpret Dream allows her to recognise and analyse the supernatural intrusion; it does not automatically provide answers that were never present in the dream."
+   ]
+  },
+  "findTheSeam": {
+   "name": "Find the Seam",
+   "skill": "occultism",
+   "traits": "CONCENTRATE",
+   "meta": [
+    "**Action** 10 minutes",
+    "**Requirement** you can examine the area in which a supernatural boundary or overlap is suspected"
+   ],
+   "text": [
+    "Dreams and shadow do not always enter the waking world cleanly. A doorway may lead somewhere it should not, a reflection may show a sleeping world instead of the room around it or a shadow may fall into a depth that does not physically exist. You study the surrounding environment for inconsistencies indicating where waking reality meets a Dreamscape, the Shadescape or another supernatural boundary.",
+    "Make an Occultism check against the boundary's Level DC, or against the Level DC of the effect, creature or phenomenon creating it if the boundary has no Level of its own. If the boundary belongs to a mechanically significant Dreamscape, use the Dreamscape DC. If no applicable level exists, the GM determines an appropriate difficulty. A character possessing Dream Lore may use Dream Lore instead of Occultism when investigating a Dreamscape boundary."
+   ],
+   "outcomes": {
+    "critical": "You locate the exact point at which the supernatural boundary intersects the waking world. You determine whether it is principally connected to a Dreamscape, the Shadescape or another supernatural space, whether it appears stable or unstable, and whether passage currently functions and in which direction. If it is a Shadescape Boundary, you also identify whether it is Latent, Thin, Open or Breached. You gain a +2-circumstance bonus to your next check made to interact with, enter, resist or navigate that boundary.",
+    "success": "You locate the boundary and determine whether it is associated principally with a Dreamscape, the Shadescape or another supernatural space.",
+    "partial": "You determine that an active supernatural boundary exists nearby and learn its general direction, but not its exact position or nature.",
+    "failure": "You cannot identify a supernatural boundary.",
+    "fumble": "You mistake an ordinary feature of the environment for the supernatural seam or fundamentally misunderstand the nature of the disturbance. The GM may provide an incorrect location or classification."
+   },
+   "after": [
+    "Find the Seam does not reveal what lies beyond the boundary, automatically open or close it, permit travel through it or identify the creature or effect that created it. It cannot detect historical residue from a boundary that has completely disappeared.",
+    "Searching tells you what is present. Surveillance tells you what happens when you are prepared to wait."
+   ]
+  },
+  "surveillance": {
+   "name": "Surveillance",
+   "skill": "perception",
+   "traits": "CONCENTRATE SECRET",
+   "meta": [
+    "**Action** 10 minutes",
+    "**Requirements** you can observe at least part of the location being surveyed"
+   ],
+   "text": [
+    "You quietly observe a building, campsite, street, checkpoint or similar location, looking for routines and patterns rather than concealed objects. The GM determines the difficulty according to the complexity of the location, how much of it you can observe and how carefully its occupants conceal their activities."
+   ],
+   "outcomes": {
+    "critical": "You identify the significant observable entrances and exits, normal patterns of activity and security, and one subtle weakness, anomaly or unusual behaviour if one exists.",
+    "success": "You learn two useful pieces of information concerning the site's normal activity, such as a commonly used entrance, guard rotation, delivery time, regular visitor or period of reduced activity.",
+    "partial": "You identify one reliable feature of the site's activity.",
+    "failure": "You fail to observe a useful pattern.",
+    "fumble": "You draw an incorrect conclusion from what you observe."
+   },
+   "after": [
+    "Increasing the observation time to 1 hour reduces the difficulty by one step.",
+    "Particularly large or complicated sites may require several separate attempts. Surveillance does not reveal something that could not reasonably be observed; concealed doors and hidden passages still require Search or another appropriate method unless their use becomes visible during surveillance.",
+    "Serai Ashstep, a Felinaris Explorer, is preparing to enter a riverside warehouse believed to be used by smugglers. Rather than approaching immediately, she finds a concealed vantage point overlooking the building and spends 1 hour conducting Surveillance.",
+    "Because she observes for a full hour rather than the normal 10 minutes, the difficulty is reduced by one step.",
+    "Serai makes her Perception check and achieves a Critical.",
+    "During her watch, she identifies the warehouse's main entrance, a rear loading door used by workers, the normal pattern of the guards and the times at which deliveries arrive. She also notices something less obvious: every twenty minutes, one guard briefly disappears behind a stack of timber beside the river wall.",
+    "Because of her Critical result, the GM tells Serai that this behaviour represents a subtle weakness or anomaly. Serai does not automatically discover why the guard disappears, but she now knows that the location deserves closer investigation.",
+    "Surveillance has not revealed a concealed passage simply because one exists. It has shown Serai observable patterns in how the site operates, allowing her to decide what to investigate next.",
+    "Hide and Sneak resolve immediate attempts to avoid observation. Shadow Target deals with following someone covertly over a meaningful distance."
+   ]
+  },
+  "shadowTarget": {
+   "name": "Shadow Target",
+   "skill": "stealth",
+   "traits": "CONCENTRATE MOVEMENT SECRET",
+   "meta": [
+    "**Action** 10 minutes",
+    "**Requirements** you can perceive the target when you begin following them"
+   ],
+   "text": [
+    "You follow a creature while attempting to avoid making it aware that it is being watched. Make a Stealth check against the target's Perception DC. Crowded streets, woodland, busy marketplaces and other environments providing frequent opportunities for concealment may reduce the difficulty. Open ground, empty corridors or a target deliberately watching for pursuit may increase it."
+   ],
+   "outcomes": {
+    "critical": "You successfully follow the target without arousing suspicion. You do not need to attempt another check until circumstances change significantly.",
+    "success": "You follow the target without being detected.",
+    "partial": "You remain unidentified, but the target senses that something is wrong. It gains a +2-circumstance bonus to its next attempt to detect you while you continue following it.",
+    "failure": "You must either abandon the pursuit or continue following. If you continue, the target becomes aware that it is being followed but does not necessarily identify you.",
+    "fumble": "The target notices you and recognises that you are deliberately following it."
+   },
+   "after": [
+    "A new check may be required if the target enters a substantially different environment, doubles back, suddenly changes speed, passes through a guarded location or deliberately attempts to identify a pursuer.",
+    "Be aware that Shadow Target does not make you Hidden during encounters and does not replace Hide or Sneak.",
+    "Vael Corren, a Human Nightblade, has identified a courier who may be carrying messages for a criminal organisation. Vael does not want to confront him; he wants to discover where the courier goes.",
+    "He begins following the man through a busy evening market and uses Shadow Target, making a Stealth check against the courier's Perception DC.",
+    "Vael achieves a Success.",
+    "He remains far enough behind to avoid drawing attention, using stalls, pedestrians and passing wagons to break the courier's line of sight while keeping him in view.",
+    "Several minutes later, the courier leaves the crowded market and enters a quiet residential district. Because the environment has changed significantly, the GM calls for another Shadow Target check.",
+    "This time Vael achieves a Partial.",
+    "Vael remains unidentified, but the courier begins looking over his shoulder, sensing that something is wrong. The courier gains a +2-circumstance bonus to his next attempt to detect Vael while the pursuit continues.",
+    "Vael must now decide whether to keep following and risk exposure, fall back, or abandon the pursuit.",
+    "The Core Survival actions already cover orientation, subsistence, tracking, covering tracks and herb gathering. The following actions concentrate on expedition preparation and reliable travel."
+   ]
+  },
+  "secureCampsite": {
+   "name": "Secure Campsite",
+   "skill": "survival",
+   "traits": "CONCENTRATE MANIPULATE",
+   "meta": [
+    "**Action** 10 minutes"
+   ],
+   "text": [
+    "You examine the surrounding area and prepare a suitable campsite. Before making your check, choose Shelter or Security. Make a Survival check against a difficulty determined by the terrain and current environmental conditions."
+   ],
+   "outcomes": {
+    "critical": "You prepare an excellent campsite and gain both Shelter and Security.",
+    "success": "You gain the benefit you selected.",
+    "partial": "The location is adequate for resting but grants no additional benefit.",
+    "failure": "The chosen site provides no benefit. You may attempt to find another campsite after travelling to a different location.",
+    "fumble": "You overlook a disadvantage in the site. The GM determines the problem when it becomes relevant."
+   },
+   "after": [
+    "**Shelter** Creatures using the campsite gain a +2-circumstance bonus to Exhaustion checks, saving throws and other checks caused by ordinary weather, temperature and environmental exposure while resting there.",
+    "**Security** Creatures using the campsite gain a +2-circumstance bonus to Perception checks made to notice creatures or environmental hazards approaching the camp while resting or keeping watch.",
+    "The benefits end when the group abandons the campsite. Secure Campsite does not provide food or water and does not replace Subsist."
+   ]
+  },
+  "chartRoute": {
+   "name": "Chart Route",
+   "skill": "survival",
+   "traits": "CONCENTRATE MANIPULATE",
+   "meta": [
+    "**Action** 1 hour",
+    "**Requirements** you possess suitable writing materials and have travelled, surveyed or possess sufficient reliable information about the route"
+   ],
+   "text": [
+    "You create a practical record of a route, marking turns, landmarks, terrain changes, hazards and other information useful to later travellers. Make a Survival check against a difficulty determined by the complexity of the route and the quality of the information available."
+   ],
+   "outcomes": {
+    "critical": "You produce an exceptionally accurate route map. Creatures using it gain a +2-circumstance bonus to Sense Direction checks while following the route. You also record one significant hazard, bottleneck, shortcut or useful landmark that you could reasonably have observed.",
+    "success": "You create a reliable map. Creatures using it gain a +2-circumstance bonus to Sense Direction checks made while following the recorded route.",
+    "partial": "The route can be followed from your map, but it provides no mechanical bonus.",
+    "failure": "Your information is insufficient to produce a reliable map.",
+    "fumble": "The map contains an important error that you do not recognise. The GM determines where the mistake occurs."
+   },
+   "after": [
+    "Chart Route cannot reveal terrain that you have neither observed nor received information about. It complements Sense Direction rather than replacing it: the map makes navigation easier, but the traveller must still navigate.",
+    "Thievery already allows a character to remove or palm small objects without detection. The following action covers the opposite manoeuvre."
+   ]
+  },
+  "plantObject": {
+   "name": "Plant Object",
+   "skill": "thievery",
+   "traits": "MANIPULATE SECRET",
+   "meta": [
+    "**Action** 1 AP",
+    "**Requirements** you are holding an object of Tiny size or smaller weighing no more than 1 lb"
+   ],
+   "text": [
+    "You attempt to secretly place an object upon another creature, slipping it into a pocket, pouch, pack, fold of clothing or similar accessible location. Make a Thievery check against the target's Perception DC. If the intended location is particularly difficult to access, such as a closed pouch or closely guarded pocket, increase the DC by 5. Observers may also compare your check against their Perception DCs to determine whether they notice your actions."
+   ],
+   "outcomes": {
+    "critical": "You place the object exactly where intended without the target or observers noticing.",
+    "success": "You successfully plant the object without being detected.",
+    "partial": "You plant the object, but either the target or an observer notices that you made brief physical contact or behaved suspiciously, without necessarily seeing what you did.",
+    "failure": "You fail to plant the object and retain it. The target or an observer notices the attempt.",
+    "fumble": "The object falls or otherwise becomes visible and your attempt is immediately apparent."
+   },
+   "after": [
+    "As with Pick Pocket, attempting this against a creature actively fighting or specifically guarding itself automatically fails unless another ability states otherwise.",
+    "Kett Rusk, a Goblin Rogue, needs to make sure a corrupt customs officer is found carrying a stolen signet ring. The officer is standing in a crowded checkpoint, distracted by an argument with a merchant.",
+    "Kett moves alongside him and uses Plant Object, attempting to slip the ring into an open belt pouch.",
+    "He makes a Thievery check against the officer’s Perception DC.",
+    "Kett achieves a Partial.",
+    "The ring is successfully planted, but the officer notices that Kett brushed against him and immediately becomes suspicious. He does not yet know that anything has been placed in his pouch, but he turns and starts demanding to know what Kett was doing.",
+    "Kett has achieved his immediate objective, but the situation has become much more dangerous.",
+    "Had Kett achieved a Critical, the ring would have been planted exactly where intended without either the officer or nearby observers noticing. On a Failure, Kett would have kept the ring, and the attempted planting would have been noticed."
+   ]
+  }
+ }
+}

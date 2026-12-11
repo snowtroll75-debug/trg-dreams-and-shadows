@@ -1,0 +1,66 @@
+{
+  "_id": "5n2ARGASkY570cw7",
+  "name": "Wakeful Mind",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Mental Focus 1 rank",
+    "active": true,
+    "description": "<p><strong>MENTAL</strong></p>\n<p><em>You learned to hold onto the idea of waking even when a hostile dream insists that no waking world exists.</em></p>\n<p><strong>Prerequisites</strong> Mental Focus 1 rank</p>\n<p>You gain a +2-circumstance bonus to Will saving throws made as part of Wake Yourself and to Will saving throws against Nightmare Backlash.</p>\n<p>If you Fumble a Test the Dream check, you may attempt Test the Dream again after the end of your next turn rather than waiting 1 minute, provided you remain within the Dreamscape.</p>\n<p><em>Coming in Block 2a (the Dreamscape rules): +2 circumstance to the Will saves of Wake Yourself and Nightmare Backlash, and Test the Dream again after your next turn on a Fumble.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Mental",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Wakeful Mind",
+          "scope": "Will saves made as part of Wake Yourself or against Nightmare Backlash",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "save"
+            ],
+            "subjects": [
+              "will"
+            ]
+          },
+          "value": 2,
+          "type": "circumstance"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!5n2ARGASkY570cw7"
+}

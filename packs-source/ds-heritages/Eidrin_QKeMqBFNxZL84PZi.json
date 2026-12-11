@@ -1,0 +1,67 @@
+{
+  "_id": "QKeMqBFNxZL84PZi",
+  "name": "Eidrin",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "heritage",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Heritage",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>Eidrin are sometimes called Veil Dreamers because their sleeping minds drift unusually close to the Ethereal. Their dreams frequently contain spirits, disembodied voices and impressions from places in which the boundary between worlds has weakened.</p>\n<p>Many Eidrin become mediums, occult scholars and Mindweavers, although their sensitivity can be equally valuable to investigators and explorers. Their eyes frequently possess pale silver outer rings that glow faintly in the presence of strong Ethereal disturbances.</p>\n<p>You gain a +1 racial bonus to Occultism and Perception checks made to notice or identify Ethereal, incorporeal or psychic phenomena whenever an existing sense, action or rule already permits such a check. This bonus does not by itself allow you to detect dormant Psychic Imprints, concealed Mental effects or other phenomena that are not normally perceptible.</p>\n<p>Furthermore, you gain Ethereal Awareness as a tertiary sense.</p>\n<p><em>Offered as a tick box: +1 to Occultism and Perception to notice or identify Ethereal, incorporeal or psychic phenomena.</em></p>\n<p><em>Granted: Ethereal Awareness.</em></p>",
+    "sourceRace": "Somnari",
+    "abilityModifiers": "",
+    "grantedFeats": "",
+    "grantedSpells": "",
+    "grantedWeapons": "",
+    "racialAbilities": "Ethereal Awareness",
+    "removedAbilities": "",
+    "loyalties": "",
+    "specialistSkills": "",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Eidrin",
+          "scope": "Occultism and Perception checks to notice or identify Ethereal, incorporeal or psychic phenomena (where a rule already permits the check)",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "subjects": [
+              "occultism",
+              "perception"
+            ]
+          },
+          "value": 1,
+          "type": "race"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!QKeMqBFNxZL84PZi"
+}

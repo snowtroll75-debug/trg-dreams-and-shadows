@@ -1,0 +1,38 @@
+/**
+ * Dreams & Shadows — what the module registers with TRG Prime's
+ * companion-module API. Data only, or functions from the block files;
+ * checked against tools/content/block1.mjs by tools/verify-block1.mjs.
+ */
+import { ACTIONS, GRANTED_ACTIONS } from "./block1-actions.mjs";
+import { B1_CHECK_REACTIONS, B1_REACTION_STEPS } from "./block1-automations.mjs";
+
+/** Racial and heritage Power Points per level (Somnari "+1"; Morasha "+0 to +1"). */
+export const RACIAL_PP = Object.freeze({ Somnari: 1, Morasha: 1 });
+/** Racial Hit Points per level (Korth "+2 per level racial modifier to HP"): the core's registerPPGrant, stat "hp". */
+export const RACIAL_HP = Object.freeze({ Korth: 2 });
+/** Languages Chapter 2 names that the core does not have (Mesnic, Wargle and Faechant are core). */
+export const LANGUAGES = Object.freeze({
+  Corven: { rarity: "uncommon", speakers: "Corveth" },
+  Somnic: { rarity: "uncommon", speakers: "Somnari" }
+});
+/** "Use X instead of Y" (Chapter 5): Fine Mechanisms and Rumour Network. */
+export const SKILL_SUBSTITUTIONS = Object.freeze({
+  "Fine Mechanisms": [{ action: "pickLock", skill: "crafting" }, { action: "disableADevice", skill: "crafting" }],
+  "Rumour Network": [{ action: "gatherInformation", skill: "deception" }]
+});
+/** The Dream trait (Chapter 1). */
+export const TRAITS = Object.freeze(["Dream"]);
+
+export function registerContent(api, moduleId) {
+  if (!api || typeof api !== "object") throw new Error(`${moduleId}: TRG Prime module API missing`);
+  api.registerSourcebook?.(moduleId, "Dreams & Shadows", moduleId);
+  api.registerTraits?.([...TRAITS], moduleId);
+  for (const [name, spec] of Object.entries(LANGUAGES)) api.registerLanguage(name, { ...spec }, moduleId);
+  for (const [name, per] of Object.entries(RACIAL_PP)) api.registerRacialPP(name, per, moduleId);
+  for (const [name, per] of Object.entries(RACIAL_HP)) api.registerPPGrant(name, { perLevel: per, stat: "hp", label: `${name} (racial Hit Points)`, types: ["heritage"] }, moduleId);
+  for (const [name, entries] of Object.entries(SKILL_SUBSTITUTIONS)) api.registerSkillSubstitution(name, entries.map((e) => ({ ...e })), moduleId);
+  // BLOCK 1 (0.1.0): Chapter 4's nine actions and the two granted ones. A copy each: the system keeps what it is given.
+  api.registerSkillActions([...ACTIONS, ...GRANTED_ACTIONS].map((a) => ({ ...a, outcomes: { ...a.outcomes } })), moduleId);
+  for (const [key, spec] of Object.entries(B1_CHECK_REACTIONS)) api.registerCheckReaction(key, spec, moduleId);
+  for (const [name, run] of Object.entries(B1_REACTION_STEPS)) api.registerReactionStep(name, run, moduleId);
+}

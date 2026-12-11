@@ -1,0 +1,106 @@
+{
+  "_id": "2fduqiyBM3PzjJ1D",
+  "name": "Naruun",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "heritage",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Heritage",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>Naruun possess an affinity for the darker regions of the subconscious. Their dreams are intense, vivid and frequently frightening, yet generations of exposure to nightmare have made them extraordinarily difficult to intimidate.</p>\n<p>Naruun do not consider themselves cursed. Fear, they argue, exists to teach the mind what matters. A nightmare confronted is a lesson; a nightmare avoided becomes a master.</p>\n<p>They frequently serve as guardians, interrogators, soldiers and hunters of creatures that prey upon sleeping minds.</p>\n<p>You gain a +1 racial bonus to Intimidate checks.</p>\n<p>Furthermore, you gain a +2 racial bonus to saving throws against Fear effects. Finally, whenever you successfully save against a Fear effect, you become temporarily immune to that same creature's Fear effects for 10 minutes.</p>\n<p><em>Applied automatically: +1 racial bonus to Intimidate and +2 racial bonus to saves against Fear.</em></p>\n<p><em>Applied by the module: after you succeed at a save against a creature's Fear effect, your next saves against that same creature's Fear effects for 10 minutes are declared a Success (\"temporarily immune\"); the card says so. Anything the effect would still lay on a Success, the GM removes.</em></p>",
+    "sourceRace": "Somnari",
+    "abilityModifiers": "",
+    "grantedFeats": "",
+    "grantedSpells": "",
+    "grantedWeapons": "",
+    "racialAbilities": "",
+    "removedAbilities": "",
+    "loyalties": "",
+    "specialistSkills": "",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": ""
+  },
+  "effects": [
+    {
+      "_id": "JEJ7DJKiUm9k9OtS",
+      "name": "Naruun: skill bonuses",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.skills.intimidate.racial",
+          "mode": 2,
+          "value": "1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "+1 racial bonus to Intimidate checks.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.42",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!2fduqiyBM3PzjJ1D.JEJ7DJKiUm9k9OtS"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "dsNaruun": true,
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Naruun",
+          "scope": "Saving throws against Fear effects",
+          "auto": true,
+          "when": {
+            "checkTypes": [
+              "save"
+            ],
+            "traits": [
+              "fear"
+            ]
+          },
+          "value": 2,
+          "type": "race"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!2fduqiyBM3PzjJ1D"
+}

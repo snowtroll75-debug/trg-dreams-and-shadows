@@ -1,0 +1,97 @@
+{
+  "_id": "UuuUOp8E5q6DlW6P",
+  "name": "Expedition Quartermaster",
+  "img": "icons/svg/book.svg",
+  "type": "background",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Background",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>Heroes remember the ruin. You remember who packed the rope.</p>\n<p>Before you became an adventurer, you were responsible for keeping other people alive in places where supplies could not easily be replaced. You organised provisions, tools, medicine, camp equipment, pack animals and emergency stores for expeditions, caravans, military surveys or other long journeys.</p>\n<p>You learned that successful exploration begins before anybody leaves home. A spare waterskin in the correct pack can matter more than an expensive sword, and an expedition whose equipment is badly distributed can be defeated without meeting a single enemy.</p>\n<p><strong>Bonus feat:</strong> Prepared Expedition.</p>\n<p><strong>Skill bonuses:</strong> +1 class bonus to Crafting, Medicine, Survival.</p>\n<p><strong>Specialist skill:</strong> Expedition Logistics.</p>",
+    "grantedFeats": "Prepared Expedition",
+    "grantedSpells": "",
+    "skillBonuses": "Crafting, Medicine, Survival",
+    "specialistSkill": "Expedition Logistics",
+    "special": "",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": "",
+    "wealth": "1"
+  },
+  "effects": [
+    {
+      "_id": "CzVOL85ItEoWR2wQ",
+      "name": "Expedition Quartermaster: skill bonuses",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.skills.crafting.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.skills.medicine.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.skills.survival.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "+1 class bonus to Crafting, Medicine, Survival.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.42",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!UuuUOp8E5q6DlW6P.CzVOL85ItEoWR2wQ"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "grantedSpecialistSkills": "Expedition Logistics"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!UuuUOp8E5q6DlW6P"
+}

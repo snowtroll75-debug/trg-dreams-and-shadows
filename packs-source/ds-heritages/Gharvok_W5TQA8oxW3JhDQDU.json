@@ -1,0 +1,105 @@
+{
+  "_id": "W5TQA8oxW3JhDQDU",
+  "name": "Gharvok",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "heritage",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Heritage",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>Gharvok are larger, broader and significantly more aggressive than most Goblins. Their name is often translated loosely as Boldblood or War-Blood, reflecting their reputation for confronting dangers that other Goblins would prefer to approach from considerably farther away.</p>\n<p>Gharvok communities prize audacity, personal courage and the willingness to stand against stronger opponents. Warriors often decorate themselves with red cloth, paint, feathers or dyed hair before battle, a custom that has produced countless stories concerning its origin. Most contradict one another.</p>\n<p>Unlike many Goblins, a Gharvok may respond to intimidation not by fleeing, but by becoming offended that anyone believed intimidation would work.</p>\n<p>Their confidence should not be mistaken for stupidity. Gharvok still understand the traditional Goblin principle that survival is more important than pride. They simply tend to wait a little longer before deciding that running away is the clever option.</p>\n<p>Your racial Strength penalty is removed, changing your racial Strength modifier from -1 to +0.</p>\n<p>Furthermore, you gain a +1 racial bonus to saving throws against Fear effects.</p>\n<p>Finally, you gain Goblin Defiance.</p>\n<p><em>Applied automatically: Strength +1 (the Goblin's −1 becomes +0) and +1 racial bonus to saves against Fear.</em></p>\n<p><em>Granted: Goblin Defiance.</em></p>",
+    "sourceRace": "Goblin",
+    "abilityModifiers": "",
+    "grantedFeats": "",
+    "grantedSpells": "",
+    "grantedWeapons": "",
+    "racialAbilities": "Goblin Defiance",
+    "removedAbilities": "",
+    "loyalties": "",
+    "specialistSkills": "",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": ""
+  },
+  "effects": [
+    {
+      "_id": "VrnhNM6JANK8Def1",
+      "name": "Gharvok: Strength",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.attributes.strength.racial",
+          "mode": 2,
+          "value": "1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "The Goblin's racial Strength penalty is removed (Graham, 11 December 2026: +1, so race and size together give +0).",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.42",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!W5TQA8oxW3JhDQDU.VrnhNM6JANK8Def1"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Gharvok",
+          "scope": "Saving throws against Fear effects",
+          "auto": true,
+          "when": {
+            "checkTypes": [
+              "save"
+            ],
+            "traits": [
+              "fear"
+            ]
+          },
+          "value": 1,
+          "type": "race"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!W5TQA8oxW3JhDQDU"
+}

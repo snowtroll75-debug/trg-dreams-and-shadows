@@ -1,0 +1,97 @@
+{
+  "_id": "mwZQWH9cxPA6yyAN",
+  "name": "Dreamscarred",
+  "img": "icons/svg/book.svg",
+  "type": "background",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Background",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>You learned that waking up does not always mean the nightmare has ended.</p>\n<p>At some point in your life, your dreams became dangerous. You may have suffered recurring supernatural nightmares, become trapped within a Dreamscape, attracted the attention of a psychic creature or simply endured an experience that returned night after night whenever you closed your eyes.</p>\n<p>You survived. More importantly, you learned methods for anchoring your thoughts, recognising intrusion and separating your own fears from influences imposed upon you.</p>\n<p>Some Dreamscarred characters avoid sleep whenever possible. Others deliberately study the phenomenon that once terrified them.</p>\n<p><strong>Bonus feat:</strong> Wakeful Mind.</p>\n<p><strong>Skill bonuses:</strong> +1 class bonus to Mental Focus, Occultism, Sense Motive.</p>\n<p><strong>Specialist skill:</strong> Nightmare Lore.</p>",
+    "grantedFeats": "Wakeful Mind",
+    "grantedSpells": "",
+    "skillBonuses": "Mental Focus, Occultism, Sense Motive",
+    "specialistSkill": "Nightmare Lore",
+    "special": "",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": "",
+    "wealth": "1"
+  },
+  "effects": [
+    {
+      "_id": "UnyKlMccWRhOKQzw",
+      "name": "Dreamscarred: skill bonuses",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.skills.mentalFocus.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.skills.occultism.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.skills.senseMotive.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "+1 class bonus to Mental Focus, Occultism, Sense Motive.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.42",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!mwZQWH9cxPA6yyAN.UnyKlMccWRhOKQzw"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "grantedSpecialistSkills": "Nightmare Lore"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!mwZQWH9cxPA6yyAN"
+}

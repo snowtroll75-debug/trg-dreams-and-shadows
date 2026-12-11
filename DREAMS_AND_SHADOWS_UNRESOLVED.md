@@ -13,6 +13,7 @@ Updated 11 December 2026 after Graham's rulings.
 | U5 | Shattered Mind rewritten by Graham (recorded in the audit, A5). |
 | U6 | Agonising Anguish and Explode Head have no warps of their own: "not all spells have their own warping options, some simply rely on Metamagic feats". |
 | U7 | The Wilder's random spells (Wild Specialist and Uncontrolled Repertoire) come **only from the Core Rulebook**: "this makes things a lot simpler if people do not own all sourcebooks". The usual requirements of the spell drawn are bypassed. |
+| U10 | Undying keeps both bonus skills (Acrobatics and Athletics), as printed. |
 | U8 | Dreamscape architecture and core seams D1 and D2: **green light**. |
 
 ## Open
@@ -20,4 +21,3 @@ Updated 11 December 2026 after Graham's rulings.
 | # | Question | Proposal | Blocks |
 |---|---|---|---|
 | U9 | "Your tradition" rules meeting a Dilettante, who has none | Listed for a ruling in each block as they come up | Blocks 4 onward |
-| U10 | Undying's two bonus skills (Acrobatics and Athletics) where other Awakenings give one (A14) | Build as printed unless told otherwise | Block 5 |

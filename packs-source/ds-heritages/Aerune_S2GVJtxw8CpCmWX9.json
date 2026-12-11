@@ -1,0 +1,99 @@
+{
+  "_id": "S2GVJtxw8CpCmWX9",
+  "name": "Aerune",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "heritage",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Heritage",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>Aerune are commonly called Jungle Cats, reflecting the humid forests and dense jungles in which their communities traditionally reside. They generally live in small family groups rather than large settlements, travelling through extensive hunting territories in search of prey, useful plants and whatever happens to have attracted their curiosity.</p>\n<p>Aerune tend towards patterned coats that break up their outline amongst leaves and shadow. Spots, rosettes and dark stripes are particularly common.</p>\n<p>You ignore natural difficult terrain created by vegetation while moving through forests and jungles.</p>\n<p>Furthermore, you gain a +1 racial bonus to Stealth and Survival checks while within forest or jungle environments.</p>\n<p><em>Offered as a tick box: +1 to Stealth and Survival in forest or jungle.</em></p>\n<p><em>By hand: ignoring natural difficult terrain made by vegetation there.</em></p>",
+    "sourceRace": "Felinaris",
+    "abilityModifiers": "",
+    "grantedFeats": "",
+    "grantedSpells": "",
+    "grantedWeapons": "",
+    "racialAbilities": "",
+    "removedAbilities": "",
+    "loyalties": "",
+    "specialistSkills": "",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": ""
+  },
+  "effects": [
+    {
+      "_id": "A1xLORyofPnorbuB",
+      "name": "Aerune: vegetation",
+      "img": "icons/svg/book.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featNote": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "You ignore natural difficult terrain created by vegetation in forests and jungles.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.42",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!S2GVJtxw8CpCmWX9.A1xLORyofPnorbuB"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Aerune",
+          "scope": "Stealth and Survival checks in forest or jungle",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "subjects": [
+              "stealth",
+              "survival"
+            ]
+          },
+          "value": 1,
+          "type": "race"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!S2GVJtxw8CpCmWX9"
+}

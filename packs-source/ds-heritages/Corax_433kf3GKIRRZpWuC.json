@@ -1,0 +1,102 @@
+{
+  "_id": "433kf3GKIRRZpWuC",
+  "name": "Corax",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "heritage",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Heritage",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>Corax are the dark-feathered Corveth most commonly associated with ravens. Their feathers frequently possess blue or violet iridescence, while their eyes are commonly unusually pale.</p>\n<p>Corax possess a reputation for appearing shortly before disaster. This has produced considerable superstition among other races, although the Corax themselves offer a much simpler explanation: they are simply particularly good at noticing that something is about to go wrong.</p>\n<p>Many become scouts, occultists, investigators and battlefield observers.</p>\n<p>You gain a +1 racial bonus to Occultism checks.</p>\n<p>Furthermore, you gain a +10 racial bonus to Initiative checks. Corax tradition calls this instinct Reading the Omen, though no actual supernatural prophecy is necessarily involved.</p>\n<p><em>Applied automatically: +1 racial bonus to Occultism and +10 racial bonus to Initiative.</em></p>",
+    "sourceRace": "Corveth",
+    "abilityModifiers": "",
+    "grantedFeats": "",
+    "grantedSpells": "",
+    "grantedWeapons": "",
+    "racialAbilities": "",
+    "removedAbilities": "",
+    "loyalties": "",
+    "specialistSkills": "",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": ""
+  },
+  "effects": [
+    {
+      "_id": "COaQs3NtGyqGWR1x",
+      "name": "Corax: skill bonuses",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.skills.occultism.racial",
+          "mode": 2,
+          "value": "1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "+1 racial bonus to Occultism checks.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.42",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!433kf3GKIRRZpWuC.COaQs3NtGyqGWR1x"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Corax (Reading the Omen)",
+          "scope": "Initiative checks",
+          "auto": true,
+          "when": {
+            "checkTypes": [
+              "initiative"
+            ]
+          },
+          "value": 10,
+          "type": "race"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!433kf3GKIRRZpWuC"
+}

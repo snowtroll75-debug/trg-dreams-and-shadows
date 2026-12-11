@@ -1,0 +1,64 @@
+{
+  "_id": "mtEZLgvFPBVJEhPl",
+  "name": "Fine Mechanisms",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Crafting 1 rank, Thievery 1 rank",
+    "active": true,
+    "description": "<p><em>A lock tells you how it was made before it tells you how to open it.</em></p>\n<p><strong>Prerequisites</strong> Crafting 1 rank, Thievery 1 rank</p>\n<p>You may use Crafting instead of Thievery for Pick Lock and Disable a Device. You must still meet the normal rank, tool and access requirements of those actions.</p>\n<p>After examining a specific mundane lock or mechanical device for at least 1 minute, you learn whether it is simple or unusually complex, how many successful attempts are required to disable it where that is relevant, and gain a +2-circumstance bonus to your next Pick Lock or Disable a Device check against it made within 10 minutes.</p>\n<p>Fine Mechanisms does not automatically identify magical traps, curses or supernatural components.</p>\n<p><em>Applied automatically: Pick Lock and Disable a Device may be rolled with Crafting instead of Thievery.</em></p>\n<p><em>Offered as a tick box: +2 circumstance to the next Pick Lock or Disable a Device against a mechanism you have examined for a minute (within 10 minutes).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Fine Mechanisms",
+          "scope": "The next Pick Lock or Disable a Device against a mechanism you examined for 1 minute (within 10 minutes)",
+          "auto": false,
+          "when": {
+            "actions": [
+              "pickLock",
+              "disableADevice"
+            ]
+          },
+          "value": 2,
+          "type": "circumstance"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!mtEZLgvFPBVJEhPl"
+}

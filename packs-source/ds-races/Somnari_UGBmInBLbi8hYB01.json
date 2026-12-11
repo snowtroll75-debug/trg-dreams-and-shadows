@@ -1,0 +1,145 @@
+{
+  "_id": "UGBmInBLbi8hYB01",
+  "name": "Somnari",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "race",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Race",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>“Everyone dreams. We simply remember where we went.”</p>\n<p><em>The Somnari are a contemplative humanoid people whose minds never entirely separate from the world of dreams. Even while awake, their consciousness remains unusually sensitive to emotion, memory and the subtle disturbances created when thought brushes against the Ethereal.</em></p>\n<p>To a Somnari, dreaming is not simply the confused activity of a sleeping mind - it is another aspect of existence, one every thinking creature visits but few learn to understand. This does not mean that Somnari believe every dream to be prophetic. Quite the opposite. Their scholars distinguish carefully between ordinary dreams born from memory and imagination, psychic echoes created by powerful emotions, genuine supernatural visitations and deliberate intrusions into another creature's sleeping mind. Entire schools of Somnari philosophy are devoted to arguing over those distinctions.</p>\n<p>The origin of the Somnari is uncertain. Their oldest stories describe a people who once became lost within a vast shared dream and eventually awakened changed. Ethereal scholars instead theorise that their ancestors inhabited a region where the boundary between the mortal and Ethereal worlds became extraordinarily thin. Some Somnari reject both explanations and maintain that their abilities developed naturally through generations of disciplined meditation and exploration of the sleeping mind.</p>\n<p>Whatever the truth, dreams occupy a central place within Somnari culture.</p>\n<p>Important dreams are commonly recorded shortly after waking. Many communities maintain vast Dream Archives, containing generations of such accounts alongside births, deaths, wars, migrations and other historical events. A dream recorded centuries ago may suddenly acquire new importance when a modern event eerily resembles its imagery.</p>\n<p>Professional dream interpreters are respected but treated with healthy scepticism. Somnari culture considers certainty about the future dangerous, and an interpreter who declares every nightmare an omen will quickly lose credibility.</p>\n<p>Memory is equally sacred. Somnari believe that a person dies twice: once when their body ceases to live and again when the last memory of them disappears. Stories, memories and dreams of the dead are therefore preserved with considerable care.</p>\n<p>Despite their introspective reputation, Somnari are not universally quiet or solemn. Their emotions can be powerful, and their unusual sensitivity to the moods of others often produces gifted performers, diplomats, counsellors and storytellers. Somnari humour frequently relies upon absurd associations and dream logic that outsiders find either ingenious or completely incomprehensible.</p>\n<p>Somnari adventurers commonly seek unusual experiences precisely because dreams reflect the experiences of the waking mind. To dream only of familiar things, an old Somnari saying claims, is to have lived too little.</p>\n<p>Somnari are humanoid in general appearance, standing between approximately 5 and 6½ feet tall. Their builds vary as widely as those of humans, although they tend towards relatively fine features and expressive faces.</p>\n<p>Their most distinctive characteristic is their eyes. Rather than possessing a conventional iris, a Somnari eye contains several concentric rings of colour. These rings slowly contract, expand and shift hue according to emotion, becoming particularly vivid during sleep, intense concentration or the use of psychic abilities.</p>\n<p>Somnari skin occurs across a broad range of mortal tones, although subtle blue, violet, silver or grey undertones are common. Many possess natural markings around the temples, eyes, forehead or hands resembling delicate lines of ink beneath the skin. These markings often shift slightly while the Somnari dreams.</p>\n<p>Hair colours include the normal human range alongside silver, pale blue, violet and deep midnight shades.</p>\n<p>A sleeping Somnari is rarely completely still. Their eyes move beneath closed lids, their markings subtly shift and they occasionally speak fragments of sentences in languages they know.</p>\n<p>Somnari reach adulthood at approximately 18 years of age and commonly live between 160 and 200 years. A starting Somnari character has an initial age of 18+2d6 years.</p>\n<p><strong>Ability Modifiers</strong> Int +1, Wis +1, Cha +1, Con -1</p>\n<p><strong>Size</strong> Medium; Speed 25 feet; Power Points +1</p>\n<p>LANGUAGES</p>\n<p><strong>Core Languages:</strong> Low Tongue, Somnic</p>\n<p><strong>Additional Languages:</strong> Choose from any common or regional language.</p>\n<p>SPECIALIST SKILLS</p>\n<p>You gain Dream Lore and Somnari Lore as specialist skills.</p>\n<p>OTHER ABILITIES</p>\n<p><strong>Dream Awareness:</strong> You always know whether you are awake, experiencing an ordinary dream or present within a supernatural Dreamscape. Whenever you enter a supernatural Dreamscape, you automatically become Lucid. An effect specifically designed to conceal the nature of a dream may overcome both this awareness and the automatic Lucidity if its rules state that it does so. If that concealment ends or is overcome, you immediately recognise the Dreamscape and become Lucid. Furthermore, you gain a +1 racial bonus to checks made to recognise, understand or navigate dreams and supernatural Dreamscapes.</p>\n<p><strong>Oneiric Mind:</strong> You gain a +1 racial bonus to Will saving throws against effects with the Dream, Mental or Sleep trait.</p>\n<p><strong>Shared Dream:</strong> When you sleep within 30 feet of one or more willing sleeping creatures, you may invite them into a shared dream. Every participant must willingly accept. This creates a Shared Dreamscape using Mental Entry. Participants are aware that they are sharing a dream and count as Lucid while within it. They may see, hear, speak and interact with one another as though sharing the same physical space.</p>\n<p>- Shared Dream grants no participant Dream Authority and does not permit the Shape the Dream action.</p>\n<p>- It does not use dream combat, Dream HP, Dream Defeat, Nightmare Backlash, Dream Routes or Dream Connections unless another ability or effect specifically introduces those rules.</p>\n<p>- It cannot compel another creature to reveal information or access thoughts or memories that a participant does not deliberately share.</p>\n<p>- It cannot inflict damage or conditions, transport creatures or objects, or reproduce spells and other supernatural abilities.</p>\n<p>- It cannot replace spells or abilities that permit communication across distance; all participants must still meet the normal 30-foot requirement when the Shared Dream begins.</p>\n<p>- It ends for a participant immediately if that creature wakes.</p>\n<p>Unless another ability alters it, the contents of a Shared Dream are shaped collectively by the participants' imaginations and have no direct mechanical effect upon the waking world. Chapter 7 does not grant additional capabilities merely because this ability is classified as a Shared Dreamscape.</p>\n<p><em>Granted when the race is added: +1 Power Point per level; Dream Lore and Somnari Lore; Dream Awareness, Oneiric Mind and Shared Dream as ability items.</em></p>",
+    "abilityModifiers": "Int +1, Wis +1, Cha +1, Con -1",
+    "maximumSize": "",
+    "languages": "Core: Low Tongue, Somnic. Additional: common, regional.",
+    "coreLanguages": "Low Tongue, Somnic",
+    "additionalLanguages": "common, regional",
+    "languageChoices": "",
+    "grantedFeats": "",
+    "racialAbilities": "Dream Awareness, Oneiric Mind, Shared Dream",
+    "grantedWeapons": "",
+    "grantedSpells": "",
+    "specialistSkills": "Dream Lore, Somnari Lore"
+  },
+  "effects": [
+    {
+      "_id": "yYZa0CpD2Znpks9S",
+      "name": "Somnari: ability modifiers",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.attributes.intelligence.racial",
+          "mode": 2,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.attributes.wisdom.racial",
+          "mode": 2,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.attributes.charisma.racial",
+          "mode": 2,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.attributes.constitution.racial",
+          "mode": 2,
+          "value": "-1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Int +1, Wis +1, Cha +1, Con -1",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.42",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!UGBmInBLbi8hYB01.yYZa0CpD2Znpks9S"
+    },
+    {
+      "_id": "9qjmKZ4BNluzdFbu",
+      "name": "Somnari: size and speed",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.identity.size",
+          "mode": 5,
+          "value": "medium",
+          "priority": 10
+        },
+        {
+          "key": "system.combat.movement.land.base",
+          "mode": 5,
+          "value": "25",
+          "priority": 10
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Medium size and a base land speed of 25 feet.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.42",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!UGBmInBLbi8hYB01.9qjmKZ4BNluzdFbu"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!UGBmInBLbi8hYB01"
+}

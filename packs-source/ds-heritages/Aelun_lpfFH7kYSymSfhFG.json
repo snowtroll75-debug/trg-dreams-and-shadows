@@ -1,0 +1,95 @@
+{
+  "_id": "lpfFH7kYSymSfhFG",
+  "name": "Aelun",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "heritage",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Heritage",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>Aelun are the most accomplished lucid dreamers among the Somnari. All Somnari possess an instinctive awareness of supernatural Dreamscapes, but an Aelun learns to turn that awareness into deliberate control. Even as children they practise holding a dream steady, recognising outside influence and imposing disciplined intent upon environments that would otherwise shift according to instinct and symbolism.</p>\n<p>Aelun philosophers teach that consciousness is a fortress whose doors should only ever open from within.</p>\n<p>Your racial bonus from Oneiric Mind increases to +2 against effects with the Dream or Sleep trait and against Mental effects that directly alter, suppress or control your consciousness. Furthermore, you gain a +1 racial bonus to Mental Focus checks made to Shape the Dream. This bonus does not grant Dream Authority and does not allow you to attempt Fundamental alterations unless another rule permits them.</p>\n<p>Furthermore, you gain Lucid Awakening.</p>\n<p><em>Applied automatically: Oneiric Mind becomes +2 against Dream and Sleep effects.</em></p>\n<p><em>Offered as a tick box: the same +2 against a Mental effect that directly alters, suppresses or controls your consciousness.</em></p>\n<p><em>Granted: Lucid Awakening.</em></p>\n<p><em>Coming in Block 2a: the +1 to Shape the Dream.</em></p>",
+    "sourceRace": "Somnari",
+    "abilityModifiers": "",
+    "grantedFeats": "",
+    "grantedSpells": "",
+    "grantedWeapons": "",
+    "racialAbilities": "Lucid Awakening",
+    "removedAbilities": "",
+    "loyalties": "",
+    "specialistSkills": "",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Aelun",
+          "scope": "Will saves against Dream or Sleep effects (Oneiric Mind becomes +2)",
+          "auto": true,
+          "when": {
+            "checkTypes": [
+              "save"
+            ],
+            "subjects": [
+              "will"
+            ],
+            "traits": [
+              "dream",
+              "sleep"
+            ]
+          },
+          "value": 1,
+          "type": "race"
+        },
+        {
+          "kind": "modifier",
+          "label": "Aelun",
+          "scope": "Will saves against a Mental effect that directly alters, suppresses or controls your consciousness (Oneiric Mind becomes +2)",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "save"
+            ],
+            "subjects": [
+              "will"
+            ],
+            "traits": [
+              "mental"
+            ],
+            "not": {
+              "traits": [
+                "dream",
+                "sleep"
+              ]
+            }
+          },
+          "value": 1,
+          "type": "race"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!lpfFH7kYSymSfhFG"
+}

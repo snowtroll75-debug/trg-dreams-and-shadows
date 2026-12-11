@@ -1,0 +1,50 @@
+{
+  "_id": "9Iq9xdjkD8SQtnOD",
+  "name": "Nimble Escape",
+  "img": "icons/svg/aura.svg",
+  "type": "ability",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>R; <strong>Trigger</strong> A creature ends a move action which leaves them adjacent. You may use the Step action.</p>\n<p><em>Offered automatically: when a creature ends a move adjacent to you, a card offers a 5-foot Step as your reaction (the core's own Nimble Escape, as Fiends & Fables' goblins carry it).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Goblin",
+    "sourceClass": "",
+    "traits": "Reaction"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "creatureAbility": {
+        "reactionMove": {
+          "trigger": "adjacent",
+          "feet": 5,
+          "speedKey": "land",
+          "label": "Nimble Escape (Step)"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!9Iq9xdjkD8SQtnOD"
+}

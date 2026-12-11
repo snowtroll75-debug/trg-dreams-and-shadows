@@ -1,0 +1,145 @@
+{
+  "_id": "FapNHmueqnbHNpkj",
+  "name": "Goblin",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "race",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Race",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>Goblins are small goblinoids renowned for their cunning, adaptability and almost indestructible enthusiasm for things that more sensible people would leave alone.</p>\n<p>They thrive wherever larger races leave gaps in civilisation: caves, forgotten tunnels, abandoned ruins, city sewers, rubbish-strewn outskirts and settlements assembled from whatever could be salvaged, stolen or persuaded to remain upright.</p>\n<p>For generations Goblins have suffered from a reputation as little more than vermin, raiders and troublesome scavengers. Some have earned that reputation enthusiastically, but Goblin culture is considerably more varied than outsiders generally realise. Goblin warrens can be sophisticated communities with their own trades, laws, rituals and alliances. What appears chaotic to an outsider is often held together by a complicated network of favours, family loyalties, personal reputation and the universally understood principle that anything left unattended for long enough probably belongs to whoever notices it first.</p>\n<p>Goblins are natural survivors. They possess little of the physical strength of their larger goblinoid relatives, but compensate with speed, nerve and an uncanny instinct for getting out of danger. A Goblin rarely considers retreat dishonourable. Surviving long enough to return with more friends, a larger weapon or a substantially better plan is simply common sense.</p>\n<p>Their curiosity is equally important. Goblins investigate things. They dismantle objects merely to discover what is inside, explore tunnels because nobody else has returned from them and experiment with substances based largely upon whether the resulting explosion might be entertaining. This inquisitiveness produces a surprising number of talented craftspeople, scouts, explorers and alchemists.</p>\n<p>The disciplined Drazhkarin frequently regard Goblins as an embarrassing example of goblinoid potential squandered through disorder. Goblins generally consider the Drazhkarin to be Goblins who became tall and then forgot how to enjoy themselves.</p>\n<p>Goblin adventurers are extremely common. Some seek wealth, others flee enemies or restrictive warrens, while many simply discover that adventuring provides an unusually reliable supply of dangerous places containing interesting things.</p>\n<p>Goblins are wiry humanoids with disproportionately large heads, long pointed ears and broad mouths filled with sharp teeth. Most stand between 3 and 4 feet tall and weigh between 35 and 60 pounds.</p>\n<p>Their skin varies considerably between populations, ranging through shades of green, grey, brown, ochre and muddy yellow. Their large eyes are commonly red, amber or yellow and are exceptionally well adapted to darkness.</p>\n<p>Goblin clothing is usually practical, heavily repaired and frequently assembled from several completely unrelated garments. Goblins rarely discard something merely because it is broken; broken objects have simply entered the exciting stage in which they can be converted into something else.</p>\n<p>Goblins mature rapidly, reaching adulthood at approximately 10 years of age. Most live between 50 and 70 years, although Goblins fortunate - or cautious - enough to avoid violence and accidents occasionally live considerably longer.</p>\n<p>A starting Goblin character has an initial age of 8+1d6 years.</p>\n<p><strong>Ability Modifiers</strong> Str -1, Con +1, Dex +2, Int -1, Cha +1</p>\n<p><strong>Size</strong> Small; Speed 20 feet; Power Points +0</p>\n<p>The above ability modifiers already include the normal modifiers associated with being Small. Before applying size modifiers, a Goblin has Str +0 and Dex +1.</p>\n<p>LANGUAGES</p>\n<p><strong>Core Languages:</strong> Low Tongue, Wargle; <strong>Additional Languages:</strong> Choose from any common or regional language.</p>\n<p>SPECIALIST SKILLS</p>\n<p>You gain Goblin Lore as a specialist skill.</p>\n<p>OTHER ABILITIES</p>\n<p><strong>Darkvision:</strong> You can see in darkness without the need for a light source, though your vision in complete darkness is in black and white.</p>\n<p><strong>Nimble Escape</strong> R; <strong>Trigger</strong> A creature ends a move action which leaves them adjacent. You may use the Step action.</p>\n<p><em>Granted when the race is added: Small size and Speed 20 feet; Goblin Lore; Darkvision and Nimble Escape as ability items.</em></p>",
+    "abilityModifiers": "Str -1, Con +1, Dex +2, Int -1, Cha +1",
+    "maximumSize": "",
+    "languages": "Core: Low Tongue, Wargle. Additional: common, regional.",
+    "coreLanguages": "Low Tongue, Wargle",
+    "additionalLanguages": "common, regional",
+    "languageChoices": "",
+    "grantedFeats": "",
+    "racialAbilities": "Darkvision, Nimble Escape",
+    "grantedWeapons": "",
+    "grantedSpells": "",
+    "specialistSkills": "Goblin Lore"
+  },
+  "effects": [
+    {
+      "_id": "8MGoZ3B51jHQclWT",
+      "name": "Goblin: ability modifiers",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.attributes.constitution.racial",
+          "mode": 2,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.attributes.dexterity.racial",
+          "mode": 2,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.attributes.intelligence.racial",
+          "mode": 2,
+          "value": "-1",
+          "priority": 20
+        },
+        {
+          "key": "system.attributes.charisma.racial",
+          "mode": 2,
+          "value": "1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Str −1, Con +1, Dex +2, Int −1, Cha +1, which already includes the Small size modifiers (before size: Str +0, Dex +1).",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.42",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!FapNHmueqnbHNpkj.8MGoZ3B51jHQclWT"
+    },
+    {
+      "_id": "2XQQ56DMe86UoLHY",
+      "name": "Goblin: size and speed",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.identity.size",
+          "mode": 5,
+          "value": "small",
+          "priority": 10
+        },
+        {
+          "key": "system.combat.movement.land.base",
+          "mode": 5,
+          "value": "20",
+          "priority": 10
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Small size and a base land speed of 20 feet.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.42",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!FapNHmueqnbHNpkj.2XQQ56DMe86UoLHY"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!FapNHmueqnbHNpkj"
+}

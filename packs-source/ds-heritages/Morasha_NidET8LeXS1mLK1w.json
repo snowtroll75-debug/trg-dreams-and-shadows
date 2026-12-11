@@ -1,0 +1,82 @@
+{
+  "_id": "NidET8LeXS1mLK1w",
+  "name": "Morasha",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "heritage",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Heritage",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>Morasha are mysterious Felinaris rarely encountered in large numbers. Most possess black or exceptionally dark fur and favour isolated communities far from the settlements of other peoples.</p>\n<p>Morasha tradition claims that their lineage remains unusually close to Lynxara and to the supernatural forces that first shaped the Felinaris. Whether this is true or not, their affinity for magic is undeniable.</p>\n<p>Morasha frequently become spellcasters, spirit-speakers and custodians of ancient Felinaris traditions, although many leave their secluded communities specifically to discover whether the beliefs taught to them during childhood survive contact with the wider world.</p>\n<p>Your racial Power Point modifier increases from +0 to +1.</p>\n<p>Furthermore, you gain a +1 racial bonus to your Spell Save DCs.</p>\n<p><em>Applied automatically: +1 Power Point per level (racial PP +0 becomes +1) and +1 racial bonus to your Spell Save DCs (your own spellcasting and innate spells, not an item's).</em></p>",
+    "sourceRace": "Felinaris",
+    "abilityModifiers": "",
+    "grantedFeats": "",
+    "grantedSpells": "",
+    "grantedWeapons": "",
+    "racialAbilities": "",
+    "removedAbilities": "",
+    "loyalties": "",
+    "specialistSkills": "",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": ""
+  },
+  "effects": [
+    {
+      "_id": "dfyzlfWRxiredBRY",
+      "name": "Morasha: spell save DCs",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true,
+          "spellDCBonus": {
+            "label": "Morasha",
+            "value": 1,
+            "type": "race"
+          }
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "+1 racial bonus to your Spell Save DCs.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.42",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!NidET8LeXS1mLK1w.dfyzlfWRxiredBRY"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!NidET8LeXS1mLK1w"
+}

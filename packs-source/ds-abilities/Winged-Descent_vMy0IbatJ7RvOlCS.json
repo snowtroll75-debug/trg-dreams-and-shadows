@@ -1,0 +1,51 @@
+{
+  "_id": "vMy0IbatJ7RvOlCS",
+  "name": "Winged Descent",
+  "img": "icons/svg/aura.svg",
+  "type": "ability",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>Whenever you fall and are capable of freely spreading your wings, treat the distance fallen as half its actual distance when calculating falling damage or other consequences. You may move horizontally through the air by up to half the actual distance you descend and may choose the direction of this movement as you fall. You cannot use Winged Descent to gain altitude. You cannot use Winged Descent while Immobilised, unconscious or otherwise unable to spread your wings.</p>\n<p>This is a free action</p>\n<p>For example, a Corveth falling 40 feet may move horizontally up to 20 feet before landing and treats the fall as a 20-foot fall when determining its consequences.</p>\n<p><em>Applied automatically by the falling roll: the distance fallen is halved before any other reduction (Graham, 11 December 2026), unless you are Immobilised, unconscious, paralysed or petrified.</em></p>\n<p><em>By hand: the horizontal movement as you fall (half the distance descended; a Moned, all of it).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Corveth",
+    "sourceClass": "",
+    "traits": "Free"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "fallHalving": {
+        "label": "Winged Descent",
+        "unless": [
+          "immobilised",
+          "unconscious",
+          "paralyzed",
+          "petrified"
+        ]
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!vMy0IbatJ7RvOlCS"
+}

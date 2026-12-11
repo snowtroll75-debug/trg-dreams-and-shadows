@@ -1,0 +1,97 @@
+{
+  "_id": "koeROC6Wtd83Li7L",
+  "name": "Cipher Courier",
+  "img": "icons/svg/book.svg",
+  "type": "background",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Background",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>Delivering a message is easy. Delivering it unread, unaltered and without revealing who sent it is considerably harder.</p>\n<p>You once carried information that other people were prepared to steal, intercept or kill for. Perhaps you worked for a noble household, intelligence service, criminal organisation, merchant consortium, military command or clandestine resistance. You learned codes, covert routes, recognition signals and the careful use of dead drops.</p>\n<p>A Cipher Courier is taught that the safest messenger is often one who knows only part of what they are carrying.</p>\n<p><strong>Bonus feat:</strong> Dead Drop.</p>\n<p><strong>Skill bonuses:</strong> +1 class bonus to Linguistics, Stealth, Survival.</p>\n<p><strong>Specialist skill:</strong> Codes & Ciphers.</p>",
+    "grantedFeats": "Dead Drop",
+    "grantedSpells": "",
+    "skillBonuses": "Linguistics, Stealth, Survival",
+    "specialistSkill": "Codes & Ciphers",
+    "special": "",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": "",
+    "wealth": "1"
+  },
+  "effects": [
+    {
+      "_id": "nUDzReD4kiBb3HB3",
+      "name": "Cipher Courier: skill bonuses",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.skills.linguistics.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.skills.stealth.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.skills.survival.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "+1 class bonus to Linguistics, Stealth, Survival.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.42",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!koeROC6Wtd83Li7L.nUDzReD4kiBb3HB3"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "grantedSpecialistSkills": "Codes & Ciphers"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!koeROC6Wtd83Li7L"
+}

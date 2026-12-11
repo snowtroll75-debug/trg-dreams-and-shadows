@@ -9,15 +9,19 @@ A companion Foundry VTT V14 module for the TRG Prime system (`trg-prime`). It im
 
 ## Status
 
-**Discovery stage; not yet installable.** This folder holds the planning documents only. No compendium or script has been built yet.
+**0.1.0, Block 1 of 12.** Chapter 2 (races, heritages, racial abilities, backgrounds), the nine background feats, the Dream trait and Chapter 4's skill actions. Built and harness-checked (`npm run verify`); not yet live-tested. Every item's automation grade is in `docs/releases/0.1.0.md`.
 
-- `DREAMS_AND_SHADOWS_IMPLEMENTATION_MATRIX.md`: the full inventory (610 rows)
-- `DREAMS_AND_SHADOWS_RULES_AUDIT.md`: the book-wide audit so far
-- `DREAMS_AND_SHADOWS_CORE_DEPENDENCIES.md`: the core seams the module is likely to need
-- `DREAMS_AND_SHADOWS_UNRESOLVED.md`: the questions awaiting rulings
-- `DREAMS_AND_SHADOWS_DEVELOPMENT_LOG.md`: the session history
+Requires **TRG Prime 3.721.42** or later, Foundry VTT V14.
+
+- `DREAMS_AND_SHADOWS_IMPLEMENTATION_MATRIX.md`: the full inventory (610 rows), with status
+- `DREAMS_AND_SHADOWS_RULES_AUDIT.md`: the book-wide audit; `docs/blocks/`: each block's audit and rulings
+- `DREAMS_AND_SHADOWS_CORE_DEPENDENCIES.md`, `DREAMS_AND_SHADOWS_UNRESOLVED.md`, `DREAMS_AND_SHADOWS_DEVELOPMENT_LOG.md`
 - `docs/ARCHITECTURE.md`: the module design and block plan
 
 ## Installation
 
-Installation instructions will be added with the first build (Block 1). The release zip will extract into `trg-dreams-and-shadows/`.
+Install TRG Prime 3.721.42 or later first. Unzip `trg-dreams-and-shadows-<version>.zip` into Foundry's `Data/modules/` folder (it extracts to `trg-dreams-and-shadows/`), restart, and enable *TRG Prime: Dreams & Shadows* in the world's module settings. The content appears in the system's own pickers under the Sourcebook menu's "Dreams & Shadows".
+
+## Building
+
+`npm install`, then `npm run build:packs` (packs-source and LevelDB from `tools/content/`), `npm run verify`, and `npm run build` (the zip, read back).

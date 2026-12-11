@@ -1,0 +1,45 @@
+{
+  "_id": "U4sGHwVCJV7aFp9J",
+  "name": "Dead Drop",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Stealth 1 rank or Thievery 1 rank",
+    "active": true,
+    "description": "<p><strong>SECRET</strong></p>\n<p><em>The safest message is the one that never needs a messenger to meet its recipient.</em></p>\n<p><strong>Prerequisites</strong> Stealth 1 rank or Thievery 1 rank</p>\n<p><strong>Action</strong> 10 minutes</p>\n<p><strong>Requirements</strong> You have a Tiny or smaller object or message and access to a plausible hiding place.</p>\n<p>Choose Stealth or Thievery and make a Secret check against a difficulty determined by the GM. You conceal the object and may establish a simple recognition sign, mark or instruction that allows an intended recipient who knows the arrangement to retrieve it without searching.</p>\n<p><strong>Critical</strong> The drop is exceptionally well concealed. Deliberate Search checks made by creatures that do not know the arrangement are one difficulty step harder than normal.</p>\n<p><strong>Success</strong> The drop is concealed. A creature that does not know the arrangement must Search successfully against your Stealth or Thievery DC to locate it.</p>\n<p><strong>Partial</strong> The object is hidden, but you leave a subtle clue that something has been concealed here. Search checks against it gain a +2-circumstance bonus.</p>\n<p><strong>Failure</strong> You fail to create a reliable dead drop and retain the object.</p>\n<p><strong>Fumble</strong> The hiding place is conspicuous or compromised; the GM may determine that an observer notices your preparation.</p>\n<p><em>The Dead Drop action (Stealth or Thievery, 10 minutes, Secret) on the Skills tab; the GM sets the DC and keeps the result.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Secret",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!U4sGHwVCJV7aFp9J"
+}

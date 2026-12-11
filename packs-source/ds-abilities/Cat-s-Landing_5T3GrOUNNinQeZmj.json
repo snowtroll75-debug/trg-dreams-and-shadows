@@ -1,0 +1,48 @@
+{
+  "_id": "5T3GrOUNNinQeZmj",
+  "name": "Cat's Landing",
+  "img": "icons/svg/aura.svg",
+  "type": "ability",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>You may use the Catfall (Acrobatics) action even if you are not trained in Acrobatics. Furthermore, before resolving Catfall or determining damage and other consequences from a fall, treat the total distance fallen as half its actual distance. You always land upon your feet after a fall.</p>\n<p><em>Applied automatically: Catfall can be used without training in Acrobatics, and the falling roll halves the distance fallen before any other reduction.</em></p>\n<p><em>By hand: you are never left Prone by a fall.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Felinaris",
+    "sourceClass": "",
+    "traits": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "untrainedActions": [
+        "catfall"
+      ],
+      "fallHalving": {
+        "label": "Cat's Landing"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!5T3GrOUNNinQeZmj"
+}

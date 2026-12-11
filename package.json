@@ -1,0 +1,14 @@
+{
+  "name": "trg-dreams-and-shadows",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:packs": "node tools/build-packs.mjs",
+    "verify": "node tools/verify-block1.mjs",
+    "build": "node tools/build-zip.mjs"
+  },
+  "dependencies": {
+    "@foundryvtt/foundryvtt-cli": "^3.0.4",
+    "classic-level": "^3.0.0"
+  }
+}

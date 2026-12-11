@@ -1,0 +1,77 @@
+{
+  "_id": "qTZdTzoiY9KDIAkD",
+  "name": "Zhulgrik",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "heritage",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Heritage",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>Zhulgrik, sometimes called Deep Goblins by outsiders, inhabit subterranean warrens, abandoned mines and natural cave systems far beneath the settlements of other peoples. Generations spent navigating cramped tunnels and broken stone have made them unusually comfortable underground.</p>\n<p>Zhulgrik tend to possess pale green, grey or yellowish skin and particularly large eyes. Their communities often grow through existing cave networks rather than being deliberately planned, producing settlements of narrow passages, low chambers and hidden connecting routes that outsiders find almost impossible to navigate.</p>\n<p>Open skies can make some Zhulgrik uneasy, though this is cultural rather than physiological. To them, a ceiling overhead is reassuring and a tunnel with three exits is preferable to an open field with nowhere to hide.</p>\n<p>You gain Underground Lore as an additional specialist skill.</p>\n<p>Furthermore, you ignore difficult terrain caused by natural stone, rubble and uneven ground while underground.</p>\n<p>Finally, when you Squeeze through a space suitable for a creature one size category smaller than you, you may move at half your Speed rather than the normal rate for the action.</p>\n<p><em>Granted: Underground Lore.</em></p>\n<p><em>By hand: ignoring stone and rubble terrain underground, and Squeezing at half your Speed.</em></p>",
+    "sourceRace": "Goblin",
+    "abilityModifiers": "",
+    "grantedFeats": "",
+    "grantedSpells": "",
+    "grantedWeapons": "",
+    "racialAbilities": "",
+    "removedAbilities": "",
+    "loyalties": "",
+    "specialistSkills": "Underground Lore",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": ""
+  },
+  "effects": [
+    {
+      "_id": "NW9ay35j5WwdGf7j",
+      "name": "Zhulgrik: underground",
+      "img": "icons/svg/book.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featNote": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "You ignore difficult terrain caused by natural stone, rubble and uneven ground while underground. When you Squeeze through a space suitable for a creature one size smaller, you move at half your Speed.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.42",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!qTZdTzoiY9KDIAkD.NW9ay35j5WwdGf7j"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!qTZdTzoiY9KDIAkD"
+}

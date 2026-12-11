@@ -1,0 +1,97 @@
+{
+  "_id": "YkohIfY6PjBNqI6m",
+  "name": "Infiltrator",
+  "img": "icons/svg/book.svg",
+  "type": "background",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Background",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>Some people learn how to guard important places. You learned how those places fail.</p>\n<p>You have been trained to enter buildings, organisations or restricted areas without drawing unnecessary attention. Perhaps you worked as a spy, military scout, private agent, investigator or professional thief. Whatever the circumstances, infiltration taught you that getting through a locked door is often less important than making certain nobody asks why you were standing beside it.</p>\n<p>You understand guard routines, sight lines, plausible cover stories, servant entrances, overlooked windows and the subtle behavioural cues that distinguish someone who belongs from someone merely pretending to.</p>\n<p><strong>Bonus feat:</strong> Case the Site.</p>\n<p><strong>Skill bonuses:</strong> +1 class bonus to Deception, Perception, Stealth.</p>\n<p><strong>Specialist skill:</strong> Infiltration Lore.</p>",
+    "grantedFeats": "Case the Site",
+    "grantedSpells": "",
+    "skillBonuses": "Deception, Perception, Stealth",
+    "specialistSkill": "Infiltration Lore",
+    "special": "",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": "",
+    "wealth": "1"
+  },
+  "effects": [
+    {
+      "_id": "JQeV6OrvfIBB5lJL",
+      "name": "Infiltrator: skill bonuses",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.skills.deception.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.skills.perception.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.skills.stealth.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "+1 class bonus to Deception, Perception, Stealth.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.42",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!YkohIfY6PjBNqI6m.JQeV6OrvfIBB5lJL"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "grantedSpecialistSkills": "Infiltration Lore"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!YkohIfY6PjBNqI6m"
+}

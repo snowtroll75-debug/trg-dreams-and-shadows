@@ -1,0 +1,52 @@
+{
+  "_id": "fKT3myobcErY5SXP",
+  "name": "Ethereal Awareness",
+  "img": "icons/svg/aura.svg",
+  "type": "ability",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>You can detect the presence of an incorporeal or Ethereal creature, provided that creature is not specifically concealed from supernatural senses. You know that such a presence exists and its general direction, but you do not automatically know its exact location, identity, creature type, intentions or whether it is hostile.</p>\n<p>If you can already perceive the creature normally, Ethereal Awareness grants no additional information beyond identifying that something supernatural is present.</p>\n<p><em>Shown with your senses: a tertiary sense at the core's tertiary range.</em></p>\n<p><em>By hand: the GM tells you that an incorporeal or Ethereal presence is there, and its general direction.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Somnari",
+    "sourceClass": "",
+    "traits": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "creatureAbility": {
+        "derives": {
+          "sense": {
+            "category": "tertiary",
+            "special": true,
+            "modality": "ethereal",
+            "modalityFrom": "Ethereal Awareness (Dreams & Shadows)"
+          }
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!fKT3myobcErY5SXP"
+}

@@ -1,0 +1,123 @@
+{
+  "id": "trg-dreams-and-shadows",
+  "title": "TRG Prime: Dreams & Shadows",
+  "description": "The Dreams & Shadows sourcebook for TRG Prime: Corveth, Felinaris, Goblin and Somnari; the Dilettante, Explorer, Mindweaver, Nightblade and Vexblade; skill actions, feats, gear and poisons; the Dreamscape, Shadescape and psychic-disturbance rules; the Grimoire and magic items. Block 1 (0.1.0, book V1.4): Chapter 2's races, heritages, racial abilities and backgrounds, the nine background feats, the Dream trait and Chapter 4's skill actions.",
+  "version": "0.1.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14.367"
+  },
+  "authors": [
+    {
+      "name": "Traris Games",
+      "url": "https://www.trarisgames.co.uk/"
+    }
+  ],
+  "url": "https://github.com/snowtroll75-debug/trg-dreams-and-shadows",
+  "relationships": {
+    "systems": [
+      {
+        "id": "trg-prime",
+        "type": "system",
+        "compatibility": {
+          "minimum": "3.721.42"
+        }
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/dreams-and-shadows.mjs"
+  ],
+  "socket": true,
+  "packs": [
+    {
+      "name": "ds-races",
+      "label": "Dreams & Shadows: Races",
+      "path": "packs/ds-races",
+      "type": "Item",
+      "system": "trg-prime",
+      "flags": {
+        "trg-prime": {
+          "extends": "races"
+        }
+      }
+    },
+    {
+      "name": "ds-heritages",
+      "label": "Dreams & Shadows: Heritages",
+      "path": "packs/ds-heritages",
+      "type": "Item",
+      "system": "trg-prime",
+      "flags": {
+        "trg-prime": {
+          "extends": "heritages"
+        }
+      }
+    },
+    {
+      "name": "ds-abilities",
+      "label": "Dreams & Shadows: Abilities",
+      "path": "packs/ds-abilities",
+      "type": "Item",
+      "system": "trg-prime",
+      "flags": {
+        "trg-prime": {
+          "extends": "abilities"
+        }
+      }
+    },
+    {
+      "name": "ds-backgrounds",
+      "label": "Dreams & Shadows: Backgrounds",
+      "path": "packs/ds-backgrounds",
+      "type": "Item",
+      "system": "trg-prime",
+      "flags": {
+        "trg-prime": {
+          "extends": "backgrounds"
+        }
+      }
+    },
+    {
+      "name": "ds-feats",
+      "label": "Dreams & Shadows: Feats",
+      "path": "packs/ds-feats",
+      "type": "Item",
+      "system": "trg-prime",
+      "flags": {
+        "trg-prime": {
+          "extends": "feats"
+        }
+      }
+    },
+    {
+      "name": "ds-companions",
+      "label": "Dreams & Shadows: Natural Attacks",
+      "path": "packs/ds-companions",
+      "type": "Item",
+      "system": "trg-prime",
+      "flags": {
+        "trg-prime": {
+          "extends": "companions"
+        }
+      }
+    },
+    {
+      "name": "ds-gear",
+      "label": "Dreams & Shadows: Gear",
+      "path": "packs/ds-gear",
+      "type": "Item",
+      "system": "trg-prime",
+      "flags": {
+        "trg-prime": {
+          "extends": "gear"
+        }
+      }
+    }
+  ],
+  "flags": {
+    "trg-prime": {
+      "sourcebook": "Dreams & Shadows"
+    }
+  }
+}

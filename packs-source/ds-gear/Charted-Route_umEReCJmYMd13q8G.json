@@ -1,0 +1,66 @@
+{
+  "_id": "umEReCJmYMd13q8G",
+  "name": "Charted Route",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 0,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "",
+    "description": "<p>A practical record of a route made with the Chart Route action (Dreams & Shadows, Chapter 4): turns, landmarks, terrain changes and hazards.</p>\n<p><em>Made by the Chart Route action, which names the route and sets the bonus. A creature following the route with this map gains the bonus to Sense Direction: tick it on the check.</em></p>",
+    "slot": "",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "T",
+    "itemLevel": 1,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Goods",
+    "gearCategoryInferred": true
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Charted Route",
+          "scope": "Sense Direction checks while following the recorded route",
+          "auto": false,
+          "when": {
+            "actions": [
+              "senseDirection"
+            ]
+          },
+          "value": 2,
+          "type": "circumstance"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!umEReCJmYMd13q8G"
+}

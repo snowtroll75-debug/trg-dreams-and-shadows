@@ -1,0 +1,84 @@
+{
+  "_id": "DEgNgMY3P781W1ZG",
+  "name": "Moned",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "heritage",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Heritage",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>Moned are smaller Corveth related to jackdaws and similar birds. Their feathers often contain substantial grey or silver colouring around the neck and face, and their builds are noticeably lighter than those of most other Corveth.</p>\n<p>They are exceptional climbers and fearless explorers of towers, cliffs, rooftops and ruins. Moned settlements frequently occupy places requiring substantial vertical movement, where stairs are considered an optional convenience rather than a necessity.</p>\n<p>You gain a Climb Speed of 15 feet.</p>\n<p>Furthermore, when using Winged Descent, you may move horizontally by a distance equal to the actual distance you descend rather than half that distance. You still cannot gain altitude or remain airborne indefinitely.</p>\n<p><em>Applied automatically: a Climb Speed of 15 feet.</em></p>\n<p><em>By hand: Winged Descent's horizontal movement equals the full distance descended.</em></p>",
+    "sourceRace": "Corveth",
+    "abilityModifiers": "",
+    "grantedFeats": "",
+    "grantedSpells": "",
+    "grantedWeapons": "",
+    "racialAbilities": "",
+    "removedAbilities": "",
+    "loyalties": "",
+    "specialistSkills": "",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": ""
+  },
+  "effects": [
+    {
+      "_id": "aoK6wrCmRCfHG9TL",
+      "name": "Moned: climb speed",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.combat.movement.climb.base",
+          "mode": 4,
+          "value": "15",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Climb Speed 15 feet.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.42",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!DEgNgMY3P781W1ZG.aoK6wrCmRCfHG9TL"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!DEgNgMY3P781W1ZG"
+}

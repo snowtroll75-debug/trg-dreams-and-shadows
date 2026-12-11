@@ -85,3 +85,14 @@ Checked in the source, not assumed:
 | E2 | `registerRacialHP(name, perLevel)`, mirroring `registerRacialPP` | Q4 (only if you choose the core register) |
 
 Both would be built on a `fix/` branch of the core with their own version and regression run, after your go-ahead, as usual.
+
+## Rulings (Graham, 11 December 2026)
+
+| Q | Ruling |
+|---|---|
+| Q1 | Yes: Gharvok gives +1 Strength on top of the Goblin's (race and size together +0). |
+| Q2 | Yes: a halving fall declaration (core seam E1); halve first, then take flat reductions off. |
+| Q3 | The core tertiary-sense range for both Emotional Senses (Sylari and Sensitive Mindweaver). |
+| Q4 | Yes: core `registerRacialHP` (seam E2). |
+| Q5 | Yes: Dream-dependent abilities built now, their Dreamscape parts wired in Blocks 2a/2b. |
+| Readings | R1–R23 stand. |

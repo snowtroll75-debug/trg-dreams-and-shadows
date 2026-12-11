@@ -1,0 +1,39 @@
+{
+  "_id": "X8pBWmRPnVrRoMxC",
+  "name": "Jury-Rig",
+  "img": "icons/svg/aura.svg",
+  "type": "ability",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>CONCENTRATE</p>\n<p><strong>Action</strong> 2 AP</p>\n<p><strong>Requirements</strong> You possess appropriate tools and access to suitable scrap materials.</p>\n<p>You perform an extremely quick temporary repair upon a damaged mundane item. Make an appropriate Crafting check against the normal DC required to repair the item.</p>\n<p><strong>Critical</strong> The item is repaired normally.</p>\n<p><strong>Success</strong> The item functions normally for 1 hour, after which it returns to its previous damaged state.</p>\n<p><strong>Partial</strong> The item functions normally for 10 minutes, after which it returns to its previous damaged state.</p>\n<p><strong>Failure</strong> You fail to repair the item.</p>\n<p><strong>Fumble</strong> Your repairs make matters considerably worse. The GM determines an appropriate additional consequence.</p>\n<p>An item temporarily repaired using Jury-Rig cannot benefit from Jury-Rig again until it has received a proper Repair.</p>\n<p><em>The Jury-Rig action (Crafting) on the Skills tab. The GM sets the item's repair DC. On a Success or Partial the item you choose is marked as working for 1 hour or 10 minutes, and the mark clears itself when the time runs out. A Jury-Rigged item cannot be Jury-Rigged again until it has been properly repaired: the mark stays until the GM or a Repair clears it.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Goblin",
+    "sourceClass": "",
+    "traits": "Concentrate"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!X8pBWmRPnVrRoMxC"
+}
