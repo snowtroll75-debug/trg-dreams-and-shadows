@@ -21,7 +21,8 @@ Source: *TRG Prime: Dreams & Shadows* V1.4 (docx, supplied 11 December 2026). Ge
 | 5 Feats | Feat-granted action | 15 |
 | 5 Feats | General feat | 26 |
 | 5 Feats | Racial feat | 72 |
-| 6 Gear | Armour | 4 |
+| 6 Gear | Armour | 3 |
+| 6 Gear | Armour trait | 1 |
 | 6 Gear | Gear | 20 |
 | 6 Gear | Poison | 50 |
 | 6 Gear | Weapon | 11 |
@@ -385,7 +386,7 @@ Source: *TRG Prime: Dreams & Shadows* V1.4 (docx, supplied 11 December 2026). Ge
 | 6 Gear | 74 | Throwing Needle | Weapon | See table and description | — | weapons pack; weapon traits | Item | A | Equip/unequip, bonuses only where they apply | Not started | — |
 | 6 Gear | 74 | Weighted Scarf | Weapon | See table and description | — | weapons pack; weapon traits | Item | A | Equip/unequip, bonuses only where they apply | Not started | — |
 | 6 Gear | 75 | Concealed Jack (Light) | Armour | See table and description | — | armour pack; Discreet trait | Item | A | Equip/unequip, bonuses only where they apply | Not started | — |
-| 6 Gear | 75 | Discreet Armour | Armour | See table and description | — | armour pack; Discreet trait | Item | A | Equip/unequip, bonuses only where they apply | Not started | — |
+| 6 Gear | 75 | Discreet (armour trait) | Armour trait | See table and description | — | armour pack; Discreet trait | Item | A | Equip/unequip, bonuses only where they apply | Not started | — |
 | 6 Gear | 75 | Hidden Mail (Medium) | Armour | See table and description | — | armour pack; Discreet trait | Item | A | Equip/unequip, bonuses only where they apply | Not started | — |
 | 6 Gear | 75 | Scout Harness (Light) | Armour | See table and description | — | armour pack; Discreet trait | Item | A | Equip/unequip, bonuses only where they apply | Not started | — |
 | 6 Gear | 78 | Cartographer's Field Case | Gear | See table and description | — | gear pack; conditionals | Item | A | Equip/unequip, bonuses only where they apply | Not started | — |
