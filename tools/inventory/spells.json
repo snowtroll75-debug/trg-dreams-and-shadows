@@ -1,0 +1,681 @@
+[
+{
+"line": 4073,
+"name": "AGONISING ANGUISH",
+"pp": "6",
+"traits": "EMOTION ENCHANTMENT FEAR MENTAL SAVE",
+"trad": "ethereal"
+},
+{
+"line": 4081,
+"name": "ANIMATED ASSAULT",
+"pp": "4",
+"traits": "INVOCATION SAVE",
+"trad": "ethereal"
+},
+{
+"line": 4092,
+"name": "ANTICIPATE PERIL",
+"pp": "2",
+"traits": "INSIGHT UTILITY",
+"trad": "arcane, ethereal"
+},
+{
+"line": 4102,
+"name": "ASSIMILATE",
+"pp": "12",
+"traits": "ALTERATION MENTAL UTILITY",
+"trad": "ethereal"
+},
+{
+"line": 4118,
+"name": "ASTRAL WEAPON",
+"pp": "2",
+"traits": "ALTERATION UTILITY",
+"trad": "ethereal"
+},
+{
+"line": 4129,
+"name": "BARK OF THE HIDDEN GROVE",
+"pp": "4",
+"traits": "SHADOW UTILITY",
+"trad": "verdant, ethereal"
+},
+{
+"line": 4139,
+"name": "BORROWED HORIZON",
+"pp": "8",
+"traits": "INSIGHT SCRYING UTILITY",
+"trad": "arcane, verdant, ethereal"
+},
+{
+"line": 4149,
+"name": "BORROWED SCENT",
+"pp": "2",
+"traits": "ALTERATION UTILITY",
+"trad": "verdant, ethereal"
+},
+{
+"line": 4159,
+"name": "BURIED FOOTPRINT",
+"pp": "6",
+"traits": "ALTERATION UTILITY WARDING",
+"trad": "divinity, verdant"
+},
+{
+"line": 4169,
+"name": "CALL THE THOUGHT ECHO",
+"pp": "6",
+"traits": "MENTAL UTILITY",
+"trad": "divinity, ethereal"
+},
+{
+"line": 4179,
+"name": "CANDLE OF CONSENSUS",
+"pp": "4",
+"traits": "DREAM MENTAL UTILITY",
+"trad": "all"
+},
+{
+"line": 4189,
+"name": "CATCH THE WHISPER",
+"pp": "4",
+"traits": "AUDITORY INSIGHT UTILITY",
+"trad": "arcane, ethereal"
+},
+{
+"line": 4198,
+"name": "CENSER OF QUIET THOUGHT",
+"pp": "6",
+"traits": "MENTAL UTILITY WARDING",
+"trad": "divinity, verdant"
+},
+{
+"line": 4208,
+"name": "CHALK OF THE IMPOSSIBLE",
+"pp": "0",
+"traits": "CANTRIP INSIGHT UTILITY",
+"trad": "all"
+},
+{
+"line": 4218,
+"name": "CHOKE",
+"pp": "6",
+"traits": "INVOCATION SAVE",
+"trad": "ethereal"
+},
+{
+"line": 4236,
+"name": "CITADEL OF THE MIND",
+"pp": "12",
+"traits": "DREAM MENTAL UTILITY WARDING",
+"trad": "divinity, ethereal"
+},
+{
+"line": 4246,
+"name": "CLOAK OF THE SECOND FACE",
+"pp": "6",
+"traits": "SHADOW UTILITY VISUAL",
+"trad": "arcane, ethereal"
+},
+{
+"line": 4256,
+"name": "COIL OF DREAD",
+"pp": "4",
+"traits": "EMOTION ENCHANTMENT FEAR MENTAL SAVE",
+"trad": "divinity, ethereal"
+},
+{
+"line": 4272,
+"name": "CRYSTAL SHARD",
+"pp": "2",
+"traits": "ATTACK INVOCATION",
+"trad": "ethereal"
+},
+{
+"line": 4281,
+"name": "DISSONANT REFLECTION",
+"pp": "4",
+"traits": "ENCHANTMENT MENTAL SAVE",
+"trad": "arcane, ethereal"
+},
+{
+"line": 4297,
+"name": "DREAM ARMOUR",
+"pp": "4",
+"traits": "DREAM MENTAL UTILITY WARDING",
+"trad": "all"
+},
+{
+"line": 4307,
+"name": "DREAM BEACON",
+"pp": "4",
+"traits": "DREAM INSIGHT UTILITY",
+"trad": "all"
+},
+{
+"line": 4317,
+"name": "DREAM CARTOGRAPHY",
+"pp": "2",
+"traits": "DREAM INSIGHT UTILITY",
+"trad": "all"
+},
+{
+"line": 4327,
+"name": "DREAM FORGE",
+"pp": "8",
+"traits": "DREAM MENTAL UTILITY",
+"trad": "arcane, verdant, ethereal"
+},
+{
+"line": 4337,
+"name": "DREAM LAW LENS",
+"pp": "6",
+"traits": "DREAM INSIGHT UTILITY",
+"trad": "all"
+},
+{
+"line": 4345,
+"name": "DREAM VISITATION",
+"pp": "6",
+"traits": "DREAM MENTAL TRANSLOCATION UTILITY",
+"trad": "divinity, ethereal"
+},
+{
+"line": 4355,
+"name": "DREAMKEEPER'S BLESSING",
+"pp": "2",
+"traits": "DREAM MENTAL UTILITY WARDING",
+"trad": "divinity, verdant, ethereal"
+},
+{
+"line": 4365,
+"name": "DREAMWARD COVENANT",
+"pp": "12",
+"traits": "DREAM MENTAL UTILITY WARDING",
+"trad": "all"
+},
+{
+"line": 4375,
+"name": "ECHO ANCHOR",
+"pp": "8",
+"traits": "INSIGHT UTILITY WARDING",
+"trad": "divinity, ethereal"
+},
+{
+"line": 4385,
+"name": "ECHO OF INTENT",
+"pp": "2",
+"traits": "INSIGHT MENTAL UTILITY",
+"trad": "divinity, ethereal"
+},
+{
+"line": 4394,
+"name": "ECLIPSE OF AUTHORITY",
+"pp": "10",
+"traits": "DREAM ENCHANTMENT MENTAL SAVE",
+"trad": "arcane, ethereal"
+},
+{
+"line": 4405,
+"name": "EXPLODE HEAD",
+"pp": "14",
+"traits": "INVOCATION MENTAL SAVE",
+"trad": "ethereal"
+},
+{
+"line": 4419,
+"name": "FADING MARK",
+"pp": "0",
+"traits": "CANTRIP SHADOW UTILITY",
+"trad": "arcane, ethereal"
+},
+{
+"line": 4429,
+"name": "FALSE SILHOUETTE",
+"pp": "2",
+"traits": "SHADOW UTILITY",
+"trad": "arcane, ethereal"
+},
+{
+"line": 4439,
+"name": "FAMILIAR ANCHOR",
+"pp": "4",
+"traits": "DREAM INSIGHT UTILITY",
+"trad": "divinity, ethereal, verdant"
+},
+{
+"line": 4448,
+"name": "GLASS OF CONTRADICTION",
+"pp": "2",
+"traits": "INSIGHT UTILITY",
+"trad": "arcane, ethereal"
+},
+{
+"line": 4458,
+"name": "GROVE BETWEEN WORLDS",
+"pp": "12",
+"traits": "DREAM TRANSLOCATION UTILITY",
+"trad": "divinity, verdant, ethereal"
+},
+{
+"line": 4468,
+"name": "HUSH OF THE ROOST",
+"pp": "2",
+"traits": "ALTERATION AUDITORY UTILITY",
+"trad": "verdant, ethereal"
+},
+{
+"line": 4478,
+"name": "HUSHED FOOTFALL",
+"pp": "2",
+"traits": "ALTERATION UTILITY",
+"trad": "arcane, verdant, ethereal"
+},
+{
+"line": 4488,
+"name": "INK OF THE WAKING WORLD",
+"pp": "2",
+"traits": "DREAM INSIGHT UTILITY",
+"trad": "all"
+},
+{
+"line": 4498,
+"name": "LANTERN ACROSS THE SEAM",
+"pp": "8",
+"traits": "INSIGHT SCRYING UTILITY",
+"trad": "arcane, divinity, ethereal"
+},
+{
+"line": 4508,
+"name": "MIRROR OF THE LOST HOUR",
+"pp": "12",
+"traits": "MENTAL UTILITY WARDING",
+"trad": "arcane, divinity, ethereal"
+},
+{
+"line": 4517,
+"name": "MOONTHREAD SNARE",
+"pp": "4",
+"traits": "INVOCATION SAVE",
+"trad": "verdant, ethereal"
+},
+{
+"line": 4528,
+"name": "NIGHTMARE REBUKE",
+"pp": "6",
+"traits": "DREAM INVOCATION MENTAL SAVE",
+"trad": "divinity, ethereal"
+},
+{
+"line": 4539,
+"name": "ONEIRIC EXCHANGE",
+"pp": "4",
+"traits": "DREAM TRANSLOCATION UTILITY",
+"trad": "arcane, verdant, ethereal"
+},
+{
+"line": 4548,
+"name": "PLEDGE OF THE WAKING NAME",
+"pp": "4",
+"traits": "DREAM MENTAL UTILITY WARDING",
+"trad": "divinity, ethereal"
+},
+{
+"line": 4558,
+"name": "QUIETED REFLECTION",
+"pp": "0",
+"traits": "CANTRIP SHADOW UTILITY VISUAL",
+"trad": "arcane, ethereal"
+},
+{
+"line": 4568,
+"name": "RECOLLECT DETAIL",
+"pp": "2",
+"traits": "INSIGHT MENTAL UTILITY",
+"trad": "all"
+},
+{
+"line": 4579,
+"name": "REFLECTED CROSSING",
+"pp": "10",
+"traits": "SHADOW TRANSLOCATION UTILITY",
+"trad": "arcane, divinity, ethereal"
+},
+{
+"line": 4589,
+"name": "REFRACTED MOMENT",
+"pp": "8",
+"traits": "INSIGHT MENTAL UTILITY",
+"trad": "arcane, ethereal"
+},
+{
+"line": 4599,
+"name": "RESONANT FRACTURE",
+"pp": "8",
+"traits": "INVOCATION MENTAL SAVE",
+"trad": "arcane, ethereal"
+},
+{
+"line": 4610,
+"name": "RETURNING STEP",
+"pp": "10",
+"traits": "TRANSLOCATION UTILITY",
+"trad": "arcane, divinity, ethereal"
+},
+{
+"line": 4622,
+"name": "REVEALING VEIL",
+"pp": "4",
+"traits": "INSIGHT UTILITY",
+"trad": "arcane, ethereal"
+},
+{
+"line": 4635,
+"name": "ROOTS OF REMEMBRANCE",
+"pp": "4",
+"traits": "DREAM MENTAL UTILITY WARDING",
+"trad": "divinity, verdant"
+},
+{
+"line": 4645,
+"name": "ROOTS OF THE THRESHOLD",
+"pp": "10",
+"traits": "EARTH UTILITY WARDING",
+"trad": "divinity, verdant"
+},
+{
+"line": 4655,
+"name": "SANCTUARY OF SLEEP",
+"pp": "8",
+"traits": "DREAM MENTAL UTILITY WARDING",
+"trad": "divinity, verdant, ethereal"
+},
+{
+"line": 4665,
+"name": "SEAMLIGHT",
+"pp": "4",
+"traits": "INSIGHT UTILITY",
+"trad": "all"
+},
+{
+"line": 4675,
+"name": "SEVER THE DREAM THREAD",
+"pp": "10",
+"traits": "DREAM MENTAL UTILITY WARDING",
+"trad": "divinity, ethereal"
+},
+{
+"line": 4684,
+"name": "SHADOW PIN",
+"pp": "6",
+"traits": "INVOCATION SAVE SHADOW",
+"trad": "arcane, ethereal"
+},
+{
+"line": 4695,
+"name": "SHADOW REPRISAL",
+"pp": "6",
+"traits": "INVOCATION SAVE SHADOW",
+"trad": "arcane, ethereal"
+},
+{
+"line": 4706,
+"name": "SHATTER THE FALSE WORLD",
+"pp": "14",
+"traits": "INSIGHT UTILITY WARDING",
+"trad": "arcane, divinity, ethereal"
+},
+{
+"line": 4715,
+"name": "STILL THE BOUNDARY",
+"pp": "16",
+"traits": "TRANSLOCATION UTILITY WARDING",
+"trad": "arcane, divinity, ethereal"
+},
+{
+"line": 4725,
+"name": "STILL THE ECHO",
+"pp": "4",
+"traits": "DREAM MENTAL UTILITY WARDING",
+"trad": "divinity, ethereal"
+},
+{
+"line": 4735,
+"name": "THICKET OF FALSE PATHS",
+"pp": "6",
+"traits": "SHADOW UTILITY",
+"trad": "arcane, verdant"
+},
+{
+"line": 4745,
+"name": "THREAD OF RETURN",
+"pp": "6",
+"traits": "DREAM MENTAL UTILITY WARDING",
+"trad": "all"
+},
+{
+"line": 4755,
+"name": "TRACE OF PASSAGE",
+"pp": "2",
+"traits": "INSIGHT UTILITY",
+"trad": "divinity, verdant"
+},
+{
+"line": 4765,
+"name": "TRAIL OF POLLEN",
+"pp": "2",
+"traits": "ALTERATION INSIGHT UTILITY",
+"trad": "verdant"
+},
+{
+"line": 4775,
+"name": "VEIL OF THE ARCHIVE",
+"pp": "6",
+"traits": "MENTAL UTILITY WARDING",
+"trad": "arcane, divinity, ethereal"
+},
+{
+"line": 4785,
+"name": "WAKING BELL",
+"pp": "8",
+"traits": "DREAM MENTAL UTILITY WARDING",
+"trad": "all"
+},
+{
+"line": 4794,
+"name": "WARP SPACE",
+"pp": "8",
+"traits": "COLD DARKNESS SAVE TRANSLOCATION",
+"trad": "ethereal"
+},
+{
+"line": 4807,
+"name": "WAYFARER'S NOTCH",
+"pp": "0",
+"traits": "CANTRIP INSIGHT UTILITY",
+"trad": "all"
+},
+{
+"line": 4817,
+"name": "WITNESS SEAL",
+"pp": "4",
+"traits": "INSIGHT UTILITY WARDING",
+"trad": "arcane, divinity"
+},
+{
+"line": 4829,
+"name": "BODY",
+"pp": "1",
+"traits": "ALTERATION MINDWEAVER UTILITY",
+"trad": ""
+},
+{
+"line": 4842,
+"name": "CALMING MANTLE",
+"pp": "7",
+"traits": "ENCHANTMENT MENTAL MINDWEAVER SENSITIVE UTILITY",
+"trad": ""
+},
+{
+"line": 4853,
+"name": "CELERITY",
+"pp": "1",
+"traits": "ALTERATION MINDWEAVER UTILITY",
+"trad": ""
+},
+{
+"line": 4864,
+"name": "CEREBRAL BLAST",
+"pp": "7",
+"traits": "INVOCATION MENTAL MINDWEAVER SAVE",
+"trad": ""
+},
+{
+"line": 4871,
+"name": "COMPELLING FATE",
+"pp": "7",
+"traits": "INSIGHT MENTAL SAVE NIGHTBLADE",
+"trad": ""
+},
+{
+"line": 4891,
+"name": "COMPELLING QUESTION",
+"pp": "1",
+"traits": "ENCHANTMENT LINGUISTIC MENTAL NIGHTBLADE SAVE",
+"trad": ""
+},
+{
+"line": 4900,
+"name": "CONJURE SHADOW",
+"pp": "5",
+"traits": "NIGHTBLADE SOUL UTILITY",
+"trad": ""
+},
+{
+"line": 4909,
+"name": "CONSUME LIGHT",
+"pp": "1",
+"traits": "SOUL UTILITY NIGHTBLADE",
+"trad": ""
+},
+{
+"line": 4917,
+"name": "DURABILITY",
+"pp": "1",
+"traits": "ALTERATION MINDWEAVER UNDYING UTILITY",
+"trad": ""
+},
+{
+"line": 4926,
+"name": "ECHO OF LYNXARA",
+"pp": "1",
+"traits": "ETHEREAL FELINARIS SOUL UTILITY",
+"trad": ""
+},
+{
+"line": 4934,
+"name": "ENFEEBLE",
+"pp": "1",
+"traits": "ESSENCE MINDWEAVER SAVE SOUL",
+"trad": ""
+},
+{
+"line": 4948,
+"name": "FLOOD OF EMOTIONS",
+"pp": "1",
+"traits": "ENCHANTMENT EMOTION MENTAL MINDWEAVER SAVE SENSITIVE",
+"trad": ""
+},
+{
+"line": 4968,
+"name": "INNER VOICE",
+"pp": "1",
+"traits": "INSIGHT LINGUISTIC MENTAL MINDWEAVER SENSITIVE UTILITY",
+"trad": ""
+},
+{
+"line": 4986,
+"name": "MALICIOUS SHADOW",
+"pp": "7",
+"traits": "NIGHTBLADE SPECIALIST SPELL",
+"trad": ""
+},
+{
+"line": 4989,
+"name": "MENTAL THRUST",
+"pp": "1",
+"traits": "ATTACK INVOCATION MENTAL MINDWEAVER",
+"trad": ""
+},
+{
+"line": 4995,
+"name": "METAMORPHOSIS",
+"pp": "1",
+"traits": "ALTERATION MINDWEAVER MORPH OUTLANDER UTILITY",
+"trad": ""
+},
+{
+"line": 5006,
+"name": "MIND",
+"pp": "1",
+"traits": "ALTERATION MINDWEAVER UTILITY",
+"trad": ""
+},
+{
+"line": 5019,
+"name": "PRECOGNITION",
+"pp": "1",
+"traits": "ILLUMINATED INSIGHT MINDWEAVER UTILITY",
+"trad": ""
+},
+{
+"line": 5029,
+"name": "PSYCHIC CRUSH",
+"pp": "7",
+"traits": "INVOCATION MENTAL MINDWEAVER SAVE",
+"trad": ""
+},
+{
+"line": 5043,
+"name": "SHADOW JUMP",
+"pp": "3",
+"traits": "NIGHTBLADE SHADOW TRANSLOCATION UTILITY",
+"trad": ""
+},
+{
+"line": 5050,
+"name": "SHADOW SPY",
+"pp": "1",
+"traits": "NIGHTBLADE SHADOW SOUL UTILITY",
+"trad": ""
+},
+{
+"line": 5066,
+"name": "SHADOW STRIKE",
+"pp": "7",
+"traits": "NIGHTBLADE SHADOW SOUL UTILITY",
+"trad": ""
+},
+{
+"line": 5074,
+"name": "SILENT COMBAT",
+"pp": "1",
+"traits": "ALTERATION UTILITY NIGHTBLADE",
+"trad": ""
+},
+{
+"line": 5082,
+"name": "SLITHER",
+"pp": "3",
+"traits": "ALTERATION MORPH NIGHTBLADE SHADOW UTILITY",
+"trad": ""
+},
+{
+"line": 5089,
+"name": "TRANSFER",
+"pp": "1",
+"traits": "HEALER MINDWEAVER SOUL UTILITY",
+"trad": ""
+}
+]

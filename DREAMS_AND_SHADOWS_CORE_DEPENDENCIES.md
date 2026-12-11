@@ -1,0 +1,25 @@
+# Dreams & Shadows — Core Dependencies (preliminary)
+
+Core changes the module is likely to need, found during discovery against TRG Prime 3.721.41. None has been made yet.
+
+As with Echoes of Steel, each one is confirmed in its block's audit, then built on its own `fix/…` branch of `trpg-prime` with its own version, release notes and regression run, only after you approve it. The core never imports the module: each seam is a general register or hook that any module could use.
+
+| # | Needed for | What the core lacks today | Proposed seam |
+|---|---|---|---|
+| D1 | Ch 7 Dream HP (Block 2a) | `registerDamageShare(actor, amount, ctx)` gets damage types, source, critical and nonlethal, but **not which token or scene was hit**. With the dream form and the sleeping body being one actor, a share can't tell dream damage from damage to the unattended body. | Add `token` (and so `scene`) to the share's `ctx`, with the same addition on the healing path (D2). |
+| D2 | Ch 7 healing in a Dreamscape restores Dream HP (Block 2a) | Healing has no module register: it writes HP directly. | `registerHealShare(key, share)`, mirroring the damage share. |
+| D3 | Dilettante's Eclectic Magic (Block 4) | One `magicalTradition` per class; the repertoire picker and the cast workflow read it. | Let a class declare that it casts **each spell under the spell's own tradition** (the repertoire picker filtered by a module-supplied rule, such as "at most four per tradition, two different traditions at 1st"). Depends on your ruling on A2. |
+| D4 | Jack of All Trades and Current Obsession (Block 4) | No way for a class to lower its Class Bonus on skill checks only, nor to exempt one or two skills chosen at daily preparation. Trained-only actions can't be opened to an untrained character. | A skill-bonus modifier register (skill checks only), and an "untrained allowed" flag on the skill-action gate. |
+| D5 | Explorer's Danger Sense (Block 3) | The surprise round gives no bonus AP, nor AP that "cannot pay for an action with the Attack trait". | A surprise-round AP grant with a trait restriction. |
+| D6 | Silent Caster's Mind component (Blocks 4–5) | Components are verbal/somatic/material; there's no swap of verbal for a component blocked by conditions that block Concentrate or Mental actions. | A cast option (`registerCastOption` may already be enough; to be checked in Block 4). |
+| D7 | Mindweaver Undying (Block 5) | A subclass can't replace the class's BAB, BDB, BSB and PP-per-level columns. | A progression override keyed by an ability on the actor. |
+| D8 | Outlander's Aberrant Shape (Block 5) | No hook when PP reach 0. | A `trgPrimeResourceDepleted` hook, or a PP-threshold register. |
+
+**Probably already covered by the existing API** (to be confirmed in each block):
+- Expedition Expertise: `registerDegreeUpgrades`.
+- Psychic Surge in place of Resonance: `registerResonanceModifier`.
+- Specialist access for Shadow Initiate, Wild Specialist and the Awakenings: `registerSpecialistAccess`.
+- Nimble Escape, False Opening, Lucid Awakening and other reactions: `registerCheckReaction`, `registerReactionStep`, `askReactor`.
+- Shadow Bond's Spell Adder: core Spell Adder support.
+- Mnethri Perfect Recollection: core Study Target.
+- Versatility and Obsessive Resolve: Conviction maximum grants.

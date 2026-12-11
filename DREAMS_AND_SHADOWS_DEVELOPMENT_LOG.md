@@ -1,0 +1,46 @@
+# Dreams & Shadows — Development Log
+
+Module id `trg-dreams-and-shadows`. Source: *TRG Prime: Dreams & Shadows* V1.4 (docx, supplied 11 December 2026).
+
+## Session 1 — 11 December 2026: discovery, inventory, preliminary audit
+
+### State found
+
+| Check | Result |
+|---|---|
+| Core repository | `snowtroll75-debug/trpg-prime`, branch `main`, commit dcb3b333, version **3.721.41**, Foundry compatibility minimum 14 / verified 14.367. Fresh clone, in step with `origin/main`. Many feature and fix branches open on the remote; none touches Dreams & Shadows. |
+| `AGENTS.md` | None in the core |
+| Existing Dreams & Shadows work | **None.** No `trg-dreams-and-shadows` repository among the nine on the account; no D&S code in the core; the only mention is 3.704.0's release notes ("not run"). Graham's local install was not checked (no folder connected). |
+| Sister modules read | Echoes of Steel 0.21.0 (8d00b24), Eldritch Arts 0.18.3 (zip in its `incoming/`), Pillars of Faith, Inner Tempest, Codex, Fiends & Fables (GitHub `main`) |
+
+Nothing was written to any repository. One slip: opening the core's packs read-write with `classic-level` compacted my local clone's LevelDB files. I restored them with `git checkout -- packs && git clean -fd packs`, so the clone is clean again, and I read from copies in `/tmp` from then on. Nothing was pushed.
+
+### The book
+
+Nine chapters and an Appendix, about 97,000 words.
+
+| Content | Count |
+|---|---|
+| Races / heritages / racial abilities | 4 / 20 / 16 |
+| Backgrounds | 9 |
+| Classes (Dilettante, Explorer, Mindweaver, Nightblade, Vexblade) | 5, with 20 class abilities; 5 Psychic Awakenings with 8 abilities |
+| Skill actions | 9 |
+| Feats | 221: 72 racial, 17 archetype, 106 class, 26 general; plus 15 feat-granted actions |
+| Weapons / armour / gear / poisons | 11 / 3 / 20 / 50 |
+| Grimoire spells / specialist spells | 72 / 25 |
+| Runes / specific items / wondrous items / consumables | 18 / 9 / 20 / 11 |
+| Chapter 7 subsystem rules | 37 rows (Dreamscapes, Shadescape, False Perception, Psychic Disturbances) |
+
+That's 610 rows in `DREAMS_AND_SHADOWS_IMPLEMENTATION_MATRIX.md`, built from the book's own index and cross-checked against the text. The Grimoire's 72 spells match the Quick Reference exactly.
+
+### What was read in full
+
+Chapters 1–4 and Chapter 7's Dreamscape rules; the class tables; the Appendix's Undying table and Grimoire Quick Reference; the Chapter 6 tables. Feats, spells and items had scripted checks only. Each will be read in full in its block's audit before it's built, as was done for Echoes of Steel.
+
+### Findings
+
+See `DREAMS_AND_SHADOWS_RULES_AUDIT.md`: 2 Critical (both the Dilettante's spellcasting), 4 Major, 8 Minor. Several apparent findings were my parser's errors, caught on rereading and not reported: Forgot I Had This, Void Sense, Unblinking Observer and Learned by Observation seemed to carry other feats' prerequisites.
+
+### Next
+
+Graham's rulings on `DREAMS_AND_SHADOWS_UNRESOLVED.md` U1–U8, then Block 1 (Chapter 2, the Dream trait, Chapter 4's actions).
