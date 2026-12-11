@@ -14,7 +14,6 @@ As with Echoes of Steel, each one is confirmed in its block's audit, then built 
 | D6 | Silent Caster's Mind component (Blocks 4–5) | Components are verbal/somatic/material; there's no swap of verbal for a component blocked by conditions that block Concentrate or Mental actions. | A cast option (`registerCastOption` may already be enough; to be checked in Block 4). |
 | D7 | Mindweaver Undying (Block 5) | A subclass can't replace the class's BAB, BDB, BSB and PP-per-level columns. | A progression override keyed by an ability on the actor. |
 | D8 | Outlander's Aberrant Shape (Block 5) | No hook when PP reach 0. | A `trgPrimeResourceDepleted` hook, or a PP-threshold register. |
-
 | E1 | Winged Descent, Cat's Landing (Block 1) | Falls are reduced only by flat feet (`declaredFallReduction`). | A halving declaration, applied before the flat reductions (Block 1 audit Q2). |
 | E2 | Korth +2 HP per level (Block 1) | No racial HP per level; Echoes of Steel keeps Mithgarim's in its own script. | `registerRacialHP(name, perLevel)`, mirroring `registerRacialPP` (Block 1 audit Q4). |
 
