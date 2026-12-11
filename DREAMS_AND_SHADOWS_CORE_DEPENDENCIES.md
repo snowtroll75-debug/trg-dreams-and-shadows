@@ -15,6 +15,9 @@ As with Echoes of Steel, each one is confirmed in its block's audit, then built 
 | D7 | Mindweaver Undying (Block 5) | A subclass can't replace the class's BAB, BDB, BSB and PP-per-level columns. | A progression override keyed by an ability on the actor. |
 | D8 | Outlander's Aberrant Shape (Block 5) | No hook when PP reach 0. | A `trgPrimeResourceDepleted` hook, or a PP-threshold register. |
 
+| E1 | Winged Descent, Cat's Landing (Block 1) | Falls are reduced only by flat feet (`declaredFallReduction`). | A halving declaration, applied before the flat reductions (Block 1 audit Q2). |
+| E2 | Korth +2 HP per level (Block 1) | No racial HP per level; Echoes of Steel keeps Mithgarim's in its own script. | `registerRacialHP(name, perLevel)`, mirroring `registerRacialPP` (Block 1 audit Q4). |
+
 **Probably already covered by the existing API** (to be confirmed in each block):
 - Expedition Expertise: `registerDegreeUpgrades`.
 - Psychic Surge in place of Resonance: `registerResonanceModifier`.

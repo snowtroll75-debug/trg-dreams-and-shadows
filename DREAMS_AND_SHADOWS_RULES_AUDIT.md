@@ -73,7 +73,7 @@ Page 22 prints: "Charisma is your magical ability score for every spell gained t
 - **Graham's rewrite (governs):** first option "Cast any spell from your tradition of a PP cost you can cast, even if it's not currently prepared"; second option "Reroll a failed Recall Knowledge check and treat a 1 as a 2 for that roll", with the chaos clause unchanged; third option unchanged ("type and vulnerabilities").
 - Built as rewritten in Block 6. "Vulnerabilities" is a term the core already uses.
 
-### A6 — The Wilder's random spells are not fully defined — Graham asked for the references (answered 11 Dec)
+### A6 — The Wilder's random spells — RULED 11 Dec: Core Rulebook spells only, requirements bypassed
 - **Where:** Chapter 3, Wild Specialist and Uncontrolled Repertoire, pages 30–31.
 - **The problem:**
   - Wild Specialist draws "one PP 1 Specialist Spell from any class". The pool depends on which sourcebook modules are installed.
@@ -90,7 +90,7 @@ Page 22 prints: "Charisma is your magical ability score for every spell gained t
 | A8–A10, A12 | — | **Withdrawn**: the book prints Threshold Lore (p20), the Corveth Secrets text (p10), the Vexblade's SKILL POINTS heading (p33) and Cat's Claws (p11). My extraction had dropped them. | — |
 | A7 | Ch 3, Psychic Surge result 2 (p31) | "Self-Healing spell". The core spell is **Self Healing**. | Read as Self Healing. |
 | A11 | Ch 7, Follow the Dream (p94) | Action is printed "Reaction" rather than **R**. | Treat as R. |
-| A13 | Ch 8, Agonising Anguish (PP 6), Explode Head (PP 14) | Each prints a Base Damage die but no Warping Options. | Chapter 8 says warping follows the Core rules unless stated. Confirm whether a standard Base Damage warp applies to them, or whether they have no warps (U6). To be checked against the Core Rulebook's warping chapter in Block 9. |
+| A13 | Ch 8, Agonising Anguish (PP 6), Explode Head (PP 14) | Each prints a Base Damage die but no Warping Options. | Chapter 8 says warping follows the Core rules unless stated. **Ruled 11 Dec:** no warps of their own; they rely on Metamagic feats. |
 | A14 | Ch 3, Undying (p30) | "Bonus Skill Acrobatics and Athletics" gives two class skills; the other four Awakenings give one. | Confirm two is intended. |
 
 ## Checked and consistent (no finding)
