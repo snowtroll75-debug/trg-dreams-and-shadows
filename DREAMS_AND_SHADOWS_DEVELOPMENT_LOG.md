@@ -44,3 +44,12 @@ See `DREAMS_AND_SHADOWS_RULES_AUDIT.md`: 2 Critical (both the Dilettante's spell
 ### Next
 
 Graham's rulings on `DREAMS_AND_SHADOWS_UNRESOLVED.md` U1–U8, then Block 1 (Chapter 2, the Dream trait, Chapter 4's actions).
+
+## Session 1, continued — 11 December 2026: rulings and an extraction error
+
+- **Error found and fixed.** While building the compact text copy, I removed every line that began with an image tag. That also deleted 38 paragraphs that begin with an inline picture, some of them rules: the Dilettante's Charisma line, Threshold Lore, the Vexblade's Skill Points, Cat's Claws, the Corveth Secrets text, extra Zhulgrik, Naruun and Jury-Rig text, and Shadow Initiate's prerequisites.
+  - Graham caught the Dilettante case.
+  - The copy is rebuilt with only the tags stripped. The matrix and spell inventory are regenerated, and the scripted checks rerun.
+  - Audit findings A1, A8, A9, A10 and A12 are withdrawn.
+  - Block audits read from the corrected copy.
+- **Rulings recorded:** U1–U5 (see `DREAMS_AND_SHADOWS_UNRESOLVED.md`). Shadow Initiate is renamed Shadow Ethereal and Silent Pursuit is renamed Silent Hunt in the matrix.
