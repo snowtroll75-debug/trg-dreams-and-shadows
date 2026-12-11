@@ -61,3 +61,10 @@ Graham's rulings on `DREAMS_AND_SHADOWS_UNRESOLVED.md` U1–U8, then Block 1 (Ch
 - **Module 0.1.0:** 59 documents in 7 packs, 11 skill actions, 2 check reactions with their steps, the Goblin Defiance offer, the Jury-Rig timer. Build tooling copied from Echoes of Steel 0.21.0, with the land-speed key corrected.
 - **Harness:** `tools/verify-block1.mjs`, 736 checks, all green. Three deliberate breaks (a heritage's value, a line of book text, a rule's number) were each caught.
 - **Not yet done:** the live test in the Test world (needs Graham's go-ahead to install). Nothing is pushed.
+
+## Session 1, continued — 11 December 2026: installed and live-tested (0.1.1)
+
+- **Installed** with Graham's go-ahead: core 3.721.42 over 3.721.40 (the installed files matched 3.721.40 exactly), Dreams & Shadows 0.1.0 (new folder), Echoes of Steel 0.21.1. Dreams & Shadows enabled in the Test world.
+- **Live test**, GM and player: see `DREAMS_AND_SHADOWS_TEST_REPORT.md`. Three defects found and corrected in 0.1.1 (reaction steps' arguments; Naruun's source and key; the resolved degree), two cosmetic lines; verify-block1 at 743 checks.
+- **Core:** the Aid card now names each recipient's own bonus (3.721.42, unpublished). Four harness files written for the code before 3.721.42 re-anchored. Two core findings left for Graham (`DREAMS_AND_SHADOWS_CORE_DEPENDENCIES.md` F1, F2).
+- **World restored** to its starting counts; Dreams & Shadows left enabled. Nothing pushed.

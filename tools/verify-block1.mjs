@@ -131,7 +131,8 @@ equal("E4 Chart Route: +2, a Critical with Mapmaker's Eye +3, a Partial no bonus
 equal("E5 Jury-Rig: Critical for good, 1 hour, 10 minutes, nothing", ["critical", "success", "partial", "failure", "fumble"].map(auto.juryRigSeconds), [Infinity, 3600, 600, 0, 0]);
 equal("E6 Goblin Defiance: only a larger creature's damage", [auto.defianceApplies({ ownSize: "small", sourceSize: "medium", damage: 3 }), auto.defianceApplies({ ownSize: "small", sourceSize: "small", damage: 3 }), auto.defianceApplies({ ownSize: "small", sourceSize: "large", damage: 0 }), auto.defianceApplies({ ownSize: "small", sourceSize: "", damage: 3 })], [true, false, false, false]);
 equal("E7 Lucid Awakening: a failed save against Dream or Sleep", [auto.lucidAwakeningApplies({ type: "save", failed: true, traits: ["Sleep", "Mental"] }), auto.lucidAwakeningApplies({ type: "save", failed: true, traits: "mental" }), auto.lucidAwakeningApplies({ type: "save", failed: false, traits: ["dream"] }), auto.lucidAwakeningApplies({ type: "skill", failed: true, traits: ["dream"] })], [true, false, false, false]);
-equal("E8 Naruun: one creature's key; none without a source; a Fear save only", [auto.naruunKey("Actor.x"), auto.naruunKey(""), auto.isFearSave({ type: "save", traits: ["Fear", "Mental"] }), auto.isFearSave({ type: "save", traits: ["mental"] }), auto.NARUUN_SECONDS], ["fear:Actor.x", null, true, false, 600]);
+equal("E8 Naruun: one creature's key; none without a source; a Fear save only", [auto.naruunKey("Actor.x"), auto.naruunKey(""), auto.isFearSave({ type: "save", traits: ["Fear", "Mental"] }), auto.isFearSave({ type: "save", traits: ["mental"] }), auto.NARUUN_SECONDS], ["fear:Actor_x", null, true, false, 600]);
+equal("E8b Naruun's key holds no dot, which a flag would expand into nested objects", [auto.naruunKey("Scene.a.Token.b.Actor.c").includes("."), auto.naruunKey("Scene.a.Token.b.Actor.c")], [false, "fear:Scene_a_Token_b_Actor_c"]);
 equal("E9 Goblin Defiance ends at the end of the Goblin's NEXT turn, not the one it was gained in", [auto.defianceEnds({ combatId: "c", round: 2, turn: 1 }, { combatId: "c", round: 2, turn: 1 }), auto.defianceEnds({ combatId: "c", round: 2, turn: 1 }, { combatId: "c", round: 3, turn: 1 }), auto.defianceEnds(null, null)], [false, true, true]);
 equal("E10 a Focus ability is ready with a use left", [auto.focusReady({ system: { usesValue: 1 } }), auto.focusReady({ system: { usesValue: 0 } }), auto.focusReady(null)], [true, false, false]);
 
@@ -166,6 +167,56 @@ equal("G5 Korth +2 HP per level through registerPPGrant (Q4: no new core registe
 equal("G6 the skill substitutions", called("registerSkillSubstitution").map((c) => c[1]), ["Fine Mechanisms", "Rumour Network"]);
 equal("G7 eleven actions in one call", called("registerSkillActions").map((c) => c[1].length), [11]);
 equal("G8 the check reactions and their steps", [called("registerCheckReaction").map((c) => c[1]), called("registerReactionStep").map((c) => c[1])], [["ds-lucid-awakening", "ds-naruun"], ["ds-goblin-defiance", "ds-lucid-awakening-spend"]]);
+
+/* G9–G11 — the reaction steps, called as the core calls them (0.1.1).
+ * The core runs a step as `run(actor, answer, data)` (reactions/
+ * reaction-ask-workflow.mjs runStep). 0.1.0's steps read `data` from the
+ * first argument, so an accepted Goblin Defiance or Lucid Awakening did
+ * nothing; this harness had called them with `data` alone and passed. */
+{
+  const corePath = path.join(process.env.TRG_PRIME_ROOT ?? path.resolve(ROOT, "../trpg-prime"), "module/reactions/reaction-ask-workflow.mjs");
+  if (fs.existsSync(corePath)) equal("G9 the core still calls a step as run(actor, answer, data)", /await run\(actor, answer, data\)/.test(fs.readFileSync(corePath, "utf8")), true);
+  const makeActor = (name) => {
+    const updates = [], effects = [];
+    const item = { name, type: "ability", system: { usesValue: 1 }, async update(d) { updates.push(d); this.system.usesValue = d["system.usesValue"]; } };
+    return { updates, effects, actor: { uuid: "Actor.x", name: "Tester", items: [item], effects: [], async deleteEmbeddedDocuments() {} } };
+  };
+  const saved = { fromUuid: globalThis.fromUuid, game: globalThis.game, ChatMessage: globalThis.ChatMessage };
+  const lucid = makeActor("Lucid Awakening");
+  globalThis.fromUuid = async (u) => (u === "Actor.x" ? lucid.actor : null);
+  const out = await auto.B1_REACTION_STEPS["ds-lucid-awakening-spend"](lucid.actor, "yes", { actorUuid: "Actor.x" });
+  equal("G10 Lucid Awakening's step spends the Focus use when called as the core calls it", [out, lucid.actor.items[0].system.usesValue], [true, 0]);
+  const gob = makeActor("Goblin Defiance");
+  const posted = [];
+  globalThis.fromUuid = async (u) => (u === "Actor.x" ? gob.actor : null);
+  globalThis.game = { combat: null, time: { worldTime: 0 }, trgPrime: { modules: { helpers: { createEffectsOn: async (a, list) => { gob.effects.push(...list); return list; } } } } };
+  globalThis.ChatMessage = { getSpeaker: () => ({}), getWhisperRecipients: () => [], create: async (d) => posted.push(d) };
+  const g = await auto.B1_REACTION_STEPS["ds-goblin-defiance"](gob.actor, "yes", { actorUuid: "Actor.x", sourceUuid: "Actor.big", sourceName: "Ogre" });
+  equal("G11 Goblin Defiance's step spends the use, lays the +1 and posts its card when called as the core calls it", [g, gob.actor.items[0].system.usesValue, gob.effects.map((e) => e.name), posted.length], [true, 0, ["Goblin Defiance (+1 AB vs Ogre)"], 1]);
+  Object.assign(globalThis, saved);
+}
+
+/* G12–G13 — Naruun's after-reaction, with the core's after-context (0.1.1).
+ * The after-context carries the check, not `sourceUuid`
+ * (reactions/reactions-workflow.mjs checkReactionsAfter). */
+{
+  const corePath = path.join(process.env.TRG_PRIME_ROOT ?? path.resolve(ROOT, "../trpg-prime"), "module/reactions/reactions-workflow.mjs");
+  if (fs.existsSync(corePath)) equal("G12 the core's after-context still carries the check itself", /const ctx = \{\s*check, actor: check\.actor/.test(fs.readFileSync(corePath, "utf8")), true);
+  const granted = [];
+  const saved = globalThis.game;
+  globalThis.game = { trgPrime: { modules: { helpers: { grantTemporaryImmunity: async (a, key, s) => granted.push([key, s]) } } } };
+  const actor = { items: [{ name: "Naruun", type: "heritage", system: {} }] };
+  await auto.B1_CHECK_REACTIONS["ds-naruun"].after({ type: "save", traits: "Emotion, Fear", succeeded: true, actor, check: { sourceUuid: "Actor.kharon" } });
+  equal("G13 Naruun records ten minutes' immunity to that creature from the after-context's check", granted, [["fear:Actor_kharon", 600]]);
+  globalThis.game = saved;
+}
+
+/* G14 — the card's degree, not the raw roll's (0.1.1) */
+{
+  const src = fs.readFileSync(path.join(ROOT, "module/block1-automations.mjs"), "utf8");
+  const heads = [...src.matchAll(/export async function (onActionResolvedB1|onRepairResolvedB1)\(\{([^}]*)\}[^]*?\n  const degree = resolvedDegree \?\? rawDegree;/g)].map((m) => m[1]);
+  equal("G14 both action handlers read resolvedDegree before the raw degree", heads, ["onActionResolvedB1", "onRepairResolvedB1"]);
+}
 
 /* H — the manifest */
 const manifest = JSON.parse(fs.readFileSync(path.join(ROOT, "module.json"), "utf8"));

@@ -1,8 +1,8 @@
 {
   "id": "trg-dreams-and-shadows",
   "title": "TRG Prime: Dreams & Shadows",
-  "description": "The Dreams & Shadows sourcebook for TRG Prime: Corveth, Felinaris, Goblin and Somnari; the Dilettante, Explorer, Mindweaver, Nightblade and Vexblade; skill actions, feats, gear and poisons; the Dreamscape, Shadescape and psychic-disturbance rules; the Grimoire and magic items. Block 1 (0.1.0, book V1.4): Chapter 2's races, heritages, racial abilities and backgrounds, the nine background feats, the Dream trait and Chapter 4's skill actions.",
-  "version": "0.1.0",
+  "description": "The Dreams & Shadows sourcebook for TRG Prime: Corveth, Felinaris, Goblin and Somnari; the Dilettante, Explorer, Mindweaver, Nightblade and Vexblade; skill actions, feats, gear and poisons; the Dreamscape, Shadescape and psychic-disturbance rules; the Grimoire and magic items. Block 1 (0.1.1, book V1.4): Chapter 2's races, heritages, racial abilities and backgrounds, the nine background feats, the Dream trait and Chapter 4's skill actions.",
+  "version": "0.1.1",
   "compatibility": {
     "minimum": "14",
     "verified": "14.367"

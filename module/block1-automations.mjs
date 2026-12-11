@@ -86,9 +86,21 @@ export function lucidAwakeningApplies({ type, failed, traits }) {
 /** Naruun: the immunity key for one creature's Fear effects. Null without a source to name. */
 export function naruunKey(sourceUuid) {
   const s = String(sourceUuid ?? "").trim();
-  return s ? `fear:${s}` : null;
+  // NO DOTS (0.1.1): the core keeps the record as an object in a flag, and
+  // Foundry expands a dotted key into nested objects, so "fear:Actor.abc" was
+  // written as {"fear:actor": {"abc": …}} and never found again (found live).
+  return s ? `fear:${s.replace(/\./g, "_")}` : null;
 }
 export const NARUUN_SECONDS = 600;
+/**
+ * The creature a check was made against. The core's before-context carries
+ * `sourceUuid`; its after-context does not, only the check (reactions/
+ * reactions-workflow.mjs checkReactionsAfter). 0.1.0 read the after-context's
+ * absent field and never recorded Naruun's immunity (found live, 0.1.1).
+ */
+export function checkSource(ctx = {}) {
+  return String(ctx.sourceUuid || ctx.check?.sourceUuid || "").trim();
+}
 const hasTrait = (traits, t) => (Array.isArray(traits) ? traits : String(traits ?? "").split(/[,;]/)).map((x) => String(x).trim().toLowerCase()).includes(t);
 export function isFearSave(ctx = {}) {
   return String(ctx.type ?? "") === "save" && hasTrait(ctx.traits, "fear");
@@ -148,7 +160,13 @@ function campers(actor) {
 }
 
 /** The result of one of Block 1's actions, applied. */
-export async function onActionResolvedB1({ actor, action, degree, targetActor, timeOption = null } = {}) {
+/*
+ * The degree the card printed: `resolvedDegree`, after a degree upgrade or a
+ * declared rung; `degree` is the raw roll's (core 3.683.0). 0.1.0 read `degree`
+ * and could apply a different row from the one the card showed (0.1.1).
+ */
+export async function onActionResolvedB1({ actor, action, degree: rawDegree, resolvedDegree, targetActor, timeOption = null } = {}) {
+  const degree = resolvedDegree ?? rawDegree;
   const key = String(action?.key ?? "");
   if (!actor || !ACTION_KEYS.includes(key) || !degree) return;
   const d = bookDegree(degree);
@@ -310,7 +328,8 @@ export async function onActionResolvedB1({ actor, action, degree, targetActor, t
 }
 
 /** A successful Repair clears a Jury-Rig mark: which item, asked when the actor has more than one marked. */
-export async function onRepairResolvedB1({ actor, action, degree } = {}) {
+export async function onRepairResolvedB1({ actor, action, degree: rawDegree, resolvedDegree } = {}) {
+  const degree = resolvedDegree ?? rawDegree;
   if (String(action?.key ?? "") !== "repair" || !actor) return;
   if (!["success", "critical"].includes(bookDegree(degree))) return;
   const marked = Array.from(actor.items ?? []).filter((i) => i.getFlag?.(MODULE_ID, "juryRigged"));
@@ -341,9 +360,14 @@ export async function onDamageAppliedB1({ actor, amount, sourceUuid } = {}) {
   });
 }
 
-/** The reaction's own step, run on the Goblin's owner's client. */
-export async function goblinDefianceStep({ actorUuid, sourceUuid, sourceName } = {}) {
-  const actor = await globalThis.fromUuid(actorUuid);
+/**
+ * The reaction's own step, run on the Goblin's owner's client. The core calls
+ * a step as `run(actor, answer, data)` (reactions/reaction-ask-workflow.mjs
+ * runStep); 0.1.0 read `data` from the first argument and never ran (found
+ * live, 0.1.1).
+ */
+export async function goblinDefianceStep(reactor, answer, { actorUuid, sourceUuid, sourceName } = {}) {
+  const actor = actorUuid ? await globalThis.fromUuid(actorUuid) : reactor;
   const item = own(actor, "Goblin Defiance");
   if (!actor || !item || !focusReady(item)) return null;
   await item.update({ "system.usesValue": Math.max(0, Number(item.system.usesValue) - 1) });
@@ -390,21 +414,21 @@ export const B1_CHECK_REACTIONS = Object.freeze({
         data: { actorUuid: ctx.actor.uuid }
       });
       if (out?.answer !== "yes") return null;
-      return { reroll: true, line: "Lucid Awakening: your consciousness recoils from the intrusion. The save is rerolled; the new result stands." };
+      return { reroll: true, label: "Lucid Awakening", line: "Lucid Awakening: your consciousness recoils from the intrusion. The save is rerolled; the new result stands." };
     }
   },
   "ds-naruun": {
     async before(ctx) {
       if (!isFearSave(ctx) || !own(ctx.actor, "Naruun")) return null;
-      const key = naruunKey(ctx.sourceUuid);
+      const key = naruunKey(checkSource(ctx));
       if (!key) return null;
       const why = await helpers().temporaryImmunityRefusal(ctx.actor, key);
       if (!why) return null;
-      return { declare: "success", line: `Naruun: immune to this creature's Fear effects for now (${why.replace(/^.*for /, "")} left), after succeeding against it. The GM removes anything the effect would still lay on a Success.` };
+      return { declare: "success", line: `Naruun: immune to this creature's Fear effects for now (${why.replace(/^.*for /, "").replace(/\.\s*$/, "")} left), after succeeding against it. The GM removes anything the effect would still lay on a Success.` };
     },
     async after(ctx) {
       if (!isFearSave(ctx) || !ctx.succeeded || !own(ctx.actor, "Naruun")) return null;
-      const key = naruunKey(ctx.sourceUuid);
+      const key = naruunKey(checkSource(ctx));
       if (key) await helpers().grantTemporaryImmunity(ctx.actor, key, NARUUN_SECONDS);
       return null;
     }
@@ -413,8 +437,8 @@ export const B1_CHECK_REACTIONS = Object.freeze({
 
 export const B1_REACTION_STEPS = Object.freeze({
   "ds-goblin-defiance": goblinDefianceStep,
-  "ds-lucid-awakening-spend": async ({ actorUuid } = {}) => {
-    const actor = await globalThis.fromUuid(actorUuid);
+  "ds-lucid-awakening-spend": async (reactor, answer, { actorUuid } = {}) => {
+    const actor = actorUuid ? await globalThis.fromUuid(actorUuid) : reactor;
     const item = own(actor, "Lucid Awakening");
     if (!item || !focusReady(item)) return null;
     await item.update({ "system.usesValue": Math.max(0, Number(item.system.usesValue) - 1) });

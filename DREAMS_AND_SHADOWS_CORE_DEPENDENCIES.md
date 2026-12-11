@@ -1,6 +1,6 @@
 # Dreams & Shadows — Core Dependencies (preliminary)
 
-Core changes the module is likely to need, found during discovery against TRG Prime 3.721.41. None has been made yet.
+Core changes the module is likely to need, found during discovery against TRG Prime 3.721.41. E1 and E3 were made in 3.721.42; the rest are not made yet.
 
 As with Echoes of Steel, each one is confirmed in its block's audit, then built on its own `fix/…` branch of `trpg-prime` with its own version, release notes and regression run, only after you approve it. The core never imports the module: each seam is a general register or hook that any module could use.
 
@@ -15,7 +15,19 @@ As with Echoes of Steel, each one is confirmed in its block's audit, then built 
 | D7 | Mindweaver Undying (Block 5) | A subclass can't replace the class's BAB, BDB, BSB and PP-per-level columns. | A progression override keyed by an ability on the actor. |
 | D8 | Outlander's Aberrant Shape (Block 5) | No hook when PP reach 0. | A `trgPrimeResourceDepleted` hook, or a PP-threshold register. |
 | E1 | Winged Descent, Cat's Landing (Block 1) | Falls are reduced only by flat feet (`declaredFallReduction`). | A halving declaration, applied before the flat reductions (Block 1 audit Q2). |
-| E2 | Korth +2 HP per level (Block 1) | No racial HP per level; Echoes of Steel keeps Mithgarim's in its own script. | `registerRacialHP(name, perLevel)`, mirroring `registerRacialPP` (Block 1 audit Q4). |
+| E2 | Korth +2 HP per level (Block 1) | No racial HP per level; Echoes of Steel keeps Mithgarim's in its own script. | `registerRacialHP(name, perLevel)`, mirroring `registerRacialPP` (Block 1 audit Q4). **Not needed:** `registerPPGrant(name, { stat: "hp", types: ["heritage"] })` already does it; seen live (Korth 32 HP against 30). |
+| E3 | Fruga's "+1 to Aid received" (Block 1) | Aid's grant was the aider's alone. | Built in 3.721.42 (R-0102): `aidReceivedBoost` on the recipient. The card naming each recipient's own value was added on 11 Dec after the live test. |
+
+E1 and E3 are built on `fix/fall-halving-declaration` (core 3.721.42, unpublished) and were seen working live on 11 December 2026.
+
+## Found in the core during the live test (11 December 2026)
+
+Not changed; each needs Graham's approval.
+
+| # | What | Effect | Suggested correction |
+|---|---|---|---|
+| F1 | `grant-autorun.mjs` returns when `options.keepId` is set, as a compendium import. Foundry V14's own sheet drop (and the core's `dropItemOntoActor`) passes `keepId: true` for any compendium item. | A race, heritage, class or feat dropped from a compendium on a sheet does not apply its grants. The item's **Apply Grants** button still works. Seen with the core's Halfling and every Dreams & Shadows race. | Tell an import from a drop some other way (for example a flag the drop sets, or `options.fromCompendium`), so a drop runs the grant pass. |
+| F2 | `grantTemporaryImmunity` and `temporaryImmunityRefusal` take any key and store it as an object key in a flag. | A key with a dot (a UUID) is expanded into nested objects and silently lost; the core also lowercases keys. Dreams & Shadows now avoids dots (0.1.1). | Escape or refuse dotted keys, and say so in the API reference. |
 
 **Probably already covered by the existing API** (to be confirmed in each block):
 - Expedition Expertise: `registerDegreeUpgrades`.
