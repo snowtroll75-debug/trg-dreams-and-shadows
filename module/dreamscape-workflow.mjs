@@ -209,7 +209,7 @@ async function enterDreamscapeHere(actor, bodyToken, scene, { entry = "mental", 
       }]);
     }
     lines.push(p(`<strong>${entry === "projected" ? "Projected" : "Mental"} Entry</strong> into <em>${esc(profile.name)}</em> (Level ${profile.level}, DC ${dreamscapeDC(profile)}, ${esc(profile.stability)}). A dream form appears with <strong>${state.hp}/${state.max} Dream HP</strong>${state.temp ? ` and ${state.temp} Dream Temporary HP` : ""}; the body stays behind.`));
-    if (state.lucid) lines.push(p(profile.allLucid ? "Everyone here counts as <strong>Lucid</strong>." : "<strong>Dream Awareness:</strong> Lucid at once."));
+    if (state.lucid) lines.push(p(profile.allLucid ? "Everyone here counts as <strong>Lucid</strong>." : own(actor, "Dream Awareness") ? "<strong>Dream Awareness:</strong> Lucid at once." : "<strong>Lucid</strong> on entering (the entering effect says so)."));
     else lines.push(p("Not Lucid: <em>Test the Dream</em> (Actions tab) to question it."));
   }
   await card(actor, `Enters ${profile.name}`, lines);
@@ -230,8 +230,9 @@ async function leaveDreamscapeHere(actor, { reason = "", defeat = false } = {}) 
     return true;
   }
   if (token) await token.delete();
-  const dreamMade = Array.from(actor.effects ?? []).filter((e) => e.getFlag?.(MODULE_ID, DREAM_MADE_FLAG) || e.getFlag?.(MODULE_ID, "projecting")).map((e) => e.id);
-  if (dreamMade.length) await actor.deleteEmbeddedDocuments("ActiveEffect", dreamMade);
+  const dreamMade = Array.from(actor.effects ?? []).filter((e) => e.getFlag?.(MODULE_ID, DREAM_MADE_FLAG)).map((e) => e.id);
+  const projecting = Array.from(actor.effects ?? []).filter((e) => e.getFlag?.(MODULE_ID, "projecting")).map((e) => e.id);
+  if (dreamMade.length || projecting.length) await actor.deleteEmbeddedDocuments("ActiveEffect", [...dreamMade, ...projecting]);
   await setState(actor, null);
   const lines = [p(esc(reason || "The dream form is gone."))];
   if (dreamMade.length) lines.push(p(`Conditions made only in the dream end (${dreamMade.length}).`));
@@ -270,6 +271,8 @@ export async function enterDreamscape(actor, bodyToken, scene, options = {}) {
 export const leaveDreamscape = (actor, options = {}) => asGM("leave", { actorUuid: actor.uuid, ...options });
 
 async function denyRest(actor, reason) {
+  // One sleep, one lost rest: Dream Defeat and its Backlash share it.
+  if (Array.from(actor.effects ?? []).some((e) => e.flags?.[SYSTEM_ID]?.restDenied)) return;
   await actor.createEmbeddedDocuments("ActiveEffect", [{
     name: "No Rest Benefit", img: "icons/svg/sleep.svg",
     description: `${reason}: "A creature suffering Dream Defeat or Nightmare Backlash does not receive the benefits of the sleep during which the event occurred." Spent by the next rest.`,
@@ -359,11 +362,11 @@ export function dreamItemRefusal(actor) {
 /* ------------------------------------------------------------------ */
 
 /** The body was struck: at 0 HP the connection ends; a projection must hold (Will save). */
-export async function onDamageApplied({ actor, amount }) {
+export async function onDamageApplied({ actor, amount, tokenUuid, routed }) {
   const state = stateOf(actor);
-  if (!state || state.entry === "physical" || !(amount > 0)) return;
-  const { hitTokenUuid } = await import(`/systems/${SYSTEM_ID}/module/combat/damage-routes.mjs`);
-  if (hitTokenUuid(actor) === state.tokenUuid) return;
+  if (!state || state.entry === "physical" || !(amount > 0) || routed) return;
+  // The core's own answer to "which token" (3.721.46), not a fresh guess.
+  if (tokenUuid && tokenUuid === state.tokenUuid) return;
   const hp = Number(actor.system?.resources?.hp?.value ?? 0);
   if (hp <= 0) {
     await leaveDreamscape(actor, { reason: `${actor.name}'s body falls to 0 HP: the dream connection ends at once, and the normal Death & Dying rules apply.` });
@@ -443,16 +446,29 @@ export async function onActionResolved({ actor, action, noCheck } = {}) {
   if (key === "dsWakeYourself") return wakeYourself(actor, state, profile);
 }
 
-async function ask(title, content) {
-  return foundry.applications.api.DialogV2.prompt({
+/**
+ * The action's dialog. The core has already posted the action's card and
+ * charged its AP when the button was pressed; closing the dialog without
+ * rolling gives the AP back (core refundActionCost) and says so.
+ */
+async function ask(title, content, actor = null, apCost = "") {
+  const form = await foundry.applications.api.DialogV2.prompt({
     window: { title }, content, rejectClose: false,
     ok: { label: "Roll", callback: (event, button) => Object.fromEntries(new FormData(button.form).entries()) }
   });
+  if (!form && actor) {
+    try {
+      const { refundActionCost } = await import(`/systems/${SYSTEM_ID}/module/combat/action-points-workflow.mjs`);
+      await refundActionCost(actor, apCost);
+    } catch (err) { console.warn("Dreams & Shadows | AP refund", err); }
+    ui.notifications.info(`${title} cancelled${apCost ? `: its ${apCost} AP are refunded` : ""}.`);
+  }
+  return form;
 }
 
 async function testTheDream(actor, state, profile) {
   const form = await ask("Test the Dream", `<p>Mental Focus against the Dreamscape DC (${dreamscapeDC(profile)}).</p>
-    <label style="display:block"><input type="checkbox" name="told"> A creature I trust told me I am dreaming, or I witnessed something that contradicts my memories (+2 circumstance)</label>`);
+    <label style="display:block"><input type="checkbox" name="told"> A creature I trust told me I am dreaming, or I witnessed something that contradicts my memories (+2 circumstance)</label>`, actor, "1");
   if (!form) return;
   const modifiers = skillModifiers(actor, "mentalFocus");
   if (form.told) modifiers.push({ label: "Told or contradicted", value: 2, type: "circumstance" });
@@ -483,7 +499,7 @@ async function shapeTheDream(actor, state, profile) {
   const authority = holdsAuthority(profile, actor);
   const options = Object.entries(SCALES).map(([k, s]) => `<label style="display:block"><input type="radio" name="scale" value="${k}" ${k === "subtle" ? "checked" : ""} ${s.authorityOnly && !authority ? "disabled" : ""}> <strong>${s.label} (+${s.modifier})</strong>${s.authorityOnly && !authority ? " — Dream Authority only" : ""}</label>`).join("");
   const form = await ask("Shape the Dream", `<p>Dreamscape DC ${dreamscapeDC(profile)}, ${esc(profile.stability)} (${STABILITY[profile.stability] >= 0 ? "+" : ""}${STABILITY[profile.stability]}).${authority ? " You hold <strong>Dream Authority</strong> (+2 circumstance)." : ""}</p>${options}
-    <label style="display:block;margin-top:6px">The change you describe<input type="text" name="change" style="width:100%"></label>`);
+    <label style="display:block;margin-top:6px">The change you describe<input type="text" name="change" style="width:100%"></label>`, actor, "2");
   if (!form) return;
   const why = shapeRefusal(profile, form.scale, { authority, lucid: state.lucid });
   if (why) { ui.notifications.warn(`Shape the Dream: ${why}.`); return; }
@@ -523,7 +539,7 @@ async function shapeTheDream(actor, state, profile) {
 async function discernDreamLaw(actor, state, profile) {
   const specialists = Object.entries(actor.system?.specialistSkills ?? {}).map(([k, s]) => ({ key: k, label: s?.label ?? k, total: Number(s?.total ?? 0), mods: s?.checkModifiers }));
   const options = [`<option value="occultism">Occultism</option>`, ...specialists.map((s) => `<option value="specialist:${esc(s.key)}" ${/dream/i.test(s.label) ? "selected" : ""}>${esc(s.label)}</option>`)].join("");
-  const form = await ask("Discern Dream Law", `<p>After at least 1 minute observing: Occultism or Dream Lore against the Dreamscape DC (${dreamscapeDC(profile)}).</p><label>Skill <select name="skill">${options}</select></label>`);
+  const form = await ask("Discern Dream Law", `<p>After at least 1 minute observing: Occultism or Dream Lore against the Dreamscape DC (${dreamscapeDC(profile)}).</p><label>Skill <select name="skill">${options}</select></label>`, actor, "");
   if (!form) return;
   const spec = String(form.skill).startsWith("specialist:") ? specialists.find((s) => `specialist:${s.key}` === form.skill) : null;
   const modifiers = spec ? [...(spec.mods ?? [{ label: spec.label, value: spec.total, type: "untyped" }])] : skillModifiers(actor, "occultism");
@@ -730,26 +746,31 @@ async function configureScene(scene) {
   const raw = scene.getFlag(MODULE_ID, SCENE_FLAG) ?? {};
   const pr = normaliseProfile({ enabled: true, ...raw }) ?? normaliseProfile({ enabled: true, name: scene.name, level: 1 });
   const v = (x) => esc(x ?? "");
-  const checks = (name, list, chosen) => list.map((k) => `<label style="margin-right:8px"><input type="checkbox" name="${name}" value="${k}" ${chosen.includes(k) ? "checked" : ""}> ${k}</label>`).join("");
-  const html = `
-    <label><input type="checkbox" name="enabled" ${raw.enabled !== false && Object.keys(raw).length ? "checked" : ""}> This scene is a Dreamscape</label>
-    <label style="display:block">Name <input type="text" name="name" value="${v(pr.name)}"></label>
-    <label>Level <input type="number" name="level" value="${pr.level}" style="width:4em"></label>
-    <label>DC (blank: Level DC ${pr.level + 10}) <input type="number" name="dcOverride" value="${pr.dcOverride ?? ""}" style="width:4em"></label>
-    <label>Stability <select name="stability">${Object.keys(STABILITY).map((k) => `<option ${k === pr.stability ? "selected" : ""}>${k}</option>`).join("")}</select></label>
-    <div>Type: ${checks("types", ["personal", "shared", "persistent", "intrusive"], pr.types)}</div>
-    <div>Entry (none ticked: any): ${checks("entry", ["mental", "physical", "projected"], pr.entry)}</div>
-    <div>Properties: ${checks("properties", ["binding", "nightmare", "trapped", "distortedTime", "sealed", "echoing", "mirrored", "parasitic", "sentient", "contagious"], pr.properties)}</div>
-    <div>${checks("limits", ["allLucid", "noAuthority", "noShaping", "noCombat"], ["allLucid", "noAuthority", "noShaping", "noCombat"].filter((k) => pr[k]))}</div>
-    <label style="display:block">Dream Authority (actor names, one per line)<textarea name="authority" rows="2">${v(pr.authority.join("\n"))}</textarea></label>
-    <label style="display:block">Anchor<textarea name="anchor" rows="2">${v(pr.anchor)}</textarea></label>
-    <label style="display:block">Dream Laws (one per line)<textarea name="laws" rows="3">${v(pr.laws.map((l) => l.text).join("\n"))}</textarea></label>
-    <label style="display:block">Exits<textarea name="exits" rows="2">${v(pr.exits)}</textarea></label>
-    <label style="display:block">Waking Consequence<textarea name="wakingConsequence" rows="2">${v(pr.wakingConsequence)}</textarea></label>
-    <label style="display:block">Collapse<textarea name="collapse" rows="2">${v(pr.collapse)}</textarea></label>
-    <label style="display:block">Inhabitants<textarea name="inhabitants" rows="2">${v(pr.inhabitants)}</textarea></label>`;
+  const checks = (name, list, chosen) => list.map((k) => `<label style="display:inline-flex;align-items:center;gap:3px;margin-right:10px"><input type="checkbox" name="${name}" value="${k}" ${chosen.includes(k) ? "checked" : ""}>${k}</label>`).join("");
+  const row = (label, inner) => `<div style="margin:6px 0"><div style="font-weight:bold;margin-bottom:2px">${label}</div>${inner}</div>`;
+  const area = (name, value, rows = 2) => `<textarea name="${name}" rows="${rows}" style="width:100%;box-sizing:border-box">${v(value)}</textarea>`;
+  const html = `<div style="max-height:62vh;overflow-y:auto;padding-right:6px">
+    <label style="display:flex;align-items:center;gap:4px"><input type="checkbox" name="enabled" ${raw.enabled !== false && Object.keys(raw).length ? "checked" : ""}> This scene is a Dreamscape</label>
+    ${row("Name", `<input type="text" name="name" value="${v(pr.name)}" style="width:100%;box-sizing:border-box">`)}
+    <div style="display:flex;gap:12px;align-items:end;margin:6px 0">
+      <label>Level <input type="number" name="level" value="${pr.level}" style="width:4.5em"></label>
+      <label>DC (blank: ${pr.level + 10}) <input type="number" name="dcOverride" value="${pr.dcOverride ?? ""}" style="width:4.5em"></label>
+      <label>Stability <select name="stability">${Object.keys(STABILITY).map((k) => `<option ${k === pr.stability ? "selected" : ""}>${k}</option>`).join("")}</select></label>
+    </div>
+    ${row("Type", checks("types", ["personal", "shared", "persistent", "intrusive"], pr.types))}
+    ${row("Entry (none ticked: any)", checks("entry", ["mental", "physical", "projected"], pr.entry))}
+    ${row("Properties", checks("properties", ["binding", "nightmare", "trapped", "distortedTime", "sealed", "echoing", "mirrored", "parasitic", "sentient", "contagious"], pr.properties))}
+    ${row("Limits", checks("limits", ["allLucid", "noAuthority", "noShaping", "noCombat"], ["allLucid", "noAuthority", "noShaping", "noCombat"].filter((k) => pr[k])))}
+    ${row("Dream Authority (actor names, one per line)", area("authority", pr.authority.join("\n")))}
+    ${row("Anchor", area("anchor", pr.anchor))}
+    ${row("Dream Laws (one per line)", area("laws", pr.laws.map((l) => l.text).join("\n"), 3))}
+    ${row("Exits", area("exits", pr.exits))}
+    ${row("Waking Consequence", area("wakingConsequence", pr.wakingConsequence))}
+    ${row("Collapse", area("collapse", pr.collapse))}
+    ${row("Inhabitants", area("inhabitants", pr.inhabitants))}
+  </div>`;
   const out = await foundry.applications.api.DialogV2.wait({
-    window: { title: `Dreamscape — ${scene.name}` }, position: { width: 560 }, content: html, rejectClose: false,
+    window: { title: `Dreamscape — ${scene.name}` }, position: { width: 620 }, content: html, rejectClose: false,
     buttons: [
       { action: "save", label: "Save", default: true, callback: (e, b) => {
         const f = new FormData(b.form);

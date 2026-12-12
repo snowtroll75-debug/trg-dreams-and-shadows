@@ -45,7 +45,7 @@ Hooks.on("getSceneControlButtons", (controls) => {
   if (!game.user?.isGM) return;
   const tokens = controls?.tokens ?? (Array.isArray(controls) ? controls.find((c) => c.name === "token" || c.name === "tokens") : null);
   if (!tokens) return;
-  const tool = { name: "dsDreamscapes", title: "Dreamscapes (Dreams & Shadows)", icon: "fa-solid fa-moon", button: true, order: 99, onChange: () => openPanel(), onClick: () => openPanel() };
+  const tool = { name: "dsDreamscapes", title: "Dreamscapes (Dreams & Shadows)", icon: "fa-solid fa-moon", button: true, order: 99, onChange: () => openPanel() };
   if (Array.isArray(tokens.tools)) tokens.tools.push(tool); else tokens.tools.dsDreamscapes = tool;
 });
 Hooks.on("renderChatMessageHTML", (message, html) => {
