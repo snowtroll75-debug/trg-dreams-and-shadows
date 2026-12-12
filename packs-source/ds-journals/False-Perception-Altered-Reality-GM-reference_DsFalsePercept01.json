@@ -1,0 +1,24 @@
+{
+  "_id": "DsFalsePercept01",
+  "name": "False Perception & Altered Reality (GM reference)",
+  "pages": [
+    {
+      "_id": "DsFalsePercPage1",
+      "name": "What is deceiving them?",
+      "type": "text",
+      "sort": 0,
+      "text": {
+        "format": 1,
+        "content": "<p>TRG Prime contains several different ways in which characters can be deceived about what they perceive. These effects should not be resolved using a single universal check. The important question is not simply “Is this real?” but “What is causing my perception of reality to be wrong?”</p>\n<table><thead><tr><th>Kind</th><th>Resolved by</th></tr></thead><tbody><tr><td>Illusion (Sensory information)</td><td>Core disbelief rules, where the effect permits disbelief</td></tr><tr><td>Disguise (Apparent identity or appearance)</td><td>Deception opposed by Pierce Disguise</td></tr><tr><td>Mimicry (Voice, sound or behaviour is imitated)</td><td>Appropriate Deception/Sense Motive interaction</td></tr><tr><td>Hallucination (The target's own perception)</td><td>Saving throw or recovery method specified by the effect</td></tr><tr><td>Mental Influence (Beliefs, emotions or decisions)</td><td>Saving throw or effect-specific rules</td></tr><tr><td>Altered Memory (What the creature remembers)</td><td>Effect-specific Mental rules</td></tr><tr><td>Concealment (Information is genuinely obscured)</td><td>Normal Perception and concealment rules</td></tr><tr><td>Transformation (Physical form is actually changed)</td><td>No disbelief; investigate the transformation</td></tr><tr><td>Dream Reality (Local reality within a Dreamscape)</td><td>Dreamscape rules</td></tr><tr><td>Planar Distortion (Reality differs because another plane is involved)</td><td>Planar or boundary rules</td></tr></tbody></table>\n<p>False Perception in Play</p>\n<p>When adjudicating uncertain reality, first determine what kind of effect is responsible. Illusions use disbelief; disguises use Pierce Disguise; lies use Detect Deception; concealment uses Perception; Mental effects use their own saving throws; Dreamscape properties use the Dreamscape subsystem; genuine alterations remain real even when understood.</p>\n<p>Detecting Magic Is Not Detecting Lies</p>\n<p>Identifying that magic is present does not establish that sensory information is false. A magically transformed creature is genuinely transformed; magical darkness genuinely blocks vision; a mundane disguise may possess no magical aura at all. Sense Magic should not become a universal truth detector.</p>\n<p>Contradictory Perception</p>\n<p>When several effects provide conflicting sensory information, resolve each by its own nature. Removing magical darkness does not remove an illusion. Disbelieving an illusory wall does not reveal an invisible creature. Overcoming a hallucination does not restore visibility through genuine smoke. Chapter 7 creates no general hierarchy in which one category automatically defeats another.</p>"
+      },
+      "_key": "!journal.pages!DsFalsePercept01.DsFalsePercPage1"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_key": "!journal!DsFalsePercept01"
+}

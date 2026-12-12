@@ -176,8 +176,10 @@ const wf = strip(read("module/dreamscape-workflow.mjs"));
 /* M — the manifest */
 {
   const manifest = JSON.parse(read("module.json"));
-  equal("M1 the version", manifest.version, "0.2.0");
-  equal("M2 the core it needs", manifest.relationships.systems[0].compatibility.minimum, "3.721.46");
+  const v = (x) => String(x ?? "").split(".").map(Number);
+  const atLeast = (x, y) => { const a = v(x), b = v(y); for (let i = 0; i < 3; i++) { if ((a[i] ?? 0) !== (b[i] ?? 0)) return (a[i] ?? 0) > (b[i] ?? 0); } return true; };
+  ok("M1 the version is 0.2.0 or later", atLeast(manifest.version, "0.2.0"), manifest.version);
+  ok("M2 the core it needs is 3.721.46 or later", atLeast(manifest.relationships.systems[0].compatibility.minimum, "3.721.46"), manifest.relationships.systems[0].compatibility.minimum);
 }
 
 if (failures.length) {

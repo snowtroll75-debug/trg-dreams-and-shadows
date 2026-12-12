@@ -700,6 +700,9 @@ export async function openPanel() {
     const s = stateOf(a);
     return `<li><label><input type="checkbox" name="dreamer" value="${a.uuid}"> ${esc(a.name)} — ${esc(profileOf(sceneOf(s))?.name ?? "?")}, ${esc(s.entry)}${s.entry === "physical" ? "" : `, ${s.hp}/${s.max} Dream HP`}${s.lucid ? ", Lucid" : ""}</label></li>`;
   }).join("") || "<li><em>Nobody is dreaming.</em></li>";
+  const SW = await import("./shadows-workflow.mjs");
+  const disturbanceRows = SW.sceneDisturbances(canvas.scene).map(({ peril, profile }) =>
+    `<li><label><input type="checkbox" name="disturbance" value="${peril.uuid}"> ${esc(peril.name)} — ${esc(profile.types.join(", ") || "disturbance")}, ${esc(profile.persistence)}${profile.fadingEndsAt !== null ? " (fading)" : ""}, ${esc(peril.system?.gm?.peril?.state ?? "armed")}</label></li>`).join("") || "<li><em>No Psychic Disturbance on this scene.</em></li>";
   const html = `
     <p><strong>This scene:</strong> ${profileOf(canvas.scene) ? `a Dreamscape, <em>${esc(profileOf(canvas.scene).name)}</em>` : "not a Dreamscape"}.</p>
     <fieldset><legend>Enter (${sel.length} token${sel.length === 1 ? "" : "s"} selected)</legend>
@@ -709,15 +712,21 @@ export async function openPanel() {
       <label><input type="radio" name="entry" value="physical"> Physical</label>
       <label>Projection DC (blank: the Dreamscape's) <input type="number" name="projectionDC" style="width:5em"></label>
     </fieldset>
-    <fieldset><legend>In a Dreamscape</legend><ul style="list-style:none;padding:0;margin:0">${dreamerRows}</ul></fieldset>`;
+    <fieldset><legend>In a Dreamscape</legend><ul style="list-style:none;padding:0;margin:0">${dreamerRows}</ul></fieldset>
+    <fieldset><legend>Shadescape &amp; disturbances (this scene${canvas.scene?.getFlag(MODULE_ID, "shadescape") ? ": a Shadescape location" : ""})</legend>
+      <ul style="list-style:none;padding:0;margin:0">${disturbanceRows}</ul></fieldset>`;
   const choice = await foundry.applications.api.DialogV2.wait({
-    window: { title: "Dreamscapes" }, content: html, rejectClose: false,
+    window: { title: "Dreamscapes & Shadescape" }, position: { width: 640 }, content: html, rejectClose: false,
     buttons: [
       { action: "configure", label: "Configure this scene", callback: () => ({ action: "configure" }) },
       { action: "exit", label: "Mark a Region as an Exit", callback: () => ({ action: "exit" }) },
       { action: "enter", label: "Enter", callback: (e, b) => ({ action: "enter", ...Object.fromEntries(new FormData(b.form).entries()) }) },
       { action: "wake", label: "Wake ticked", callback: (e, b) => ({ action: "wake", dreamers: new FormData(b.form).getAll("dreamer") }) },
-      { action: "collapse", label: "Collapse this Dreamscape", callback: () => ({ action: "collapse" }) }
+      { action: "collapse", label: "Collapse this Dreamscape", callback: () => ({ action: "collapse" }) },
+      { action: "boundary", label: "Mark a Region as a Boundary", callback: () => ({ action: "boundary" }) },
+      { action: "shadescape", label: "Shadescape location on/off", callback: () => ({ action: "shadescape" }) },
+      { action: "navigate", label: "Shadescape navigation roll", callback: () => ({ action: "navigate" }) },
+      { action: "fading", label: "Make ticked disturbances Fading", callback: (e, b) => ({ action: "fading", disturbances: new FormData(b.form).getAll("disturbance") }) }
     ]
   });
   if (!choice) return;
@@ -736,6 +745,10 @@ export async function openPanel() {
     }
   }
   if (choice.action === "collapse") return collapse(canvas.scene);
+  if (choice.action === "boundary") return SW.markBoundary(canvas.scene);
+  if (choice.action === "shadescape") return SW.toggleShadescape(canvas.scene);
+  if (choice.action === "navigate") return SW.navigationRoll(canvas.tokens?.controlled ?? []);
+  if (choice.action === "fading") for (const uuid of choice.disturbances ?? []) { const peril = await fromUuid(uuid); if (peril) await SW.makeFading(peril); }
 }
 
 export async function collapse(scene) {

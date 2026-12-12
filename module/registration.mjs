@@ -6,6 +6,7 @@
 import { ACTIONS, GRANTED_ACTIONS } from "./block1-actions.mjs";
 import { B1_CHECK_REACTIONS, B1_REACTION_STEPS } from "./block1-automations.mjs";
 import { DREAM_ACTIONS, DREAM_ROUTE, RESIST_STEP, dreamItemRefusal } from "./dreamscape-workflow.mjs";
+import { RISING_HOSTILITY, mentalInterference } from "./shadows-workflow.mjs";
 
 /** Racial and heritage Power Points per level (Somnari "+1"; Morasha "+0 to +1"). */
 export const RACIAL_PP = Object.freeze({ Somnari: 1, Morasha: 1 });
@@ -41,4 +42,7 @@ export function registerContent(api, moduleId) {
   api.registerDamageRoute?.("ds-dream-form", DREAM_ROUTE, moduleId);
   api.registerItemUseRefusal?.("ds-dream-form", (actor) => dreamItemRefusal(actor), moduleId);
   api.registerReactionStep("ds-resist-shaping", RESIST_STEP, moduleId);
+  // BLOCK 2b (0.3.0): Psychic Disturbances, on core 3.721.47's E1.
+  api.registerCheckModifier?.("ds-mental-interference", (ctx) => mentalInterference(ctx), moduleId);
+  api.registerPerilAutomation?.("ds-rising-hostility", RISING_HOSTILITY, moduleId);
 }

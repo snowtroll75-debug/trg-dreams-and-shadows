@@ -1,0 +1,80 @@
+{
+  "_id": "DsLastArgument01",
+  "name": "The Last Argument",
+  "type": "npc",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "identity": {
+      "level": 4,
+      "size": "medium"
+    },
+    "details": {
+      "traits": "Emotion",
+      "biography": "<p>Twenty-seven years ago, two brothers argued violently in this room over the disposition of their father's estate. Neither survived the night. Their final dispute has remained.</p>\n<p>When a creature enters the room, conversation initially sounds normal. After several minutes, faint voices begin repeating beneath any speech occurring there. At first the words are indistinct. Then the occupants begin hearing their own names.</p>\n<p>The Thought Echo contains fragments of the brothers' final argument: “You knew what he promised me.” “The key was never yours.” “Then why did he hide it beneath her portrait?” The Echo contains no further useful information about the key because neither brother knew what it opened.</p>"
+    },
+    "combat": {
+      "initiative": {
+        "other": 0
+      }
+    },
+    "gm": {
+      "role": "Psychic Disturbance",
+      "notes": "<p>Level 4 Psychic Disturbance (Dreams &amp; Shadows, Chapter 7). Its DC is 14.</p>\n<p>Rising Hostility: target the two creatures (the one who openly contradicted, and the one contradicted) and press Trigger. Whether 10 minutes have passed and whether a contradiction happened are yours to judge.</p>",
+      "peril": {
+        "enabled": true,
+        "detection": "Sense Magic identifies lingering Ethereal supernatural activity. Read Spiritual Echo can identify the violent and involuntary nature of the current manifestation. Occultism can establish that the room contains a repeating Thought Echo and Emotional Residue rather than an intelligent haunting.",
+        "disable": "",
+        "successes": 1,
+        "onDisable": "suppressed",
+        "suppressFor": "",
+        "state": "armed",
+        "actionType": "reaction",
+        "trigger": "If two or more intelligent creatures remain in the room for longer than 10 minutes, the Emotional Residue begins reinforcing disagreement. Whenever one creature openly contradicts another, both attempt a Will save against the Disturbance DC.",
+        "effectText": "Critical The creature recognises the surge of anger as foreign and becomes immune to Rising Hostility for 1 hour.\nSuccess No effect.\nPartial The creature becomes noticeably irritable but suffers no mechanical penalty.\nFailure The creature becomes Frightened 1, representing agitation and loss of emotional control.\nFumble As Failure, and for 1 minute the creature interprets neutral disagreement as deliberate hostility.",
+        "routine": "",
+        "anchor": "",
+        "resolution": "the brothers' argument began because their father's will had been deliberately altered. Locating the original will and reading its contents aloud in the room resolves the contradiction upon which the Echo formed. Merely destroying the house relocates the disturbance to the surviving foundation.",
+        "reset": "Immediately: each further open contradiction triggers it again.",
+        "disableBonuses": "",
+        "spiritPresence": false,
+        "noBody": true,
+        "automation": "ds-rising-hostility"
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "The Last Argument",
+    "actorLink": false,
+    "disposition": 0,
+    "displayName": 20,
+    "texture": {
+      "src": "icons/svg/aura.svg"
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-dreams-and-shadows": {
+      "disturbance": {
+        "types": [
+          "Thought Echo",
+          "Emotional Residue"
+        ],
+        "traits": "Emotion",
+        "tradition": "Ethereal",
+        "area": "Dining room of an abandoned townhouse",
+        "persistence": "fixed",
+        "active": true,
+        "manifestation": "When a creature enters the room, conversation initially sounds normal. After several minutes, faint voices begin repeating beneath any speech occurring there. At first the words are indistinct. Then the occupants begin hearing their own names. The Thought Echo contains fragments of the brothers' final argument: “You knew what he promised me.” “The key was never yours.” “Then why did he hide it beneath her portrait?” The Echo contains no further useful information about the key because neither brother knew what it opened.",
+        "investigation": "Sense Magic identifies lingering Ethereal supernatural activity. Read Spiritual Echo can identify the violent and involuntary nature of the current manifestation. Occultism can establish that the room contains a repeating Thought Echo and Emotional Residue rather than an intelligent haunting.",
+        "resolution": "the brothers' argument began because their father's will had been deliberately altered. Locating the original will and reading its contents aloud in the room resolves the contradiction upon which the Echo formed. Merely destroying the house relocates the disturbance to the surviving foundation."
+      }
+    }
+  },
+  "_key": "!actors!DsLastArgument01"
+}

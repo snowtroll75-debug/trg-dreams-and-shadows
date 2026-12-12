@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.3.0 — 12 December 2026: Block 2b, the Shadescape and Psychic Disturbances (Chapter 7)
+
+Needs TRG Prime 3.721.47. Audit and Graham's rulings: `docs/blocks/BLOCK2B_AUDIT.md`. Notes: `docs/releases/0.3.0.md`.
+
+- **Psychic Disturbances** are core perils with a Dreams & Shadows profile. Two ship in the new *Psychic Disturbances* compendium:
+  - **The Last Argument:** target the two creatures and press Trigger. Both make a Will save against DC 14 (Rising Hostility): Frightened 1 on a Failure, an hour's immunity on a Critical.
+  - **The Quiet Room:** −2 circumstance to Concentrate and Mental actions within 20 feet while it is armed, and "Let me finish." on a Fumble. "Make Fading" resolves it 24 game hours later.
+- **Shadescape Boundaries:** a Boundary marking on Regions (state, stability, direction, Level or DC, senses, Anchor, closing, Breach details). Open crossings use Foundry's own Teleport Token behaviour.
+- **Find the Seam** takes its DC from the nearest marked Boundary or Dreamscape Exit and whispers what its degree reveals.
+- The panel (now **Dreamscapes & Shadescape**) marks a scene as a Shadescape location (no rule changes), rolls Shadescape navigation, and lists the scene's disturbances.
+- A **False Perception & Altered Reality** GM reference in the new *GM Reference* compendium.
+
 ## 0.2.0 — 12 December 2026: Block 2a, the Dreamscapes (Chapter 7)
 
 Needs TRG Prime 3.721.46. Audit and Graham's rulings: `docs/blocks/BLOCK2A_AUDIT.md`. Notes: `docs/releases/0.2.0.md`.

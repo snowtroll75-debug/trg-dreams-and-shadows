@@ -1,0 +1,83 @@
+{
+  "_id": "DsQuietRoom00001",
+  "name": "The Quiet Room",
+  "type": "npc",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "identity": {
+      "level": 7,
+      "size": "medium"
+    },
+    "details": {
+      "traits": "Mental",
+      "biography": "<p>The room was once used by an experimental telepath to suppress the thoughts of unwilling subjects. The experiment ended badly. Now no voice sounds quite correct inside. Spoken words seem distant, telepathic communication becomes fragmented and concentrating upon a complex thought produces the sensation that somebody else is thinking it simultaneously.</p>"
+    },
+    "combat": {
+      "initiative": {
+        "other": 0
+      }
+    },
+    "gm": {
+      "role": "Psychic Disturbance",
+      "notes": "<p>Level 7 Psychic Disturbance (Dreams &amp; Shadows, Chapter 7). Its DC is 17.</p>\n<p>Applied automatically while it is armed: the -2 circumstance penalty to Concentrate and Mental actions for any creature within 20 feet of its token, and the Other Thought on a Fumble. Telepathic range is yours to halve. When the chair is destroyed, use the Dreamscapes &amp; Shadescape panel's \"Make ticked disturbances Fading\".</p>",
+      "peril": {
+        "enabled": true,
+        "detection": "",
+        "disable": "",
+        "successes": 1,
+        "onDisable": "suppressed",
+        "suppressFor": "",
+        "state": "armed",
+        "actionType": "",
+        "trigger": "",
+        "effectText": "Creatures within the Quiet Room suffer a -2-circumstance penalty to Concentrate and Mental actions. A creature may use abilities that specifically overcome penalties caused by environmental mental distraction normally. Telepathic communication originating within or passing through the room has its range halved. The Room does not interfere with abilities lacking the Mental or Concentrate traits merely because they are associated thematically with psychic power.\nWhenever a creature achieves a Fumble on a Mental or Concentrate action within the room, it hears the thought “Let me finish.” The voice is always perceived as the creature's own. The phenomenon has no additional mechanical effect.",
+        "routine": "",
+        "anchor": "",
+        "resolution": "the Scar is centred upon an iron restraint chair beneath the floor. Destroying the chair causes the disturbance to become Fading, disappearing completely after 24 hours.",
+        "reset": "It does not reset: it is continuous.",
+        "disableBonuses": "",
+        "spiritPresence": false,
+        "noBody": true,
+        "automation": ""
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "The Quiet Room",
+    "actorLink": false,
+    "disposition": 0,
+    "displayName": 20,
+    "texture": {
+      "src": "icons/svg/aura.svg"
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-dreams-and-shadows": {
+      "disturbance": {
+        "types": [
+          "Mental Static",
+          "Psychic Scar"
+        ],
+        "traits": "Mental",
+        "tradition": "Ethereal",
+        "area": "20-foot radius",
+        "radiusFeet": 20,
+        "persistence": "fixed",
+        "active": true,
+        "manifestation": "The room was once used by an experimental telepath to suppress the thoughts of unwilling subjects. The experiment ended badly. Now no voice sounds quite correct inside. Spoken words seem distant, telepathic communication becomes fragmented and concentrating upon a complex thought produces the sensation that somebody else is thinking it simultaneously.",
+        "resolution": "the Scar is centred upon an iron restraint chair beneath the floor. Destroying the chair causes the disturbance to become Fading, disappearing completely after 24 hours.",
+        "interference": -2,
+        "otherThought": "Let me finish.",
+        "fadingHours": 24
+      }
+    }
+  },
+  "_key": "!actors!DsQuietRoom00001"
+}

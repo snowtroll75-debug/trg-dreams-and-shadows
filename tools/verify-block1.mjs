@@ -221,8 +221,14 @@ equal("G8 the check reactions and their steps", [called("registerCheckReaction")
 /* H — the manifest */
 const manifest = JSON.parse(fs.readFileSync(path.join(ROOT, "module.json"), "utf8"));
 const entry = fs.readFileSync(path.join(ROOT, "scripts/dreams-and-shadows.mjs"), "utf8");
-equal("H1 the core it needs, in the manifest and the entry point", [manifest.relationships.systems[0].compatibility.minimum, /REQUIRED_SYSTEM = "([^"]+)"/.exec(entry)?.[1]], ["3.721.46", "3.721.46"]);
-equal("H2 every pack federates with its core pack", manifest.packs.map((p) => [p.name, p.flags["trg-prime"].extends]), [["ds-races", "races"], ["ds-heritages", "heritages"], ["ds-abilities", "abilities"], ["ds-backgrounds", "backgrounds"], ["ds-feats", "feats"], ["ds-companions", "companions"], ["ds-gear", "gear"]]);
+{
+  // At least 3.721.42 (Block 1's seams), the same in both places; later blocks raise it.
+  const v = (x) => String(x ?? "").split(".").map(Number);
+  const atLeast = (x, y) => { const a = v(x), b = v(y); for (let i = 0; i < 3; i++) { if ((a[i] ?? 0) !== (b[i] ?? 0)) return (a[i] ?? 0) > (b[i] ?? 0); } return true; };
+  const min = manifest.relationships.systems[0].compatibility.minimum, req = /REQUIRED_SYSTEM = "([^"]+)"/.exec(entry)?.[1];
+  ok("H1 the core it needs, in the manifest and the entry point", min === req && atLeast(min, "3.721.42"), `${min} / ${req}`);
+}
+equal("H2 every Item pack federates with its core pack", manifest.packs.filter((p) => (p.type ?? "Item") === "Item").map((p) => [p.name, p.flags["trg-prime"].extends]), [["ds-races", "races"], ["ds-heritages", "heritages"], ["ds-abilities", "abilities"], ["ds-backgrounds", "backgrounds"], ["ds-feats", "feats"], ["ds-companions", "companions"], ["ds-gear", "gear"]]);
 
 fs.rmSync(tmp, { recursive: true, force: true });
 if (failures.length) { console.log(`verify-block1: ${checks} checks — ${failures.length} FAILED`); for (const f of failures) console.log(`  ✗ ${f}`); process.exitCode = 1; }

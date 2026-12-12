@@ -7,12 +7,13 @@
  */
 import { registerContent } from "../module/registration.mjs";
 import { onActionResolvedB1, onRepairResolvedB1, onDamageAppliedB1, onTurnEndedB1 } from "../module/block1-automations.mjs";
+import { onCheckResolved, onWorldTime } from "../module/shadows-workflow.mjs";
 import {
   listenSocket, onActionAttempt, onActionResolved, onDamageApplied, onEffectCreated, onPreUpdateItem, onTokenMoved, openPanel, followTheDream
 } from "../module/dreamscape-workflow.mjs";
 
 const MODULE_ID = "trg-dreams-and-shadows";
-export const REQUIRED_SYSTEM = "3.721.46";
+export const REQUIRED_SYSTEM = "3.721.47";
 
 Hooks.on("trgPrime.registerContent", (api) => registerContent(api, MODULE_ID));
 
@@ -20,7 +21,7 @@ Hooks.once("ready", () => {
   listenSocket();
   const have = String(game.system?.version ?? "0");
   if (foundry.utils.isNewerVersion(REQUIRED_SYSTEM, have)) {
-    ui.notifications.warn(`Dreams & Shadows needs TRG Prime ${REQUIRED_SYSTEM} or later (this world runs ${have}): the fall halving, the Fruga's Aid and the Dreamscapes will not work.`, { permanent: true });
+    ui.notifications.warn(`Dreams & Shadows needs TRG Prime ${REQUIRED_SYSTEM} or later (this world runs ${have}): the fall halving, the Fruga's Aid, the Dreamscapes and the Psychic Disturbances will not work.`, { permanent: true });
   }
 });
 
@@ -45,7 +46,7 @@ Hooks.on("getSceneControlButtons", (controls) => {
   if (!game.user?.isGM) return;
   const tokens = controls?.tokens ?? (Array.isArray(controls) ? controls.find((c) => c.name === "token" || c.name === "tokens") : null);
   if (!tokens) return;
-  const tool = { name: "dsDreamscapes", title: "Dreamscapes (Dreams & Shadows)", icon: "fa-solid fa-moon", button: true, order: 99, onChange: () => openPanel() };
+  const tool = { name: "dsDreamscapes", title: "Dreamscapes & Shadescape (Dreams & Shadows)", icon: "fa-solid fa-moon", button: true, order: 99, onChange: () => openPanel() };
   if (Array.isArray(tokens.tools)) tokens.tools.push(tool); else tokens.tools.dsDreamscapes = tool;
 });
 Hooks.on("renderChatMessageHTML", (message, html) => {
@@ -53,3 +54,7 @@ Hooks.on("renderChatMessageHTML", (message, html) => {
     button.addEventListener("click", () => followTheDream(button.dataset.dsFollow, button.dataset.dsRegion).catch(b2("Follow the Dream")));
   }
 });
+
+// Block 2b: Psychic Disturbances (Chapter 7).
+Hooks.on("trgPrimeCheckResolved", (ctx) => { onCheckResolved(ctx).catch(b2("The Other Thought")); });
+Hooks.on("updateWorldTime", () => { onWorldTime().catch(b2("a Fading disturbance")); });

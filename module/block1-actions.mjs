@@ -82,7 +82,9 @@ export const ACTIONS = Object.freeze([
   base("establishCover", { key: "dsEstablishCover", name: "Establish Cover", skills: ["deception"], against: "none" }),
   base("mingle", { key: "dsMingle", name: "Mingle", skills: ["deception"], against: "skillDC:perception" }),
   base("interpretDream", { key: "dsInterpretDream", name: "Interpret Dream", skills: ["occultism"], against: "none", specialistSkills: true }),
-  base("findTheSeam", { key: "dsFindTheSeam", name: "Find the Seam", skills: ["occultism"], against: "none", specialistSkills: true }),
+  // Block 2b (Graham's Q5): the DC is the nearest marked Boundary's or Exit's, when one is marked.
+  base("findTheSeam", { key: "dsFindTheSeam", name: "Find the Seam", skills: ["occultism"], against: "none", specialistSkills: true,
+    resolveDC: async (ctx) => (await import("./shadows-workflow.mjs")).seamDC(ctx) }),
   base("surveillance", { key: "dsSurveillance", name: "Surveillance", skills: ["perception"], against: "none", timeLadder: SURVEILLANCE_LADDER }),
   base("shadowTarget", { key: "dsShadowTarget", name: "Shadow Target", skills: ["stealth"], against: "skillDC:perception" }),
   base("secureCampsite", { key: "dsSecureCampsite", name: "Secure Campsite", skills: ["survival"], against: "none", timeLadder: CAMPSITE_LADDER }),

@@ -234,6 +234,8 @@ export async function onActionResolvedB1({ actor, action, degree: rawDegree, res
         say("<strong>+2 circumstance</strong> to your next check to interact with, enter, resist or navigate that boundary: ticked on the check.");
       }
       if (has("Seam Sense")) say("<em>Seam Sense: when a boundary has already alerted you, this took 1 minute.</em>");
+      // Block 2b (Graham's Q5): what the degree reveals about the nearest marked boundary.
+      await (await import("./shadows-workflow.mjs")).seamReport(actor, d);
       break;
     }
     case "dsSurveillance": {

@@ -1,0 +1,326 @@
+{
+ "order": [
+  "THE SHADOWED REFLECTION",
+  "LIGHT IN THE SHADESCAPE",
+  "SHADOWS WITHIN SHADOW",
+  "SHADESCAPE TRAVEL",
+  "SHADESCAPE BOUNDARIES",
+  "LATENT BOUNDARIES",
+  "THIN BOUNDARIES",
+  "OPEN BOUNDARIES",
+  "BREACHES",
+  "FINDING A BOUNDARY",
+  "STABLE & UNSTABLE BOUNDARIES",
+  "BOUNDARY ANCHORS",
+  "PLANAR BLEED",
+  "REFLECTED LOCATIONS",
+  "SHADOW ECHOES",
+  "SUPERNATURAL SHADOWS",
+  "DETACHED SHADOWS",
+  "SHADESCAPE DISTANCE",
+  "SHADOW WALK",
+  "SHADESCAPE HAZARDS",
+  "SHADESCAPE NATIVES",
+  "SHADESCAPE MAGIC",
+  "PERCEIVING ACROSS A BOUNDARY",
+  "CLOSING A BOUNDARY",
+  "FALSE PERCEPTION & ALTERED REALITY",
+  "ILLUSIONS",
+  "INTERACTING WITH AN ILLUSION",
+  "MULTIPLE SENSES",
+  "ILLUSORY DANGER",
+  "DISGUISES ARE NOT ILLUSIONS",
+  "MIMICRY & IMPERSONATION",
+  "HALLUCINATIONS",
+  "SHARED HALLUCINATIONS",
+  "CONCEALMENT & OBSCUREMENT",
+  "ALTERED REALITY",
+  "DREAM REALITY",
+  "FALSE MEMORIES",
+  "MEMORY & DREAMS",
+  "CONTRADICTORY PERCEPTION",
+  "FALSE INFORMATION & SCRYING",
+  "DETECTING MAGIC IS NOT DETECTING LIES",
+  "FALSE PERCEPTION IN PLAY",
+  "PSYCHIC PHENOMENA & DISTURBANCES",
+  "PSYCHIC DISTURBANCES ARE NOT AUTOMATICALLY SPELLS",
+  "INVESTIGATING PSYCHIC PHENOMENA",
+  "TYPES OF PSYCHIC PHENOMENA",
+  "ACTIVE & PASSIVE DISTURBANCES",
+  "PERSISTENCE",
+  "RESOLVING PSYCHIC DISTURBANCES",
+  "PSYCHIC DISTURBANCE PROFILE",
+  "PSYCHIC PHENOMENA & MEMORY",
+  "PSYCHIC CONTAMINATION",
+  "SENTIENT DISTURBANCES",
+  "PSYCHIC DISTURBANCES & DREAMSCAPES",
+  "PSYCHIC DISTURBANCES & THE SHADESCAPE",
+  "SAMPLE DISTURBANCE: THE LAST ARGUMENT",
+  "RISING HOSTILITY",
+  "SAMPLE DISTURBANCE: THE QUIET ROOM",
+  "MENTAL INTERFERENCE",
+  "THE OTHER THOUGHT",
+  "USING THESE RULES"
+ ],
+ "sections": {
+  "THE SHADOWED REFLECTION": [
+   "Large regions of the Shadescape loosely reflect the geography of the Material Plane. The resemblance is never perfect. Distances distort. Structures may exist where nothing stands in the Material world. Buildings destroyed centuries ago may persist as shadows, while newly built structures might have no reflection at all. The Shadescape cannot normally be used as a perfect map of the Material Plane."
+  ],
+  "LIGHT IN THE SHADESCAPE": [
+   "Illumination within the Shadescape is commonly weak, colourless or strangely muted, but the plane possesses no universal light level. Many locations are in Dim Light or Darkness, while others contain ordinary illumination, supernatural radiance, fire or other sources of light. Determine the actual light level of each location normally. Being within the Shadescape does not by itself satisfy a requirement to be in Dim Light or Darkness."
+  ],
+  "SHADOWS WITHIN SHADOW": [
+   "A creature within the Shadescape still casts shadows where an appropriate light source exists. The entire plane does not count as one enormous shadow for mechanical purposes. A spell requiring Darkness still requires Darkness; an ability requiring a creature's shadow still requires a discernible shadow."
+  ],
+  "SHADESCAPE TRAVEL": [
+   "Ordinary movement uses the normal rules. Long-distance Shadescape travel is unreliable because distance between reflected locations can vary considerably. Without magical assistance or specialised knowledge, navigating from one reflected location to another normally requires Survival or Planes. Shadow Lore may substitute for Planes where the check concerns Shadescape geography, inhabitants or phenomena."
+  ],
+  "SHADESCAPE BOUNDARIES": [
+   "The boundary between the Material Plane and the Shadescape is not equally strong everywhere. In most places the two realms remain entirely separate. Standing in an ordinary shadow is no closer to the Shadescape than standing in sunlight. Darkness alone does not create a portal, and the presence of the Shadow trait does not prove that an effect is planar.",
+   "**Latent:** The planes are unusually close, but no passage currently exists.",
+   "**Thin:** Influence passes between the planes, but creatures cannot cross without a specific method.",
+   "**Open:** A stable threshold permits physical passage in one or both directions.",
+   "**Breached:** The two planes overlap sufficiently that part of each realm occupies the same supernatural space."
+  ],
+  "LATENT BOUNDARIES": [
+   "A Latent Boundary is active but closed. The Shadescape may influence the area in subtle ways: shadows falling incorrectly, colours muting at dusk, reflections moving a fraction too late or supernatural sensitivity producing unease. These signs have no automatic mechanical effect."
+  ],
+  "THIN BOUNDARIES": [
+   "A Thin Boundary permits supernatural influence to pass between the Material Plane and the Shadescape, but creatures cannot physically cross unless they possess a specific method. A Thin Boundary might permit whispers to be heard across planes, shadows to reproduce distant movement or suitable supernatural senses to perceive across the boundary."
+  ],
+  "OPEN BOUNDARIES": [
+   "An Open Boundary possesses a functioning physical threshold. Unless its description says otherwise, crossing uses normal movement. Open Boundaries may be Two-Way, One-Way or Conditional, and may close behind travellers."
+  ],
+  "BREACHES": [
+   "A Breach occurs when the distinction between the planes has partially failed. A limited region of Material and Shadescape reality overlaps. Each Breach should define Visibility, Interaction, Movement and Collapse. Seeing a creature across a Breach does not automatically allow attacking it if the Breach does not permit interaction between planes."
+  ],
+  "FINDING A BOUNDARY": [
+   "Find the Seam from Chapter 4 is the normal investigative method. A Critical result can identify the exact intersection with waking reality, whether the boundary is Latent, Thin, Open or Breached, whether it appears stable or unstable, whether passage currently functions and in which direction. Find the Seam still does not reveal what lies on the other side or automatically explain how a closed threshold can be opened."
+  ],
+  "STABLE & UNSTABLE BOUNDARIES": [
+   "Boundary state and boundary stability are separate concepts. A Stable Boundary behaves predictably. An Unstable Boundary changes: its crossing point may move, open intermittently or connect to different reflected locations. Instability should be defined by the boundary itself rather than a universal random table."
+  ],
+  "BOUNDARY ANCHORS": [
+   "Many Shadescape Boundaries exist because something holds the two planes together. This is a Boundary Anchor. Destroying an Anchor may close the boundary, widen it, cause instability or transform a controlled threshold into a Breach. Characters should not assume destruction is automatically the safest solution."
+  ],
+  "PLANAR BLEED": [
+   "Where a boundary becomes sufficiently Thin or Breached, properties of the Shadescape may begin appearing upon the Material Plane. This Planar Bleed may mute colours, distort echoes, elongate shadows or reveal structures that do not physically exist. Planar Bleed is not itself a condition and has only the effects stated by the location."
+  ],
+  "REFLECTED LOCATIONS": [
+   "Some Material locations possess unusually strong counterparts within the Shadescape. A reflection need not be exact. What remains is often what possesses the greatest symbolic or historical weight. Reflected Locations are particularly likely to develop Thin Boundaries, but correspondence alone does not permit travel."
+  ],
+  "SHADOW ECHOES": [
+   "Strong emotion, repeated activity or supernatural events may leave behind Shadow Echoes: repeating impressions embedded within a Shadescape location. A Shadow Echo is not normally a creature. It cannot normally be spoken to, attacked or reasoned with. It preserves impressions rather than objective truth."
+  ],
+  "SUPERNATURAL SHADOWS": [
+   "Most shadows possess no independent existence. A character's shadow cannot normally be targeted, damaged, restrained or separated from them; does not count as another creature; does not threaten spaces; and does not provide concealment merely by existing. A shadow becomes mechanically significant only when a spell, creature ability, feat, haunt or other rule specifically makes it so."
+  ],
+  "DETACHED SHADOWS": [
+   "Some supernatural effects allow a creature's shadow to become partially independent. Unless stated otherwise, a Detached Shadow remains an effect belonging to its creature rather than becoming a second creature; cannot independently make Strikes; does not possess separate HP; cannot be targeted separately; and disappears if the sustaining effect ends. If an effect creates an actual independent shadow creature, that creature instead uses its own stat block."
+  ],
+  "SHADESCAPE DISTANCE": [
+   "Distance within the Shadescape does not perfectly correspond to distance upon the Material Plane. Ordinary travellers use normal movement, but a journey between two reflected locations may cover a different physical distance than the same journey in the Material world. The GM determines Shadescape distances according to local geography rather than a universal ratio."
+  ],
+  "SHADOW WALK": [
+   "The Core Shadow Walk spell remains unchanged. It creates its own supernatural route along the boundary between the planes and does not require a natural Shadescape Boundary. The spell already invokes the Core Resonance Event system when appropriate; Chapter 7 introduces no separate Shadow Resonance subsystem."
+  ],
+  "SHADESCAPE HAZARDS": [
+   "Shadescape hazards use the existing hazard framework. Typical examples include Distance Fold, False Reflection, Hungry Dark, Shadow Lag and Threshold Shear. Each should define its own Level, detection, checks, saving throws, damage and consequences rather than functioning as a universal planar rule."
+  ],
+  "SHADESCAPE NATIVES": [
+   "Creatures’ native to the Shadescape are physically real. They are not dream manifestations, Shadow Echoes or illusions. They possess normal HP, equipment and physical consequences. A Shadescape creature is not automatically a Nightmare creature."
+  ],
+  "SHADESCAPE MAGIC": [
+   "Magic functions normally within the Shadescape unless a particular region states otherwise. The realm does not automatically reduce the cost of Shadow spells, increase Shadow spell damage, penalise Light spells, grant concealment, improve Stealth or empower Kornargon racial abilities."
+  ],
+  "PERCEIVING ACROSS A BOUNDARY": [
+   "Being able to see a Shadescape Boundary does not automatically allow a creature to see through it. An Open doorway might reveal the other side; a mirror crossing might display its reflection; a Thin Boundary may be opaque. The boundary description determines which senses function across it."
+  ],
+  "CLOSING A BOUNDARY": [
+   "There is no universal Close Portal skill action. A spell-sustained threshold may be Dispelled. A ritual gateway may require its inscription to be destroyed. A natural Thin Place might be impossible to remove. A creature-created Breach may collapse when that creature is defeated. Find the Seam tells characters what and where the boundary is; investigation tells them why it exists."
+  ],
+  "FALSE PERCEPTION & ALTERED REALITY": [
+   "*The most dangerous lie is not the one that hides the truth. It is the one that gives every sense exactly what it expects.*",
+   "TRG Prime contains several different ways in which characters can be deceived about what they perceive. These effects should not be resolved using a single universal check. The important question is not simply “Is this real?” but “What is causing my perception of reality to be wrong?”",
+   "**Illusion (Sensory information):** Core disbelief rules, where the effect permits disbelief",
+   "**Disguise (Apparent identity or appearance):** Deception opposed by Pierce Disguise",
+   "**Mimicry (Voice, sound or behaviour is imitated):** Appropriate Deception/Sense Motive interaction",
+   "**Hallucination (The target's own perception):** Saving throw or recovery method specified by the effect",
+   "**Mental Influence (Beliefs, emotions or decisions):** Saving throw or effect-specific rules",
+   "**Altered Memory (What the creature remembers):** Effect-specific Mental rules",
+   "**Concealment (Information is genuinely obscured):** Normal Perception and concealment rules",
+   "**Transformation (Physical form is actually changed):** No disbelief; investigate the transformation",
+   "**Dream Reality (Local reality within a Dreamscape):** Dreamscape rules",
+   "**Planar Distortion (Reality differs because another plane is involved):** Planar or boundary rules"
+  ],
+  "ILLUSIONS": [
+   "An illusion creates false sensory information without necessarily changing the thing being perceived. The Core Rulebook already establishes the procedure for disbelieving illusions. A creature does not automatically receive a disbelief check merely because an effect is illusory; the spell or ability must specifically state that disbelief is possible. Where it does, use the existing Will or Sense Motive procedure and degrees of success."
+  ],
+  "INTERACTING WITH AN ILLUSION": [
+   "Evidence matters. Watching an ally walk through an apparently solid wall may provide irrefutable evidence and permit another disbelief attempt where the Core rules allow it. One creature disbelieving an illusion does not automatically make every observer do so."
+  ],
+  "MULTIPLE SENSES": [
+   "An illusion affects only the senses represented by its traits or description. A visual illusion of a roaring fire does not automatically produce heat; an auditory illusion of footsteps does not automatically produce footprints. Where an illusion affects several senses, disbelieving it normally applies to the whole effect unless its description says otherwise."
+  ],
+  "ILLUSORY DANGER": [
+   "An illusion may produce genuine mechanical consequences if its own rules say so. It can be purely sensory, behavioural, or enforced by an effect that directly imposes conditions, penalties or damage. Describing something as an illusion never grants enforced consequences automatically."
+  ],
+  "DISGUISES ARE NOT ILLUSIONS": [
+   "A disguise attempts to make one creature appear to be something or someone else. Mundane and magical disguises use the disguise rules where their description says so. If an effect says it creates an illusion that can be disbelieved, use disbelief. If it actually changes the creature physically, neither procedure necessarily applies."
+  ],
+  "MIMICRY & IMPERSONATION": [
+   "Imitating another creature is distinct from illusion. A reproduced voice or sound may be physically real even when used deceptively. Such deception can be discovered, but it cannot be “disbelieved away.”"
+  ],
+  "HALLUCINATIONS": [
+   "A hallucination causes one or more creatures to perceive something that exists only within their own affected consciousness. Other creatures normally perceive nothing unusual. Hallucinations generally use the saving throw and recovery procedure stated by the effect and do not automatically use the Core illusion-disbelief rules."
+  ],
+  "SHARED HALLUCINATIONS": [
+   "Several creatures can experience the same hallucination without the image becoming an external illusion. Each affected creature remains individually subject to the effect. One creature resisting it does not automatically remove it for the others. A shared hallucination is not automatically a Dreamscape."
+  ],
+  "CONCEALMENT & OBSCUREMENT": [
+   "Smoke, fog, darkness, intervening objects and similar phenomena genuinely prevent information from reaching the senses. Such effects use normal visibility, light, concealment, cover and Perception rules. There is nothing to disbelieve."
+  ],
+  "ALTERED REALITY": [
+   "Some supernatural effects genuinely change the world. A wall created from actual magical stone is not an illusion. A creature physically transformed into another shape does not return to its original appearance because an observer disbelieves it. A Shadescape Breach may genuinely connect spaces that should not geometrically meet. Recognising that an alteration is supernatural does not negate it."
+  ],
+  "DREAM REALITY": [
+   "Within a Dreamscape, the environment is real for the purposes of that Dreamscape. Dream Laws, bridges created by Shape the Dream and Dream Echo creatures are not automatically illusions. Disbelief therefore does not normally apply. An actual illusion can still exist inside a Dreamscape, in which case the normal Core disbelief rules apply. Lucidity does not automatically reveal illusions."
+  ],
+  "FALSE MEMORIES": [
+   "A creature may be wrong about reality because its memory has been altered, suppressed or confused. False memory is not illusion. It uses the Mental rules and saving throws specified by the effect. Contradictory evidence may reveal inconsistency but does not automatically restore the original memory."
+  ],
+  "MEMORY & DREAMS": [
+   "Dreams frequently reconstruct memory imperfectly. A Dreamscape representation of a remembered event is not automatically objective historical evidence. It may represent what occurred, what the dreamer believes occurred, symbolic imagery or outside manipulation. Memory can conceal information; it cannot create true information from nothing."
+  ],
+  "CONTRADICTORY PERCEPTION": [
+   "When several effects provide conflicting sensory information, resolve each by its own nature. Removing magical darkness does not remove an illusion. Disbelieving an illusory wall does not reveal an invisible creature. Overcoming a hallucination does not restore visibility through genuine smoke. Chapter 7 creates no general hierarchy in which one category automatically defeats another."
+  ],
+  "FALSE INFORMATION & SCRYING": [
+   "Recognising that information is false does not necessarily reveal the truth. A character may know that a wall is illusory without knowing what stands behind it, know that a disguise is false without knowing the wearer's real identity, or identify that a scrying image has been falsified without gaining a view of the concealed location."
+  ],
+  "DETECTING MAGIC IS NOT DETECTING LIES": [
+   "Identifying that magic is present does not establish that sensory information is false. A magically transformed creature is genuinely transformed; magical darkness genuinely blocks vision; a mundane disguise may possess no magical aura at all. Sense Magic should not become a universal truth detector."
+  ],
+  "FALSE PERCEPTION IN PLAY": [
+   "When adjudicating uncertain reality, first determine what kind of effect is responsible. Illusions use disbelief; disguises use Pierce Disguise; lies use Detect Deception; concealment uses Perception; Mental effects use their own saving throws; Dreamscape properties use the Dreamscape subsystem; genuine alterations remain real even when understood."
+  ],
+  "PSYCHIC PHENOMENA & DISTURBANCES": [
+   "*Thought does not always end when the thinker leaves.*",
+   "*Fear can cling to a room. Grief can settle into stone. A dying mind can repeat its final question for decades, unheard by everyone except the unfortunate person who sleeps beside the wrong wall.*",
+   "*Most thoughts vanish.*",
+   "*Some learn how to remain.*",
+   "Psychic power in Dreams & Shadows is expressed primarily through the existing Ethereal tradition. It is not a fifth magical tradition, and Psychic is not a new trait. An effect that attacks or alters the mind possesses the Mental trait where appropriate, while supernatural abilities continue to use their normal magical tradition and other traits.",
+   "A Psychic Disturbance is a supernatural phenomenon created when thought, emotion, memory or consciousness leaves an abnormal influence upon a creature, object or location. Unlike a spell, a Psychic Disturbance does not necessarily have a caster."
+  ],
+  "PSYCHIC DISTURBANCES ARE NOT AUTOMATICALLY SPELLS": [
+   "A Psychic Disturbance may be magical without being a spell. Where a disturbance originates from Ethereal magic, a psychic creature or another explicitly magical source, normal methods of identifying or counteracting magic may apply. Other disturbances may be supernatural consequences rather than active spell effects. There is no universal Dispel Psychic Disturbance action."
+  ],
+  "INVESTIGATING PSYCHIC PHENOMENA": [
+   "Chapter 7 does not introduce another general-purpose psychic detection skill. Sense Mental Effect examines creatures currently subject to Mental effects. Sense Magic detects active magical effects. Occultism recalls knowledge regarding known psychic phenomena and supernatural mental entities. Mental Focus represents discipline and control of the character's own mind, not universal psychic perception.",
+   "Read Spiritual Echo may examine an ongoing Psychic Disturbance that is currently producing an Ethereal magical or spiritual manifestation. A dormant historical Psychic Imprint does not become eligible merely because it was originally psychic in nature."
+  ],
+  "TYPES OF PSYCHIC PHENOMENA": [
+   "**Psychic Imprint:** A simple residual impression of a sensation, image, voice, emotional atmosphere or strongly remembered action. It possesses no intelligence and does not necessarily represent events objectively.",
+   "**Thought Echo:** A more coherent fragment of consciousness that may repeat a sentence, argument, memory or sequence of thoughts in response to triggers. It is not normally intelligent and cannot answer questions beyond the preserved thought.",
+   "**Emotional Residue:** A location saturated with fear, grief, rage, joy, shame or another emotion. Weak residue is atmospheric; strong residue may possess Mental and Emotion traits and impose genuine effects.",
+   "**Psychic Scar:** A lasting injury to the supernatural character of a location, object or mind, created by extreme psychic force. Scars often distort new events occurring around them and may persist for decades or centuries.",
+   "**Collective Resonance:** A phenomenon created when many creatures repeatedly experience the same thought or emotion in one place. It may become stronger than any individual participant and may reinforce the behaviour that sustains it.",
+   "**Mental Static:** Psychic noise produced by overlapping impressions, uncontrolled telepathy, contradictory emotions or raw Ethereal disturbance. It may interfere with Concentrate or Mental actions where the profile says so.",
+   "**Precognitive Echo:** An impression associated with a possible future event. It indicates a possible future, not an unavoidable one, unless the effect explicitly establishes otherwise."
+  ],
+  "ACTIVE & PASSIVE DISTURBANCES": [
+   "A Passive Disturbance does not directly attack or alter creatures. Most Imprints and Thought Echoes are Passive. An Active Disturbance can impose mechanical effects and should be designed much like a hazard with Level, Traits, Area, Trigger, Effect, Save, Reset and Resolution where appropriate."
+  ],
+  "PERSISTENCE": [
+   "**Fading:** The phenomenon naturally weakens and disappears after a stated period.",
+   "**Sustained:** Something continues to feed the disturbance; removing that source eventually causes it to fade.",
+   "**Fixed:** The phenomenon has become part of the supernatural character of the location and requires a specific resolution.",
+   "**Recurring:** The disturbance disappears but returns whenever its triggering circumstances recur."
+  ],
+  "RESOLVING PSYCHIC DISTURBANCES": [
+   "Important disturbances should have causes and solutions that fit those causes: counteracting ongoing magic, destroying a source, removing an Anchor, completing an interrupted action, changing the environment, resolving the sustaining emotion or defeating an entity. The correct answer should arise from the phenomenon rather than a universal check."
+  ],
+  "PSYCHIC DISTURBANCE PROFILE": [
+   "**Name:** Common or descriptive name.",
+   "**Level:** Disturbance Level.",
+   "**Type:** Imprint, Thought Echo, Emotional Residue, Scar, Collective Resonance, Mental Static or Precognitive Echo.",
+   "**Traits:** Any relevant game traits, such as Mental, Emotion, Fear or Dream.",
+   "**Tradition:** Ethereal where the disturbance is an active magical manifestation associated with that tradition.",
+   "**Area/Object:** Where the phenomenon exists.",
+   "**Persistence:** Fading, Sustained, Fixed or Recurring.",
+   "**Manifestation:** What creatures perceive.",
+   "**Trigger:** What causes an active response.",
+   "**Effect:** Mechanical or narrative consequence.",
+   "**Investigation:** Useful skills or actions.",
+   "**Resolution:** How the disturbance can be ended."
+  ],
+  "PSYCHIC PHENOMENA & MEMORY": [
+   "Psychic phenomena can contain genuine memories, but they are not flawless historical recordings. A memory records what was experienced, which may differ from what objectively occurred. Psychic evidence can reveal what somebody saw, believed, feared, intended or remembered; it does not automatically reveal whether that belief was correct or information the creature never perceived."
+  ],
+  "PSYCHIC CONTAMINATION": [
+   "Some disturbances can temporarily impress themselves upon creatures that encounter them. This Psychic Contamination is not universal; only a disturbance whose profile explicitly includes it can spread. Possible effects include repeatedly hearing one Thought Echo after leaving, carrying Emotional Residue into another location, dreaming about the source or becoming temporarily visible to an associated psychic creature."
+  ],
+  "SENTIENT DISTURBANCES": [
+   "Rarely, a Psychic Disturbance accumulates enough coherence to display apparent intelligence. Before treating a phenomenon as sentient, consider whether it would be better represented as a spirit, haunt, creature, sentient object or Dreamscape inhabitant. Sentient Disturbances should be reserved for phenomena that genuinely do not fit those categories."
+  ],
+  "PSYCHIC DISTURBANCES & DREAMSCAPES": [
+   "A Psychic Scar may create recurring nightmares. A Collective Resonance may eventually develop into a Shared Dreamscape. A Thought Echo may manifest inside dreams before it becomes perceptible while awake. These interactions do not merge the systems: the Dreamscape uses Dreamscape rules; the Psychic Disturbance exists in the waking world and uses its own profile."
+  ],
+  "PSYCHIC DISTURBANCES & THE SHADESCAPE": [
+   "A Shadow Echo preserves a supernatural impression through the nature of the Shadescape. A Psychic Imprint is created through consciousness. The same event may leave both, and investigating one does not automatically explain the other."
+  ],
+  "SAMPLE DISTURBANCE: THE LAST ARGUMENT": [
+   "**Level:** 4",
+   "**Type:** Thought Echo, Emotional Residue",
+   "**Traits:** Emotion",
+   "**Tradition:** Ethereal",
+   "**Area:** Dining room of an abandoned townhouse",
+   "**Persistence:** Fixed",
+   "Twenty-seven years ago, two brothers argued violently in this room over the disposition of their father's estate. Neither survived the night. Their final dispute has remained.",
+   "When a creature enters the room, conversation initially sounds normal. After several minutes, faint voices begin repeating beneath any speech occurring there. At first the words are indistinct. Then the occupants begin hearing their own names.",
+   "The Thought Echo contains fragments of the brothers' final argument: “You knew what he promised me.” “The key was never yours.” “Then why did he hide it beneath her portrait?” The Echo contains no further useful information about the key because neither brother knew what it opened."
+  ],
+  "RISING HOSTILITY": [
+   "If two or more intelligent creatures remain in the room for longer than 10 minutes, the Emotional Residue begins reinforcing disagreement. Whenever one creature openly contradicts another, both attempt a Will save against the Disturbance DC.",
+   "**Critical** The creature recognises the surge of anger as foreign and becomes immune to Rising Hostility for 1 hour.",
+   "**Success** No effect.",
+   "**Partial** The creature becomes noticeably irritable but suffers no mechanical penalty.",
+   "**Failure** The creature becomes Frightened 1, representing agitation and loss of emotional control.",
+   "**Fumble** As Failure, and for 1 minute the creature interprets neutral disagreement as deliberate hostility.",
+   "Sense Magic identifies lingering Ethereal supernatural activity. Read Spiritual Echo can identify the violent and involuntary nature of the current manifestation. Occultism can establish that the room contains a repeating Thought Echo and Emotional Residue rather than an intelligent haunting.",
+   "Resolution: the brothers' argument began because their father's will had been deliberately altered. Locating the original will and reading its contents aloud in the room resolves the contradiction upon which the Echo formed. Merely destroying the house relocates the disturbance to the surviving foundation."
+  ],
+  "SAMPLE DISTURBANCE: THE QUIET ROOM": [
+   "**Level:** 7",
+   "**Type:** Mental Static, Psychic Scar",
+   "**Traits:** Mental",
+   "**Tradition:** Ethereal",
+   "**Area:** 20-foot radius",
+   "**Persistence:** Fixed",
+   "The room was once used by an experimental telepath to suppress the thoughts of unwilling subjects. The experiment ended badly. Now no voice sounds quite correct inside. Spoken words seem distant, telepathic communication becomes fragmented and concentrating upon a complex thought produces the sensation that somebody else is thinking it simultaneously."
+  ],
+  "MENTAL INTERFERENCE": [
+   "Creatures within the Quiet Room suffer a -2-circumstance penalty to Concentrate and Mental actions. A creature may use abilities that specifically overcome penalties caused by environmental mental distraction normally. Telepathic communication originating within or passing through the room has its range halved. The Room does not interfere with abilities lacking the Mental or Concentrate traits merely because they are associated thematically with psychic power."
+  ],
+  "THE OTHER THOUGHT": [
+   "Whenever a creature achieves a Fumble on a Mental or Concentrate action within the room, it hears the thought “Let me finish.” The voice is always perceived as the creature's own. The phenomenon has no additional mechanical effect.",
+   "Resolution: the Scar is centred upon an iron restraint chair beneath the floor. Destroying the chair causes the disturbance to become Fading, disappearing completely after 24 hours."
+  ],
+  "USING THESE RULES": [
+   "The systems in this chapter deliberately remain distinct. Ordinary dreams, Dreamscapes and the Dimension of Dreams are not the same thing. Ordinary shadows, magical Shadow effects and the Shadescape are not the same thing. Illusions, disguises, hallucinations, altered memories and altered reality each use their own established resolution. Psychic Disturbances add supernatural evidence and environmental hazards without replacing Ethereal magic, Mental effects, haunts, spirits or existing skill actions.",
+   "Keeping those boundaries clear allows the strange elements of Dreams & Shadows to remain mysterious without becoming arbitrary. Characters can learn the rules of a Dreamscape, investigate the cause of a planar breach, recognise the difference between false perception and genuine transformation, and confront psychic scars using tools that remain consistent with the wider TRG Prime system."
+  ]
+ },
+ "table": [
+  "**Illusion (Sensory information):** Core disbelief rules, where the effect permits disbelief",
+  "**Disguise (Apparent identity or appearance):** Deception opposed by Pierce Disguise",
+  "**Mimicry (Voice, sound or behaviour is imitated):** Appropriate Deception/Sense Motive interaction",
+  "**Hallucination (The target's own perception):** Saving throw or recovery method specified by the effect",
+  "**Mental Influence (Beliefs, emotions or decisions):** Saving throw or effect-specific rules",
+  "**Altered Memory (What the creature remembers):** Effect-specific Mental rules",
+  "**Concealment (Information is genuinely obscured):** Normal Perception and concealment rules",
+  "**Transformation (Physical form is actually changed):** No disbelief; investigate the transformation",
+  "**Dream Reality (Local reality within a Dreamscape):** Dreamscape rules",
+  "**Planar Distortion (Reality differs because another plane is involved):** Planar or boundary rules"
+ ]
+}

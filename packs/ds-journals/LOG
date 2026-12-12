@@ -1,0 +1,5 @@
+2026/12/12-16:43:23.751774 7efc2b7fe6c0 Delete type=3 #1
+2026/12/12-16:43:23.752422 7efc2a7fc6c0 Level-0 table #5: started
+2026/12/12-16:43:23.752761 7efc2a7fc6c0 Level-0 table #5: 2176 bytes OK
+2026/12/12-16:43:23.752952 7efc2a7fc6c0 Delete type=0 #3
+2026/12/12-16:43:23.752978 7efc2a7fc6c0 Manual compaction at level-0 from '!journal!DsFalsePercept01' @ 72057594037927935 : 1 .. '!journal.pages!DsFalsePercept01.DsFalsePercPage1' @ 0 : 0; will stop at (end)
