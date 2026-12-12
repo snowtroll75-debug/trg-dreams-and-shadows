@@ -166,7 +166,7 @@ equal("G4 Somnari and Morasha +1 PP per level", called("registerRacialPP").map((
 equal("G5 Korth +2 HP per level through registerPPGrant (Q4: no new core register needed)", called("registerPPGrant").map((c) => [c[1], c[2].perLevel, c[2].stat, c[2].types]), [["Korth", 2, "hp", ["heritage"]]]);
 equal("G6 the skill substitutions", called("registerSkillSubstitution").map((c) => c[1]), ["Fine Mechanisms", "Rumour Network"]);
 equal("G7 eleven actions in one call", called("registerSkillActions").map((c) => c[1].length), [11]);
-equal("G8 the check reactions and their steps", [called("registerCheckReaction").map((c) => c[1]), called("registerReactionStep").map((c) => c[1])], [["ds-lucid-awakening", "ds-naruun"], ["ds-goblin-defiance", "ds-lucid-awakening-spend"]]);
+equal("G8 the check reactions and their steps", [called("registerCheckReaction").map((c) => c[1]), called("registerReactionStep").map((c) => c[1])], [["ds-lucid-awakening", "ds-naruun"], ["ds-goblin-defiance", "ds-lucid-awakening-spend", "ds-resist-shaping"]]);
 
 /* G9–G11 — the reaction steps, called as the core calls them (0.1.1).
  * The core runs a step as `run(actor, answer, data)` (reactions/
@@ -221,7 +221,7 @@ equal("G8 the check reactions and their steps", [called("registerCheckReaction")
 /* H — the manifest */
 const manifest = JSON.parse(fs.readFileSync(path.join(ROOT, "module.json"), "utf8"));
 const entry = fs.readFileSync(path.join(ROOT, "scripts/dreams-and-shadows.mjs"), "utf8");
-equal("H1 the core it needs, in the manifest and the entry point", [manifest.relationships.systems[0].compatibility.minimum, /REQUIRED_SYSTEM = "([^"]+)"/.exec(entry)?.[1]], ["3.721.42", "3.721.42"]);
+equal("H1 the core it needs, in the manifest and the entry point", [manifest.relationships.systems[0].compatibility.minimum, /REQUIRED_SYSTEM = "([^"]+)"/.exec(entry)?.[1]], ["3.721.46", "3.721.46"]);
 equal("H2 every pack federates with its core pack", manifest.packs.map((p) => [p.name, p.flags["trg-prime"].extends]), [["ds-races", "races"], ["ds-heritages", "heritages"], ["ds-abilities", "abilities"], ["ds-backgrounds", "backgrounds"], ["ds-feats", "feats"], ["ds-companions", "companions"], ["ds-gear", "gear"]]);
 
 fs.rmSync(tmp, { recursive: true, force: true });

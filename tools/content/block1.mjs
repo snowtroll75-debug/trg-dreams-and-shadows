@@ -75,7 +75,7 @@ export const ABILITIES = [
   }),
   ability({
     name: "Dream Awareness", sourceRace: "Somnari",
-    description: raceAbilityText("Somnari", "Dream Awareness", ["Applied automatically: +1 racial bonus to Interpret Dream. Offered as a tick box on Find the Seam when the boundary is a Dreamscape's.", "Coming in Block 2a (the Dreamscape rules): the +1 on Discern Dream Law and Dream Route navigation, and (the Dreamscape rules): the +1 on Discern Dream Law and Dream Route navigation, and becoming Lucid automatically on entering a Dreamscape."]),
+    description: raceAbilityText("Somnari", "Dream Awareness", ["Applied automatically: +1 racial bonus to Interpret Dream. Offered as a tick box on Find the Seam when the boundary is a Dreamscape's.", "Applied automatically in a Dreamscape (Block 2a): Lucid on entering, and the +1 on Discern Dream Law and Follow the Dream. The +1 on navigating a Dream Route is the table's to add."]),
     flags: {
       conditionals: [
         conditional({ kind: "modifier", value: 1, type: "racial", label: "Dream Awareness", scope: "Interpret Dream: understanding a dream", auto: true, when: { actions: ["dsInterpretDream"] } }),
@@ -90,8 +90,8 @@ export const ABILITIES = [
   }),
   ability({
     name: "Shared Dream", sourceRace: "Somnari",
-    description: raceAbilityText("Somnari", "Shared Dream", ["Coming in Block 2a (the Dreamscape rules): the Shared Dream as a Shared Dreamscape through Mental Entry. Until then the table runs it as printed."]),
-    effects: [note("Block 2a", "Shared Dream is run by hand until the Dreamscape rules land in Block 2a.")]
+    description: raceAbilityText("Somnari", "Shared Dream", ["Run as a Shared Dreamscape (Block 2a): the GM configures a scene with the Dreamscapes panel's \"Somnari Shared Dream\" preset (Mental Entry, everyone Lucid, no Dream Authority, no Shape the Dream, no dream combat) and enters the willing sleepers."]),
+    effects: [note("Block 2a", "The GM's Dreamscapes panel: configure a scene with the Somnari Shared Dream preset, then Enter the willing sleepers by Mental Entry.")]
   }),
   focusReadyUse(ability({
     name: "Goblin Defiance", sourceRace: "Goblin", traits: "Emotion, Focus",
@@ -104,7 +104,7 @@ export const ABILITIES = [
   }),
   focusReadyUse(ability({
     name: "Lucid Awakening", sourceRace: "Somnari", traits: "Dream, Focus, Mental",
-    description: heritageAbilityText("Lucid Awakening", ["Offered automatically: when you fail a saving throw against an effect with the Dream or Sleep trait, a prompt offers Lucid Awakening (reaction, Focus): reroll and use the new result.", "Coming in Block 2a: the same offer for any effect originating within a Dreamscape."]),
+    description: heritageAbilityText("Lucid Awakening", ["Offered automatically: when you fail a saving throw against an effect with the Dream or Sleep trait, a prompt offers Lucid Awakening (reaction, Focus): reroll and use the new result.", "Offered too for any saving throw you fail while in a Dreamscape (Block 2a)."]),
     flags: { dsLucidAwakening: true }
   })),
   ability({
@@ -278,7 +278,7 @@ export const HERITAGES = [
         tick("Aelun", "Will saves against a Mental effect that directly alters, suppresses or controls your consciousness (Oneiric Mind becomes +2)", 1, { checkTypes: ["save"], subjects: ["will"], traits: ["mental"], not: { traits: ["dream", "sleep"] } })
       ]
     }
-  }, ["Applied automatically: Oneiric Mind becomes +2 against Dream and Sleep effects.", "Offered as a tick box: the same +2 against a Mental effect that directly alters, suppresses or controls your consciousness.", "Granted: Lucid Awakening.", "Coming in Block 2a: the +1 to Shape the Dream."]),
+  }, ["Applied automatically: Oneiric Mind becomes +2 against Dream and Sleep effects.", "Offered as a tick box: the same +2 against a Mental effect that directly alters, suppresses or controls your consciousness.", "Granted: Lucid Awakening.", "Applied automatically: the +1 racial bonus to Shape the Dream (Block 2a)."]),
   H("Mnethri", {
     racialAbilities: "Perfect Recollection",
     flags: { conditionals: [auto("Mnethri", "Culture checks made to Recall Knowledge", 1, { actions: ["recallKnowledge"], subjects: ["culture"] })] }
@@ -335,7 +335,7 @@ export const FEATS = [
   F("Prepared Expedition", ["Read by Secure Campsite (1 minute with travelling equipment; a Success gives both Shelter and Security) and Chart Route (30 minutes)."]),
   F("Rumour Network", ["Applied automatically: Gather Information may be rolled with Deception instead of Diplomacy (or Information Networks from the Skills tab).", "By hand: the one day spent establishing contacts, and the 10-minute version once per topic between Daily Preparations."]),
   F("Seam Sense", ["Coming in Block 2b (Shadescape boundaries): the GM's Secret Perception check when you come within 30 feet of an active boundary. Until then the GM rolls it by hand.", "Read by Find the Seam once a boundary has alerted you: 1 minute rather than 10."]),
-  F("Wakeful Mind", ["Coming in Block 2a (the Dreamscape rules): +2 circumstance to the Will saves of Wake Yourself and Nightmare Backlash, and Test the Dream again after your next turn on a Fumble."], {
+  F("Wakeful Mind", ["Applied automatically (Block 2a): +2 circumstance to the Will saves of Wake Yourself and Nightmare Backlash, and Test the Dream again after the end of your next turn on a Fumble."], {
     flags: { conditionals: [tick("Wakeful Mind", "Will saves made as part of Wake Yourself or against Nightmare Backlash", 2, { checkTypes: ["save"], subjects: ["will"] }, "circumstance")] }
   })
 ];

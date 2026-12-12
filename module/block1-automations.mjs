@@ -77,8 +77,10 @@ export function defianceApplies({ ownSize, sourceSize, damage }) {
 }
 
 /** Lucid Awakening's trigger: a failed save against a Dream or Sleep effect (and, from Block 2a, anything from a Dreamscape). */
-export function lucidAwakeningApplies({ type, failed, traits }) {
+export function lucidAwakeningApplies({ type, failed, traits, dreamscape = false }) {
   if (String(type ?? "") !== "save" || !failed) return false;
+  // Q8 (Graham, 12 December 2026): any save a creature in a Dreamscape makes.
+  if (dreamscape) return true;
   const list = (Array.isArray(traits) ? traits : String(traits ?? "").split(/[,;]/)).map((t) => String(t).trim().toLowerCase());
   return list.includes("dream") || list.includes("sleep");
 }
@@ -406,10 +408,11 @@ export const B1_CHECK_REACTIONS = Object.freeze({
   "ds-lucid-awakening": {
     async after(ctx) {
       const item = own(ctx.actor, "Lucid Awakening");
-      if (!item || !focusReady(item) || !lucidAwakeningApplies(ctx)) return null;
+      const dreamscape = Boolean(ctx.actor?.getFlag?.(MODULE_ID, "dream")?.sceneId);
+      if (!item || !focusReady(item) || !lucidAwakeningApplies({ ...ctx, dreamscape })) return null;
       const out = await helpers().askReactor(ctx.actor, {
         title: "Lucid Awakening",
-        content: `<p>You failed a saving throw against a Dream or Sleep effect. Use Lucid Awakening (reaction, Focus) to reroll it and use the new result?</p>`,
+        content: `<p>You failed a saving throw ${dreamscape ? "within a Dreamscape" : "against a Dream or Sleep effect"}. Use Lucid Awakening (reaction, Focus) to reroll it and use the new result?</p>`,
         step: "ds-lucid-awakening-spend",
         data: { actorUuid: ctx.actor.uuid }
       });

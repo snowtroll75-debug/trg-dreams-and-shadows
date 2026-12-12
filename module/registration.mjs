@@ -5,6 +5,7 @@
  */
 import { ACTIONS, GRANTED_ACTIONS } from "./block1-actions.mjs";
 import { B1_CHECK_REACTIONS, B1_REACTION_STEPS } from "./block1-automations.mjs";
+import { DREAM_ACTIONS, DREAM_ROUTE, RESIST_STEP, dreamItemRefusal } from "./dreamscape-workflow.mjs";
 
 /** Racial and heritage Power Points per level (Somnari "+1"; Morasha "+0 to +1"). */
 export const RACIAL_PP = Object.freeze({ Somnari: 1, Morasha: 1 });
@@ -35,4 +36,9 @@ export function registerContent(api, moduleId) {
   api.registerSkillActions([...ACTIONS, ...GRANTED_ACTIONS].map((a) => ({ ...a, outcomes: { ...a.outcomes } })), moduleId);
   for (const [key, spec] of Object.entries(B1_CHECK_REACTIONS)) api.registerCheckReaction(key, spec, moduleId);
   for (const [name, run] of Object.entries(B1_REACTION_STEPS)) api.registerReactionStep(name, run, moduleId);
+  // BLOCK 2a (0.2.0): the Dreamscape engine (Chapter 7), on core 3.721.46's seams.
+  api.registerBasicActions?.(DREAM_ACTIONS.map((a) => ({ ...a })), moduleId);
+  api.registerDamageRoute?.("ds-dream-form", DREAM_ROUTE, moduleId);
+  api.registerItemUseRefusal?.("ds-dream-form", (actor) => dreamItemRefusal(actor), moduleId);
+  api.registerReactionStep("ds-resist-shaping", RESIST_STEP, moduleId);
 }

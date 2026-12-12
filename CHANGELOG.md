@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.2.0 — 12 December 2026: Block 2a, the Dreamscapes (Chapter 7)
+
+Needs TRG Prime 3.721.46. Audit and Graham's rulings: `docs/blocks/BLOCK2A_AUDIT.md`. Notes: `docs/releases/0.2.0.md`.
+
+- **Dreamscapes:** the GM's Dreamscapes panel (moon button, token controls) configures a scene's profile (Level and DC, Stability, types, entry, Authority, Laws, properties, Exits, Waking Consequence, Collapse) and enters selected sleepers by Mental, Projected or Physical Entry.
+- **Dream forms:** a linked token on the Dreamscape scene with Dream HP and Dream Temporary HP of its own. Blows and healing to it touch only Dream HP; 0 Dream HP is Dream Defeat (no Dying), and a Death critical becomes Dream Defeat. Dream-only conditions end on leaving; ammunition is not deducted; consumables, charged items and activations are refused.
+- **Actions:** Test the Dream, Shape the Dream (with Resist Shaping asked of Authority holders before the roll), Discern Dream Law and Wake Yourself on the Actions tab, shown only in a Dreamscape; Follow the Dream offered when a dream form leaves through a Connection Exit.
+- **Consequences:** Nightmare Backlash rolled on Dream Defeat in a Nightmare Dreamscape; Dream Defeat of a sleeper or Backlash costs that rest; the body at 0 HP ends the connection; a struck projecting body makes its Will save.
+- **Block 1's Dream parts:** Dream Awareness (Lucid at once, +1 on Discern and Follow), Aelun's +1 to Shape the Dream, Wakeful Mind, Lucid Awakening in a Dreamscape (Q8), and presets for the Somnari Shared Dream and Astral Conclave.
+
 ## 0.1.1 — 11 December 2026: Block 1, corrected after the live test
 
 Needs TRG Prime 3.721.42. Full record: `DREAMS_AND_SHADOWS_TEST_REPORT.md`.

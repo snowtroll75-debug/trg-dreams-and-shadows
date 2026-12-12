@@ -1,0 +1,598 @@
+{
+ "order": [
+  "DREAMS & THE SLEEPING MIND",
+  "EXISTING DREAM EFFECTS",
+  "SLEEP IS NOT THE SAME AS DREAMING",
+  "REMEMBERING DREAMS",
+  "DREAMSCAPES",
+  "TYPES OF DREAMSCAPE",
+  "ENTERING A DREAMSCAPE",
+  "DREAM FORMS & REFLECTED GEAR",
+  "TIME WITHIN A DREAMSCAPE",
+  "LUCIDITY & DREAM CONTROL",
+  "TEST THE DREAM",
+  "DREAMSCAPE LEVEL & DC",
+  "DREAMSCAPE STABILITY",
+  "DREAM AUTHORITY",
+  "SHAPE THE DREAM",
+  "LIMITS OF DREAM SHAPING",
+  "RESIST SHAPING",
+  "DREAM LAWS & ANCHORS",
+  "DISCERN DREAM LAW",
+  "ANCHORS",
+  "DREAM HIT POINTS",
+  "DREAM DAMAGE & INJURY",
+  "DREAM DEFEAT",
+  "WAKING",
+  "WAKE YOURSELF",
+  "BINDING DREAMSCAPES",
+  "TRAPPED MINDS",
+  "THE UNATTENDED BODY",
+  "PROJECTED ENTRY & INTERRUPTION",
+  "NIGHTMARE PROPERTY",
+  "NIGHTMARE BACKLASH",
+  "WAKING CONSEQUENCES",
+  "CONDITIONS ON WAKING",
+  "DREAMSCAPE COLLAPSE",
+  "REST & DREAMSCAPES",
+  "BUILDING A DREAMSCAPE",
+  "DREAMSCAPE LEVEL",
+  "DREAMSCAPE PROFILE",
+  "CHOOSING STABILITY",
+  "DESIGNING ANCHORS",
+  "DESIGNING DREAM LAWS",
+  "DREAM PROPERTIES",
+  "EXITS",
+  "DREAM INHABITANTS",
+  "DREAM HAZARDS",
+  "DREAMSCAPE ENCOUNTERS",
+  "DESIGNING NIGHTMARES",
+  "DREAMSCAPE REWARDS",
+  "TRAVEL & CONNECTIONS",
+  "DREAM CONNECTIONS",
+  "SHARED DREAMSCAPES",
+  "ASTRAL CONCLAVE",
+  "ENTERING ANOTHER CREATURE'S DREAM",
+  "DREAM PRIVACY",
+  "DREAM ROUTES",
+  "DISTANCE IN DREAMS",
+  "PHYSICAL TRAVEL",
+  "PHYSICAL DREAM PORTALS",
+  "THE DIMENSION OF DREAMS",
+  "DREAMSCAPES & THE ETHEREAL TRADITION",
+  "DREAMSCAPES & THE SHADESCAPE",
+  "CROSSING BETWEEN DREAM & SHADOW",
+  "PLANAR DREAMSCAPES",
+  "DREAMSCAPE OVERLAP",
+  "DREAM CONTAGION",
+  "DREAM BEACONS",
+  "FOLLOW THE DREAM"
+ ],
+ "sections": {
+  "DREAMS & THE SLEEPING MIND": [
+   "Every creature capable of natural sleep is capable of ordinary dreams unless its description states otherwise. Ordinary dreams have no statistics, require no checks and create no game effects. The GM may describe them, use them for foreshadowing or allow characters to remember them without invoking any of the supernatural rules in this chapter.",
+   "A supernatural dream is different. A dream becomes supernatural when a spell, ability, creature, haunt, magical location, psychic phenomenon or Dreamscape directly creates, enters, alters or sustains it.",
+   "Supernatural dreams normally possess the Dream trait. They gain the Mental, Sleep, Shadow or other traits only when the effect creating them actually possesses those qualities. A Dream effect is therefore not automatically a Mental effect, and immunity to Sleep does not automatically protect a creature from every Dream effect."
+  ],
+  "EXISTING DREAM EFFECTS": [
+   "Some effects published before Dreams & Shadows explicitly create, enter or manipulate dreams but do not possess the Dream trait because that trait had not yet been introduced. For the purposes of rules in this sourcebook, such effects are treated as possessing the Dream trait where appropriate. This does not otherwise alter their existing rules."
+  ],
+  "SLEEP IS NOT THE SAME AS DREAMING": [
+   "Sleep and dreaming are related but mechanically distinct. A creature may be asleep without experiencing a supernatural dream. Likewise, some abilities may allow a conscious creature to perceive or enter a Dreamscape without forcing that creature to fall asleep.",
+   "Effects that cause sleep continue to use the normal TRG Prime rules. Chapter 7 does not replace the Sleep condition, the Sleep spell or the ordinary procedures for waking a sleeping creature.",
+   "When a rule requires a creature to be dreaming, ordinary unconsciousness is insufficient. A creature knocked unconscious by injury, poison or another effect is not assumed to be dreaming unless the relevant rule says otherwise."
+  ],
+  "REMEMBERING DREAMS": [
+   "A character normally remembers the broad events and strongest impressions of a supernatural dream after waking. Exact dialogue, written information, unfamiliar symbols and minor details may become confused or incomplete in the same way that ordinary memories can.",
+   "This does not automatically erase information deliberately learned within a Dreamscape. If a character read a name carved above a doorway, spoke with another dreamer or discovered that a creature feared silver, the character normally remembers that information. Individual effects may interfere with dream memory.",
+   "The Interpret Dream action from Chapter 4 can subsequently be used to analyse symbolism, repeated imagery, outside influence and other features whose significance was not apparent while the dream was occurring."
+  ],
+  "DREAMSCAPES": [
+   "A Dreamscape is a supernatural environment experienced through one or more minds. It may resemble a real location perfectly, reproduce a distorted memory, form an entirely impossible landscape or obey symbolic laws that would make no sense in the waking world.",
+   "A Dreamscape is not automatically another plane of existence. Most Dreamscapes are psychic environments sustained by consciousness or supernatural power. Some may overlap with, open into or exist partially within the Dimension of Dreams, the Shadescape or another plane, but such a connection must be established by the Dreamscape or effect that created it."
+  ],
+  "TYPES OF DREAMSCAPE": [
+   "**Personal Dreamscape:** A Dreamscape generated around one sleeping consciousness. The dreamer is normally its Anchor, even if something else has invaded or altered the dream.",
+   "**Shared Dreamscape:** Two or more minds experience the same environment. No participant automatically possesses greater control simply because the Dreamscape is shared.",
+   "**Persistent Dreamscape:** The environment continues to exist without any particular creature remaining asleep. Such places may possess their own inhabitants, geography and history.",
+   "**Intrusive Dreamscape:** An external creature, spell or psychic force imposes a Dreamscape upon another consciousness. The victim may or may not initially realise that they are dreaming.",
+   "These categories are not traits and may overlap. A personal Dreamscape invaded by a nightmare creature, for example, is both personal and intrusive."
+  ],
+  "ENTERING A DREAMSCAPE": [
+   "There are three fundamentally different ways to enter a Dreamscape.",
+   "**Mental Entry.** The creature's physical body remains within the waking world while its consciousness enters the Dreamscape. If sleeping, the body remains asleep. The creature creates a dream form within the Dreamscape.",
+   "**Physical Entry.** The creature, its equipment and anything it carries physically cross the boundary. Damage, expenditure of equipment and other consequences are real unless the effect says otherwise. Physical entry must always be explicitly stated.",
+   "**Projected Entry.** The creature projects consciousness into a Dreamscape while remaining awake or entranced. Projected Entry functions as Mental Entry unless the ability creating it states otherwise. The physical body remains behind and cannot act normally while projection is maintained."
+  ],
+  "DREAM FORMS & REFLECTED GEAR": [
+   "A creature entering mentally or through projection manifests a dream form. Unless another rule states otherwise, the dream form resembles the creature and uses its normal statistics: ability scores, HP maximum, DB, saves, Speed, skills, class abilities, spells and attacks.",
+   "The dream form manifests with Reflected Gear corresponding to the creature's normally worn and carried equipment. Weapons, armour, shields and other permanent equipment function normally within the Dreamscape, including their passive magical properties.",
+   "Ordinary ammunition required by a reflected weapon is available as part of its reflected form and is not deducted from the physical creature's ammunition. Consumables, charged items, limited use activated item abilities and costly material components are not duplicated as expendable resources. They can be used only if the effect specifically permits them or the creature entered physically.",
+   "Reflected Gear has no existence outside the Dreamscape and cannot be removed from it. Power Points, Conviction Points and expended Focus abilities retain their current state when a creature enters. Entering a Dreamscape is not a rest or resource reset."
+  ],
+  "TIME WITHIN A DREAMSCAPE": [
+   "Unless a Dreamscape states otherwise, time passes at the same rate inside the Dreamscape and in the waking world. A Dreamscape may possess an altered time rate, but this is a property of that particular Dreamscape rather than a universal feature of dreams.",
+   "Perceived memories, visions and transitions may represent much longer periods without consuming equivalent real time, but characters cannot exploit subjective time to gain additional Daily Preparations, recover PP, Refocus repeatedly, Craft items, train skills or obtain other mechanical benefits requiring actual elapsed time."
+  ],
+  "LUCIDITY & DREAM CONTROL": [
+   "A Dreamscape may be impossible without feeling impossible. A creature that consciously understands that it is within a supernatural Dreamscape is Lucid. Lucidity is a rules state, not a condition or trait.",
+   "Lucidity does not cause a Dreamscape to vanish and does not function as disbelief. Instead, it allows a creature to recognise that the environment may not obey waking reality and, where the Dreamscape permits it, deliberately impose its own will upon that environment.",
+   "Somnari possessing Dream Awareness automatically become Lucid whenever they enter a supernatural Dreamscape."
+  ],
+  "TEST THE DREAM": [
+   "**CONCENTRATE MENTAL**",
+   "**Action** 1 AP",
+   "**Requirements** You are within a Dreamscape and are not already Lucid.",
+   "You deliberately question the reality around you. Make a Mental Focus check against the Dreamscape DC.",
+   "**Critical** You become Lucid. You also recognise one immediately relevant peculiarity of the Dreamscape, such as an obvious Dream Law, evidence of outside control or unusual resistance to alteration.",
+   "**Success** You become Lucid.",
+   "**Partial** You recognise that something is seriously wrong. Gain a +2-circumstance bonus to your next Test the Dream check made before the end of your next turn.",
+   "**Failure** You accept the Dreamscape's apparent reality.",
+   "**Fumble** Your mind rationalises the contradictions completely. You cannot attempt Test the Dream again for 1 minute unless something dramatically changes around you.",
+   "A character explicitly told that they are dreaming by a creature they trust gains a +2-circumstance bonus to Test the Dream. The GM may grant the same bonus when a character directly witnesses something so contradictory to their memories that accepting it becomes particularly difficult. Lucidity lasts until the creature leaves the Dreamscape or an effect specifically suppresses it."
+  ],
+  "DREAMSCAPE LEVEL & DC": [
+   "Every mechanically significant Dreamscape has a Level and corresponding Level DC. If a Dreamscape is created directly by a spell, creature ability, haunt or similar effect, use the Level DC of the creature or effect responsible unless its description provides another value. Persistent Dreamscapes and other independent dream realms possess their own Level, determined by the GM.",
+   "The Dreamscape DC is used for Test the Dream, shaping the environment, understanding Dream Laws and overcoming supernatural resistance within the dream."
+  ],
+  "DREAMSCAPE STABILITY": [
+   "**Fluid (-2):** The environment changes readily in response to thought and expectation.",
+   "**Stable (+0):** The Dreamscape possesses a coherent identity but can still be influenced.",
+   "**Rigid (+2):** Powerful memories, magic or another will strongly reinforce its existing form.",
+   "**Locked (+5):** The Dreamscape aggressively resists alteration.",
+   "Apply the Stability modifier whenever a creature attempts to deliberately reshape the Dreamscape. Stability does not make ordinary actions more difficult; it matters only when a creature attempts to make the Dreamscape become something it currently is not."
+  ],
+  "DREAM AUTHORITY": [
+   "Lucidity and control are not the same thing. A Lucid creature understands that the environment is a dream. A creature possessing Dream Authority has a recognised claim over that dream.",
+   "Dream Authority may come from being the conscious Anchor of a personal Dreamscape, creating the Dreamscape through a spell or ability, possessing an ability that explicitly grants Authority, ruling a particular Dreamscape as a supernatural creature, or being designated as the controller of a persistent Dreamscape.",
+   "More than one creature may possess Dream Authority at the same time. A creature with Dream Authority gains a +2-circumstance bonus to Shape the Dream and may attempt Fundamental alterations that ordinary Lucid creatures cannot. Being the Anchor does not automatically make a creature Lucid."
+  ],
+  "SHAPE THE DREAM": [
+   "**CONCENTRATE DREAM MENTAL**",
+   "**Action** 2 AP",
+   "**Requirements** You are Lucid and can perceive the part of the Dreamscape you wish to alter.",
+   "Describe the change you are attempting and make a Mental Focus check against the Dreamscape DC, applying the Dreamscape's Stability modifier and any modifier for the scale of the alteration.",
+   "**Subtle (+0):** Change colours, clothing, local weather, a voice or smell; move or reshape an insignificant unattended object.",
+   "**Practical (+2):** Produce a mundane Level 0 tool or weapon; create or remove difficult terrain in one space; form a ladder, rope or small platform; create lesser cover; open an ordinary dream-door.",
+   "**Major (+5):** Create a bridge or staircase; reshape terrain; produce or remove standard cover; open a passage through an ordinary wall; substantially alter a room.",
+   "**Fundamental (+10):** Alter a Dream Law; create or destroy an Exit; rewrite basic geography; make another foundational change.",
+   "Only a creature possessing Dream Authority may attempt a Fundamental change unless a specific ability states otherwise.",
+   "**Critical** The alteration manifests exactly as intended and remains until deliberately changed, the relevant scene ends or the Dreamscape collapses.",
+   "**Success** The alteration manifests and lasts for 10 minutes or until deliberately changed.",
+   "**Partial** A limited or unstable version manifests. It lasts until the end of your next turn. The GM may reduce its size or effectiveness.",
+   "**Failure** The Dreamscape resists you and nothing changes.",
+   "**Fumble** The Dreamscape twists your intention. The GM creates a distorted, inconvenient or ironic version that lasts until the end of your next turn; you cannot Shape the Dream again until then.",
+   "Purely cosmetic alterations with no mechanical consequence may be permitted automatically in a Fluid or Stable Dreamscape at the GM's discretion."
+  ],
+  "LIMITS OF DREAM SHAPING": [
+   "Shape the Dream changes the environment; it does not grant omniscience or unrestricted supernatural abilities. Unless another ability specifically allows it, Shape the Dream cannot:",
+   "- directly alter another creature's body, statistics, HP, PP or conditions",
+   "- heal damage or restore expended resources",
+   "- read, erase or create memories",
+   "- create magical items, consumables or charged equipment",
+   "- reproduce a spell, class ability or creature ability",
+   "- create information the dreamer does not possess",
+   "- manufacture a correct password, map, key or solution merely because it would be convenient",
+   "- directly destroy a Dreamscape Anchor",
+   "- create effects that persist in the waking world"
+  ],
+  "RESIST SHAPING": [
+   "**CONCENTRATE MENTAL**",
+   "**Action** R; **Trigger** A creature you can perceive attempts to Shape the Dream within a Dreamscape over which you possess Dream Authority.",
+   "You impose your own will upon the existing form of the Dreamscape. The triggering creature must make its Shape the Dream check against the higher of the normal modified Dreamscape DC or your Mental Focus DC. A skill DC is 10 + your total modifier for that skill. You must spend your Reaction before the check is rolled. If several creatures Resist Shaping simultaneously, use only the highest applicable Mental Focus DC."
+  ],
+  "DREAM LAWS & ANCHORS": [
+   "Dreams do not need to obey waking physics, but important Dreamscapes should not behave randomly. A Dream Law is a rule that the Dreamscape consistently treats as true.",
+   "- Every locked door leads back to the room in which you began.",
+   "- Nobody can speak the name of the dead.",
+   "- Fire produces darkness instead of light.",
+   "- Anything dropped into water returns carrying a memory.",
+   "- Nobody can run while watching.",
+   "- Every staircase becomes longer when climbed.",
+   "- Shadows move several seconds before their owners.",
+   "- Blood falls upward.",
+   "- A creature that lies loses its face until it speaks the truth.",
+   "- The tower can only be reached by walking away from it.",
+   "Dream Laws are not illusions. They cannot be disbelieved using the Core illusion rules because, within that Dreamscape, they genuinely describe how reality functions. A Dreamscape normally has between zero and three significant Dream Laws, although particularly strange or powerful locations may possess more."
+  ],
+  "DISCERN DREAM LAW": [
+   "**CONCENTRATE MENTAL**",
+   "**Action** 1 minute",
+   "**Requirements** You are Lucid and have spent at least 1 minute observing the Dreamscape.",
+   "Make an Occultism or Dream Lore check against the Dreamscape DC.",
+   "**Critical** You identify two Dream Laws or, if fewer are present, all remaining Laws. You also gain a +2-circumstance bonus to the next check you make to exploit or resist one of those Laws.",
+   "**Success** You correctly identify one Dream Law.",
+   "**Partial** You recognise a recurring pattern or symbolic rule but do not yet understand it completely. The GM provides a meaningful clue.",
+   "**Failure** You cannot determine a reliable pattern.",
+   "**Fumble** You draw the wrong conclusion. The GM may provide a plausible but incorrect interpretation.",
+   "Discern Dream Law identifies consistent supernatural rules, not hidden creatures, secret doors or the motivations of whatever created the place."
+  ],
+  "ANCHORS": [
+   "Most Dreamscapes depend upon something that gives them continuity. This is their Anchor. The Anchor of a personal Dreamscape is commonly the sleeping creature whose mind created it. An intrusive Dreamscape might instead be anchored to a parasite, curse, magical object or invading entity. A persistent Dreamscape might be anchored to a location, collective memory, artefact or supernatural phenomenon rather than a living mind.",
+   "A Dreamscape can have more than one Anchor. Destroying or removing an Anchor does not always immediately destroy the Dreamscape. Losing its final Anchor commonly causes it to become unstable, begin collapsing or sever its connection to the waking world.",
+   "An Anchor is never automatically obvious. Within the Dreamscape it may appear symbolically: a sleeping child at the centre of an endless palace, a candle that cannot be extinguished, a tree whose roots pass through every room, a door that always remains behind the traveller or a perfectly ordinary person whom nobody else seems able to notice.",
+   "**DAMAGE, DEFEAT & WAKING**",
+   "A Dreamscape may not be physical, but that does not make it harmless. A sword driven through a dream form may not cut the sleeping body lying several miles away, yet the mind experiences the wound as real. The consequences depend first upon how the creature entered the Dreamscape."
+  ],
+  "DREAM HIT POINTS": [
+   "A creature entering through Mental Entry or Projected Entry does not expose its physical body directly to attacks within the dream. Instead, its dream form possesses Dream Hit Points.",
+   "- Dream HP begins equal to the creature's current physical HP.",
+   "- Maximum Dream HP equals the creature's normal maximum HP.",
+   "- Existing Temporary HP are duplicated as Dream Temporary HP.",
+   "- Existing conditions that logically affect the mind or dream form remain in effect.",
+   "After entry, Dream HP and physical HP are tracked separately. Damage inflicted within the Dreamscape reduces Dream HP unless an effect specifically states that it also harms the physical body. Healing received within a Dreamscape restores Dream HP rather than physical HP.",
+   "Only HP is separated. Power Points, Conviction Points, Focus abilities, spell uses and similar expendable resources remain shared. Temporary effects affecting HP, DR, DB, ability scores or other statistics continue to expire according to their normal duration. Entering or leaving a Dreamscape does not reset them."
+  ],
+  "DREAM DAMAGE & INJURY": [
+   "Dream forms use the creature's normal statistics when taking damage. DB, DR, resistances, immunities, weaknesses and other defensive abilities function normally where relevant. All normal damage types may exist within a dream.",
+   "Dream combat uses the normal Critical Hit and Critical Injury rules. Unless an effect specifically states otherwise, injuries suffered only by a dream form disappear when the creature leaves the Dreamscape. This includes physical injuries, Bleeding caused solely by dream wounds, lost or damaged dream limbs, damage to Reflected Gear and conditions created purely by the physical state of the dream form.",
+   "If a Mental or Projected dream form suffers an effect that would normally kill it outright, including a Death result on a Critical Injury table, the dream form is instead immediately reduced to 0 Dream HP and suffers Dream Defeat. An effect capable of actually killing a creature through its dream must explicitly say so. Physical entrants receive no such protection."
+  ],
+  "DREAM DEFEAT": [
+   "When a creature using Mental or Projected Entry is reduced to 0 Dream HP, it does not gain the normal Dying condition. Instead, it suffers Dream Defeat. The dream form collapses, dissolves, shatters, falls endlessly into darkness or otherwise ceases to function according to the character of the Dreamscape.",
+   "Unless something specifically prevents it, the creature is immediately expelled from the Dreamscape. The character awakens or returns to physical awareness, and its Dream HP cease to exist. Its physical HP are unchanged. A creature physically present within a Dreamscape instead uses the normal death and dying rules."
+  ],
+  "WAKING": [
+   "A creature participating through Mental Entry normally leaves the Dreamscape whenever its physical body genuinely awakens. Chapter 7 does not replace the existing rules for waking sleeping creatures. When the body wakes, the dream form disappears immediately, and anything carried only as Reflected Gear disappears with it."
+  ],
+  "WAKE YOURSELF": [
+   "**CONCENTRATE DREAM MENTAL**",
+   "**Action** 1 AP",
+   "**Requirements** You are Lucid and entered the Dreamscape through Mental or Projected Entry.",
+   "You deliberately withdraw your consciousness from the Dreamscape. In an ordinary Dreamscape, this action automatically succeeds. If the Dreamscape has the Binding property, attempt a Will saving throw against the Dreamscape DC.",
+   "**Critical** You immediately escape the Dreamscape.",
+   "**Success** You escape the Dreamscape.",
+   "**Partial** You remain within the Dreamscape but gain a +2-circumstance bonus to your next Wake Yourself attempt made before the end of your next turn.",
+   "**Failure** The Dreamscape holds you.",
+   "**Fumble** The Dreamscape draws your consciousness more deeply into itself. You cannot attempt Wake Yourself again until the end of your next turn."
+  ],
+  "BINDING DREAMSCAPES": [
+   "A Binding Dreamscape actively resists conscious attempts to leave. Binding does not automatically prevent external awakening. If another creature successfully wakes the sleeping body through normal means, Mental Entry still ends unless the effect responsible for the Dreamscape explicitly says otherwise."
+  ],
+  "TRAPPED MINDS": [
+   "Certain effects can separate a consciousness from its body's ordinary sleeping state. When such an effect specifically states that a mind is Trapped, simply waking or disturbing the body does not end the Dreamscape. A body whose mind is trapped normally remains Unconscious or in whatever condition created the effect.",
+   "A trapped consciousness may be freed by escaping through a Dreamscape Exit, overcoming a Binding Dreamscape, destroying or severing the relevant Anchor, ending the spell, curse or creature ability causing the entrapment, or another method specified by the effect. There is no universal Dispel or skill check that automatically frees a trapped mind."
+  ],
+  "THE UNATTENDED BODY": [
+   "Mental Entry does not protect the physical body. A character sleeping while exploring a Dreamscape is still physically present wherever they went to sleep. They may be moved, restrained, poisoned, attacked or killed normally. Damage inflicted upon the body affects physical HP rather than Dream HP.",
+   "If the body is reduced to 0 HP, the dream connection immediately ends, and the normal Death & Dying rules apply. If the physical body dies, the dream form immediately disappears and the creature dies. A Dreamscape is not an automatic means of surviving physical death."
+  ],
+  "PROJECTED ENTRY & INTERRUPTION": [
+   "Unless the effect enabling projection says otherwise, a creature's physical body is Unaware of its surroundings and cannot take normal actions while maintaining a projection. If the physical body takes damage, the projecting creature attempts a Level-Based Will saving throw. On a Success or better, the projection is maintained. On a Partial or worse, the projection ends immediately after the damage is resolved. If the body is reduced to 0 HP or becomes incapable of sustaining the projection, the projection ends automatically."
+  ],
+  "NIGHTMARE PROPERTY": [
+   "A dangerous dream created by the sleeping mind can contain monsters, battles and death without possessing any supernatural ability to harm the waking body. A Dreamscape with the Nightmare property is capable of carrying supernatural harm or distress back into waking consciousness.",
+   "The Nightmare property is not a trait. It does not automatically give effects the Mental, Fear, Sleep or Shadow traits."
+  ],
+  "NIGHTMARE BACKLASH": [
+   "When a creature using Mental or Projected Entry is reduced to 0 Dream HP within a Dreamscape possessing the Nightmare property, it is expelled normally but must immediately attempt a Will saving throw against the Dreamscape DC.",
+   "**Critical** You wrench yourself free before the nightmare can follow. You suffer no additional effect.",
+   "**Success** You take mental damage equal to the Dreamscape's Level.",
+   "**Partial** You take 1d6 + the Dreamscape's Level mental damage and become Frightened 1.",
+   "**Failure** You take 2d6 + the Dreamscape's Level mental damage, become Frightened 2, and your Fatigued condition increases by 1.",
+   "**Fumble** You take 2d6 + twice the Dreamscape's Level mental damage, become Frightened 3, and your Fatigued condition increases by 1.",
+   "Nightmare Backlash cannot itself inflict a Critical Injury unless the Nightmare specifically says otherwise. The mental damage is genuine damage suffered by the waking creature."
+  ],
+  "WAKING CONSEQUENCES": [
+   "Some Dreamscapes affect those who leave them even without causing Nightmare Backlash. Such effects are called Waking Consequences. Common examples include Disorientation, Terror, Exhaustion, Lingering Pain, Memory Loss, Marking, Compulsion and Dream Contagion. These are examples rather than automatic properties; a Dreamscape possesses a Waking Consequence only when its description says so."
+  ],
+  "CONDITIONS ON WAKING": [
+   "Unless otherwise specified, conditions created purely within the Dreamscape end when the creature leaves it. A creature does not awaken still Prone because it fell over inside the dream, Grabbed by a dream creature, Bleeding from a dreamed sword or physically Blinded because its dream eyes were destroyed. An effect that specifically targets the mind, emotions, soul or waking creature may state that its condition persists."
+  ],
+  "DREAMSCAPE COLLAPSE": [
+   "A Dreamscape may collapse if its final Anchor is destroyed or removed, the spell creating it ends, its creator dismisses it, a Dream Law causes its destruction or another specified trigger occurs. When an ordinary Dreamscape collapses, all creatures present through Mental or Projected Entry are immediately expelled.",
+   "Physical entrants are different. Every Dreamscape capable of Physical Entry should specify what happens to physical creatures if it is destroyed: return to the point of entry, expulsion through a surviving Exit, displacement into another realm or becoming stranded within a fragment of the collapsing Dreamscape."
+  ],
+  "REST & DREAMSCAPES": [
+   "Simply experiencing an ordinary or peaceful Dreamscape does not prevent a creature from receiving the normal benefits of sleep. A creature suffering Dream Defeat or Nightmare Backlash does not receive the benefits of the sleep during which the event occurred. A Dreamscape may also explicitly state that time spent within it is not restful. Subjective dreamtime never provides more rest than actually passes in the waking world."
+  ],
+  "BUILDING A DREAMSCAPE": [
+   "A Dreamscape should feel strange because its rules are different, not because the GM is changing those rules from moment to moment. Before characters enter an important Dreamscape, determine the forces that sustain it, the rules by which it operates and what happens if those forces are disturbed."
+  ],
+  "DREAMSCAPE LEVEL": [
+   "Every mechanically significant Dreamscape has a Level. The Level determines its Level DC and provides a benchmark when designing hazards, creatures, Nightmare Backlash and other effects originating from the Dreamscape itself. The Dreamscape's Level does not mean every creature or hazard within it must possess that Level."
+  ],
+  "DREAMSCAPE PROFILE": [
+   "**Name:** The Dreamscape's common or descriptive name.",
+   "**Level:** Dreamscape Level.",
+   "**Type:** Personal, Shared, Persistent and/or Intrusive.",
+   "**Stability:** Fluid, Stable, Rigid or Locked.",
+   "**Entry:** How creatures may enter.",
+   "**Anchor:** What sustains the Dreamscape.",
+   "**Authority:** Creatures possessing Dream Authority.",
+   "**Dream Laws:** Rules governing the Dreamscape.",
+   "**Properties:** Binding, Nightmare and other special properties.",
+   "**Exits:** How creatures normally leave.",
+   "**Waking Consequence:** Any effects carried into waking reality.",
+   "**Collapse:** What occurs if the Dreamscape ends.",
+   "**Inhabitants:** Significant creatures or manifestations."
+  ],
+  "CHOOSING STABILITY": [
+   "Fluid is appropriate for unstable personal dreams and freely manipulated spaces. Stable is the normal choice for deliberately created Dreamscapes. Rigid suits ancient persistent Dreamscapes, powerful Nightmares and environments dominated by a strong supernatural will. Locked Dreamscapes are almost as resistant to alteration as physical reality and should be unusual."
+  ],
+  "DESIGNING ANCHORS": [
+   "For each Anchor determine its Nature, Manifestation and Severance. An Anchor need not literally resemble its waking counterpart. A sleeping king might appear as a chained giant beneath his own palace; a cursed mirror could manifest as an endless black lake.",
+   "An Anchor should not normally be destroyed merely because a Lucid character declares that it disappears using Shape the Dream. The symbolic manifestation can be altered or damaged where appropriate, but severing the Anchor requires whatever procedure the Dreamscape specifies."
+  ],
+  "DESIGNING DREAM LAWS": [
+   "A good Dream Law creates a behaviour that characters can recognise, exploit or fear. It should be consistent enough to learn, visible enough to leave clues, consequential enough to matter and, where possible, exploitable by clever characters.",
+   "THE DEAD CANNOT ANSWER QUESTIONS.",
+   "Whenever a creature asks a dead person a direct question, the corpse's mouth fills with black water, and it cannot speak for 1 minute. The Law hinders investigation but once understood can be used to test whether an apparent corpse is truly dead."
+  ],
+  "DREAM PROPERTIES": [
+   "**Distorted Time:** Time passes at a rate different from the waking world. State the ratio. Altered dreamtime never creates extra Daily Preparations, natural healing or Refocus cycles unless explicitly stated.",
+   "**Sealed:** The Dreamscape has no functioning ordinary Exit. Wake Yourself may still function unless it is also Binding.",
+   "**Echoing:** Events occurring within the Dreamscape produce faint effects in the waking world. Echoes are ordinarily cosmetic unless a specific effect says otherwise.",
+   "**Mirrored:** A real location is reproduced within the Dreamscape. Changes within the Dreamscape do not automatically alter the physical location.",
+   "**Parasitic:** The Dreamscape requires living minds to sustain itself. If no suitable creature remains connected, the Dreamscape begins to collapse.",
+   "**Sentient:** The Dreamscape itself possesses awareness and may react through Dream Laws, hazards, environmental alterations or dedicated abilities.",
+   "**Contagious:** The Dreamscape can establish new connections through creatures that have experienced it. Transmission, saving throws and removal must be defined by the Dreamscape."
+  ],
+  "EXITS": [
+   "An Exit is a stable method of leaving a Dreamscape without simply awakening. Open Exits function whenever reached. Conditional Exits require a stated condition. Hidden Exits must be discovered. False Exits appear to offer escape but move travellers elsewhere; they should always provide some means of discovering their true nature."
+  ],
+  "DREAM INHABITANTS": [
+   "**Dream Echoes:** Manifestations created by the Dreamscape. They may use normal creature stat blocks but possess no independent existence outside it.",
+   "**Dreamers:** Actual creatures whose consciousness is represented within the Dreamscape.",
+   "**Intruders:** Independent supernatural creatures capable of entering Dreamscapes under their own power.",
+   "**Natives:** Real creatures existing only within a persistent Dreamscape. They may possess full memories, motives and independent existence despite having no waking body."
+  ],
+  "DREAM HAZARDS": [
+   "Dream hazards use the normal TRG Prime hazard framework where appropriate: Level, detection, disabling methods, saving throws, damage and consequences. The Dreamscape rules explain why the hazard can exist; they do not create a separate hazard system."
+  ],
+  "DREAMSCAPE ENCOUNTERS": [
+   "Combat within a Dreamscape uses the normal encounter rules unless a Dream Law or specific property changes them. Lucid characters may use Shape the Dream during an encounter to create cover, open alternate paths, alter terrain, produce ordinary tools or make more ambitious changes where Dream Authority permits. Because Shape the Dream costs 2 AP, using dream control in combat is a meaningful tactical choice rather than free manipulation."
+  ],
+  "DESIGNING NIGHTMARES": [
+   "A Nightmare should possess more identity than simply being a Dreamscape that causes Backlash. Ask what the Nightmare wants the dreamer to experience. Its motive should influence its Dream Laws, imagery, resistance to escape, victory condition and Waking Consequence."
+  ],
+  "DREAMSCAPE REWARDS": [
+   "Dreamscapes can provide Information, Access, Relationships, Psychic Imprints, explicitly real objects and normal Experience or Advancement. A sword casually created using Shape the Dream disappears on waking. A sword guarded for centuries by a Dreamscape whose Anchor is a physical relic might be entirely real. The difference should always be intentional.",
+   "**SAMPLE DREAMSCAPE: THE HOUSE WITH NO MORNING**",
+   "**Level:**5",
+   "**Type:** Personal, Intrusive",
+   "**Stability:** Rigid",
+   "**Entry:** Mental Entry; creatures sleeping within 30 feet of the Anchor may be drawn inside",
+   "**Anchor:** Mara Venn, a child trapped in supernatural sleep; within the Dreamscape she appears asleep behind a locked bedroom door",
+   "**Authority:** Mara Venn; the Ash Man",
+   "**Properties:** Binding, Nightmare, Mirrored",
+   "**Waking Consequence:** Nightmare Backlash; creatures suffering Failure or worse also remember the Ash Man's face incorrectly",
+   "**Collapse:** The Dreamscape collapses immediately if Mara awakens or the Ash Man is permanently expelled",
+   "The House with No Morning resembles the farmhouse in which Mara lives, but every window reveals the same moonlit field regardless of which direction it faces. There are no external doors. Every clock displays 3:17.",
+   "**MORNING NEVER COMES:** Any attempt to produce daylight causes every visible light source to extinguish. Magical light still functions but appears pale and casts unusually long shadows.",
+   "**THE ASH MAN CANNOT ENTER A ROOM WHILE SOMEONE IS SINGING:** This Law applies even if the singing is poor, whispered or wordless.",
+   "**EVERY CLOSED DOOR REMEMBERS WHERE IT WAS LAST OPENED:** Closing a door changes what lies beyond it to whichever room that door most recently opened into. Characters can deliberately exploit this to navigate the impossible house.",
+   "Mara appears asleep in her bedroom, but the bedroom cannot initially be reached. The locked door visible throughout the Dreamscape is only the symbolic manifestation of the Anchor. The actual means of severing the Nightmare is persuading Mara that the Ash Man is not her dead father.",
+   "The Ash Man is an Intruder possessing Dream Authority. Whenever nobody within the Dreamscape can see him, he may cause one ordinary doorway to open into any room within the house. If defeated in combat, he dissolves into ash but reforms after 10 minutes unless Mara rejects him.",
+   "The front door becomes an Open Exit only after Mara awakens within the Dreamscape. Opening it reveals dawn. Any Mental entrants passing through awaken normally."
+  ],
+  "TRAVEL & CONNECTIONS": [
+   "Some Dreamscapes are shared between several minds, touch persistent psychic locations, intersect with another creature's dreams or possess routes leading beyond the consciousness that first created them. Such connections are supernatural features of specific Dreamscapes. A character cannot simply walk from one creature's dream into another's without an ability, route or phenomenon that makes such travel possible."
+  ],
+  "DREAM CONNECTIONS": [
+   "A Dream Connection is a supernatural link between a Dreamscape and another location: another Dreamscape, the dream of another sleeper, a persistent psychic realm, a physical location, the Dimension of Dreams, the Shadescape or another plane. A Connection does not automatically function as an Exit; it allows interaction, while an Exit allows travel."
+  ],
+  "SHARED DREAMSCAPES": [
+   "Participants in a Shared Dreamscape can normally see, hear and interact as though physically present. They do not automatically share thoughts, memories, emotions, skills, senses, knowledge or Dream Authority. Shared dreaming is meeting in the same place, not merging minds.",
+   "When an existing spell or ability creates a Shared Dream with explicit limitations, those limitations override the general Dreamscape rules. Chapter 7 does not grant additional capabilities merely because the effect is classified as a Dreamscape."
+  ],
+  "ASTRAL CONCLAVE": [
+   "The Core Astral Conclave spell creates a shared dream realm for willing sleeping creatures. Under these rules it counts as a Shared Dreamscape for interactions with Chapter 7, but the spell otherwise remains exactly as written. It does not automatically grant Dream Authority, Shape the Dream, dream combat or access to other Dreamscapes."
+  ],
+  "ENTERING ANOTHER CREATURE'S DREAM": [
+   "Entering another creature's Dreamscape is a significant supernatural intrusion and cannot normally be achieved with a skill check alone. An ability permitting dream entry must specify range, whether the target must be asleep or willing, the type of entry, whether the target becomes aware and what happens if the target wakes.",
+   "Entering another creature's dream does not grant access to that creature's memories. A dream may contain memories because the dreamer is thinking about them, but the intruder cannot simply search the dreamer's mind as though browsing an archive."
+  ],
+  "DREAM PRIVACY": [
+   "Even inside another creature's personal Dreamscape, an intruder perceives only what the Dreamscape actually manifests. Dream imagery is evidence, not perfect memory. A book on a dream-shelf does not contain knowledge the dreamer never possessed merely because somebody opens it."
+  ],
+  "DREAM ROUTES": [
+   "Some persistent Dreamscapes contain stable routes connecting them to other dreams or supernatural realms. A Dream Route should specify Destination, Access, Navigation, Travel Time and Failure.",
+   "Where the destination is not automatic, navigating a Dream Route normally requires Dream Lore, Occultism or another skill appropriate to the route against its Level DC.",
+   "**Critical** You reach the intended destination and identify one useful feature of the route or destination before arrival.",
+   "**Success** You reach the intended destination.",
+   "**Partial** You reach the destination, but the journey introduces a complication determined by the route.",
+   "**Failure** You arrive at the wrong connected destination or return to where you began.",
+   "**Fumble** You become lost within the route and encounter a Dream Hazard, hostile Dreamscape or other significant complication."
+  ],
+  "DISTANCE IN DREAMS": [
+   "Dream Connections do not necessarily respect physical distance. Two sleepers on opposite sides of the world might occupy the same Shared Dreamscape, while two creatures sleeping beside one another may remain completely isolated. Dream distance is measured through connections, not miles."
+  ],
+  "PHYSICAL TRAVEL": [
+   "Mental Entry moves consciousness, not flesh. Leaving one Dreamscape through another creature's dream does not transport the traveller's sleeping body. Physical transportation requires Physical Entry, a spell or supernatural ability explicitly transporting the body, an Exit specifically capable of transferring physical creatures, or another effect that clearly says it does so."
+  ],
+  "PHYSICAL DREAM PORTALS": [
+   "Rare Dreamscapes may contain Physical Dream Portals: stable supernatural thresholds through which real matter can pass. Such portals may be permanent, conditional, one-way or linked to an Anchor. A physical portal should always specify what happens if it closes while creatures remain on the other side."
+  ],
+  "THE DIMENSION OF DREAMS": [
+   "The Dimension of Dreams is a supernatural realm associated with sleeping consciousness, imagination and the collective activity of dreaming minds. It is distinct from an individual Dreamscape.",
+   "Most ordinary dreams and many supernatural Dreamscapes exist without transporting a creature to the Dimension of Dreams. However, some Dreamscapes connect to, overlap with or exist within the Dimension. Persistent Dreamscapes are particularly likely to possess such connections, and powerful dream travellers may use the Dimension as a route between otherwise separate Dreamscapes.",
+   "The boundary between the Material Plane and the Dimension of Dreams can become thin. A Dreamscape connected to the Dimension should state this explicitly. Entering an ordinary Dreamscape does not automatically grant access to the Dimension, and leaving a Dreamscape does not automatically place a traveller there."
+  ],
+  "DREAMSCAPES & THE ETHEREAL TRADITION": [
+   "Psychic magic in Dreams & Shadows primarily uses the existing Ethereal tradition, but this does not mean every Dreamscape is physically located upon an Ethereal plane. Ethereal magic is particularly suited to creating and manipulating Dream Connections because it already governs effects associated with consciousness, thought and psychic influence."
+  ],
+  "DREAMSCAPES & THE SHADESCAPE": [
+   "Dreams and shadows frequently touch one another, but they are not the same phenomenon. A Dreamscape is an environment sustained through consciousness or supernatural dream power. The Shadescape is a genuine extraplanar realm. A Dreamscape may touch the Shadescape where a sleeper has a powerful connection to shadow, a Nightmare originated there, a shadow-being influences the dream, a spell deliberately links the two or a boundary has become unusually thin."
+  ],
+  "CROSSING BETWEEN DREAM & SHADOW": [
+   "A Dreamscape connected to the Shadescape may possess an Exit leading there. A Mental entrant cannot normally emerge physically into the Shadescape unless the effect enabling the crossing specifically provides a body or transports the original one. The effect must identify whether the crossing creates a Dream Projection, uses the Shadescape as a Dream Route, or physically translates the traveller."
+  ],
+  "PLANAR DREAMSCAPES": [
+   "Some Dreamscapes genuinely exist within or overlap another plane. A Planar Dreamscape possesses all normal Dreamscape rules but also inherits relevant properties of the plane containing it. Its profile should distinguish Dream Features from Planar Features so that Shape the Dream cannot erase genuine geography merely because it is perceived through dream imagery."
+  ],
+  "DREAMSCAPE OVERLAP": [
+   "Occasionally two Dreamscapes occupy the same psychic space. In an Overlap, each may retain its own Stability, Dream Laws, Anchors and Authority. Where Laws conflict, a useful default is that the higher-Level Dreamscape takes precedence, although direct contests between creatures possessing Dream Authority may change that balance."
+  ],
+  "DREAM CONTAGION": [
+   "A Dreamscape possessing the Contagious property may establish a new connection through creatures that have experienced it. The description must specify how transmission occurs, when a new victim becomes connected, whether a saving throw applies and how the connection can be broken."
+  ],
+  "DREAM BEACONS": [
+   "A Dream Beacon makes a particular Dreamscape easier to find from elsewhere. Examples include an object belonging to the sleeper, a psychic crystal, a true name, an item strongly associated with a memory or a shrine within a persistent Dreamscape. When an ability allows a traveller to search for or navigate toward a Dreamscape, possessing an appropriate Dream Beacon normally provides a +2-circumstance bonus. A Beacon does not create the ability to enter dreams on its own."
+  ],
+  "FOLLOW THE DREAM": [
+   "**CONCENTRATE DREAM MENTAL**",
+   "**Action** Reaction",
+   "**Trigger** A creature you can perceive leaves your Dreamscape through a Dream Connection you are capable of using.",
+   "**Requirements** You are Lucid.",
+   "Attempt Dream Lore or Occultism against the Level DC of the connection.",
+   "**Critical** You follow immediately and arrive aware of the destination's nature before fully manifesting.",
+   "**Success** You follow the creature through the connection.",
+   "**Partial** You follow but arrive Disoriented and become Dazed 1 until the end of your next turn.",
+   "**Failure** The connection closes before you can follow.",
+   "**Fumble** You lose the route and are diverted into another connected Dreamscape or Dream Route at the GM's discretion."
+  ]
+ },
+ "actions": {
+  "testTheDream": {
+   "traits": "CONCENTRATE MENTAL",
+   "meta": [
+    "**Action** 1 AP",
+    "**Requirements** You are within a Dreamscape and are not already Lucid."
+   ],
+   "text": [
+    "You deliberately question the reality around you. Make a Mental Focus check against the Dreamscape DC."
+   ],
+   "outcomes": {
+    "critical": "You become Lucid. You also recognise one immediately relevant peculiarity of the Dreamscape, such as an obvious Dream Law, evidence of outside control or unusual resistance to alteration.",
+    "success": "You become Lucid.",
+    "partial": "You recognise that something is seriously wrong. Gain a +2-circumstance bonus to your next Test the Dream check made before the end of your next turn.",
+    "failure": "You accept the Dreamscape's apparent reality.",
+    "fumble": "Your mind rationalises the contradictions completely. You cannot attempt Test the Dream again for 1 minute unless something dramatically changes around you."
+   },
+   "after": [
+    "A character explicitly told that they are dreaming by a creature they trust gains a +2-circumstance bonus to Test the Dream. The GM may grant the same bonus when a character directly witnesses something so contradictory to their memories that accepting it becomes particularly difficult. Lucidity lasts until the creature leaves the Dreamscape or an effect specifically suppresses it."
+   ],
+   "name": "Test the Dream"
+  },
+  "shapeTheDream": {
+   "traits": "CONCENTRATE DREAM MENTAL",
+   "meta": [
+    "**Action** 2 AP",
+    "**Requirements** You are Lucid and can perceive the part of the Dreamscape you wish to alter."
+   ],
+   "text": [
+    "Describe the change you are attempting and make a Mental Focus check against the Dreamscape DC, applying the Dreamscape's Stability modifier and any modifier for the scale of the alteration.",
+    "**Subtle (+0):** Change colours, clothing, local weather, a voice or smell; move or reshape an insignificant unattended object.",
+    "**Practical (+2):** Produce a mundane Level 0 tool or weapon; create or remove difficult terrain in one space; form a ladder, rope or small platform; create lesser cover; open an ordinary dream-door.",
+    "**Major (+5):** Create a bridge or staircase; reshape terrain; produce or remove standard cover; open a passage through an ordinary wall; substantially alter a room.",
+    "**Fundamental (+10):** Alter a Dream Law; create or destroy an Exit; rewrite basic geography; make another foundational change.",
+    "Only a creature possessing Dream Authority may attempt a Fundamental change unless a specific ability states otherwise."
+   ],
+   "outcomes": {
+    "critical": "The alteration manifests exactly as intended and remains until deliberately changed, the relevant scene ends or the Dreamscape collapses.",
+    "success": "The alteration manifests and lasts for 10 minutes or until deliberately changed.",
+    "partial": "A limited or unstable version manifests. It lasts until the end of your next turn. The GM may reduce its size or effectiveness.",
+    "failure": "The Dreamscape resists you and nothing changes.",
+    "fumble": "The Dreamscape twists your intention. The GM creates a distorted, inconvenient or ironic version that lasts until the end of your next turn; you cannot Shape the Dream again until then."
+   },
+   "after": [
+    "Purely cosmetic alterations with no mechanical consequence may be permitted automatically in a Fluid or Stable Dreamscape at the GM's discretion."
+   ],
+   "name": "Shape the Dream"
+  },
+  "resistShaping": {
+   "traits": "CONCENTRATE MENTAL",
+   "meta": [
+    "**Action** R; **Trigger** A creature you can perceive attempts to Shape the Dream within a Dreamscape over which you possess Dream Authority."
+   ],
+   "text": [
+    "You impose your own will upon the existing form of the Dreamscape. The triggering creature must make its Shape the Dream check against the higher of the normal modified Dreamscape DC or your Mental Focus DC. A skill DC is 10 + your total modifier for that skill. You must spend your Reaction before the check is rolled. If several creatures Resist Shaping simultaneously, use only the highest applicable Mental Focus DC."
+   ],
+   "outcomes": {},
+   "after": [],
+   "name": "Resist Shaping"
+  },
+  "discernDreamLaw": {
+   "traits": "CONCENTRATE MENTAL",
+   "meta": [
+    "**Action** 1 minute",
+    "**Requirements** You are Lucid and have spent at least 1 minute observing the Dreamscape."
+   ],
+   "text": [
+    "Make an Occultism or Dream Lore check against the Dreamscape DC."
+   ],
+   "outcomes": {
+    "critical": "You identify two Dream Laws or, if fewer are present, all remaining Laws. You also gain a +2-circumstance bonus to the next check you make to exploit or resist one of those Laws.",
+    "success": "You correctly identify one Dream Law.",
+    "partial": "You recognise a recurring pattern or symbolic rule but do not yet understand it completely. The GM provides a meaningful clue.",
+    "failure": "You cannot determine a reliable pattern.",
+    "fumble": "You draw the wrong conclusion. The GM may provide a plausible but incorrect interpretation."
+   },
+   "after": [
+    "Discern Dream Law identifies consistent supernatural rules, not hidden creatures, secret doors or the motivations of whatever created the place."
+   ],
+   "name": "Discern Dream Law"
+  },
+  "wakeYourself": {
+   "traits": "CONCENTRATE DREAM MENTAL",
+   "meta": [
+    "**Action** 1 AP",
+    "**Requirements** You are Lucid and entered the Dreamscape through Mental or Projected Entry."
+   ],
+   "text": [
+    "You deliberately withdraw your consciousness from the Dreamscape. In an ordinary Dreamscape, this action automatically succeeds. If the Dreamscape has the Binding property, attempt a Will saving throw against the Dreamscape DC."
+   ],
+   "outcomes": {
+    "critical": "You immediately escape the Dreamscape.",
+    "success": "You escape the Dreamscape.",
+    "partial": "You remain within the Dreamscape but gain a +2-circumstance bonus to your next Wake Yourself attempt made before the end of your next turn.",
+    "failure": "The Dreamscape holds you.",
+    "fumble": "The Dreamscape draws your consciousness more deeply into itself. You cannot attempt Wake Yourself again until the end of your next turn."
+   },
+   "after": [],
+   "name": "Wake Yourself"
+  },
+  "followTheDream": {
+   "traits": "CONCENTRATE DREAM MENTAL",
+   "meta": [
+    "**Action** Reaction",
+    "**Requirements** You are Lucid."
+   ],
+   "text": [
+    "**Trigger** A creature you can perceive leaves your Dreamscape through a Dream Connection you are capable of using.",
+    "Attempt Dream Lore or Occultism against the Level DC of the connection."
+   ],
+   "outcomes": {
+    "critical": "You follow immediately and arrive aware of the destination's nature before fully manifesting.",
+    "success": "You follow the creature through the connection.",
+    "partial": "You follow but arrive Disoriented and become Dazed 1 until the end of your next turn.",
+    "failure": "The connection closes before you can follow.",
+    "fumble": "You lose the route and are diverted into another connected Dreamscape or Dream Route at the GM's discretion."
+   },
+   "after": [],
+   "name": "Follow the Dream"
+  }
+ },
+ "ladders": {
+  "nightmareBacklash": {
+   "lead": [
+    "When a creature using Mental or Projected Entry is reduced to 0 Dream HP within a Dreamscape possessing the Nightmare property, it is expelled normally but must immediately attempt a Will saving throw against the Dreamscape DC."
+   ],
+   "outcomes": {
+    "critical": "You wrench yourself free before the nightmare can follow. You suffer no additional effect.",
+    "success": "You take mental damage equal to the Dreamscape's Level.",
+    "partial": "You take 1d6 + the Dreamscape's Level mental damage and become Frightened 1.",
+    "failure": "You take 2d6 + the Dreamscape's Level mental damage, become Frightened 2, and your Fatigued condition increases by 1.",
+    "fumble": "You take 2d6 + twice the Dreamscape's Level mental damage, become Frightened 3, and your Fatigued condition increases by 1."
+   },
+   "after": [
+    "Nightmare Backlash cannot itself inflict a Critical Injury unless the Nightmare specifically says otherwise. The mental damage is genuine damage suffered by the waking creature."
+   ]
+  },
+  "dreamRoutes": {
+   "lead": [
+    "Some persistent Dreamscapes contain stable routes connecting them to other dreams or supernatural realms. A Dream Route should specify Destination, Access, Navigation, Travel Time and Failure.",
+    "Where the destination is not automatic, navigating a Dream Route normally requires Dream Lore, Occultism or another skill appropriate to the route against its Level DC."
+   ],
+   "outcomes": {
+    "critical": "You reach the intended destination and identify one useful feature of the route or destination before arrival.",
+    "success": "You reach the intended destination.",
+    "partial": "You reach the destination, but the journey introduces a complication determined by the route.",
+    "failure": "You arrive at the wrong connected destination or return to where you began.",
+    "fumble": "You become lost within the route and encounter a Dream Hazard, hostile Dreamscape or other significant complication."
+   },
+   "after": []
+  }
+ }
+}

@@ -7,16 +7,20 @@
  */
 import { registerContent } from "../module/registration.mjs";
 import { onActionResolvedB1, onRepairResolvedB1, onDamageAppliedB1, onTurnEndedB1 } from "../module/block1-automations.mjs";
+import {
+  listenSocket, onActionAttempt, onActionResolved, onDamageApplied, onEffectCreated, onPreUpdateItem, onTokenMoved, openPanel, followTheDream
+} from "../module/dreamscape-workflow.mjs";
 
 const MODULE_ID = "trg-dreams-and-shadows";
-export const REQUIRED_SYSTEM = "3.721.42";
+export const REQUIRED_SYSTEM = "3.721.46";
 
 Hooks.on("trgPrime.registerContent", (api) => registerContent(api, MODULE_ID));
 
 Hooks.once("ready", () => {
+  listenSocket();
   const have = String(game.system?.version ?? "0");
   if (foundry.utils.isNewerVersion(REQUIRED_SYSTEM, have)) {
-    ui.notifications.warn(`Dreams & Shadows needs TRG Prime ${REQUIRED_SYSTEM} or later (this world runs ${have}): the fall halving and the Fruga's Aid will not work.`, { permanent: true });
+    ui.notifications.warn(`Dreams & Shadows needs TRG Prime ${REQUIRED_SYSTEM} or later (this world runs ${have}): the fall halving, the Fruga's Aid and the Dreamscapes will not work.`, { permanent: true });
   }
 });
 
@@ -28,3 +32,24 @@ Hooks.on("trgPrimeActionResolved", (ctx) => {
 });
 Hooks.on("trgPrimeDamageApplied", (ctx) => { onDamageAppliedB1(ctx).catch(b1("Goblin Defiance")); });
 Hooks.on("trgPrimeTurnEnded", (ctx) => { onTurnEndedB1(ctx).catch(b1("Goblin Defiance's end")); });
+
+// Block 2a: the Dreamscape engine (Chapter 7).
+const b2 = (what) => (err) => console.warn(`Dreams & Shadows | ${what}`, err);
+Hooks.on("trgPrimeActionAttempt", (attempt) => onActionAttempt(attempt));
+Hooks.on("trgPrimeActionResolved", (ctx) => { onActionResolved(ctx).catch(b2("Dreamscape action")); });
+Hooks.on("trgPrimeDamageApplied", (ctx) => { onDamageApplied(ctx).catch(b2("the body struck")); });
+Hooks.on("createActiveEffect", (effect) => { onEffectCreated(effect).catch(b2("dream-only condition")); });
+Hooks.on("preUpdateItem", (item, changes) => onPreUpdateItem(item, changes));
+Hooks.on("updateToken", (doc, changes) => { onTokenMoved(doc, changes).catch(b2("Dreamscape Exit")); });
+Hooks.on("getSceneControlButtons", (controls) => {
+  if (!game.user?.isGM) return;
+  const tokens = controls?.tokens ?? (Array.isArray(controls) ? controls.find((c) => c.name === "token" || c.name === "tokens") : null);
+  if (!tokens) return;
+  const tool = { name: "dsDreamscapes", title: "Dreamscapes (Dreams & Shadows)", icon: "fa-solid fa-moon", button: true, order: 99, onChange: () => openPanel(), onClick: () => openPanel() };
+  if (Array.isArray(tokens.tools)) tokens.tools.push(tool); else tokens.tools.dsDreamscapes = tool;
+});
+Hooks.on("renderChatMessageHTML", (message, html) => {
+  for (const button of html.querySelectorAll?.("[data-ds-follow]") ?? []) {
+    button.addEventListener("click", () => followTheDream(button.dataset.dsFollow, button.dataset.dsRegion).catch(b2("Follow the Dream")));
+  }
+});

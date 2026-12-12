@@ -10,7 +10,7 @@
     "level": 0,
     "prerequisites": "",
     "active": true,
-    "description": "<p>DREAM FOCUS MENTAL</p>\n<p><strong>Action</strong> R; <strong>Trigger</strong> You fail a saving throw against a Dream or Sleep effect, or against another effect originating within a Dreamscape.</p>\n<p>Your consciousness recoils from the intrusion. Reroll the triggering saving throw and use the new result.</p>\n<p><em>Offered automatically: when you fail a saving throw against an effect with the Dream or Sleep trait, a prompt offers Lucid Awakening (reaction, Focus): reroll and use the new result.</em></p>\n<p><em>Coming in Block 2a: the same offer for any effect originating within a Dreamscape.</em></p>",
+    "description": "<p>DREAM FOCUS MENTAL</p>\n<p><strong>Action</strong> R; <strong>Trigger</strong> You fail a saving throw against a Dream or Sleep effect, or against another effect originating within a Dreamscape.</p>\n<p>Your consciousness recoils from the intrusion. Reroll the triggering saving throw and use the new result.</p>\n<p><em>Offered automatically: when you fail a saving throw against an effect with the Dream or Sleep trait, a prompt offers Lucid Awakening (reaction, Focus): reroll and use the new result.</em></p>\n<p><em>Offered too for any saving throw you fail while in a Dreamscape (Block 2a).</em></p>",
     "usesPerDay": "",
     "bonusUses": 0,
     "usesValue": 1,

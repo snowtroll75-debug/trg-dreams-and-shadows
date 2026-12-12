@@ -1,0 +1,789 @@
+/**
+ * Dreams & Shadows — Block 2a: the Dreamscape engine (Chapter 7), the
+ * Foundry side. The rules are in dreamscape.mjs; the book's text in
+ * block2a-text.mjs. Core 3.721.46's seams carry it:
+ *   - registerDamageRoute: a blow, heal or Death critical meant for a dream
+ *     token is answered here, on Dream HP, before temporary HP;
+ *   - registerItemUseRefusal: a dream form uses no consumable, charged item or
+ *     limited-use activation (Q7);
+ *   - shownWhen: the Dream actions are on the sheet only in a Dreamscape;
+ *   - flags["trg-prime"].restDenied: Dream Defeat or Backlash costs the rest (Q6).
+ *
+ * THE DREAM FORM (Graham's Q1): a linked token of the character on the
+ * Dreamscape's scene. The character's flag `trg-dreams-and-shadows.dream`
+ * holds { sceneId, tokenUuid, bodyTokenUuid, entry, hp, max, temp, lucid,
+ * projectionDC, locks }. One actor, so what tells the dream from the body is
+ * the TOKEN a blow is for (the core works it out on the applying client).
+ *
+ * Tokens are created and deleted on the GM's client (a player may not):
+ * `asGM` runs an operation there through the module socket.
+ */
+import {
+  MODULE_ID, SCENE_FLAG, STATE_FLAG, FORM_FLAG, DREAM_MADE_FLAG, SCALES, STABILITY,
+  normaliseProfile, dreamscapeDC, hasProperty, holdsAuthority, shapeDC, shapeRefusal, shapeDuration,
+  skillDC, dreamHPAtEntry, dreamDamage, dreamHeal, backlashPlan, bookDegree, projectionHolds, wakeOutcome,
+  lawsRevealed, nextLaws, showsTest, showsLucid, showsWake, dreamOnlyEffects
+} from "./dreamscape.mjs";
+import { BOOK_B2A } from "./block2a-text.mjs";
+
+const SYSTEM_ID = "trg-prime";
+const SOCKET = `module.${MODULE_ID}`;
+const KEEP_FLAG = "keep";
+
+/* ------------------------------------------------------------------ */
+/* Small helpers                                                         */
+/* ------------------------------------------------------------------ */
+
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;" })[c]);
+const p = (html) => `<p style="margin:2px 0">${html}</p>`;
+const worldTime = () => Number(globalThis.game?.time?.worldTime ?? 0);
+function helpers() {
+  const h = globalThis.game?.trgPrime?.modules?.helpers;
+  if (!h) throw new Error("Dreams & Shadows: TRG Prime's module helpers are not available.");
+  return h;
+}
+const isActiveGM = () => Boolean(game.user?.isGM && (!game.users?.activeGM || game.users.activeGM === game.user));
+
+export function stateOf(actor) {
+  const s = actor?.getFlag?.(MODULE_ID, STATE_FLAG);
+  return s && typeof s === "object" && s.sceneId ? s : null;
+}
+export function profileOf(scene) {
+  return normaliseProfile(scene?.getFlag?.(MODULE_ID, SCENE_FLAG) ?? null);
+}
+const sceneOf = (state) => (state ? game.scenes?.get(state.sceneId) ?? null : null);
+const profileFor = (actor) => profileOf(sceneOf(stateOf(actor)));
+const own = (actor, name) => Array.from(actor?.items ?? []).find((i) => String(i.name).trim().toLowerCase() === name.toLowerCase()) ?? null;
+
+async function card(actor, title, lines, { whisperGM = false, whisperOwners = false } = {}) {
+  if (!lines.length) return null;
+  const data = {
+    speaker: ChatMessage.getSpeaker({ actor }),
+    content: `<div class="trg-prime trg-check-card"><header class="check-header"><div class="check-heading"><span class="check-actor">${esc(actor?.name)}</span><h3>${esc(title)}</h3></div></header>${lines.join("")}</div>`
+  };
+  if (whisperGM) data.whisper = ChatMessage.getWhisperRecipients("GM").map((u) => u.id);
+  if (whisperOwners) {
+    const owners = game.users.filter((u) => u.isGM || actor?.testUserPermission?.(u, "OWNER")).map((u) => u.id);
+    data.whisper = owners;
+  }
+  return ChatMessage.create(data);
+}
+
+async function setState(actor, next) {
+  if (next) return actor.setFlag(MODULE_ID, STATE_FLAG, next);
+  return actor.unsetFlag(MODULE_ID, STATE_FLAG);
+}
+async function patchState(actor, patch) {
+  const s = stateOf(actor);
+  if (!s) return null;
+  const next = { ...s, ...patch };
+  if (actor.isOwner) await setState(actor, next);
+  else await asGM("patchState", { actorUuid: actor.uuid, patch });
+  return next;
+}
+
+/** The end of "your next turn": the round after this one, or six seconds out of combat. */
+function untilNextTurnEnd() {
+  const c = game.combat;
+  return c?.started ? { combatId: c.id, round: Number(c.round) + 1 } : { at: worldTime() + 6 };
+}
+function lockHolds(lock) {
+  if (!lock) return false;
+  if (lock.combatId) {
+    const c = game.combats?.get(lock.combatId);
+    return Boolean(c?.started && Number(c.round) <= Number(lock.round));
+  }
+  return worldTime() < Number(lock.at ?? 0);
+}
+
+/* ------------------------------------------------------------------ */
+/* The GM's operations, over the socket                                  */
+/* ------------------------------------------------------------------ */
+
+const pending = new Map();
+const GM_OPS = {
+  enter: async ({ tokenUuid, actorUuid, sceneId, entry, lucid, projectionDC, source }) => {
+    const token = tokenUuid ? await fromUuid(tokenUuid) : null;
+    const actor = token?.actor ?? (actorUuid ? await fromUuid(actorUuid) : null);
+    return enterDreamscapeHere(actor, token, game.scenes.get(sceneId), { entry, lucid, projectionDC, source });
+  },
+  leave: async ({ actorUuid, reason, defeat }) => leaveDreamscapeHere(await fromUuid(actorUuid), { reason, defeat }),
+  move: async ({ actorUuid, sceneId, critical }) => moveDreamFormHere(await fromUuid(actorUuid), game.scenes.get(sceneId), { critical }),
+  patchState: async ({ actorUuid, patch }) => {
+    const actor = await fromUuid(actorUuid);
+    const s = stateOf(actor);
+    if (s) await setState(actor, { ...s, ...patch });
+    return true;
+  },
+  discoverLaws: async ({ sceneId, indices, actorId }) => {
+    const scene = game.scenes.get(sceneId);
+    const raw = foundry.utils.deepClone(scene?.getFlag(MODULE_ID, SCENE_FLAG) ?? null);
+    const profile = normaliseProfile(raw);
+    if (!profile) return false;
+    for (const i of indices) if (profile.laws[i] && !profile.laws[i].discoveredBy.includes(actorId)) profile.laws[i].discoveredBy.push(actorId);
+    await scene.setFlag(MODULE_ID, SCENE_FLAG, { ...raw, laws: profile.laws });
+    return true;
+  }
+};
+
+export async function asGM(op, data) {
+  if (game.user.isGM) return GM_OPS[op](data);
+  if (!game.users.activeGM) {
+    ui.notifications.warn("Dreams & Shadows: the GM must be connected for this.");
+    return null;
+  }
+  const id = foundry.utils.randomID();
+  return new Promise((resolve) => {
+    pending.set(id, resolve);
+    game.socket.emit(SOCKET, { op, data, id, from: game.user.id });
+    setTimeout(() => { if (pending.has(id)) { pending.delete(id); resolve(null); } }, 15000);
+  });
+}
+
+export function listenSocket() {
+  game.socket.on(SOCKET, async (msg) => {
+    if (msg?.reply) {
+      if (msg.to !== game.user.id) return;
+      const done = pending.get(msg.id);
+      if (done) { pending.delete(msg.id); done(msg.result ?? null); }
+      return;
+    }
+    if (!isActiveGM() || !GM_OPS[msg?.op]) return;
+    let result = null;
+    try { result = await GM_OPS[msg.op](msg.data ?? {}); } catch (err) { console.error(`Dreams & Shadows | ${msg.op}`, err); }
+    game.socket.emit(SOCKET, { reply: true, id: msg.id, to: msg.from, result: result === undefined ? null : JSON.parse(JSON.stringify(result ?? null)) });
+  });
+}
+
+/* ------------------------------------------------------------------ */
+/* Entering, leaving, moving                                             */
+/* ------------------------------------------------------------------ */
+
+function dreamTokenName(actor, state) {
+  return `${actor.name} (Dream ${state.hp}/${state.max}${state.temp ? ` +${state.temp}` : ""})`;
+}
+
+function entryPoint(scene, index) {
+  const d = scene.dimensions;
+  const g = Number(scene.grid?.size ?? 100);
+  return { x: Math.round(d.sceneX + d.sceneWidth / 2 - g / 2 + (index % 4) * g), y: Math.round(d.sceneY + d.sceneHeight / 2 - g / 2 + Math.floor(index / 4) * g) };
+}
+
+/**
+ * ENTER (GM). Mental or Projected: a linked dream token on the Dreamscape's
+ * scene, Dream HP from the body, Lucid at once for Dream Awareness or a
+ * Dreamscape whose participants "count as Lucid". Physical: the token itself
+ * crosses, and its consequences are real.
+ */
+async function enterDreamscapeHere(actor, bodyToken, scene, { entry = "mental", lucid = undefined, projectionDC = null, source = "" } = {}) {
+  const profile = profileOf(scene);
+  if (!actor || !profile) return { refused: "That scene is not a Dreamscape." };
+  if (stateOf(actor)) return { refused: `${actor.name} is already in a Dreamscape.` };
+  if (profile.entry.length && !profile.entry.includes(entry)) return { refused: `${profile.name} cannot be entered by ${entry} entry.` };
+  const index = scene.tokens.size;
+  const at = entryPoint(scene, index);
+  const base = (bodyToken ?? actor.prototypeToken).toObject();
+  delete base._id;
+  const autoLucid = profile.allLucid || Boolean(own(actor, "Dream Awareness"));
+  const lines = [];
+
+  if (entry === "physical") {
+    const [made] = await scene.createEmbeddedDocuments("Token", [{ ...base, ...at, actorLink: true, flags: { ...(base.flags ?? {}), [MODULE_ID]: { [FORM_FLAG]: { actorUuid: actor.uuid, physical: true } } } }]);
+    const from = bodyToken ? { sceneId: bodyToken.parent?.id ?? null, x: bodyToken.x, y: bodyToken.y } : null;
+    if (bodyToken) await bodyToken.delete();
+    await setState(actor, { sceneId: scene.id, tokenUuid: made.uuid, entry, lucid: lucid ?? autoLucid, from, source, locks: {} });
+    lines.push(p(`<strong>Physical Entry</strong> into <em>${esc(profile.name)}</em>: ${esc(actor.name)} and everything carried cross the boundary. Damage, expended equipment and death are real.`));
+  } else {
+    const state = { sceneId: scene.id, entry, ...dreamHPAtEntry(actor.system?.resources?.hp), lucid: lucid ?? autoLucid, bodyTokenUuid: bodyToken?.uuid ?? "", projectionDC: projectionDC ?? null, source, locks: {}, enteredAt: worldTime() };
+    const [made] = await scene.createEmbeddedDocuments("Token", [{
+      ...base, ...at, actorLink: true, name: dreamTokenName(actor, state),
+      flags: { ...(base.flags ?? {}), [MODULE_ID]: { [FORM_FLAG]: { actorUuid: actor.uuid } } }
+    }]);
+    state.tokenUuid = made.uuid;
+    await setState(actor, state);
+    if (entry === "projected") {
+      await actor.createEmbeddedDocuments("ActiveEffect", [{
+        name: "Projecting", img: "icons/svg/daze.svg",
+        description: "Projected Entry: the physical body is Unaware of its surroundings and cannot take normal actions while the projection is maintained. If the body takes damage, a Level-based Will save keeps the projection (Success or better). Ends when the projection does.",
+        flags: { [MODULE_ID]: { [KEEP_FLAG]: true, projecting: true } }
+      }]);
+    }
+    lines.push(p(`<strong>${entry === "projected" ? "Projected" : "Mental"} Entry</strong> into <em>${esc(profile.name)}</em> (Level ${profile.level}, DC ${dreamscapeDC(profile)}, ${esc(profile.stability)}). A dream form appears with <strong>${state.hp}/${state.max} Dream HP</strong>${state.temp ? ` and ${state.temp} Dream Temporary HP` : ""}; the body stays behind.`));
+    if (state.lucid) lines.push(p(profile.allLucid ? "Everyone here counts as <strong>Lucid</strong>." : "<strong>Dream Awareness:</strong> Lucid at once."));
+    else lines.push(p("Not Lucid: <em>Test the Dream</em> (Actions tab) to question it."));
+  }
+  await card(actor, `Enters ${profile.name}`, lines);
+  return { ok: true };
+}
+
+/** LEAVE (GM): the dream form goes, dream-only conditions end, Dream HP cease to exist. */
+async function leaveDreamscapeHere(actor, { reason = "", defeat = false } = {}) {
+  const state = stateOf(actor);
+  if (!actor || !state) return false;
+  const profile = profileOf(sceneOf(state));
+  const token = state.tokenUuid ? await fromUuid(state.tokenUuid) : null;
+  if (state.entry === "physical") {
+    // Only a collapse expels a physical entrant; the profile says where it goes.
+    if (token) await token.delete();
+    await setState(actor, null);
+    await card(actor, `Leaves ${profile?.name ?? "the Dreamscape"}`, [p(esc(reason || "Physical entrant removed.")), profile?.collapse ? p(`<strong>Collapse:</strong> ${esc(profile.collapse)}`) : ""].filter(Boolean), { whisperGM: true });
+    return true;
+  }
+  if (token) await token.delete();
+  const dreamMade = Array.from(actor.effects ?? []).filter((e) => e.getFlag?.(MODULE_ID, DREAM_MADE_FLAG) || e.getFlag?.(MODULE_ID, "projecting")).map((e) => e.id);
+  if (dreamMade.length) await actor.deleteEmbeddedDocuments("ActiveEffect", dreamMade);
+  await setState(actor, null);
+  const lines = [p(esc(reason || "The dream form is gone."))];
+  if (dreamMade.length) lines.push(p(`Conditions made only in the dream end (${dreamMade.length}).`));
+  if (defeat) {
+    lines.push(p("<strong>Dream Defeat:</strong> no Dying; expelled from the Dreamscape. Physical HP are unchanged."));
+    if (state.entry === "mental") await denyRest(actor, "Dream Defeat during this sleep");
+    if (hasProperty(profile, "nightmare")) await nightmareBacklash(actor, profile, lines);
+    if (profile?.wakingConsequence) lines.push(p(`<strong>Waking consequence:</strong> ${esc(profile.wakingConsequence)}`));
+  }
+  await card(actor, defeat ? "Dream Defeat" : `Leaves ${profile?.name ?? "the Dreamscape"}`, lines);
+  return true;
+}
+
+/** MOVE (GM): through a Dream Connection into another Dreamscape, Dream HP kept, Lucidity lost unless kept. */
+async function moveDreamFormHere(actor, scene, { critical = false } = {}) {
+  const state = stateOf(actor);
+  const profile = profileOf(scene);
+  if (!state || !profile || state.entry === "physical") return false;
+  const old = state.tokenUuid ? await fromUuid(state.tokenUuid) : null;
+  const base = (old ?? actor.prototypeToken).toObject();
+  delete base._id;
+  const lucid = profile.allLucid || Boolean(own(actor, "Dream Awareness"));
+  const next = { ...state, sceneId: scene.id, lucid, locks: {} };
+  const [made] = await scene.createEmbeddedDocuments("Token", [{ ...base, ...entryPoint(scene, scene.tokens.size), name: dreamTokenName(actor, next) }]);
+  if (old) await old.delete();
+  await setState(actor, { ...next, tokenUuid: made.uuid });
+  await card(actor, `Follows into ${profile.name}`, [p(`The dream form arrives in <em>${esc(profile.name)}</em> with its Dream HP.${critical ? " It knows the destination's nature before it fully manifests." : ""}${lucid ? "" : " Not Lucid here."}`)]);
+  return true;
+}
+
+export async function enterDreamscape(actor, bodyToken, scene, options = {}) {
+  const out = await asGM("enter", { tokenUuid: bodyToken?.uuid ?? "", actorUuid: actor?.uuid ?? "", sceneId: scene?.id, ...options });
+  if (out?.refused) ui.notifications.warn(out.refused);
+  return out;
+}
+export const leaveDreamscape = (actor, options = {}) => asGM("leave", { actorUuid: actor.uuid, ...options });
+
+async function denyRest(actor, reason) {
+  await actor.createEmbeddedDocuments("ActiveEffect", [{
+    name: "No Rest Benefit", img: "icons/svg/sleep.svg",
+    description: `${reason}: "A creature suffering Dream Defeat or Nightmare Backlash does not receive the benefits of the sleep during which the event occurred." Spent by the next rest.`,
+    flags: { [SYSTEM_ID]: { restDenied: reason }, [MODULE_ID]: { [KEEP_FLAG]: true } }
+  }]);
+}
+
+/* ------------------------------------------------------------------ */
+/* Nightmare Backlash                                                    */
+/* ------------------------------------------------------------------ */
+
+async function nightmareBacklash(actor, profile, lines) {
+  const dc = dreamscapeDC(profile);
+  const modifiers = [...(actor.system?.combat?.saves?.will?.checkModifiers ?? [{ label: "Will save", value: Number(actor.system?.combat?.saves?.will?.total ?? 0), type: "untyped" }])];
+  if (own(actor, "Wakeful Mind")) modifiers.push({ label: "Wakeful Mind", value: 2, type: "circumstance" });
+  const save = await helpers().rollCheck({ actor, type: "save", subject: "will", label: "Nightmare Backlash — Will Save", dc, modifiers });
+  const degree = bookDegree(save?.outcome?.degree);
+  const plan = backlashPlan(degree, profile.level);
+  lines.push(p(`<strong>Nightmare Backlash</strong> (Will DC ${dc}): ${esc(BOOK_B2A.ladders.nightmareBacklash.outcomes[degree] ?? degree)}`));
+  if (!plan) return;
+  if (plan.formula) {
+    const roll = await new Roll(plan.formula).evaluate();
+    await helpers().applyTypedDamage(actor, { amount: roll.total, type: "mental", dr: null, naturalArmourDr: null, sourceName: `${profile.name} (Nightmare Backlash)` });
+    lines.push(p(`${roll.total} mental damage (${esc(plan.formula)}), genuine damage to the waking creature. No Critical Injury.`));
+  }
+  const tags = [];
+  if (plan.frightened) tags.push({ key: "frightened", label: "Frightened", value: plan.frightened });
+  if (plan.fatigued) tags.push({ key: "fatigued", label: "Fatigued", value: Number(actor.getConditionValue?.("fatigued") ?? 0) + plan.fatigued });
+  if (tags.length) await helpers().applyConditionTagsTo(actor, tags);
+  if (degree !== "critical") await denyRest(actor, "Nightmare Backlash during this sleep");
+}
+
+/* ------------------------------------------------------------------ */
+/* The damage route (core 3.721.46, seams D1 and D2)                      */
+/* ------------------------------------------------------------------ */
+
+const claimsToken = (actor, ctx) => {
+  const s = stateOf(actor);
+  return Boolean(s && s.entry !== "physical" && ctx?.tokenUuid && ctx.tokenUuid === s.tokenUuid);
+};
+
+async function writeDreamHP(actor, state, patch) {
+  const next = { ...state, ...patch };
+  await setState(actor, next);
+  const token = next.tokenUuid ? await fromUuid(next.tokenUuid) : null;
+  if (token?.isOwner) await token.update({ name: dreamTokenName(actor, next) });
+  return next;
+}
+
+export const DREAM_ROUTE = {
+  claims: (actor, ctx) => claimsToken(actor, ctx),
+  async damage(actor, amount) {
+    const state = stateOf(actor);
+    const profile = profileFor(actor);
+    if (profile?.noCombat) {
+      await card(actor, "No dream combat", [p(`${esc(profile.name)} does not use dream combat or Dream HP: the blow does nothing.`)]);
+      return { newHP: state.hp, case: "dream-no-combat" };
+    }
+    const out = dreamDamage(state, amount);
+    await writeDreamHP(actor, state, { hp: out.hp, temp: out.temp });
+    if (out.defeated) await leaveDreamscape(actor, { defeat: true, reason: `${actor.name}'s dream form falls to 0 Dream HP.` });
+    return { newHP: out.hp, case: out.defeated ? "dream-defeat" : "dream-hit" };
+  },
+  async heal(actor, amount) {
+    const state = stateOf(actor);
+    const out = dreamHeal(state, amount);
+    await writeDreamHP(actor, state, { hp: out.hp });
+    return out.healed;
+  },
+  async death(actor) {
+    const state = stateOf(actor);
+    await writeDreamHP(actor, state, { hp: 0, temp: 0 });
+    await leaveDreamscape(actor, { defeat: true, reason: `An effect would kill ${actor.name}'s dream form outright: 0 Dream HP instead.` });
+    return { handled: true, line: `<strong>${esc(actor.name)}'s dream form</strong> is reduced to 0 Dream HP and suffers Dream Defeat instead of dying.` };
+  }
+};
+
+/** Q7: "consumables, charged items, limited-use activations … cannot be used". */
+export function dreamItemRefusal(actor) {
+  const s = stateOf(actor);
+  if (!s || s.entry === "physical") return "";
+  return "a dream form's Reflected Gear does not duplicate consumables, charged items or limited-use activations (Chapter 7)";
+}
+
+/* ------------------------------------------------------------------ */
+/* What happens to the body, and to the dream's leftovers                */
+/* ------------------------------------------------------------------ */
+
+/** The body was struck: at 0 HP the connection ends; a projection must hold (Will save). */
+export async function onDamageApplied({ actor, amount }) {
+  const state = stateOf(actor);
+  if (!state || state.entry === "physical" || !(amount > 0)) return;
+  const { hitTokenUuid } = await import(`/systems/${SYSTEM_ID}/module/combat/damage-routes.mjs`);
+  if (hitTokenUuid(actor) === state.tokenUuid) return;
+  const hp = Number(actor.system?.resources?.hp?.value ?? 0);
+  if (hp <= 0) {
+    await leaveDreamscape(actor, { reason: `${actor.name}'s body falls to 0 HP: the dream connection ends at once, and the normal Death & Dying rules apply.` });
+    return;
+  }
+  if (state.entry !== "projected") return;
+  const profile = profileFor(actor);
+  const dc = Number(state.projectionDC ?? dreamscapeDC(profile));
+  const save = await helpers().rollCheck({ actor, type: "save", subject: "will", label: "Projection — Will Save (the body is struck)", dc });
+  const degree = bookDegree(save?.outcome?.degree);
+  if (projectionHolds(degree)) await card(actor, "Projection held", [p(`The body is struck; the projection is maintained (Will DC ${dc}).`)]);
+  else await leaveDreamscape(actor, { reason: `The body is struck and the projection ends (Will DC ${dc}, ${degree}).` });
+}
+
+/** Effects made while dreaming are the dream's (unless kept), and end on leaving. */
+export async function onEffectCreated(effect) {
+  if (!isActiveGM()) return;
+  const actor = effect?.parent;
+  if (!(actor instanceof Actor)) return;
+  const state = stateOf(actor);
+  if (!dreamOnlyEffects(state) || effect.getFlag(MODULE_ID, KEEP_FLAG)) return;
+  await effect.setFlag(MODULE_ID, DREAM_MADE_FLAG, true);
+}
+
+/** "Ordinary ammunition … is not deducted": nothing a dream form spends leaves the real stack. */
+export function onPreUpdateItem(item, changes) {
+  const actor = item?.parent;
+  const state = stateOf(actor);
+  if (!dreamOnlyEffects(state)) return true;
+  const next = foundry.utils.getProperty(changes, "system.quantity");
+  if (next === undefined) return true;
+  const before = Number(item.system?.quantity ?? 0);
+  if (Number(next) < before) {
+    ui.notifications.info(`${item.name}: a dream form's Reflected Gear is not deducted from the real stack.`);
+    return false;
+  }
+  return true;
+}
+
+/* ------------------------------------------------------------------ */
+/* The actions                                                           */
+/* ------------------------------------------------------------------ */
+
+const outcomeLine = (key, degree) => p(`<strong>${esc(degree)}:</strong> ${esc(BOOK_B2A.actions[key].outcomes[degree] ?? "")}`);
+
+/** Refuse before anything is spent: the action's requirements. */
+export function onActionAttempt(attempt) {
+  const key = String(attempt?.action?.key ?? "");
+  if (!DREAM_ACTION_KEYS.includes(key)) return true;
+  const actor = attempt.actor;
+  const state = stateOf(actor);
+  const profile = profileFor(actor);
+  const refuse = (why) => { ui.notifications.warn(`${attempt.action.name}: ${why}.`); return false; };
+  if (!state || !profile) return refuse("you are not in a Dreamscape");
+  if (key === "dsTestTheDream") {
+    if (state.lucid) return refuse("you are already Lucid");
+    if (lockHolds(state.locks?.test)) return refuse("your mind rationalised the contradictions; you cannot Test the Dream again yet");
+  } else if (!state.lucid) return refuse("you are not Lucid (Test the Dream first)");
+  if (key === "dsShapeTheDream" && profile.noShaping) return refuse(`${profile.name} does not permit Shape the Dream`);
+  if (key === "dsShapeTheDream" && lockHolds(state.locks?.shape)) return refuse("the Dreamscape twisted your last intention; you cannot Shape the Dream until the end of your next turn");
+  if (key === "dsWakeYourself") {
+    if (state.entry === "physical") return refuse("you entered physically; only an Exit takes you out");
+    if (lockHolds(state.locks?.wake)) return refuse("the Dreamscape drew you deeper; you cannot Wake Yourself until the end of your next turn");
+  }
+  return true;
+}
+
+export async function onActionResolved({ actor, action, noCheck } = {}) {
+  const key = String(action?.key ?? "");
+  if (!noCheck || !DREAM_ACTION_KEYS.includes(key)) return;
+  const state = stateOf(actor);
+  const profile = profileFor(actor);
+  if (!state || !profile) return;
+  if (key === "dsTestTheDream") return testTheDream(actor, state, profile);
+  if (key === "dsShapeTheDream") return shapeTheDream(actor, state, profile);
+  if (key === "dsDiscernDreamLaw") return discernDreamLaw(actor, state, profile);
+  if (key === "dsWakeYourself") return wakeYourself(actor, state, profile);
+}
+
+async function ask(title, content) {
+  return foundry.applications.api.DialogV2.prompt({
+    window: { title }, content, rejectClose: false,
+    ok: { label: "Roll", callback: (event, button) => Object.fromEntries(new FormData(button.form).entries()) }
+  });
+}
+
+async function testTheDream(actor, state, profile) {
+  const form = await ask("Test the Dream", `<p>Mental Focus against the Dreamscape DC (${dreamscapeDC(profile)}).</p>
+    <label style="display:block"><input type="checkbox" name="told"> A creature I trust told me I am dreaming, or I witnessed something that contradicts my memories (+2 circumstance)</label>`);
+  if (!form) return;
+  const modifiers = skillModifiers(actor, "mentalFocus");
+  if (form.told) modifiers.push({ label: "Told or contradicted", value: 2, type: "circumstance" });
+  const check = await helpers().rollCheck({ actor, type: "skill", subject: "mentalFocus", label: "Test the Dream — Mental Focus", dc: dreamscapeDC(profile), modifiers });
+  const degree = bookDegree(check?.outcome?.degree);
+  const lines = [outcomeLine("testTheDream", degree)];
+  if (degree === "critical" || degree === "success") {
+    await patchState(actor, { lucid: true });
+    lines.push(p("<strong>Lucid</strong> until you leave this Dreamscape."));
+    if (degree === "critical") lines.push(p("The GM tells you one immediately relevant peculiarity of the Dreamscape."));
+  } else if (degree === "partial") {
+    await helpers().addPendingModifier(actor, { value: 2, type: "circumstance", label: "Test the Dream (Partial)", scope: "your next Test the Dream before the end of your next turn", oneShot: true });
+    lines.push(p("+2 circumstance on your next Test the Dream: ticked on that check."));
+  } else if (degree === "fumble") {
+    const wakeful = Boolean(own(actor, "Wakeful Mind"));
+    await patchState(actor, { locks: { ...(state.locks ?? {}), test: wakeful ? untilNextTurnEnd() : { at: worldTime() + 60 } } });
+    lines.push(p(wakeful ? "<strong>Wakeful Mind:</strong> you may Test the Dream again after the end of your next turn." : "No Test the Dream for 1 minute, unless something dramatically changes."));
+  }
+  await card(actor, "Test the Dream", lines);
+}
+
+function skillModifiers(actor, key) {
+  const skill = actor.system?.skills?.[key];
+  return [...(skill?.checkModifiers ?? [{ label: skill?.label ?? key, value: Number(skill?.total ?? 0), type: "untyped" }])];
+}
+
+async function shapeTheDream(actor, state, profile) {
+  const authority = holdsAuthority(profile, actor);
+  const options = Object.entries(SCALES).map(([k, s]) => `<label style="display:block"><input type="radio" name="scale" value="${k}" ${k === "subtle" ? "checked" : ""} ${s.authorityOnly && !authority ? "disabled" : ""}> <strong>${s.label} (+${s.modifier})</strong>${s.authorityOnly && !authority ? " — Dream Authority only" : ""}</label>`).join("");
+  const form = await ask("Shape the Dream", `<p>Dreamscape DC ${dreamscapeDC(profile)}, ${esc(profile.stability)} (${STABILITY[profile.stability] >= 0 ? "+" : ""}${STABILITY[profile.stability]}).${authority ? " You hold <strong>Dream Authority</strong> (+2 circumstance)." : ""}</p>${options}
+    <label style="display:block;margin-top:6px">The change you describe<input type="text" name="change" style="width:100%"></label>`);
+  if (!form) return;
+  const why = shapeRefusal(profile, form.scale, { authority, lucid: state.lucid });
+  if (why) { ui.notifications.warn(`Shape the Dream: ${why}.`); return; }
+
+  // RESIST SHAPING, before the roll: every other creature here with Authority.
+  const resistDCs = [];
+  const resistLines = [];
+  for (const other of dreamersIn(state.sceneId)) {
+    if (other === actor || !holdsAuthority(profile, other) || !stateOf(other)?.lucid) continue;
+    const out = await helpers().askReactor(other, {
+      title: "Resist Shaping",
+      content: `<p>${esc(actor.name)} attempts to Shape the Dream (${esc(SCALES[form.scale].label)}${form.change ? `: ${esc(form.change)}` : ""}). Spend your Reaction to Resist Shaping? Their DC becomes the higher of the modified Dreamscape DC or your Mental Focus DC.</p>`,
+      step: "ds-resist-shaping", data: { actorUuid: other.uuid }
+    });
+    if (out?.answer && out.answer !== "no" && out.result !== false) {
+      const dc = skillDC(other.system?.skills?.mentalFocus?.total);
+      resistDCs.push(dc);
+      resistLines.push(`${esc(other.name)} resists (Mental Focus DC ${dc})`);
+    }
+  }
+  const dcs = shapeDC(profile, form.scale, resistDCs);
+  const modifiers = skillModifiers(actor, "mentalFocus");
+  if (authority) modifiers.push({ label: "Dream Authority", value: 2, type: "circumstance" });
+  if (own(actor, "Aelun")) modifiers.push({ label: "Aelun", value: 1, type: "racial" });
+  const check = await helpers().rollCheck({ actor, type: "skill", subject: "mentalFocus", label: `Shape the Dream — ${SCALES[form.scale].label}`, dc: dcs.dc, modifiers });
+  const degree = bookDegree(check?.outcome?.degree);
+  const lines = [];
+  if (form.change) lines.push(p(`<em>${esc(form.change)}</em>`));
+  lines.push(p(`DC ${dcs.dc}: Dreamscape ${dreamscapeDC(profile)}, Stability ${STABILITY[profile.stability]}, ${SCALES[form.scale].label} +${SCALES[form.scale].modifier}${dcs.resisted ? `; resisted (${resistLines.join(", ")})` : ""}.`));
+  lines.push(outcomeLine("shapeTheDream", degree));
+  const lasts = shapeDuration(degree);
+  if (lasts) lines.push(p(`<strong>Lasts:</strong> ${esc(lasts)}. The GM makes the change on the map.`));
+  if (degree === "fumble") await patchState(actor, { locks: { ...(state.locks ?? {}), shape: untilNextTurnEnd() } });
+  await card(actor, "Shape the Dream", lines);
+}
+
+async function discernDreamLaw(actor, state, profile) {
+  const specialists = Object.entries(actor.system?.specialistSkills ?? {}).map(([k, s]) => ({ key: k, label: s?.label ?? k, total: Number(s?.total ?? 0), mods: s?.checkModifiers }));
+  const options = [`<option value="occultism">Occultism</option>`, ...specialists.map((s) => `<option value="specialist:${esc(s.key)}" ${/dream/i.test(s.label) ? "selected" : ""}>${esc(s.label)}</option>`)].join("");
+  const form = await ask("Discern Dream Law", `<p>After at least 1 minute observing: Occultism or Dream Lore against the Dreamscape DC (${dreamscapeDC(profile)}).</p><label>Skill <select name="skill">${options}</select></label>`);
+  if (!form) return;
+  const spec = String(form.skill).startsWith("specialist:") ? specialists.find((s) => `specialist:${s.key}` === form.skill) : null;
+  const modifiers = spec ? [...(spec.mods ?? [{ label: spec.label, value: spec.total, type: "untyped" }])] : skillModifiers(actor, "occultism");
+  if (own(actor, "Dream Awareness")) modifiers.push({ label: "Dream Awareness", value: 1, type: "racial" });
+  const check = await helpers().rollCheck({ actor, type: spec ? "specialist" : "skill", subject: spec ? spec.key : "occultism", label: `Discern Dream Law — ${spec ? spec.label : "Occultism"}`, dc: dreamscapeDC(profile), modifiers });
+  const degree = bookDegree(check?.outcome?.degree);
+  const indices = nextLaws(profile, actor.id, lawsRevealed(degree));
+  await card(actor, "Discern Dream Law", [outcomeLine("discernDreamLaw", degree)]);
+  if (indices.length) {
+    await asGM("discoverLaws", { sceneId: state.sceneId, indices, actorId: actor.id });
+    await card(actor, "Dream Laws discerned", indices.map((i) => p(`<strong>Law:</strong> ${esc(profile.laws[i].text)}`)).concat(degree === "critical" ? [p("+2 circumstance to your next check to exploit or resist one of these Laws (the GM rules which check).")] : []), { whisperOwners: true });
+  } else if (["critical", "success"].includes(degree)) {
+    await card(actor, "Dream Laws", [p("You have discerned every Law recorded for this Dreamscape.")], { whisperOwners: true });
+  } else if (degree === "partial" || degree === "fumble") {
+    await card(actor, "Discern Dream Law (GM)", [p(degree === "partial" ? "Give a meaningful clue to a Law." : "They draw the wrong conclusion: give a plausible but incorrect interpretation.")], { whisperGM: true });
+  }
+}
+
+async function wakeYourself(actor, state, profile) {
+  if (!hasProperty(profile, "binding")) {
+    await leaveDreamscape(actor, { reason: "Wake Yourself: in an ordinary Dreamscape, you withdraw automatically." });
+    return;
+  }
+  const modifiers = [...(actor.system?.combat?.saves?.will?.checkModifiers ?? [{ label: "Will save", value: Number(actor.system?.combat?.saves?.will?.total ?? 0), type: "untyped" }])];
+  if (own(actor, "Wakeful Mind")) modifiers.push({ label: "Wakeful Mind", value: 2, type: "circumstance" });
+  const check = await helpers().rollCheck({ actor, type: "save", subject: "will", label: "Wake Yourself — Will Save (Binding)", dc: dreamscapeDC(profile), modifiers });
+  const degree = bookDegree(check?.outcome?.degree);
+  const out = wakeOutcome(profile, degree);
+  await card(actor, "Wake Yourself", [outcomeLine("wakeYourself", degree)]);
+  if (out.escapes) return leaveDreamscape(actor, { reason: "Wake Yourself: you escape the Dreamscape." });
+  if (out.retryBonus) await helpers().addPendingModifier(actor, { value: 2, type: "circumstance", label: "Wake Yourself (Partial)", scope: "your next Wake Yourself save before the end of your next turn", oneShot: true });
+  if (out.lockedOut) await patchState(actor, { locks: { ...(state.locks ?? {}), wake: untilNextTurnEnd() } });
+}
+
+export const RESIST_STEP = async (reactor) => {
+  const ok = await helpers().spendReaction(reactor, "Resist Shaping", { traits: "Concentrate, Mental" });
+  return ok !== false;
+};
+
+/** Every actor dreaming in this scene. */
+export function dreamersIn(sceneId) {
+  return game.actors.filter((a) => stateOf(a)?.sceneId === sceneId);
+}
+
+/* ------------------------------------------------------------------ */
+/* The action definitions (registered as basic actions)                  */
+/* ------------------------------------------------------------------ */
+
+const def = (key, bookKey, apCost, shownWhen) => {
+  const b = BOOK_B2A.actions[bookKey];
+  return {
+    key, name: b.name, apCost, checkType: "none", traits: b.traits,
+    requirements: b.requirements, description: b.description,
+    shownWhen: (actor) => shownWhen(stateOf(actor))
+  };
+};
+export const DREAM_ACTIONS = Object.freeze([
+  def("dsTestTheDream", "testTheDream", "1", showsTest),
+  def("dsShapeTheDream", "shapeTheDream", "2", showsLucid),
+  def("dsDiscernDreamLaw", "discernDreamLaw", "1 minute", showsLucid),
+  def("dsWakeYourself", "wakeYourself", "1", showsWake)
+]);
+export const DREAM_ACTION_KEYS = Object.freeze(DREAM_ACTIONS.map((a) => a.key));
+
+/* ------------------------------------------------------------------ */
+/* Exits (Q3) and Follow the Dream                                       */
+/* ------------------------------------------------------------------ */
+
+function regionsAt(tokenDoc) {
+  const scene = tokenDoc.parent;
+  const g = Number(scene?.grid?.size ?? 100);
+  const point = { x: tokenDoc.x + (tokenDoc.width * g) / 2, y: tokenDoc.y + (tokenDoc.height * g) / 2, elevation: Number(tokenDoc.elevation ?? 0) };
+  return (scene?.regions ?? []).filter((r) => {
+    if (!r.getFlag(MODULE_ID, "exit")) return false;
+    if (tokenDoc.regions?.has?.(r)) return true;
+    try { return Boolean(r.testPoint?.(point, point.elevation) ?? r.object?.testPoint?.(point, point.elevation)); } catch { return false; }
+  });
+}
+
+export async function onTokenMoved(tokenDoc, changes) {
+  if (!isActiveGM() || !("x" in changes || "y" in changes)) return;
+  const form = tokenDoc.getFlag(MODULE_ID, FORM_FLAG);
+  if (!form || form.physical) return;
+  const actor = tokenDoc.actor;
+  const state = stateOf(actor);
+  if (!state || state.tokenUuid !== tokenDoc.uuid) return;
+  await new Promise((r) => setTimeout(r, 300));
+  const [region] = regionsAt(tokenDoc);
+  if (!region) return;
+  const exit = region.getFlag(MODULE_ID, "exit");
+  const dest = exit.destination ? game.scenes.get(exit.destination) : null;
+  if (exit.kind === "connection" && dest && profileOf(dest)) {
+    await offerFollow(actor, state, region, exit);
+    await moveDreamFormHere(actor, dest);
+  } else {
+    await leaveDreamscapeHere(actor, { reason: `${actor.name} leaves through ${region.name || "an Exit"}.` });
+  }
+}
+
+async function offerFollow(leaver, state, region, exit) {
+  for (const other of dreamersIn(state.sceneId)) {
+    const s = stateOf(other);
+    if (other === leaver || !s?.lucid || s.entry === "physical") continue;
+    await ChatMessage.create({
+      speaker: ChatMessage.getSpeaker({ actor: other }),
+      whisper: game.users.filter((u) => u.isGM || other.testUserPermission(u, "OWNER")).map((u) => u.id),
+      content: `<div class="trg-prime trg-check-card"><header class="check-header"><div class="check-heading"><span class="check-actor">${esc(other.name)}</span><h3>Follow the Dream</h3></div></header>${p(`${esc(leaver.name)} leaves through <em>${esc(region.name || "a Dream Connection")}</em>. Reaction: Dream Lore or Occultism against the connection's DC (${Number(exit.dc) || dreamscapeDC(profileOf(sceneOf(state)))}).`)}<button type="button" data-ds-follow="${other.uuid}" data-ds-region="${region.uuid}">Follow the Dream</button></div>`
+    });
+  }
+}
+
+export async function followTheDream(actorUuid, regionUuid) {
+  const actor = await fromUuid(actorUuid);
+  const region = await fromUuid(regionUuid);
+  const state = stateOf(actor);
+  const exit = region?.getFlag(MODULE_ID, "exit");
+  if (!actor?.isOwner || !state?.lucid || !exit) return;
+  const ok = await helpers().spendReaction(actor, "Follow the Dream", { traits: "Concentrate, Dream, Mental" });
+  if (ok === false) return;
+  const specialists = Object.entries(actor.system?.specialistSkills ?? {});
+  const lore = specialists.find(([, s]) => /dream lore/i.test(String(s?.label ?? "")));
+  const dc = Number(exit.dc) || dreamscapeDC(profileOf(sceneOf(state)));
+  const modifiers = lore ? [...(lore[1].checkModifiers ?? [{ label: lore[1].label, value: Number(lore[1].total ?? 0), type: "untyped" }])] : skillModifiers(actor, "occultism");
+  if (own(actor, "Dream Awareness")) modifiers.push({ label: "Dream Awareness", value: 1, type: "racial" });
+  const check = await helpers().rollCheck({ actor, type: lore ? "specialist" : "skill", subject: lore ? lore[0] : "occultism", label: `Follow the Dream — ${lore ? lore[1].label : "Occultism"}`, dc, modifiers });
+  const degree = bookDegree(check?.outcome?.degree);
+  await card(actor, "Follow the Dream", [outcomeLine("followTheDream", degree)]);
+  if (["critical", "success", "partial"].includes(degree) && exit.destination) {
+    await asGM("move", { actorUuid: actor.uuid, sceneId: exit.destination, critical: degree === "critical" });
+    if (degree === "partial") await helpers().applyConditionTagsTo(actor, [{ key: "dazed", label: "Dazed", value: 1 }]);
+  }
+  if (degree === "fumble") await card(actor, "Follow the Dream (GM)", [p("Diverted into another connected Dreamscape or Dream Route at the GM's discretion.")], { whisperGM: true });
+}
+
+/* ------------------------------------------------------------------ */
+/* The GM's panel                                                        */
+/* ------------------------------------------------------------------ */
+
+const PRESETS = {
+  sharedDream: { name: "Shared Dream (Somnari)", types: ["shared"], entry: ["mental"], allLucid: true, noAuthority: true, noShaping: true, noCombat: true, stability: "stable" },
+  astralConclave: { name: "Astral Conclave", types: ["shared"], entry: ["mental"], noAuthority: true, noShaping: true, noCombat: true, stability: "stable" }
+};
+
+export async function openPanel() {
+  if (!game.user.isGM) return;
+  const scenes = game.scenes.filter((s) => profileOf(s));
+  const dreamers = game.actors.filter((a) => stateOf(a));
+  const sel = canvas.tokens?.controlled ?? [];
+  const sceneOpts = scenes.map((s) => `<option value="${s.id}">${esc(profileOf(s).name)} — ${esc(s.name)}</option>`).join("");
+  const dreamerRows = dreamers.map((a) => {
+    const s = stateOf(a);
+    return `<li><label><input type="checkbox" name="dreamer" value="${a.uuid}"> ${esc(a.name)} — ${esc(profileOf(sceneOf(s))?.name ?? "?")}, ${esc(s.entry)}${s.entry === "physical" ? "" : `, ${s.hp}/${s.max} Dream HP`}${s.lucid ? ", Lucid" : ""}</label></li>`;
+  }).join("") || "<li><em>Nobody is dreaming.</em></li>";
+  const html = `
+    <p><strong>This scene:</strong> ${profileOf(canvas.scene) ? `a Dreamscape, <em>${esc(profileOf(canvas.scene).name)}</em>` : "not a Dreamscape"}.</p>
+    <fieldset><legend>Enter (${sel.length} token${sel.length === 1 ? "" : "s"} selected)</legend>
+      <label>Dreamscape <select name="scene">${sceneOpts}</select></label>
+      <label><input type="radio" name="entry" value="mental" checked> Mental</label>
+      <label><input type="radio" name="entry" value="projected"> Projected</label>
+      <label><input type="radio" name="entry" value="physical"> Physical</label>
+      <label>Projection DC (blank: the Dreamscape's) <input type="number" name="projectionDC" style="width:5em"></label>
+    </fieldset>
+    <fieldset><legend>In a Dreamscape</legend><ul style="list-style:none;padding:0;margin:0">${dreamerRows}</ul></fieldset>`;
+  const choice = await foundry.applications.api.DialogV2.wait({
+    window: { title: "Dreamscapes" }, content: html, rejectClose: false,
+    buttons: [
+      { action: "configure", label: "Configure this scene", callback: () => ({ action: "configure" }) },
+      { action: "exit", label: "Mark a Region as an Exit", callback: () => ({ action: "exit" }) },
+      { action: "enter", label: "Enter", callback: (e, b) => ({ action: "enter", ...Object.fromEntries(new FormData(b.form).entries()) }) },
+      { action: "wake", label: "Wake ticked", callback: (e, b) => ({ action: "wake", dreamers: new FormData(b.form).getAll("dreamer") }) },
+      { action: "collapse", label: "Collapse this Dreamscape", callback: () => ({ action: "collapse" }) }
+    ]
+  });
+  if (!choice) return;
+  if (choice.action === "configure") return configureScene(canvas.scene);
+  if (choice.action === "exit") return markExit(canvas.scene);
+  if (choice.action === "enter") {
+    const scene = game.scenes.get(choice.scene);
+    if (!scene) return ui.notifications.warn("Choose a Dreamscape (configure a scene first).");
+    if (!sel.length) return ui.notifications.warn("Select the sleepers' tokens first.");
+    for (const t of sel) await enterDreamscape(t.actor, t.document, scene, { entry: choice.entry, projectionDC: choice.projectionDC ? Number(choice.projectionDC) : null, source: "GM" });
+  }
+  if (choice.action === "wake") {
+    for (const uuid of choice.dreamers ?? []) {
+      const a = await fromUuid(uuid);
+      if (a) await leaveDreamscapeHere(a, { reason: `${a.name}'s body wakes: the dream form disappears, and its Reflected Gear with it.` });
+    }
+  }
+  if (choice.action === "collapse") return collapse(canvas.scene);
+}
+
+export async function collapse(scene) {
+  const profile = profileOf(scene);
+  if (!profile) return ui.notifications.warn("This scene is not a Dreamscape.");
+  for (const a of dreamersIn(scene.id)) {
+    const s = stateOf(a);
+    await leaveDreamscapeHere(a, { reason: s.entry === "physical" ? `${profile.name} collapses around ${a.name}.` : `${profile.name} collapses: ${a.name} is expelled.` });
+  }
+  await card(null, `${profile.name} collapses`, [p(profile.collapse ? `<strong>Physical entrants:</strong> ${esc(profile.collapse)}` : "Every Mental and Projected entrant is expelled.")]);
+}
+
+async function configureScene(scene) {
+  if (!scene) return;
+  const raw = scene.getFlag(MODULE_ID, SCENE_FLAG) ?? {};
+  const pr = normaliseProfile({ enabled: true, ...raw }) ?? normaliseProfile({ enabled: true, name: scene.name, level: 1 });
+  const v = (x) => esc(x ?? "");
+  const checks = (name, list, chosen) => list.map((k) => `<label style="margin-right:8px"><input type="checkbox" name="${name}" value="${k}" ${chosen.includes(k) ? "checked" : ""}> ${k}</label>`).join("");
+  const html = `
+    <label><input type="checkbox" name="enabled" ${raw.enabled !== false && Object.keys(raw).length ? "checked" : ""}> This scene is a Dreamscape</label>
+    <label style="display:block">Name <input type="text" name="name" value="${v(pr.name)}"></label>
+    <label>Level <input type="number" name="level" value="${pr.level}" style="width:4em"></label>
+    <label>DC (blank: Level DC ${pr.level + 10}) <input type="number" name="dcOverride" value="${pr.dcOverride ?? ""}" style="width:4em"></label>
+    <label>Stability <select name="stability">${Object.keys(STABILITY).map((k) => `<option ${k === pr.stability ? "selected" : ""}>${k}</option>`).join("")}</select></label>
+    <div>Type: ${checks("types", ["personal", "shared", "persistent", "intrusive"], pr.types)}</div>
+    <div>Entry (none ticked: any): ${checks("entry", ["mental", "physical", "projected"], pr.entry)}</div>
+    <div>Properties: ${checks("properties", ["binding", "nightmare", "trapped", "distortedTime", "sealed", "echoing", "mirrored", "parasitic", "sentient", "contagious"], pr.properties)}</div>
+    <div>${checks("limits", ["allLucid", "noAuthority", "noShaping", "noCombat"], ["allLucid", "noAuthority", "noShaping", "noCombat"].filter((k) => pr[k]))}</div>
+    <label style="display:block">Dream Authority (actor names, one per line)<textarea name="authority" rows="2">${v(pr.authority.join("\n"))}</textarea></label>
+    <label style="display:block">Anchor<textarea name="anchor" rows="2">${v(pr.anchor)}</textarea></label>
+    <label style="display:block">Dream Laws (one per line)<textarea name="laws" rows="3">${v(pr.laws.map((l) => l.text).join("\n"))}</textarea></label>
+    <label style="display:block">Exits<textarea name="exits" rows="2">${v(pr.exits)}</textarea></label>
+    <label style="display:block">Waking Consequence<textarea name="wakingConsequence" rows="2">${v(pr.wakingConsequence)}</textarea></label>
+    <label style="display:block">Collapse<textarea name="collapse" rows="2">${v(pr.collapse)}</textarea></label>
+    <label style="display:block">Inhabitants<textarea name="inhabitants" rows="2">${v(pr.inhabitants)}</textarea></label>`;
+  const out = await foundry.applications.api.DialogV2.wait({
+    window: { title: `Dreamscape — ${scene.name}` }, position: { width: 560 }, content: html, rejectClose: false,
+    buttons: [
+      { action: "save", label: "Save", default: true, callback: (e, b) => {
+        const f = new FormData(b.form);
+        return { action: "save", data: { enabled: f.get("enabled") === "on", name: f.get("name"), level: f.get("level"), dcOverride: f.get("dcOverride"), stability: f.get("stability"), types: f.getAll("types"), entry: f.getAll("entry"), properties: f.getAll("properties"), ...Object.fromEntries(f.getAll("limits").map((k) => [k, true])), authority: f.get("authority"), anchor: f.get("anchor"), laws: f.get("laws"), exits: f.get("exits"), wakingConsequence: f.get("wakingConsequence"), collapse: f.get("collapse"), inhabitants: f.get("inhabitants") } };
+      } },
+      { action: "sharedDream", label: "Preset: Somnari Shared Dream", callback: () => ({ action: "preset", key: "sharedDream" }) },
+      { action: "astralConclave", label: "Preset: Astral Conclave", callback: () => ({ action: "preset", key: "astralConclave" }) }
+    ]
+  });
+  if (!out) return;
+  if (out.action === "preset") return scene.setFlag(MODULE_ID, SCENE_FLAG, { enabled: true, level: pr.level, ...PRESETS[out.key] });
+  const old = normaliseProfile({ enabled: true, ...raw });
+  const data = { ...out.data };
+  // Keep who discovered which Law, where a Law's text is unchanged.
+  const laws = String(data.laws ?? "").split(/\n+/).map((t) => t.trim()).filter(Boolean)
+    .map((text) => ({ text, discoveredBy: old?.laws.find((l) => l.text === text)?.discoveredBy ?? [] }));
+  await scene.setFlag(MODULE_ID, SCENE_FLAG, { ...data, laws });
+  ui.notifications.info(`${scene.name}: Dreamscape ${data.enabled ? "saved" : "turned off"}.`);
+}
+
+async function markExit(scene) {
+  const regions = scene?.regions?.contents ?? [];
+  if (!regions.length) return ui.notifications.warn("Draw a Region on this scene first.");
+  const dests = game.scenes.filter((s) => s !== scene && profileOf(s)).map((s) => `<option value="${s.id}">${esc(profileOf(s).name)}</option>`).join("");
+  const out = await foundry.applications.api.DialogV2.prompt({
+    window: { title: "Dreamscape Exit" }, rejectClose: false,
+    content: `<label>Region <select name="region">${regions.map((r) => `<option value="${r.id}">${esc(r.name || r.id)}${r.getFlag(MODULE_ID, "exit") ? " (an Exit)" : ""}</option>`).join("")}</select></label>
+      <label style="display:block"><input type="radio" name="kind" value="open" checked> Open Exit: a Mental or Projected entrant who steps in leaves the Dreamscape</label>
+      <label style="display:block"><input type="radio" name="kind" value="connection"> Dream Connection into <select name="destination">${dests}</select>, DC <input type="number" name="dc" style="width:4em"> (Follow the Dream)</label>
+      <label style="display:block"><input type="radio" name="kind" value="none"> Not an Exit</label>`,
+    ok: { label: "Save", callback: (e, b) => Object.fromEntries(new FormData(b.form).entries()) }
+  });
+  if (!out) return;
+  const region = scene.regions.get(out.region);
+  if (out.kind === "none") return region.unsetFlag(MODULE_ID, "exit");
+  return region.setFlag(MODULE_ID, "exit", { kind: out.kind, destination: out.kind === "connection" ? out.destination : "", dc: out.dc ? Number(out.dc) : null });
+}
