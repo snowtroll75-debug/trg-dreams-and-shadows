@@ -1,0 +1,49 @@
+{
+  "_id": "uoU0Bt7e8Beb6rzl",
+  "name": "Artifact Expert",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Explorer 1st level",
+    "active": true,
+    "description": "<p>Your knowledge of ancient cultures and forgotten sites allows you to identify objects whose magical tradition you do not personally understand. You may attempt a Very Hard (DC +5) Culture check to Identify Power on a magical item regardless of its tradition.</p>\n<p>When activating a charged magical item, you may use Linguistics in place of the tradition skill normally required. You must still meet any other requirements for activating the item.</p>\n<p><em>Identify Power offers Culture among its skills, at Very Hard (DC +5), whatever the item's tradition.</em></p>\n<p><em>Activating a wand, staff, rod or scroll offers Linguistics beside the tradition skill, on the tradition skill's own terms: Hard, Use Magic Device, and Linguistics ranks at least the spell's PP.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Explorer",
+    "traits": "",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Explorer",
+        "level": 1
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!uoU0Bt7e8Beb6rzl"
+}

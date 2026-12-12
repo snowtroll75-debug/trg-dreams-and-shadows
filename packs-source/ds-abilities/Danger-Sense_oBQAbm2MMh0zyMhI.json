@@ -1,0 +1,54 @@
+{
+  "_id": "oBQAbm2MMh0zyMhI",
+  "name": "Danger Sense",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Explorer 1st level",
+    "active": true,
+    "description": "<p>Years spent surviving ruins, hostile wilderness and unexpected disasters have taught you to react almost instinctively when danger erupts.</p>\n<p>At the beginning of combat, you gain 1 bonus AP that may be used only during the Surprise Round. This bonus AP is additional to any AP you would normally possess during the Surprise Round. If you are able to act normally during the Surprise Round, you therefore have 3 AP available. The bonus AP cannot be used to pay for an action possessing the Attack trait. Your other AP are unaffected and may be spent normally.</p>\n<p>You may combine the bonus AP with your normal AP to perform a larger action. For example, you may use all 3 AP to perform a 3 AP action, provided that action does not possess the Attack trait.</p>\n<p>If you would normally be unable to act during the Surprise Round, you may nevertheless act using the 1 bonus AP granted by Danger Sense. You gain no other AP during that Surprise Round.</p>\n<p>Any unused AP granted by Danger Sense is lost when the Surprise Round ends.</p>\n<p><em>Applied automatically in a Surprise Round: 1 bonus AP on top of the round's AP, shown on your sheet as a point that pays for no Strike and no action with the Attack trait. If you are surprised, your turn is not skipped and you act with that 1 AP alone. The point is gone when your next turn begins.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Explorer",
+    "traits": "",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Explorer",
+        "level": 1
+      },
+      "surpriseRoundBonusAP": {
+        "value": 1,
+        "label": "Danger Sense",
+        "notAttack": true
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!oBQAbm2MMh0zyMhI"
+}

@@ -1,0 +1,88 @@
+{
+  "_id": "qMTyBRfmwhFJSrzl",
+  "name": "Veiled Strike",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Vexblade 1st level",
+    "active": true,
+    "description": "<p>Once per round, when you successfully Strike a Flat-Footed creature, you deal additional precision damage equal to your Dexterity modifier + your Class Bonus.</p>\n<p>If you moved at least 10 feet before making that Strike, you may immediately attempt a Feint (Deception) action against the struck creature as a 0 AP action. This Feint occurs after the Strike has been resolved and can therefore create an opening for later attacks.</p>\n<p><em>Applied automatically: the first Strike each round that hits a Flat-Footed creature (by any cause, flanking included) adds your Dexterity modifier + Class Bonus as precision damage. A creature immune to precision damage takes none of it.</em></p>\n<p><em>If you had moved at least 10 feet this turn (any movement), the same hit offers \"Veiled Strike: Feint (0 AP)\" against the struck creature.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Vexblade",
+    "traits": "",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "VG3i9pJossBuFXyg",
+      "name": "Veiled Strike: precision damage",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true,
+          "strikeDamageRider": {
+            "flatFrom": "dexterity+classBonus",
+            "precision": true,
+            "targetFlatFooted": true,
+            "oncePerRound": true,
+            "label": "Veiled Strike"
+          }
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Once per round, a Strike that hits a Flat-Footed creature deals precision damage equal to your Dexterity modifier + Class Bonus.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.42",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!qMTyBRfmwhFJSrzl.VG3i9pJossBuFXyg"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Vexblade",
+        "level": 1
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!qMTyBRfmwhFJSrzl"
+}

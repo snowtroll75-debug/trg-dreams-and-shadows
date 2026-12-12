@@ -68,3 +68,12 @@ Graham's rulings on `DREAMS_AND_SHADOWS_UNRESOLVED.md` U1–U8, then Block 1 (Ch
 - **Live test**, GM and player: see `DREAMS_AND_SHADOWS_TEST_REPORT.md`. Three defects found and corrected in 0.1.1 (reaction steps' arguments; Naruun's source and key; the resolved degree), two cosmetic lines; verify-block1 at 743 checks.
 - **Core:** the Aid card now names each recipient's own bonus (3.721.42, unpublished). Four harness files written for the code before 3.721.42 re-anchored. Two core findings left for Graham (`DREAMS_AND_SHADOWS_CORE_DEPENDENCIES.md` F1, F2).
 - **World restored** to its starting counts; Dreams & Shadows left enabled. Nothing pushed.
+
+## Block 3 — 12 December 2026: the Explorer and the Vexblade (0.4.0, built)
+
+- **Rulings:** Q1–Q5 (`docs/blocks/BLOCK3_AUDIT.md` §7).
+- **Core:** branch `fix/danger-sense-seams` from `main` (3.721.47), version 3.721.48, R-0109: `surpriseRoundBonusAP` and the `nonattack` restricted AP kind (D5), `registerItemReleasePath` (E2), `flatFootedAfterStride`, the flat precision damage rider and `targetFlatFooted` on the Strike hook (E3). Not merged or published.
+- **Module 0.4.0:** two classes in the new `ds-classes` pack; nine class abilities in `ds-abilities`. Four abilities are declarations the core reads; the rest are offers in `module/block3-workflow.mjs`.
+- **Not printed, not invented:** ability levels (all granted at 1st) and class wealth (none set). Both are for Graham to rule.
+- **Harness:** `tools/verify-block3.mjs` (124 checks), `tools/mutate-block3.mjs` (67 of 67 caught). verify-block1 now 770 checks.
+- **Not yet done:** install and live test (needs Graham's go-ahead). Nothing is pushed.

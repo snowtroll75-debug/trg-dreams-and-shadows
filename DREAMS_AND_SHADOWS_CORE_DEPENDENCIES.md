@@ -1,6 +1,6 @@
 # Dreams & Shadows — Core Dependencies (preliminary)
 
-Core changes the module is likely to need, found during discovery against TRG Prime 3.721.41. E1 and E3 were made in 3.721.42; D1, D2, D9 and D10 in 3.721.46 (Block 2a); E1 in 3.721.47 (Block 2b); the rest are not made yet.
+Core changes the module is likely to need, found during discovery against TRG Prime 3.721.41. E1 and E3 were made in 3.721.42; D1, D2, D9 and D10 in 3.721.46 (Block 2a); E1 in 3.721.47 (Block 2b); D5 and Block 3's E2 and E3 in 3.721.48 (built, not yet published); the rest are not made yet.
 
 As with Echoes of Steel, each one is confirmed in its block's audit, then built on its own `fix/…` branch of `trpg-prime` with its own version, release notes and regression run, only after you approve it. The core never imports the module: each seam is a general register or hook that any module could use.
 
@@ -13,7 +13,9 @@ As with Echoes of Steel, each one is confirmed in its block's audit, then built 
 | E1 | The Quiet Room's −2 to Concentrate and Mental actions in its area (Block 2b, Q2) | **Made in 3.721.47** as `registerCheckModifier`, with `actionTraits` on every check (the spell's on casting checks). | — |
 | D3 | Dilettante's Eclectic Magic (Block 4) | One `magicalTradition` per class; the repertoire picker and the cast workflow read it. | Let a class declare **no tradition**, with each spell cast under its own tradition and the class's magical ability (Charisma). Spells come to the repertoire through a module-supplied rule: two different traditions at 1st level, at most four per tradition (excluding cantrips), no High Magic, no Specialist Spells. Graham's ruling of 11 Dec. |
 | D4 | Jack of All Trades and Current Obsession (Block 4) | No way for a class to lower its Class Bonus on skill checks only, nor to exempt one or two skills chosen at daily preparation. Trained-only actions can't be opened to an untrained character. | A skill-bonus modifier register (skill checks only), and an "untrained allowed" flag on the skill-action gate. |
-| D5 | Explorer's Danger Sense (Block 3) | The surprise round gives no bonus AP, nor AP that "cannot pay for an action with the Attack trait". | A surprise-round AP grant with a trait restriction. |
+| D5 | Explorer's Danger Sense (Block 3) | **Made in 3.721.48** (R-0109): `flags["trg-prime"].surpriseRoundBonusAP = { value, label, notAttack }` and the restricted AP kind `nonattack`. Graham's Q1. | — |
+| E2 (Block 3 audit) | Artifact Expert's Linguistics when releasing a spell from an item | **Made in 3.721.48**: `registerItemReleasePath`, asked for every wand, staff, rod and scroll. Identify Power needed nothing new (`registerSkillSubstitution`). | — |
+| E3 (Block 3 build) | Mobile Strike; Veiled Strike | **Made in 3.721.48**: `flatFootedAfterStride` (Stride only, Q2); `strikeDamageRider` with `flat` / `flatFrom`, `precision` and `targetFlatFooted`; `targetFlatFooted` on `trgPrimeStrikeResolved`. | — |
 | D6 | Silent Caster's Mind component (Blocks 4–5) | Components are verbal/somatic/material; there's no swap of verbal for a component blocked by conditions that block Concentrate or Mental actions. | A cast option (`registerCastOption` may already be enough; to be checked in Block 4). |
 | D7 | Mindweaver Undying (Block 5) | A subclass can't replace the class's BAB, BDB, BSB and PP-per-level columns. | A progression override keyed by an ability on the actor. |
 | D8 | Outlander's Aberrant Shape (Block 5) | No hook when PP reach 0. | A `trgPrimeResourceDepleted` hook, or a PP-threshold register. |

@@ -1,0 +1,49 @@
+{
+  "_id": "F3KqTPZ4zCDHhTI2",
+  "name": "Combat Glide",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Vexblade 1st level",
+    "active": true,
+    "description": "<p><strong>FOCUS MOVEMENT</strong></p>\n<p><strong>Action</strong> 0 AP; <strong>Trigger</strong> You successfully hit a creature with a melee or thrown weapon Strike.</p>\n<p>After resolving the Strike, you may immediately Step 5 feet.</p>\n<p><em>Offered on a card when your melee or thrown Strike hits: \"Combat Glide: Step 5 feet\" spends this ability's Focus use and arms a 5-foot Step at no AP. You move the token.</em></p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "",
+    "sourceClass": "Vexblade",
+    "traits": "Focus, Movement",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Vexblade",
+        "level": 1
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!F3KqTPZ4zCDHhTI2"
+}

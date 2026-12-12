@@ -7,6 +7,7 @@ import { ACTIONS, GRANTED_ACTIONS } from "./block1-actions.mjs";
 import { B1_CHECK_REACTIONS, B1_REACTION_STEPS } from "./block1-automations.mjs";
 import { DREAM_ACTIONS, DREAM_ROUTE, RESIST_STEP, dreamItemRefusal } from "./dreamscape-workflow.mjs";
 import { RISING_HOSTILITY, mentalInterference } from "./shadows-workflow.mjs";
+import { B3_AUTOMATIONS, B3_REACTION_STEPS, B3_SKILL_SUBSTITUTIONS, CLASS_REGISTRATIONS_B3, artifactExpertPath } from "./block3-workflow.mjs";
 
 /** Racial and heritage Power Points per level (Somnari "+1"; Morasha "+0 to +1"). */
 export const RACIAL_PP = Object.freeze({ Somnari: 1, Morasha: 1 });
@@ -45,4 +46,11 @@ export function registerContent(api, moduleId) {
   // BLOCK 2b (0.3.0): Psychic Disturbances, on core 3.721.47's E1.
   api.registerCheckModifier?.("ds-mental-interference", (ctx) => mentalInterference(ctx), moduleId);
   api.registerPerilAutomation?.("ds-rising-hostility", RISING_HOSTILITY, moduleId);
+  // BLOCK 3 (0.4.0): the Explorer and the Vexblade, on core 3.721.48's D5, E2 and E3. Mobile Strike, Danger Sense,
+  // Obsessive Resolve and Veiled Strike's damage are declarations on the abilities themselves.
+  for (const [name, spec] of Object.entries(CLASS_REGISTRATIONS_B3)) api.registerClass(name, { ...spec, proficiency: { ...spec.proficiency } }, moduleId);
+  for (const [name, entries] of Object.entries(B3_SKILL_SUBSTITUTIONS)) api.registerSkillSubstitution(name, entries.map((e) => ({ ...e, modifier: { ...e.modifier } })), moduleId);
+  api.registerItemReleasePath?.("ds-artifact-expert", (ctx) => artifactExpertPath(ctx), moduleId);
+  for (const [name, entry] of Object.entries(B3_AUTOMATIONS)) api.registerFeatAutomation(name, entry, moduleId);
+  for (const [name, run] of Object.entries(B3_REACTION_STEPS)) api.registerReactionStep(name, run, moduleId);
 }

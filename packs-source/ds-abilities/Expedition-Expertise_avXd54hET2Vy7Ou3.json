@@ -1,0 +1,49 @@
+{
+  "_id": "avXd54hET2Vy7Ou3",
+  "name": "Expedition Expertise",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Explorer 1st level",
+    "active": true,
+    "description": "<p>Select one of the following skills: Culture, Linguistics, Perception, Survival or Thievery.</p>\n<p>When you use the selected skill to navigate, investigate, decipher, bypass or survive a dangerous location, and your check produces a Failure against a DC no greater than your Level DC, treat the result as a Partial instead. This ability cannot improve a Fumble, Blunder or Chaos result.</p>\n<p>At 10th level, select a second skill from the list above to benefit from Expedition Expertise.</p>\n<p><em>Use this ability to choose your skill (and the second at 10th level).</em></p>\n<p><em>When a check with a chosen skill is a Failure against a DC no greater than your Level DC, its card offers \"Expedition Expertise: treat as a Partial\". Press it when the check was made to navigate, investigate, decipher, bypass or survive a dangerous location (Graham, 12 December 2026). It is never offered on a Fumble, a Blunder or a Chaos result.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Explorer",
+    "traits": "",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Explorer",
+        "level": 1
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!avXd54hET2Vy7Ou3"
+}

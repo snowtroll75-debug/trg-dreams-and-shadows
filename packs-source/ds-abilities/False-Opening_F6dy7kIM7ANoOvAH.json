@@ -1,0 +1,49 @@
+{
+  "_id": "F6dy7kIM7ANoOvAH",
+  "name": "False Opening",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Vexblade 1st level",
+    "active": true,
+    "description": "<p><strong>FOCUS</strong></p>\n<p><strong>Action</strong> R; <strong>Trigger</strong> A creature within your melee reach fails a melee Strike against you.</p>\n<p>You turn the failed attack into a false opportunity. Immediately attempt Feint against the triggering creature. This reaction is resolved after the failed Strike.</p>\n<p><em>Asked automatically when a creature within your melee reach misses you with a melee Strike: yes spends your reaction and this ability's Focus use, and you Feint against that creature at no AP.</em></p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "",
+    "sourceClass": "Vexblade",
+    "traits": "Focus",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Vexblade",
+        "level": 1
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!F6dy7kIM7ANoOvAH"
+}

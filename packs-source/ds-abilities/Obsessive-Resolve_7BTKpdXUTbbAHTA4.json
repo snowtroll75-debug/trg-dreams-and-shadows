@@ -1,0 +1,50 @@
+{
+  "_id": "7BTKpdXUTbbAHTA4",
+  "name": "Obsessive Resolve",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Explorer 1st level",
+    "active": true,
+    "description": "<p>Once you decide that somewhere can be reached, it becomes very difficult to persuade you otherwise. Increase both your Conviction Pool and your maximum Conviction Points by 1.</p>\n<p><em>Applied automatically: +1 to your Conviction Pool and your maximum Conviction Points.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Explorer",
+    "traits": "",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Explorer",
+        "level": 1
+      },
+      "convictionPool": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!7BTKpdXUTbbAHTA4"
+}

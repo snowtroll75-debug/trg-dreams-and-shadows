@@ -1,0 +1,49 @@
+{
+  "_id": "7FkkmetjvN5oEL7O",
+  "name": "Step of the Shadow",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Vexblade 1st level",
+    "active": true,
+    "description": "<p><strong>FOCUS MOVEMENT</strong></p>\n<p><strong>Action</strong> 0 AP; <strong>Trigger</strong> You complete an action with the Movement trait and, during that movement, pass within 5 feet of cover, concealment, Dim Light, Darkness, smoke, a crowd or similar visual obstruction.</p>\n<p>You may immediately attempt a Hide (Stealth) action against the Perception DC of creatures that can observe you, even if you were observed immediately before the triggering movement. On a success, you become Hidden normally.</p>\n<p><em>Offered on a card after you move on your turn in combat, and by this ability's Use button at any time: \"Step of the Shadow: Hide (0 AP)\". Press it when the movement passed within 5 feet of cover, concealment, Dim Light, Darkness, smoke, a crowd or the like (Graham, 12 December 2026: the player confirms the trigger). It spends this ability's Focus use and runs Hide at no AP.</em></p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "",
+    "sourceClass": "Vexblade",
+    "traits": "Focus, Movement",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Vexblade",
+        "level": 1
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!7FkkmetjvN5oEL7O"
+}

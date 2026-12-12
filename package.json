@@ -4,13 +4,13 @@
   "type": "module",
   "scripts": {
     "build:packs": "node tools/build-packs.mjs",
-    "verify": "node tools/verify-block1.mjs && node tools/verify-block2a.mjs && node tools/verify-block2b.mjs",
+    "verify": "node tools/verify-block1.mjs && node tools/verify-block2a.mjs && node tools/verify-block2b.mjs && node tools/verify-block3.mjs",
     "build": "node tools/build-zip.mjs",
-    "mutate": "node tools/mutate-block2a.mjs"
+    "mutate": "node tools/mutate-block2a.mjs && node tools/mutate-block3.mjs"
   },
   "dependencies": {
     "@foundryvtt/foundryvtt-cli": "^3.0.4",
     "classic-level": "^3.0.0"
   },
-  "version": "0.3.0"
+  "version": "0.4.0"
 }

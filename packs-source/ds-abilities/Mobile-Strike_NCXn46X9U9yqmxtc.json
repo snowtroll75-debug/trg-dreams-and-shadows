@@ -1,0 +1,53 @@
+{
+  "_id": "NCXn46X9U9yqmxtc",
+  "name": "Mobile Strike",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Explorer 1st level",
+    "active": true,
+    "description": "<p>If you Stride at least 10 feet before making a melee Strike, the target is treated as Flat-Footed against the first melee Strike you make before the end of that turn. This movement must be voluntary and must occur immediately before or earlier in the same turn as the Strike.</p>\n<p><em>Applied automatically in combat: once you have Stridden at least 10 feet on your turn, your first melee Strike of that turn treats its target as Flat-Footed. Only Stride counts (Graham, 12 December 2026), and the turn's first melee Strike uses it whether or not you had moved far enough.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Explorer",
+    "traits": "",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Explorer",
+        "level": 1
+      },
+      "flatFootedAfterStride": {
+        "feet": 10,
+        "label": "Mobile Strike"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!NCXn46X9U9yqmxtc"
+}

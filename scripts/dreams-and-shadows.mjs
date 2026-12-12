@@ -11,9 +11,10 @@ import { onCheckResolved, onWorldTime } from "../module/shadows-workflow.mjs";
 import {
   listenSocket, onActionAttempt, onActionResolved, onDamageApplied, onEffectCreated, onPreUpdateItem, onTokenMoved, openPanel, followTheDream
 } from "../module/dreamscape-workflow.mjs";
+import { onStrikeResolvedB3, onTokenMovedB3, bindCardButtonsB3 } from "../module/block3-workflow.mjs";
 
 const MODULE_ID = "trg-dreams-and-shadows";
-export const REQUIRED_SYSTEM = "3.721.47";
+export const REQUIRED_SYSTEM = "3.721.48";
 
 Hooks.on("trgPrime.registerContent", (api) => registerContent(api, MODULE_ID));
 
@@ -21,7 +22,7 @@ Hooks.once("ready", () => {
   listenSocket();
   const have = String(game.system?.version ?? "0");
   if (foundry.utils.isNewerVersion(REQUIRED_SYSTEM, have)) {
-    ui.notifications.warn(`Dreams & Shadows needs TRG Prime ${REQUIRED_SYSTEM} or later (this world runs ${have}): the fall halving, the Fruga's Aid, the Dreamscapes and the Psychic Disturbances will not work.`, { permanent: true });
+    ui.notifications.warn(`Dreams & Shadows needs TRG Prime ${REQUIRED_SYSTEM} or later (this world runs ${have}): the fall halving, the Fruga's Aid, the Dreamscapes, the Psychic Disturbances and the Explorer and Vexblade abilities will not work.`, { permanent: true });
   }
 });
 
@@ -58,3 +59,9 @@ Hooks.on("renderChatMessageHTML", (message, html) => {
 // Block 2b: Psychic Disturbances (Chapter 7).
 Hooks.on("trgPrimeCheckResolved", (ctx) => { onCheckResolved(ctx).catch(b2("The Other Thought")); });
 Hooks.on("updateWorldTime", () => { onWorldTime().catch(b2("a Fading disturbance")); });
+
+// Block 3: the Explorer and the Vexblade (Chapter 3).
+const b3 = (what) => (err) => console.warn(`Dreams & Shadows | ${what}`, err);
+Hooks.on("trgPrimeStrikeResolved", (ctx) => { onStrikeResolvedB3(ctx).catch(b3("after a Strike")); });
+Hooks.on("updateToken", (doc, changes, options, userId) => { onTokenMovedB3(doc, changes, options, userId).catch(b3("Step of the Shadow")); });
+Hooks.on("renderChatMessageHTML", (message, html) => { try { bindCardButtonsB3(message, html); } catch (err) { b3("card buttons")(err); } });

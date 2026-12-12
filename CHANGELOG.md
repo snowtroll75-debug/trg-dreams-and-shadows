@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.4.0 — 12 December 2026: Block 3, the Explorer and the Vexblade (Chapter 3)
+
+Needs TRG Prime 3.721.48. Audit and Graham's rulings: `docs/blocks/BLOCK3_AUDIT.md`. Notes: `docs/releases/0.4.0.md`.
+
+- **Explorer** and **Vexblade** classes in the new *Classes* compendium; their nine abilities in *Abilities*.
+- **Automatic:** Mobile Strike, Obsessive Resolve, Danger Sense, Veiled Strike's precision damage.
+- **Offered:** Artifact Expert's Culture (Identify Power) and Linguistics (releasing a spell from an item); Expedition Expertise's button on a Failure card; Combat Glide, Veiled Strike's Feint and Step of the Shadow on cards; False Opening as a reaction prompt.
+- **Not printed, not invented:** ability levels (all at 1st) and class wealth (none).
+
 ## 0.3.0 — 12 December 2026: Block 2b, the Shadescape and Psychic Disturbances (Chapter 7)
 
 Needs TRG Prime 3.721.47. Audit and Graham's rulings: `docs/blocks/BLOCK2B_AUDIT.md`. Notes: `docs/releases/0.3.0.md`.
