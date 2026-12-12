@@ -101,3 +101,16 @@ The architecture agreed on 11 December put the dream form on a token **linked** 
 1. Core release with D1′ (and D9, D10 and the rest flag as ruled), tested and published as usual.
 2. Module: the Dreamscape tab and profile; Enter / Collapse / Wake tools and the entry API; the dream-token sync; the six actions; Backlash; Exits; Shared Dream and Astral Conclave; Block 1's three Dream parts.
 3. Tests, then a live test as GM and as the player in the Test world: Mental entry and a fight to Dream Defeat with Backlash; Projected entry with the body struck; Physical entry; Shaping with and against Authority; Wake Yourself in a Binding Dreamscape; a Somnari Shared Dream.
+
+## 7. Graham's rulings (12 December 2026)
+
+| Q | Ruling |
+|---|---|
+| Q1 | **Linked dream token, Dream HP in flags, seams D1 and D2** (the §1 unlinked proposal is not taken). Consequence: D1 must be asked by token and **before** temporary HP, so the dream form's duplicated Dream Temporary HP absorb first and the body's temporary HP are untouched. Conditions, injuries and ammunition laid on the dream form land on the real character and are tracked by the module: ammunition is refunded, dream-made conditions and injuries are removed on leaving. |
+| Q2 | Yes: GM Enter Dreamscape tool plus granting abilities and spells; no general player button. |
+| Q3 | Yes: Open Exits as optional Regions; Conditional, Hidden and False Exits are the GM's. |
+| Q4 | As recommended: check, scale, Authority gate and duration automated; what appears is the GM's. |
+| Q5 | As recommended: a "Projecting" effect (Flat-Footed, no actions); the Will save is against the projecting effect's Level DC when it has one, otherwise the Dreamscape DC. |
+| Q6 | Yes: Dream Defeat or Nightmare Backlash denies that night's rest benefit (core read in the rest workflow). |
+| Q7 | Refused: seam D10, a dream form can't use a consumable, charged item or limited-use activation unless the effect permits or the entry is physical. |
+| Q8 | Yes: any saving throw made by a creature in a Dreamscape against a creature, hazard or effect on that Dreamscape. |
