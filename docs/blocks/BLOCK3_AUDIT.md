@@ -69,3 +69,7 @@ All three named feats exist in the core (Weapon Finesse and Use Magic Device gen
 2. Mobile Strike's Flat-Footed lasts for that one Strike only, and only the first melee Strike that turn.
 3. Veiled Strike works with any Strike (melee, ranged or thrown); its once per round is per round, not per target.
 4. Combat Glide's Step is your move; the card says so and spends the Focus use.
+
+## 7. Graham's rulings (12 December 2026)
+
+Q1 yes: build D5 as described (a surprised Explorer's bonus point cannot buy an Attack action either). Q2 Stride only. Q3 the button on the Failure card. Q4 yes to both: any Flat-Footed creature counts, flanking included, and any movement counts toward the Feint's 10 feet. Q5 the button after each Movement action, the player confirming the trigger.
