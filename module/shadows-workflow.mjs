@@ -154,7 +154,12 @@ export async function makeFading(peril, hours = null) {
 /** The world clock: a Fading disturbance whose period has run out is resolved. */
 export async function onWorldTime() {
   if (!isActiveGM()) return;
-  for (const peril of game.actors) {
+  // World actors, and every placed token's own actor: a disturbance's token
+  // is unlinked, so a Fading set on it lives on the token, not the world actor
+  // (found in the 0.3.0 live test).
+  const perils = new Set(game.actors);
+  for (const scene of game.scenes) for (const t of scene.tokens) if (t.actor && !t.actorLink) perils.add(t.actor);
+  for (const peril of perils) {
     const profile = disturbanceOf(peril);
     if (!profile || !fadingDone(profile, worldTime()) || String(peril.system?.gm?.peril?.state) === "resolved") continue;
     await peril.update({ "system.gm.peril.state": "resolved" });

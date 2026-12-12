@@ -100,6 +100,7 @@ const pack = (n) => fs.readdirSync(path.join(ROOT, "packs-source", n)).map((f) =
   ok("F3 Rising Hostility needs both creatures targeted", /if \(targets\.length < 2\)/.test(wf));
   ok("F4 an immune creature does not roll", /if \(immuneUntil\(immune, worldTime\(\)\)\) \{/.test(wf));
   ok("F5 the save is Will against the Level DC", /type: "save", subject: "will", label: `\$\{peril\.name\} — Rising Hostility \(Will\)`, dc/.test(wf) && /Number\(h\.levelOf\(peril\)\) \+ 10/.test(wf));
+  ok("F6b including a placed (unlinked) disturbance's own actor", /for \(const scene of game\.scenes\) for \(const t of scene\.tokens\) if \(t\.actor && !t\.actorLink\) perils\.add\(t\.actor\);/.test(wf));
   ok("F6 Fading resolves the peril on the world clock", /fadingDone\(profile, worldTime\(\)\)/.test(wf) && /"system\.gm\.peril\.state": "resolved"/.test(wf));
   ok("F7 Find the Seam reads the nearest marked Boundary or Exit (Q5)", /export function nearestBoundary\(actor\)/.test(wf) && /region\.getFlag\(MODULE_ID, "exit"\)/.test(wf) && /if \(!best \|\| d < best\.d\)/.test(wf));
   ok("F8 and says what it does not reveal", /It does not reveal what lies on the other side, or how a closed threshold can be opened\./.test(read("module/shadows-workflow.mjs")));

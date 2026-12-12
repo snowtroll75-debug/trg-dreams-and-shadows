@@ -717,6 +717,11 @@ export async function openPanel() {
       <ul style="list-style:none;padding:0;margin:0">${disturbanceRows}</ul></fieldset>`;
   const choice = await foundry.applications.api.DialogV2.wait({
     window: { title: "Dreamscapes & Shadescape" }, position: { width: 640 }, content: html, rejectClose: false,
+    // Nine buttons: in rows of three, not one squeezed row (0.3.0 live test).
+    render: (event, dialog) => {
+      const footer = (dialog.element ?? event?.target?.element)?.querySelector?.(".form-footer, footer");
+      if (footer) Object.assign(footer.style, { display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: "4px" });
+    },
     buttons: [
       { action: "configure", label: "Configure this scene", callback: () => ({ action: "configure" }) },
       { action: "exit", label: "Mark a Region as an Exit", callback: () => ({ action: "exit" }) },

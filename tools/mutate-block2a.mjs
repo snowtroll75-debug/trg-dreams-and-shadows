@@ -39,6 +39,7 @@ const MUTATIONS = [
   [SW, "an inactive peril still interferes", "if (!profile || !perilActive(peril)) continue;", "if (!profile) continue;"],
   [SW, "one creature enough for Rising Hostility", "if (targets.length < 2) {", "if (targets.length < 1) {"],
   [SW, "immunity ignored", "if (immuneUntil(immune, worldTime())) {", "if (false) {"],
+  [SW, "a placed disturbance never fades", "for (const scene of game.scenes) for (const t of scene.tokens) if (t.actor && !t.actorLink) perils.add(t.actor);", ""],
   [B1, "Lucid Awakening deaf in a Dreamscape", "if (dreamscape) return true;", ""]
 ];
 const run = () => { try { for (const t of ["verify-block2a.mjs", "verify-block2b.mjs"]) execFileSync(process.execPath, [path.join(ROOT, "tools", t)], { stdio: "pipe" }); return true; } catch { return false; } };
