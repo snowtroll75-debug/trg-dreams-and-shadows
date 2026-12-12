@@ -25,6 +25,7 @@ const MUTATIONS = [
   [W, "Resist Shaping after the roll", "title: \"Resist Shaping\",", "titleX: \"Resist Shaping\","],
   [W, "two rests lost", "if (Array.from(actor.effects ?? []).some((e) => e.flags?.[SYSTEM_ID]?.restDenied)) return;", ""],
   [W, "a routed blow tests the projection", "|| !(amount > 0) || routed) return;", "|| !(amount > 0)) return;"],
+  [W, "a projecting body not Flat-Footed", "await helpers().applyConditionTagsTo(actor, [{ key: \"flatFooted\", label: \"Flat-Footed\" }]);", ""],
   [B1, "Lucid Awakening deaf in a Dreamscape", "if (dreamscape) return true;", ""]
 ];
 const run = () => { try { execFileSync(process.execPath, [path.join(ROOT, "tools/verify-block2a.mjs")], { stdio: "pipe" }); return true; } catch { return false; } };

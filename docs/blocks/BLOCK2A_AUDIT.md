@@ -110,7 +110,7 @@ The architecture agreed on 11 December put the dream form on a token **linked** 
 | Q2 | Yes: GM Enter Dreamscape tool plus granting abilities and spells; no general player button. |
 | Q3 | Yes: Open Exits as optional Regions; Conditional, Hidden and False Exits are the GM's. |
 | Q4 | As recommended: check, scale, Authority gate and duration automated; what appears is the GM's. |
-| Q5 | As recommended: a "Projecting" effect (Flat-Footed, no actions); the Will save is against the projecting effect's Level DC when it has one, otherwise the Dreamscape DC. |
+| Q5 | As recommended: a "Projecting" effect (Flat-Footed, no actions; Flat-Footed confirmed after the live test, knowing that with a linked token the dream form is Flat-Footed too); the Will save is against the projecting effect's Level DC when it has one, otherwise the Dreamscape DC. |
 | Q6 | Yes: Dream Defeat or Nightmare Backlash denies that night's rest benefit (core read in the rest workflow). |
 | Q7 | Refused: seam D10, a dream form can't use a consumable, charged item or limited-use activation unless the effect permits or the entry is physical. |
 | Q8 | Yes: any saving throw made by a creature in a Dreamscape against a creature, hazard or effect on that Dreamscape. |

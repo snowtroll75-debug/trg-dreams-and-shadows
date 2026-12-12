@@ -204,10 +204,17 @@ async function enterDreamscapeHere(actor, bodyToken, scene, { entry = "mental", 
     if (entry === "projected") {
       await actor.createEmbeddedDocuments("ActiveEffect", [{
         name: "Projecting", img: "icons/svg/daze.svg",
-        description: "Projected Entry: the physical body is Unaware of its surroundings and cannot take normal actions while the projection is maintained. If the body takes damage, a Level-based Will save keeps the projection (Success or better). Ends when the projection does.",
+        description: "Projected Entry: the physical body is Unaware of its surroundings and cannot take normal actions while the projection is maintained, and is Flat-Footed. If the body takes damage, a Level-based Will save keeps the projection (Success or better). Ends when the projection does.",
         flags: { [MODULE_ID]: { [KEEP_FLAG]: true, projecting: true } }
       }]);
+      // Q5, confirmed by Graham on 12 December 2026 knowing the cost: the body
+      // is Flat-Footed. With a linked dream form (Q1) the condition is on the
+      // character, so the dream form is Flat-Footed too. Laid after the dream
+      // state exists, so it is marked as the dream's and ends with the
+      // projection; one the character already had is left as it was.
+      await helpers().applyConditionTagsTo(actor, [{ key: "flatFooted", label: "Flat-Footed" }]);
     }
+    if (entry === "projected") lines.push(p("<strong>Projecting:</strong> the body is Unaware and cannot take normal actions, and is <strong>Flat-Footed</strong> (shared with the dream form, as one linked character) until the projection ends."));
     lines.push(p(`<strong>${entry === "projected" ? "Projected" : "Mental"} Entry</strong> into <em>${esc(profile.name)}</em> (Level ${profile.level}, DC ${dreamscapeDC(profile)}, ${esc(profile.stability)}). A dream form appears with <strong>${state.hp}/${state.max} Dream HP</strong>${state.temp ? ` and ${state.temp} Dream Temporary HP` : ""}; the body stays behind.`));
     if (state.lucid) lines.push(p(profile.allLucid ? "Everyone here counts as <strong>Lucid</strong>." : own(actor, "Dream Awareness") ? "<strong>Dream Awareness:</strong> Lucid at once." : "<strong>Lucid</strong> on entering (the entering effect says so)."));
     else lines.push(p("Not Lucid: <em>Test the Dream</em> (Actions tab) to question it."));

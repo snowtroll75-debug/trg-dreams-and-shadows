@@ -134,6 +134,7 @@ const wf = strip(read("module/dreamscape-workflow.mjs"));
   ok("F10 ammunition is not deducted", /if \(Number\(next\) < before\) \{[\s\S]{0,200}return false;/.test(wf));
   ok("F11 the body at 0 HP ends the connection", /if \(hp <= 0\) \{\s*await leaveDreamscape\(actor/.test(wf));
   ok("F12 Q5: the projection save is the effect's DC, else the Dreamscape's", /const dc = Number\(state\.projectionDC \?\? dreamscapeDC\(profile\)\);/.test(wf));
+  ok("F12b Q5 confirmed: a projecting body is Flat-Footed, after the dream state exists", (() => { const at = wf.indexOf('key: "flatFooted", label: "Flat-Footed"'); return at > 0 && at > wf.indexOf("await setState(actor, state);") && at < wf.indexOf("async function leaveDreamscapeHere"); })());
   ok("F13 the body's own blows only, by the core's token", /if \(!state \|\| state\.entry === "physical" \|\| !\(amount > 0\) \|\| routed\) return;/.test(wf) && /if \(tokenUuid && tokenUuid === state\.tokenUuid\) return;/.test(wf));
   ok("F13b one sleep, one lost rest", /if \(Array\.from\(actor\.effects \?\? \[\]\)\.some\(\(e\) => e\.flags\?\.\[SYSTEM_ID\]\?\.restDenied\)\) return;/.test(wf));
   ok("F14 dream-only conditions are marked while dreaming and removed on leaving", /setFlag\(MODULE_ID, DREAM_MADE_FLAG, true\)/.test(wf) && /getFlag\?\.\(MODULE_ID, DREAM_MADE_FLAG\)/.test(wf));
