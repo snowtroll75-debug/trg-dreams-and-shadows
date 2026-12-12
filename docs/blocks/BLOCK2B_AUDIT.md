@@ -86,3 +86,7 @@ No other core change is needed. Find the Seam, Regions, perils, Teleport Token a
 2. "Both attempt a Will save": both creatures roll, each with their own result; an immune creature doesn't roll.
 3. The Quiet Room's −2 applies to the check of the action (skill check, spell's casting check, attack roll of an action with those traits), not to saves against Mental effects.
 4. The Shadescape marking never makes a creature count as in Dim Light, Darkness or a shadow.
+
+## 6. Graham's rulings (12 December 2026)
+
+Q1 a peril (NPC with the Peril section) plus a Region; Q2 build core seam E1; Q3 as recommended (GM's Contradiction button; the 10 minutes and the contradiction are the GM's); Q4 yes (Boundary marking on Regions; Open crossings by Foundry's Teleport Token); Q5 yes (nearest marked Boundary or Exit first); Q6 yes (the five hazards not built; the GM builds them as perils); Q7 yes (both sample disturbances in a compendium, and a False Perception reference journal).
