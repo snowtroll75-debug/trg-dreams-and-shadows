@@ -176,3 +176,23 @@ D8 (a PP-zero hook) is **not needed**: the module watches the actor's PP.
 - **Q10 — Warp Space** (Outlander, 7th) is a Grimoire spell, due in Block 9. Recommended: build it now with this block, so the Outlander's sequence is whole.
 - **Q11 — Malicious Shadow.** Recommended: with Eldritch Arts active, the Nightblade copy is Eldritch Arts' spell without the Hex trait, tagged Nightblade; without it, listed with a note (your 11 December ruling).
 - **Q12 — Summoned creatures.** Conjure Shadow needs Shadows (4th, 7th, 12th level) and Echo of Lynxara a Lynxara (Fiends & Fables). Recommended: summon from whichever loaded pack has the creature; if none, the card names the creature for the GM.
+
+## 8. Graham's rulings — 13 December 2026
+
+All twelve as recommended:
+
+- **Q1** Undying Caster Level stays full (1→20), as the Undying table and Chapter 3 print; only BAB, BDB and BSB are Secondary, and PP 3 a level.
+- **Q2** The Undying table is a core progression override (D7) declared on the Undying Awakening.
+- **Q3** Undying's Charisma for Strength or Dexterity skill checks: a tickbox in the roll dialog, spending 1 PP when ticked (D9).
+- **Q4** Third Eye: "cannot be flanked", switched off while Unconscious or Stunned; the 10-foot and "can perceive" limits on the sheet.
+- **Q5** Aberrant Shape starts at 0 PP; once PP are at least 1, it ends at the end of the next turn unless dismissed sooner (0 AP).
+- **Q6** A Mindweaver spell is one cast through the class; the Psychic Surge replaces the Resonance event (E5); rows as graded, with 5, 6 and 12 as cards.
+- **Q7** Uncontrolled Repertoire: tradition rolled, a random Core Rulebook spell drawn; the GM sees "Grant" or "Draw again".
+- **Q8** Wild Specialist draws from the Core Rulebook's specialist spells only, as ruled on 11 December.
+- **Q9** A specialist spell with an Awakening trait can be bought with the Specialist Spell feat only by that Awakening.
+- **Q10** Warp Space is built now, with this block.
+- **Q11** Malicious Shadow: Eldritch Arts' spell without the Hex trait, tagged Nightblade, when Eldritch Arts is active; otherwise listed with a note.
+- **Q12** Summons come from whichever loaded pack has the creature; otherwise the card names it for the GM.
+
+**Starting wealth (supplied the same day, `docs/supplied/starting-wealth-2026-12-13.md`).** Class wealth: Dilettante 1, Explorer 2, Mindweaver 1, Nightblade 2, Vexblade 2. Background wealth: Cartographer 1, Cipher Courier 1, Dream Scribe 1, Dreamscarred 0, Expedition Quartermaster 2, Information Broker 2, Infiltrator 1, Locksmith 1, Threshold Surveyor 1.
+- **Found while recording it:** Block 1's background builder defaulted every background to wealth 1, a value the book did not print. Dreamscarred (0), Expedition Quartermaster (2) and Information Broker (2) were therefore wrong. All nine now carry the supplied values, and the builder no longer has a default.
