@@ -73,3 +73,8 @@ All three named feats exist in the core (Weapon Finesse and Use Magic Device gen
 ## 7. Graham's rulings (12 December 2026)
 
 Q1 yes: build D5 as described (a surprised Explorer's bonus point cannot buy an Attack action either). Q2 Stride only. Q3 the button on the Failure card. Q4 yes to both: any Flat-Footed creature counts, flanking included, and any movement counts toward the Feint's 10 feet. Q5 the button after each Movement action, the player confirming the trigger.
+
+### Follow-up, 13 December 2026
+
+- **Ability levels:** every ability at 1st level, as built. Graham: "Correct".
+- **Class wealth:** not printed. Graham will add the Explorer's and the Vexblade's wealth to the sourcebook; until then neither class carries one. **Open note:** when the book gives them, set `wealth` in `tools/content/block3.mjs` and in `CLASS_REGISTRATIONS_B3`, and update `verify-block3` C11 and G4.
