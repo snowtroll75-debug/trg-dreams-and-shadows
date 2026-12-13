@@ -67,7 +67,7 @@ const MUTATIONS = [
   [C, "Explorer HP 10", "    hitPoints: 8,\n    skillPoints: 8,", "    hitPoints: 10,\n    skillPoints: 8,"],
   [C, "Vexblade skill points 8", "    hitPoints: 8,\n    skillPoints: 6,", "    hitPoints: 8,\n    skillPoints: 8,"],
   [C, "Use Magic Device not granted", "\"1: Favoured Terrain, 1: Use Magic Device\"", "\"1: Favoured Terrain\""],
-  [C, "an invented wealth score", "    classAbilities: EXPLORER_ABILITIES,\n    wealth: \"\",", "    classAbilities: EXPLORER_ABILITIES,\n    wealth: \"2\","],
+  [C, "the Explorer's wealth wrong", "wealth: wealthOf(CLASS_WEALTH, \"Explorer\"),", "wealth: \"1\","],
   [C, "an ability at an invented level", ".map((n) => `1: ${n}`)", ".map((n, i) => `${i + 1}: ${n}`)"],
   [C, "the minimum Dexterity dropped", "      minimumAbilities: { dexterity: 2 }\n    }\n  })\n];", "      minimumAbilities: {}\n    }\n  })\n];"],
   [C, "Mobile Strike at 5 feet", "flatFootedAfterStride: { feet: 10,", "flatFootedAfterStride: { feet: 5,"],

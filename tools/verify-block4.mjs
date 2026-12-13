@@ -21,6 +21,8 @@ const failures = [];
 const ok = (label, cond, detail = "") => { checks += 1; if (!cond) failures.push(`${label}${detail ? ` — ${detail}` : ""}`); };
 const equal = (label, a, b) => ok(label, JSON.stringify(a) === JSON.stringify(b), `expected ${JSON.stringify(b)}, got ${JSON.stringify(a)}`);
 const read = (...p) => fs.readFileSync(path.join(ROOT, ...p), "utf8");
+const SUPPLIED = read("docs/supplied/starting-wealth-2026-12-13.md");
+const suppliedWealth = (heading) => Object.fromEntries([...SUPPLIED.split(heading)[1].split(/\n\n/)[0].matchAll(/^\| ([^|]+?) \| (-?\d+) \|$/gm)].map((m) => [m[1], m[2]]));
 const text = (html) => String(html).replace(/<[^>]+>/g, " ").replace(/&amp;/g, "&").replace(/&#39;|&rsquo;/g, "'").replace(/&quot;/g, "\"").replace(/\s+/g, " ").trim();
 const plain = (s) => String(s).replace(/\*\*/g, "").replace(/<\/?sup>/g, "").replace(/\s+/g, " ").trim();
 const DS = read("tools/inventory/ds.txt");
@@ -62,7 +64,7 @@ for (const [name, spec] of Object.entries({
   equal(`C6 ${name}: a caster on Charisma, instinctive, two cantrips`, [s.magicalTradition, s.magicalAbility, s.casterStyle, s.cantripsKnown], [spec.tradition, "charisma", "instinctive", 2]);
   equal(`C7 ${name}: every ability at 1st level`, s.classAbilities, book[name].order.map((n) => `1: ${n}`).join(", "));
   equal(`C8 ${name}: Charisma +2 is the minimum`, [c.flags["trg-prime"].minimumAbilities, /Charisma \(min \+2\)/.test(sec(name, "KEY ABILITY SCORES"))], [{ charisma: 2 }, true]);
-  equal(`C9 ${name}: no wealth is printed, so none is set`, [s.wealth, Object.keys(book[name].sections).some((h) => /WEALTH/.test(h)), /starting wealth|wealth score/i.test(JSON.stringify(book[name].sections))], ["", false, false]);
+  equal(`C9 ${name}: the wealth Graham supplied (13 Dec), not the book`, [s.wealth, Object.keys(book[name].sections).some((h) => /WEALTH/.test(h))], [suppliedWealth("CLASS WEALTH")[name], false]); // re-pinned at 0.6.0
   ok(`C10 ${name}: the description carries the book's, and how to exchange a cantrip`, book[name].sections.DESCRIPTION.every((l) => text(s.description).includes(plain(l))) && text(s.description).includes(sec(name, "CANTRIPS")) && /remove it from the sheet and choose again/.test(text(s.description)));
 }
 {
@@ -145,7 +147,7 @@ equal("R7 the Dilettante's General picks: the column's running total at the leve
   equal("G2 Dilettante: light armour, bucklers, simple weapons", pr("Dilettante"), [["Light"], ["buckler"], ["Simple"], []]);
   equal("G3 Nightblade: light armour, no shield, simple and martial weapons", pr("Nightblade"), [["Light"], [], ["Simple", "Martial"], []]);
   ok("G3b as printed", sec("Dilettante", "PROFICIENCIES") === "You are proficient with light armour and bucklers. You are proficient with all simple weapons." && sec("Nightblade", "PROFICIENCIES") === "You are proficient with light armour. You are proficient with all simple and martial weapons.");
-  equal("G4 no wealth is registered", [cls.Dilettante.wealth, cls.Nightblade.wealth], [undefined, undefined]);
+  equal("G4 the supplied wealth is registered", [String(cls.Dilettante.wealth), String(cls.Nightblade.wealth)], [suppliedWealth("CLASS WEALTH").Dilettante, suppliedWealth("CLASS WEALTH").Nightblade]); // re-pinned at 0.6.0
   const opt = of("registerCastOption").find((c) => c[1] === "ds-silent-caster");
   ok("G5 Silent Caster's cast option", typeof opt?.[2]?.offer === "function" && typeof opt?.[2]?.apply === "function");
   const nb = { items: [{ name: "Silent Caster", type: "ability", system: {} }], hasCondition: () => false };

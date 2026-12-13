@@ -27,6 +27,8 @@ const script = fs.readFileSync(path.join(ROOT, "tools/content/extract-book-block
 fs.writeFileSync(path.join(tmp, "x.py"), script);
 execFileSync("python3", ["-I", path.join(tmp, "x.py")], { stdio: "pipe" });
 const book = JSON.parse(fs.readFileSync(path.join(tmp, "book.json"), "utf8"));
+const SUPPLIED = fs.readFileSync(path.join(ROOT, "docs/supplied/starting-wealth-2026-12-13.md"), "utf8");
+const suppliedWealth = (heading) => Object.fromEntries([...SUPPLIED.split(heading)[1].split(/\n\n/)[0].matchAll(/^\| ([^|]+?) \| (-?\d+) \|$/gm)].map((m) => [m[1], m[2]]));
 const shipped = JSON.parse(fs.readFileSync(path.join(ROOT, "tools/content/book-text-block1.json"), "utf8"));
 equal("A0 the shipped book text is a fresh extraction", shipped, book);
 
@@ -46,6 +48,8 @@ equal("A4 the nine feats the backgrounds grant", feats.map((f) => f.name).sort()
 for (const [name, b] of Object.entries(book.backgrounds)) {
   const bg = byName(backgrounds, name);
   equal(`A5 ${name}: feat, skills, specialist as printed`, [bg?.system.grantedFeats, bg?.system.skillBonuses, bg?.system.specialistSkill], [b.feat, b.skills, b.specialist]);
+  // THE WEALTH GRAHAM SUPPLIED (13 Dec 2026); the builder's old default of 1 was not printed anywhere (0.6.0).
+  equal(`A5b ${name}: the supplied wealth`, bg?.system.wealth, suppliedWealth("BACKGROUND WEALTH")[name]);
 }
 const coreAbilities = new Set(["Darkvision", "Nightvision"]);
 for (const doc of [...races, ...heritages]) {

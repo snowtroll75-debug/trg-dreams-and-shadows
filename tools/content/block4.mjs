@@ -11,11 +11,12 @@
  *
  * NOT PRINTED, AND NOT INVENTED:
  *   - the level each ability is gained at: every one at 1st, as in Block 3;
- *   - a class wealth score (an open note for the sourcebook).
+ *   - a class wealth score: supplied by Graham on 13 December 2026 (tools/content/wealth.mjs).
  */
 import fs from "node:fs";
 import { classItem, classAbility, conditional, classSkillList } from "./builders.mjs";
 import { md } from "./markdown.mjs";
+import { CLASS_WEALTH, wealthOf } from "./wealth.mjs";
 
 const BOOK = JSON.parse(fs.readFileSync(new URL("./book-text-block4.json", import.meta.url), "utf8"));
 
@@ -79,7 +80,7 @@ export const CLASSES_B4 = [
     magicalAbility: "charisma",
     casterStyle: "instinctive",
     cantripsKnown: 2,
-    wealth: "",
+    wealth: wealthOf(CLASS_WEALTH, "Dilettante"),
     table: zeroBonusFeats(BOOK.Dilettante.table),
     description: describe("Dilettante", ["CLASS SKILLS", "BONUS FEATS", "ECLECTIC MAGIC", "CANTRIPS", "MAGICAL ABILITY SCORE"]),
     flags: {
@@ -103,7 +104,7 @@ export const CLASSES_B4 = [
     magicalAbility: "charisma",
     casterStyle: "instinctive",
     cantripsKnown: 2,
-    wealth: "",
+    wealth: wealthOf(CLASS_WEALTH, "Nightblade"),
     table: BOOK.Nightblade.table,
     description: describe("Nightblade", ["CLASS SKILLS", "BONUS FEATS", "MAGICAL TRADITION", "CANTRIPS", "MAGICAL ABILITY SCORE"]),
     flags: {

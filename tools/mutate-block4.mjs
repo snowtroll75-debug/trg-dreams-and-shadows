@@ -38,7 +38,7 @@ const MUTATIONS = [
   [S, "the old core accepted", "export const REQUIRED_SYSTEM = \"3.721.49\";", "export const REQUIRED_SYSTEM = \"3.721.48\";"],
   [C, "Dilettante skill points 8", "    hitPoints: 8,\n    skillPoints: 6,", "    hitPoints: 8,\n    skillPoints: 8,"],
   [C, "the Dilettante's feats counted as class feats", "table: zeroBonusFeats(BOOK.Dilettante.table),", "table: BOOK.Dilettante.table,"],
-  [C, "a Nightblade wealth invented", "    table: BOOK.Nightblade.table,", "    wealth: \"2\",\n    table: BOOK.Nightblade.table,"],
+  [C, "the Nightblade's wealth wrong", "wealth: wealthOf(CLASS_WEALTH, \"Nightblade\"),", "wealth: \"1\","],
   [C, "the Dilettante has a tradition", "    magicalTradition: \"\",", "    magicalTradition: \"arcane\","],
   [C, "High Magic allowed", "noHighMagic: true, perTradition: 4,", "noHighMagic: false, perTradition: 4,"],
   [C, "five a tradition", "noHighMagic: true, perTradition: 4,", "noHighMagic: true, perTradition: 5,"],

@@ -272,10 +272,11 @@ export const B3_AUTOMATIONS = Object.freeze({
 });
 export const B3_REACTION_STEPS = Object.freeze({ "ds-false-opening": falseOpeningStep });
 
-/** Chapter 3's proficiencies, as printed. No class wealth is printed, so none is registered. */
+/** Chapter 3's proficiencies, as printed, and the class wealth Graham supplied on 13 December 2026. */
 export const CLASS_REGISTRATIONS_B3 = Object.freeze({
   // "light armour and shields … all simple and martial weapons".
   Explorer: {
+    wealth: 2,
     proficiency: {
       label: "Explorer",
       armourCategories: ["Light"], armourNames: [], otherTiers: ["light"], armourExclude: [],
@@ -287,6 +288,7 @@ export const CLASS_REGISTRATIONS_B3 = Object.freeze({
   },
   // "light armour, simple weapons, finesse weapons and thrown weapons".
   Vexblade: {
+    wealth: 2,
     proficiency: {
       label: "Vexblade",
       armourCategories: ["Light"], armourNames: [], otherTiers: ["light"], armourExclude: [],

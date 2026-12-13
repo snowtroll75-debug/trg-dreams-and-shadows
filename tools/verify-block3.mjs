@@ -21,6 +21,8 @@ const failures = [];
 const ok = (label, cond, detail = "") => { checks += 1; if (!cond) failures.push(`${label}${detail ? ` — ${detail}` : ""}`); };
 const equal = (label, a, b) => ok(label, JSON.stringify(a) === JSON.stringify(b), `expected ${JSON.stringify(b)}, got ${JSON.stringify(a)}`);
 const read = (...p) => fs.readFileSync(path.join(ROOT, ...p), "utf8");
+const SUPPLIED = read("docs/supplied/starting-wealth-2026-12-13.md");
+const suppliedWealth = (heading) => Object.fromEntries([...SUPPLIED.split(heading)[1].split(/\n\n/)[0].matchAll(/^\| ([^|]+?) \| (-?\d+) \|$/gm)].map((m) => [m[1], m[2]]));
 const text = (html) => String(html).replace(/<[^>]+>/g, " ").replace(/&amp;/g, "&").replace(/&#39;|&rsquo;/g, "'").replace(/&quot;/g, "\"").replace(/\s+/g, " ").trim();
 const plain = (s) => String(s).replace(/\*\*/g, "").replace(/<\/?sup>/g, "").replace(/\s+/g, " ").trim();
 
@@ -69,7 +71,7 @@ for (const [name, spec] of Object.entries({
   equal(`C8 ${name}: a bonus feat where the text says`, s.progression.filter((r, i) => i > 0 && r.bonusFeats > s.progression[i - 1].bonusFeats).map((r) => r.level), spec.bonusAt);
   equal(`C9 ${name}: every ability, at 1st level (no level is printed)`, s.classAbilities, b.order.map((n) => `1: ${n}`).join(", "));
   equal(`C10 ${name}: Dexterity +2 is the minimum`, [c.flags["trg-prime"].minimumAbilities, /Dexterity \(min \+2\)/.test(sec("KEY ABILITY SCORES"))], [{ dexterity: 2 }, true]);
-  equal(`C11 ${name}: no wealth is printed, so none is set`, [s.wealth, /wealth/i.test(JSON.stringify(b.sections))], ["", false]);
+  equal(`C11 ${name}: the wealth Graham supplied (13 Dec), not the book`, [s.wealth, /wealth/i.test(JSON.stringify(b.sections))], [suppliedWealth("CLASS WEALTH")[name], false]); // re-pinned at 0.6.0
   ok(`C12 ${name}: the description carries the book's`, b.sections.DESCRIPTION.every((l) => text(s.description).includes(plain(l))) && text(s.description).includes(sec("BONUS FEATS")) && text(s.description).includes(sec("MAGICAL TRADITION")));
 }
 
@@ -172,7 +174,7 @@ ok("R15b as printed", /You complete an action with the Movement trait/.test(book
   equal("G2 Explorer: light armour and shields, simple and martial weapons", [cls.Explorer.proficiency.armourCategories, cls.Explorer.proficiency.shieldCategories, cls.Explorer.proficiency.weaponCategories, cls.Explorer.proficiency.weaponRules], [["Light"], ["buckler", "light", "heavy"], ["Simple", "Martial"], []]);
   equal("G3 Vexblade: light armour, no shield, simple, finesse and thrown weapons", [cls.Vexblade.proficiency.armourCategories, cls.Vexblade.proficiency.shieldCategories, cls.Vexblade.proficiency.weaponCategories, cls.Vexblade.proficiency.weaponRules.map((r) => [r.kind, r.value])], [["Light"], [], ["Simple"], [["trait", "Finesse"], ["trait", "Thrown"]]]);
   ok("G3b as printed", plain(book.Explorer.sections.PROFICIENCIES.join(" ")) === "You are proficient with light armour and shields. You are proficient with all simple and martial weapons." && plain(book.Vexblade.sections.PROFICIENCIES.join(" ")) === "You are proficient with light armour, simple weapons, finesse weapons and thrown weapons.");
-  equal("G4 no wealth is registered", [cls.Explorer.wealth, cls.Vexblade.wealth], [undefined, undefined]);
+  equal("G4 the supplied wealth is registered", [String(cls.Explorer.wealth), String(cls.Vexblade.wealth)], [suppliedWealth("CLASS WEALTH").Explorer, suppliedWealth("CLASS WEALTH").Vexblade]); // re-pinned at 0.6.0
   const sub = of("registerSkillSubstitution").find((c) => c[1] === "Artifact Expert");
   equal("G5 Artifact Expert's Identify Power", sub?.[2], [{ action: "identifyPower", skill: "culture", modifier: { label: "Artifact Expert: Very Hard (DC +5)", value: -5, type: "untyped" } }]);
   const rel = of("registerItemReleasePath");

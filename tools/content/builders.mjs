@@ -275,7 +275,9 @@ export function heritage({ name, sourceRace, description, abilityModifiers = "",
   });
 }
 
-export function background({ name, description, grantedFeats, skillBonuses, specialistSkill, special = "", wealth = "1", flags = {} }) {
+export function background({ name, description, grantedFeats, skillBonuses, specialistSkill, special = "", wealth, flags = {} }) {
+  // NO DEFAULT (0.6.0): "1" was filled in where the book printed nothing; the supplied appendix is the source.
+  if (wealth === undefined || wealth === null || wealth === "") throw new Error(`background "${name}": no wealth given`);
   const id = stableId(`backgrounds:${name}`);
   const skills = skillBonuses.split(",").map((s) => s.trim());
   return feature({

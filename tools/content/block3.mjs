@@ -12,11 +12,12 @@
  *   - the level each ability is gained at. The book lists them with no level
  *     (only Expedition Expertise's second skill, "At 10th level"), so every
  *     ability is granted at 1st level;
- *   - a class wealth score. The classes carry none.
+ *   - a class wealth score: supplied by Graham on 13 December 2026 (tools/content/wealth.mjs).
  */
 import fs from "node:fs";
 import { classItem, classAbility, changesEffect, classSkillList } from "./builders.mjs";
 import { md } from "./markdown.mjs";
+import { CLASS_WEALTH, wealthOf } from "./wealth.mjs";
 
 const BOOK = JSON.parse(fs.readFileSync(new URL("./book-text-block3.json", import.meta.url), "utf8"));
 
@@ -58,7 +59,7 @@ export const CLASSES_B3 = [
     skillPoints: 8,
     grantedFeats: "1: Favoured Terrain, 1: Use Magic Device",
     classAbilities: EXPLORER_ABILITIES,
-    wealth: "",
+    wealth: wealthOf(CLASS_WEALTH, "Explorer"),
     table: rows(BOOK.Explorer.table),
     description: classDescription("Explorer"),
     flags: {
@@ -77,7 +78,7 @@ export const CLASSES_B3 = [
     skillPoints: 6,
     grantedFeats: "1: Weapon Finesse",
     classAbilities: VEXBLADE_ABILITIES,
-    wealth: "",
+    wealth: wealthOf(CLASS_WEALTH, "Vexblade"),
     table: rows(BOOK.Vexblade.table),
     description: classDescription("Vexblade"),
     flags: {

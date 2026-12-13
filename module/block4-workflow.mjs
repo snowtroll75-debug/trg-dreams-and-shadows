@@ -131,10 +131,11 @@ export function dilettantePicks(actor) {
 /* Proficiencies                                                        */
 /* ------------------------------------------------------------------ */
 
-/** Chapter 3's proficiencies, as printed. No class wealth is printed, so none is registered. */
+/** Chapter 3's proficiencies, as printed, and the class wealth Graham supplied on 13 December 2026. */
 export const CLASS_REGISTRATIONS_B4 = Object.freeze({
   // "proficient with light armour and bucklers … with all simple weapons".
   Dilettante: {
+    wealth: 1,
     proficiency: {
       label: "Dilettante",
       armourCategories: ["Light"], armourNames: [], otherTiers: ["light"], armourExclude: [],
@@ -146,6 +147,7 @@ export const CLASS_REGISTRATIONS_B4 = Object.freeze({
   },
   // "proficient with light armour … with all simple and martial weapons"; no shields.
   Nightblade: {
+    wealth: 2,
     proficiency: {
       label: "Nightblade",
       armourCategories: ["Light"], armourNames: [], otherTiers: ["light"], armourExclude: [],

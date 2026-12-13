@@ -16,6 +16,7 @@ import {
   changesEffect, racialSkillEffect, resistanceEffect, noteEffect, conditional, stableId
 } from "./builders.mjs";
 import { md } from "./markdown.mjs";
+import { BACKGROUND_WEALTH, wealthOf } from "./wealth.mjs";
 
 const book = JSON.parse(fs.readFileSync(new URL("./book-text-block1.json", import.meta.url), "utf8"));
 
@@ -307,7 +308,8 @@ export const HERITAGES = [
 export const BACKGROUNDS = Object.entries(book.backgrounds).map(([name, b]) => background({
   name,
   description: `${md(b.text.join("\n\n"))}\n${md(`**Bonus feat:** ${b.feat}.\n\n**Skill bonuses:** +1 class bonus to ${b.skills}.\n\n**Specialist skill:** ${b.specialist}.`)}`,
-  grantedFeats: b.feat, skillBonuses: b.skills, specialistSkill: b.specialist
+  grantedFeats: b.feat, skillBonuses: b.skills, specialistSkill: b.specialist,
+  wealth: wealthOf(BACKGROUND_WEALTH, name)
 }));
 
 /** A feat's own traits and prerequisites, read off the book's block. */
