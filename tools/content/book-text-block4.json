@@ -1,0 +1,603 @@
+{
+ "Dilettante": {
+  "sections": {
+   "CLASS TYPE": [
+    "Adept/Expert/Martial"
+   ],
+   "DESCRIPTION": [
+    "You have always found specialisation suspiciously restrictive.",
+    "Where another adventurer devotes years to mastering one discipline, you collect disciplines. You have studied enough swordplay to recognise a poor guard, enough medicine to keep someone alive, enough theology to know which prayer belongs to which god, and enough magic to reproduce a handful of techniques that properly trained casters insist you should not be able to use.",
+    "Dilettantes arise from many backgrounds. Some are wealthy scholars with the time and resources to pursue every new fascination. Others are itinerant performers, gifted amateurs, chronic apprentices or survivors who learned whatever skill the next problem required. What unites them is not lack of talent, but refusal to confine that talent to a single field.",
+    "Your greatest strength is flexibility. You can fill gaps in an adventuring party, approach unfamiliar tasks without being completely helpless and carry magical tricks from several traditions. Your weakness is equally clear: when a genuine specialist is present, they are usually better at their chosen discipline than you are.",
+    "You may want to play a Dilettante if you enjoy broad skill access, improvisation, unusual combinations of abilities and a spell repertoire that can draw from every magical tradition without ever matching a full caster's depth."
+   ],
+   "KEY ABILITY SCORES": [
+    "Charisma (min +2), Intelligence, Dexterity"
+   ],
+   "PROFICIENCIES": [
+    "You are proficient with light armour and bucklers. You are proficient with all simple weapons."
+   ],
+   "CLASS SKILLS": [
+    "All skills are treated as class skills for you, subject to Jack of All Trades below."
+   ],
+   "SKILL POINTS": [
+    "6 + Int per level"
+   ],
+   "HIT POINTS": [
+    "8 + Con per level"
+   ],
+   "CLASS ABILITIES": [
+    "You gain the following abilities as a Dilettante as you advance in levels."
+   ],
+   "BONUS FEATS": [
+    "At 1st level, you gain one additional General Feat. At 3<sup>rd</sup> level and every 3 levels thereafter, you gain one additional General Feat."
+   ],
+   "ECLECTIC MAGIC": [
+    "You are a semi-instinctive spellcaster whose repertoire consists of borrowed formulae, half-remembered prayers, hedge charms, occult tricks and methods learned from genuine practitioners.",
+    "At 1st level, select two PP 2 spells from two different magical traditions and add them to your repertoire. At 3rd level and every two levels, thereafter, select one additional spell from any magical tradition that you are capable of casting and add it to your repertoire.",
+    "You may never know more than four Dilettante spells from the same magical tradition (excluding cantrips). You cannot select High Magic spells or Specialist Spells through Eclectic Magic unless another rule specifically allows you to do so.",
+    "At 5th level and every two levels thereafter, you may exchange one Dilettante spell in your repertoire for another spell that you are capable of casting, provided your repertoire continues to satisfy the restrictions above."
+   ],
+   "CANTRIPS": [
+    "At 1st level, select two cantrips from two different magical traditions. These cantrips are instinctive and remain in your repertoire. Whenever you gain a level, you may exchange one of these cantrips for another, but the two cantrips must still belong to different traditions."
+   ],
+   "MAGICAL ABILITY SCORE": [
+    "Charisma is your magical ability score for every spell gained through the Dilettante class, regardless of the tradition from which that spell originates. Each spell otherwise retains its normal magical tradition and traits.",
+    "\\*The Dilettante gains general feats as bonus feats and not class feats"
+   ]
+  },
+  "abilities": {
+   "Jack of All Trades": {
+    "traitsLine": "",
+    "text": [
+     "Every skill is treated as a class skill for you. However, whenever your Class Bonus is applied to a skill check, reduce that Class Bonus by 1, to a minimum of +0. This reduction applies only to skill checks and does not reduce your Class Bonus for any other purposes.",
+     "You may attempt skill actions that normally require you to be trained even if you possess no ranks in the relevant skill. This does not allow you to ignore explicit skill-rank prerequisites for feats, archetypes, class abilities or other options."
+    ]
+   },
+   "Current Obsession": {
+    "traitsLine": "",
+    "text": [
+     "During your daily preparation, select one skill that has captured your attention. Until your next daily preparation, that skill uses your full Class Bonus rather than the reduced bonus from Jack of All Trades.",
+     "At 10th level, you may maintain two Current Obsessions at the same time. You may change both selections during each daily preparation."
+    ]
+   },
+   "Versatility": {
+    "traitsLine": "",
+    "text": [
+     "You have survived as much through adaptability and improbable timing as through formal training. Increase both your Conviction Pool and your maximum Conviction Points by 1."
+    ]
+   }
+  },
+  "order": [
+   "Jack of All Trades",
+   "Current Obsession",
+   "Versatility"
+  ],
+  "table": [
+   [
+    0,
+    0,
+    3,
+    3,
+    3,
+    1,
+    1,
+    1,
+    0
+   ],
+   [
+    1,
+    1,
+    4,
+    4,
+    4,
+    1,
+    1,
+    2,
+    1
+   ],
+   [
+    2,
+    2,
+    5,
+    5,
+    5,
+    2,
+    2,
+    3,
+    1
+   ],
+   [
+    3,
+    3,
+    6,
+    6,
+    6,
+    2,
+    2,
+    4,
+    2
+   ],
+   [
+    3,
+    3,
+    7,
+    7,
+    7,
+    2,
+    3,
+    5,
+    2
+   ],
+   [
+    4,
+    4,
+    8,
+    8,
+    8,
+    3,
+    3,
+    6,
+    3
+   ],
+   [
+    5,
+    5,
+    9,
+    9,
+    9,
+    3,
+    4,
+    7,
+    3
+   ],
+   [
+    6,
+    6,
+    10,
+    10,
+    10,
+    3,
+    4,
+    8,
+    4
+   ],
+   [
+    6,
+    6,
+    11,
+    11,
+    11,
+    4,
+    5,
+    9,
+    4
+   ],
+   [
+    7,
+    7,
+    12,
+    12,
+    12,
+    4,
+    5,
+    10,
+    5
+   ],
+   [
+    8,
+    8,
+    13,
+    13,
+    13,
+    4,
+    6,
+    11,
+    5
+   ],
+   [
+    9,
+    9,
+    14,
+    14,
+    14,
+    5,
+    6,
+    12,
+    6
+   ],
+   [
+    9,
+    9,
+    15,
+    15,
+    15,
+    5,
+    7,
+    13,
+    6
+   ],
+   [
+    10,
+    10,
+    16,
+    16,
+    16,
+    5,
+    7,
+    14,
+    7
+   ],
+   [
+    11,
+    11,
+    17,
+    17,
+    17,
+    6,
+    8,
+    15,
+    7
+   ],
+   [
+    12,
+    12,
+    18,
+    18,
+    18,
+    6,
+    8,
+    16,
+    8
+   ],
+   [
+    12,
+    12,
+    19,
+    19,
+    19,
+    6,
+    9,
+    17,
+    8
+   ],
+   [
+    13,
+    13,
+    20,
+    20,
+    20,
+    7,
+    9,
+    18,
+    9
+   ],
+   [
+    14,
+    14,
+    21,
+    21,
+    21,
+    7,
+    10,
+    19,
+    9
+   ],
+   [
+    15,
+    15,
+    22,
+    22,
+    22,
+    7,
+    10,
+    20,
+    10
+   ]
+  ]
+ },
+ "Nightblade": {
+  "sections": {
+   "CLASS TYPE": [
+    "Adept/Expert"
+   ],
+   "DESCRIPTION": [
+    "You are an assassin who has learned that darkness is more useful when it answers back.",
+    "Nightblades blend covert training with instinctive Ethereal magic. Their spells are not broad academic exercises; they are tools for infiltration, concealment, misdirection, escape and the precise removal of dangerous targets. Some Nightblades awaken naturally to shadow magic. Others are trained by hidden orders, altered by a pact or taught to place a fragment of their occult power into their own shadow.",
+    "In battle, you are most dangerous when you choose the terms of engagement. You move unseen, isolate a target and attack when they are unable to defend themselves properly. Your magic allows you to cross spaces that mundane stealth cannot, silence the evidence of violence and turn shadows into weapons or spies.",
+    "The Nightblade deliberately overlaps with neither the Rogue nor the Ghostwalker. A Rogue is the superior mundane precision attacker, while a Ghostwalker relies upon Focus techniques. You are a true PP-using semi-caster whose assassination tools are inseparable from Ethereal magic.",
+    "You may want to play a Nightblade if you enjoy stealth, ambush, magical infiltration, shadow manipulation and eliminating a dangerous opponent before the rest of the battlefield can react."
+   ],
+   "KEY ABILITY SCORES": [
+    "Charisma (min +2), Dexterity, Wisdom"
+   ],
+   "PROFICIENCIES": [
+    "You are proficient with light armour. You are proficient with all simple and martial weapons."
+   ],
+   "CLASS SKILLS": [
+    "Acrobatics, Athletics, Climbing, Culture, Deception, Diplomacy, Linguistics, Mental Focus, Occultism, Perception, Sense Motive, Stealth and Thievery."
+   ],
+   "SKILL POINTS": [
+    "8 + Int per level"
+   ],
+   "HIT POINTS": [
+    "8 + Con per level"
+   ],
+   "CLASS ABILITIES": [
+    "You gain the following abilities as a Nightblade as you advance in levels."
+   ],
+   "BONUS FEATS": [
+    "At 5th level and every 5 levels thereafter, you gain an additional Nightblade, Adept or Expert class feat for which you meet the prerequisites."
+   ],
+   "MAGICAL TRADITION": [
+    "You are an instinctive semi-caster and draw your spells from the Ethereal tradition.",
+    "At 1st level, select any two PP 2 Ethereal spells and add them to your repertoire. At 3rd level and every two levels thereafter, select one additional Ethereal spell that you are capable of casting and add it to your repertoire.",
+    "At 5th level and every two levels thereafter, you may exchange one spell in your repertoire for another Ethereal spell that you are capable of casting."
+   ],
+   "CANTRIPS": [
+    "You know two Ethereal cantrips. Whenever you gain a level, you may exchange one of these cantrips for another Ethereal cantrip."
+   ],
+   "MAGICAL ABILITY SCORE": [
+    "Charisma is your magical ability score. Add your Charisma modifier to your Spellcraft bonus and as a static bonus to your Power Points."
+   ]
+  },
+  "abilities": {
+   "Shadow Bond": {
+    "traitsLine": "",
+    "text": [
+     "During your daily preparation, you place a fragment of Ethereal power into your own shadow. Your bonded shadow functions as a +1 Spell Adder.",
+     "Furthermore, when your shadow is clearly visible on a surface, or when you are standing in Dim Light or Darkness, you gain a +1-circumstance bonus to Spellcraft checks."
+    ]
+   },
+   "Silent Caster": {
+    "traitsLine": "",
+    "text": [
+     "You have learned to cast without giving your position away through speech. When casting an Ethereal spell, you may replace its verbal component with a Mind component.",
+     "**CONCENTRATE MENTAL**",
+     "A Mind component is a purely mental act. You cannot use a Mind component while you are unable to perform actions with the Concentrate or Mental traits. A Mind component cannot replace a costly material component."
+    ]
+   },
+   "Shadow Attack": {
+    "traitsLine": "",
+    "text": [
+     "Once per round, when you Strike a creature that is Flanked or Flat-Footed with a melee weapon, or with a ranged weapon while the target is within the weapon's first range category, you deal an additional 1d6 precision damage.",
+     "The additional damage increases by 1d6 when your Stealth skill reaches 4 ranks, and by another 1d6 at 8, 12, 16 and 20 ranks."
+    ]
+   },
+   "Specialist Spells": {
+    "traitsLine": "",
+    "text": [
+     "At 1st level, select any one PP 1 Nightblade Specialist Spell for which you meet the requirements. You may learn additional Nightblade Specialist Spells through the Specialist Spell feat. Nightblade Specialist Spells are described in the Grimoire."
+    ]
+   }
+  },
+  "order": [
+   "Shadow Bond",
+   "Silent Caster",
+   "Shadow Attack",
+   "Specialist Spells"
+  ],
+  "table": [
+   [
+    0,
+    0,
+    0,
+    6,
+    6,
+    0,
+    1,
+    2,
+    0
+   ],
+   [
+    1,
+    1,
+    1,
+    7,
+    7,
+    0,
+    1,
+    4,
+    1
+   ],
+   [
+    2,
+    2,
+    2,
+    8,
+    8,
+    0,
+    2,
+    6,
+    2
+   ],
+   [
+    3,
+    3,
+    3,
+    9,
+    9,
+    0,
+    3,
+    8,
+    3
+   ],
+   [
+    3,
+    3,
+    4,
+    10,
+    10,
+    1,
+    3,
+    10,
+    3
+   ],
+   [
+    4,
+    4,
+    5,
+    11,
+    11,
+    1,
+    4,
+    12,
+    4
+   ],
+   [
+    5,
+    5,
+    6,
+    12,
+    12,
+    1,
+    5,
+    14,
+    5
+   ],
+   [
+    6,
+    6,
+    7,
+    13,
+    13,
+    1,
+    6,
+    16,
+    6
+   ],
+   [
+    6,
+    6,
+    8,
+    14,
+    14,
+    1,
+    6,
+    18,
+    6
+   ],
+   [
+    7,
+    7,
+    9,
+    15,
+    15,
+    2,
+    7,
+    20,
+    7
+   ],
+   [
+    8,
+    8,
+    10,
+    16,
+    16,
+    2,
+    8,
+    22,
+    8
+   ],
+   [
+    9,
+    9,
+    11,
+    17,
+    17,
+    2,
+    9,
+    24,
+    9
+   ],
+   [
+    9,
+    9,
+    12,
+    18,
+    18,
+    2,
+    9,
+    26,
+    9
+   ],
+   [
+    10,
+    10,
+    13,
+    19,
+    19,
+    2,
+    10,
+    28,
+    10
+   ],
+   [
+    11,
+    11,
+    14,
+    20,
+    20,
+    3,
+    11,
+    30,
+    11
+   ],
+   [
+    12,
+    12,
+    15,
+    21,
+    21,
+    3,
+    12,
+    32,
+    12
+   ],
+   [
+    12,
+    12,
+    16,
+    22,
+    22,
+    3,
+    12,
+    34,
+    12
+   ],
+   [
+    13,
+    13,
+    17,
+    23,
+    23,
+    3,
+    13,
+    36,
+    13
+   ],
+   [
+    14,
+    14,
+    18,
+    24,
+    24,
+    3,
+    14,
+    38,
+    14
+   ],
+   [
+    15,
+    15,
+    19,
+    25,
+    25,
+    4,
+    15,
+    40,
+    15
+   ]
+  ]
+ }
+}

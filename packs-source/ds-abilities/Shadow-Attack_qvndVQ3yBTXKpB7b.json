@@ -1,0 +1,62 @@
+{
+  "_id": "qvndVQ3yBTXKpB7b",
+  "name": "Shadow Attack",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Nightblade 1st level",
+    "active": true,
+    "description": "<p>Once per round, when you Strike a creature that is Flanked or Flat-Footed with a melee weapon, or with a ranged weapon while the target is within the weapon's first range category, you deal an additional 1d6 precision damage.</p>\n<p>The additional damage increases by 1d6 when your Stealth skill reaches 4 ranks, and by another 1d6 at 8, 12, 16 and 20 ranks.</p>\n<p><em>Applied automatically: once a round, on a hit against a creature that is flanked (by any two of your allies) or Flat-Footed for any reason, with a melee weapon or a ranged weapon in its first range category. 1d6 precision, +1d6 at each of 4, 8, 12, 16 and 20 Stealth ranks. It stacks with Sneak Attack and Stealthy Strike. A creature immune to precision damage takes none of it, one that resists it half.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Nightblade",
+    "traits": "",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Nightblade",
+        "level": 1
+      },
+      "precisionDice": {
+        "label": "Shadow Attack",
+        "base": 1,
+        "perRanks": {
+          "skill": "stealth",
+          "from": 4,
+          "every": 4,
+          "max": 5
+        },
+        "melee": true,
+        "ranged": "first",
+        "oncePerRound": true
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!qvndVQ3yBTXKpB7b"
+}

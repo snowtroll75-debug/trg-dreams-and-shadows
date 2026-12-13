@@ -85,3 +85,13 @@ Graham's rulings on `DREAMS_AND_SHADOWS_UNRESOLVED.md` U1–U8, then Block 1 (Ch
 - **Live test:** all nine abilities and both classes (`DREAMS_AND_SHADOWS_TEST_REPORT.md`). One core defect fixed (a Strike spent Danger Sense's point). World restored exactly.
 - **Not yet done:** merging and publishing core 3.721.48 (needs Graham's go-ahead). Nothing is pushed.
 
+
+## Block 4 — 13 December 2026: the Nightblade and the Dilettante (Chapter 3)
+
+- **Rulings:** "Your recommendation on all", Q1–Q8 (`docs/blocks/BLOCK4_AUDIT.md` §7).
+- **Core:** branch `fix/eclectic-shadow-seams` from `main` (3.721.48), version 3.721.49, R-0110: Eclectic Magic's limits and per-spell tradition (D3), "All" class skills, the Class Bonus adjustment and `untrainedActions: "*"` (D4), declared precision dice (E4), and the Mind component (D6).
+- **Correction to the audit:** it said the core never gates a verbal component. It does, twice: a critical injury's "cannot use verbal components" and casting while holding your breath underwater. D6 lets Silent Caster pass both; the Casting Conditions option (Q7) is the module's.
+- **Module 0.5.0:** two classes added to `ds-classes`; seven class abilities in `ds-abilities`. Five abilities are declarations the core reads; Silent Caster's option, Current Obsession and the General bonus feats are in `module/block4-workflow.mjs`.
+- **Not printed, not invented:** ability levels (all at 1st) and class wealth (none set).
+- **Harness:** `tools/verify-block4.mjs` (86 checks), `tools/mutate-block4.mjs` (43 of 43 caught). verify-block3 re-scoped to its own two classes; verify-block1 now 793.
+- **Not yet done:** install and live test (needs Graham's go-ahead). Nothing is pushed.

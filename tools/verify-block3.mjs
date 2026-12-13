@@ -42,8 +42,10 @@ equal("T4 the book's own summary names the same features", [
 
 /* C — the classes */
 const docs = (pack) => fs.readdirSync(path.join(ROOT, "packs-source", pack)).filter((f) => f.endsWith(".json")).map((f) => JSON.parse(read("packs-source", pack, f)));
-const classes = Object.fromEntries(docs("ds-classes").map((d) => [d.name, d]));
-const abilities = Object.fromEntries(docs("ds-abilities").filter((d) => d.system.sourceClass).map((d) => [d.name, d]));
+// Block 3's two classes; later blocks add their own (re-scoped at 0.5.0).
+const B3 = ["Explorer", "Vexblade"];
+const classes = Object.fromEntries(docs("ds-classes").filter((d) => B3.includes(d.name)).map((d) => [d.name, d]));
+const abilities = Object.fromEntries(docs("ds-abilities").filter((d) => B3.includes(d.system.sourceClass)).map((d) => [d.name, d]));
 equal("C1 two classes, nine abilities", [Object.keys(classes).sort(), Object.keys(abilities).length], [["Explorer", "Vexblade"], 9]);
 for (const [name, spec] of Object.entries({
   Explorer: { hp: 8, sp: 8, feats: "1: Favoured Terrain, 1: Use Magic Device", first: [1, 1, 3, 6, 3, 1], last: [20, 20, 22, 25, 22, 6], bonusAt: [4, 8, 12, 16, 20] },
@@ -161,7 +163,7 @@ ok("R15b as printed", /You complete an action with the Movement trait/.test(book
   registerContent(api, "trg-dreams-and-shadows");
   const of = (n) => calls.filter((c) => c[0] === n);
   const cls = Object.fromEntries(of("registerClass").map((c) => [c[1], c[2]]));
-  equal("G1 both classes", Object.keys(cls).sort(), ["Explorer", "Vexblade"]);
+  equal("G1 both classes", Object.keys(cls).filter((n) => B3.includes(n)).sort(), ["Explorer", "Vexblade"]);
   equal("G2 Explorer: light armour and shields, simple and martial weapons", [cls.Explorer.proficiency.armourCategories, cls.Explorer.proficiency.shieldCategories, cls.Explorer.proficiency.weaponCategories, cls.Explorer.proficiency.weaponRules], [["Light"], ["buckler", "light", "heavy"], ["Simple", "Martial"], []]);
   equal("G3 Vexblade: light armour, no shield, simple, finesse and thrown weapons", [cls.Vexblade.proficiency.armourCategories, cls.Vexblade.proficiency.shieldCategories, cls.Vexblade.proficiency.weaponCategories, cls.Vexblade.proficiency.weaponRules.map((r) => [r.kind, r.value])], [["Light"], [], ["Simple"], [["trait", "Finesse"], ["trait", "Thrown"]]]);
   ok("G3b as printed", plain(book.Explorer.sections.PROFICIENCIES.join(" ")) === "You are proficient with light armour and shields. You are proficient with all simple and martial weapons." && plain(book.Vexblade.sections.PROFICIENCIES.join(" ")) === "You are proficient with light armour, simple weapons, finesse weapons and thrown weapons.");
@@ -171,7 +173,7 @@ ok("R15b as printed", /You complete an action with the Movement trait/.test(book
   const rel = of("registerItemReleasePath");
   equal("G6 and its release path (core E2)", rel.map((c) => c[1]), ["ds-artifact-expert"]);
   equal("G7 which answers only for its holder", [rel[0][2]({ actor: { items: [] }, spellPPCost: 1, skillRanks: { linguistics: 5 }, hasUseMagicDevice: true }), rel[0][2]({ actor: { items: [{ name: "Artifact Expert", type: "ability", system: {} }] }, spellPPCost: 1, skillRanks: { linguistics: 5 }, hasUseMagicDevice: true })?.available], [null, true]);
-  equal("G8 the Use handlers", of("registerFeatAutomation").map((c) => c[1]).sort(), ["expedition expertise", "step of the shadow"]);
+  equal("G8 the Use handlers", of("registerFeatAutomation").map((c) => c[1]).filter((n) => ["expedition expertise", "step of the shadow"].includes(n)).sort(), ["expedition expertise", "step of the shadow"]);
   ok("G8b Step of the Shadow spends its own Focus use", of("registerFeatAutomation").find((c) => c[1] === "step of the shadow")[2].ownsFocusUse === true);
   ok("G9 False Opening's step", of("registerReactionStep").some((c) => c[1] === "ds-false-opening" && typeof c[2] === "function"));
 }
@@ -179,7 +181,8 @@ ok("R15b as printed", /You complete an action with the Movement trait/.test(book
 /* M — manifest and records */
 {
   const m = JSON.parse(read("module.json"));
-  equal("M1 the version and the core", [m.version, m.relationships.systems[0].compatibility.minimum, /REQUIRED_SYSTEM = "([^"]+)"/.exec(read("scripts/dreams-and-shadows.mjs"))?.[1], JSON.parse(read("package.json")).version], ["0.4.0", "3.721.48", "3.721.48", "0.4.0"]);
+  const num = (x) => String(x).split(".").map(Number).reduce((t, n) => t * 10000 + n, 0);
+  ok("M1 the version and the core, at least Block 3's", num(m.version) >= num("0.4.0") && num(m.relationships.systems[0].compatibility.minimum) >= num("3.721.48") && m.relationships.systems[0].compatibility.minimum === /REQUIRED_SYSTEM = "([^"]+)"/.exec(read("scripts/dreams-and-shadows.mjs"))?.[1] && JSON.parse(read("package.json")).version === m.version); // re-scoped at 0.5.0
   equal("M2 the new classes pack; the abilities join ds-abilities", [m.packs.filter((p) => p.name === "ds-classes").map((p) => [p.type, p.flags["trg-prime"].extends]), m.packs.some((p) => /class-abilities/.test(p.name))], [[["Item", "classes"]], false]);
   ok("M3 the release notes and the changelog", /Explorer/.test(read("docs/releases/0.4.0.md")) && /## 0\.4\.0/.test(read("CHANGELOG.md")));
   ok("M4 the rulings are on record", /Q2 Stride only/.test(read("docs/blocks/BLOCK3_AUDIT.md")));

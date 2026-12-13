@@ -1,0 +1,49 @@
+{
+  "_id": "Tl6FsqHla9GHeqp2",
+  "name": "Current Obsession",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Dilettante 1st level",
+    "active": true,
+    "description": "<p>During your daily preparation, select one skill that has captured your attention. Until your next daily preparation, that skill uses your full Class Bonus rather than the reduced bonus from Jack of All Trades.</p>\n<p>At 10th level, you may maintain two Current Obsessions at the same time. You may change both selections during each daily preparation.</p>\n<p><em>Asked at daily preparation: choose the skill (two from 10th level). Until your next daily preparation it uses your full Class Bonus. Until you have chosen one, this ability's Use button asks.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Dilettante",
+    "traits": "",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Dilettante",
+        "level": 1
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Tl6FsqHla9GHeqp2"
+}

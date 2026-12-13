@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.5.0 — 13 December 2026: Block 4, the Nightblade and the Dilettante (Chapter 3)
+
+Needs TRG Prime 3.721.49. Audit and Graham's rulings: `docs/blocks/BLOCK4_AUDIT.md`. Notes: `docs/releases/0.5.0.md`.
+
+- **Dilettante** and **Nightblade** classes in *Classes*; their seven abilities in *Abilities*.
+- **Automatic:** Eclectic Magic's picker limits and per-spell tradition, Jack of All Trades, Versatility, Shadow Bond (Spell Adder; +1 in Dim Light or Darkness), Shadow Attack, the Dilettante's General bonus feats.
+- **Offered:** Silent Caster on the Casting Conditions prompt; Current Obsession at daily preparation; Shadow Bond's visible-shadow tickbox.
+- **Not printed, not invented:** ability levels (all at 1st) and class wealth (none).
+
 ## 0.4.0 — 12 December 2026: Block 3, the Explorer and the Vexblade (Chapter 3)
 
 Needs TRG Prime 3.721.48. Audit and Graham's rulings: `docs/blocks/BLOCK3_AUDIT.md`. Notes: `docs/releases/0.4.0.md`.

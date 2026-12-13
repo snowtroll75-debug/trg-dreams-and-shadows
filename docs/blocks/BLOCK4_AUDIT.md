@@ -105,3 +105,9 @@ Identify Power is not on the list: it already offers all four tradition skills t
 - **Q8** Current Obsession is asked at daily preparation, with a Use button only while none is chosen.
 
 The readings in section 5 stand.
+
+## 8. Build notes — 13 December 2026
+
+- **Correction to the audit:** the core does gate verbal components, in two places: a critical injury's "cannot use verbal components" (page 212) and casting while holding your breath underwater (page 202). Core 3.721.49 adds D6, a declared Mind component, so Silent Caster passes both for an Ethereal spell while the Nightblade can take Concentrate and Mental actions. The Q7 option on the Casting Conditions prompt is unchanged.
+- **Readings kept:** Twilight (light level 6) is not Dim Light; a cantrip is exchanged by removing it and choosing again.
+

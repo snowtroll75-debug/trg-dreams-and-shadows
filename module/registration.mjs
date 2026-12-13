@@ -8,6 +8,7 @@ import { B1_CHECK_REACTIONS, B1_REACTION_STEPS } from "./block1-automations.mjs"
 import { DREAM_ACTIONS, DREAM_ROUTE, RESIST_STEP, dreamItemRefusal } from "./dreamscape-workflow.mjs";
 import { RISING_HOSTILITY, mentalInterference } from "./shadows-workflow.mjs";
 import { B3_AUTOMATIONS, B3_REACTION_STEPS, B3_SKILL_SUBSTITUTIONS, CLASS_REGISTRATIONS_B3, artifactExpertPath } from "./block3-workflow.mjs";
+import { B4_AUTOMATIONS, CLASS_REGISTRATIONS_B4, SILENT_CASTER_OPTION, dilettantePicks } from "./block4-workflow.mjs";
 
 /** Racial and heritage Power Points per level (Somnari "+1"; Morasha "+0 to +1"). */
 export const RACIAL_PP = Object.freeze({ Somnari: 1, Morasha: 1 });
@@ -53,4 +54,10 @@ export function registerContent(api, moduleId) {
   api.registerItemReleasePath?.("ds-artifact-expert", (ctx) => artifactExpertPath(ctx), moduleId);
   for (const [name, entry] of Object.entries(B3_AUTOMATIONS)) api.registerFeatAutomation(name, entry, moduleId);
   for (const [name, run] of Object.entries(B3_REACTION_STEPS)) api.registerReactionStep(name, run, moduleId);
+  // BLOCK 4 (0.5.0): the Nightblade and the Dilettante, on core 3.721.49's D3, D4, D6 and E4. Eclectic Magic, Jack of
+  // All Trades, Versatility, Shadow Bond, Shadow Attack and Silent Caster's verbal gates are declarations on the content.
+  for (const [name, spec] of Object.entries(CLASS_REGISTRATIONS_B4)) api.registerClass(name, { ...spec, proficiency: { ...spec.proficiency } }, moduleId);
+  api.registerCastOption?.("ds-silent-caster", SILENT_CASTER_OPTION, moduleId);
+  api.registerFeatPickBonus?.("ds-dilettante-general", (actor) => dilettantePicks(actor), moduleId);
+  for (const [name, entry] of Object.entries(B4_AUTOMATIONS)) api.registerFeatAutomation(name, entry, moduleId);
 }

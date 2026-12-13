@@ -1,0 +1,85 @@
+{
+  "_id": "fQAp4JIoORbciYTL",
+  "name": "Shadow Bond",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Nightblade 1st level",
+    "active": true,
+    "description": "<p>During your daily preparation, you place a fragment of Ethereal power into your own shadow. Your bonded shadow functions as a +1 Spell Adder.</p>\n<p>Furthermore, when your shadow is clearly visible on a surface, or when you are standing in Dim Light or Darkness, you gain a +1-circumstance bonus to Spellcraft checks.</p>\n<p><em>Applied automatically: a +1 Spell Adder (one free cast a day, renewed at daily preparation).</em></p>\n<p><em>Applied automatically: +1 circumstance to Spellcraft checks while you stand in Dim Light or Darkness (light level 5 or lower). When your shadow is clearly visible on a surface, tick the bonus in the roll dialog.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Nightblade",
+    "traits": "",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Nightblade",
+        "level": 1
+      },
+      "spellAdder": 1,
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Shadow Bond",
+          "scope": "Spellcraft checks in Dim Light or Darkness",
+          "auto": true,
+          "when": {
+            "checkTypes": [
+              "spellcraft"
+            ],
+            "lightLevels": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          "value": 1,
+          "type": "circumstance"
+        },
+        {
+          "kind": "modifier",
+          "label": "Shadow Bond",
+          "scope": "Spellcraft checks while your shadow is clearly visible on a surface",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "spellcraft"
+            ]
+          },
+          "value": 1,
+          "type": "circumstance"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!fQAp4JIoORbciYTL"
+}

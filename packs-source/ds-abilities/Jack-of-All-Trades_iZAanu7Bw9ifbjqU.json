@@ -1,0 +1,56 @@
+{
+  "_id": "iZAanu7Bw9ifbjqU",
+  "name": "Jack of All Trades",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Dilettante 1st level",
+    "active": true,
+    "description": "<p>Every skill is treated as a class skill for you. However, whenever your Class Bonus is applied to a skill check, reduce that Class Bonus by 1, to a minimum of +0. This reduction applies only to skill checks and does not reduce your Class Bonus for any other purposes.</p>\n<p>You may attempt skill actions that normally require you to be trained even if you possess no ranks in the relevant skill. This does not allow you to ignore explicit skill-rank prerequisites for feats, archetypes, class abilities or other options.</p>\n<p><em>Applied automatically: every skill is a class skill; your class's Class Bonus on each skill (specialist skills included) is 1 lower, never below +0, on the sheet and on every roll. A second source that makes a skill a class skill keeps its full bonus.</em></p>\n<p><em>Applied automatically: you may attempt every Trained-only skill action without ranks. Skill-rank prerequisites are unchanged.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Dilettante",
+    "traits": "",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Dilettante",
+        "level": 1
+      },
+      "classSkillBonusAdjust": {
+        "value": -1,
+        "min": 0,
+        "exempt": [],
+        "label": "Jack of All Trades"
+      },
+      "untrainedActions": "*"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!iZAanu7Bw9ifbjqU"
+}
