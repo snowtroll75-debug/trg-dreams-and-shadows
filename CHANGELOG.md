@@ -8,6 +8,7 @@ Needs TRG Prime 3.721.49. Audit and Graham's rulings: `docs/blocks/BLOCK4_AUDIT.
 - **Automatic:** Eclectic Magic's picker limits and per-spell tradition, Jack of All Trades, Versatility, Shadow Bond (Spell Adder; +1 in Dim Light or Darkness), Shadow Attack, the Dilettante's General bonus feats.
 - **Offered:** Silent Caster on the Casting Conditions prompt; Current Obsession at daily preparation; Shadow Bond's visible-shadow tickbox.
 - **Not printed, not invented:** ability levels (all at 1st) and class wealth (none).
+- **Fixed after the live test:** Current Obsession's choice now reaches the sheet; the Explorer's, Vexblade's and Nightblade's class skills are read in full (Stealth, Survival, Thievery were dropped); Chapter 4's actions are Trained actions.
 
 ## 0.4.0 — 12 December 2026: Block 3, the Explorer and the Vexblade (Chapter 3)
 

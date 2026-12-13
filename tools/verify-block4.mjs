@@ -41,6 +41,7 @@ ok("T4 the Nightblade's text stops before the Mindweaver", !/MINDWEAVER|Mindweav
 ok("T5 the book's own summary names the Dilettante's features", /\| Dilettante \| Adept\/Expert\/Martial; eclectic semi-instinctive \| Jack of All Trades; Current Obsession \(second at 10th\); Versatility; Eclectic Magic/.test(DS));
 
 /* C — the classes */
+const B = await import(pathToFileURL(path.join(ROOT, "tools/content/builders.mjs")).href);
 const docs = (pack) => fs.readdirSync(path.join(ROOT, "packs-source", pack)).filter((f) => f.endsWith(".json")).map((f) => JSON.parse(read("packs-source", pack, f)));
 const B4 = ["Dilettante", "Nightblade"];
 const classes = Object.fromEntries(docs("ds-classes").filter((d) => B4.includes(d.name)).map((d) => [d.name, d]));
@@ -54,7 +55,8 @@ for (const [name, spec] of Object.entries({
   const c = classes[name]; const s = c.system;
   equal(`C2 ${name}: type, key abilities and proficiencies as printed`, [plain(s.classType), plain(s.keyAbilityScores), plain(s.proficiencies)], [sec(name, "CLASS TYPE"), sec(name, "KEY ABILITY SCORES"), sec(name, "PROFICIENCIES")]);
   equal(`C3 ${name}: Hit Points and skill points`, [s.hitPoints, s.skillPoints, sec(name, "HIT POINTS"), sec(name, "SKILL POINTS")], [spec.hp, spec.sp, `${spec.hp} + Con per level`, `${spec.sp} + Int per level`]);
-  equal(`C4 ${name}: class skills`, plain(s.classSkills), spec.skills ?? sec(name, "CLASS SKILLS"));
+  equal(`C4 ${name}: class skills, as a comma list the core reads`, s.classSkills.split(", "), spec.skills ? [spec.skills] : sec(name, "CLASS SKILLS").replace(/\.$/, "").split(/, | and /));
+  ok(`C4b ${name}: each is a skill, and the book's sentence is on the sheet`, (spec.skills === "All" || s.classSkills.split(", ").every((n) => B.SKILL_KEYS[n.toLowerCase()])) && text(s.description).includes(sec(name, "CLASS SKILLS")));
   const row = (r) => [r.bab, r.bdb, r.fortitude, r.reflex, r.will, r.bonusFeats, r.casterLevel, r.pp, r.bsb];
   equal(`C5 ${name}: the table's first and last rows`, [row(s.progression[0]), row(s.progression[19])], [spec.first, spec.last]);
   equal(`C6 ${name}: a caster on Charisma, instinctive, two cantrips`, [s.magicalTradition, s.magicalAbility, s.casterStyle, s.cantripsKnown], [spec.tradition, "charisma", "instinctive", 2]);
@@ -83,7 +85,7 @@ for (const cls of B4) {
   }
 }
 const fl = (n) => abilities[n].flags["trg-prime"];
-equal("A3 Jack of All Trades (core D4): −1, never below +0, every Trained action", [fl("Jack of All Trades").classSkillBonusAdjust, fl("Jack of All Trades").untrainedActions], [{ value: -1, min: 0, exempt: [], label: "Jack of All Trades" }, "*"]);
+equal("A3 Jack of All Trades (core D4): −1, never below +0, every Trained action; its copy keeps its own exempt list", [fl("Jack of All Trades").classSkillBonusAdjust, fl("Jack of All Trades").untrainedActions, fl("Jack of All Trades").codexInherit], [{ value: -1, min: 0, exempt: [], label: "Jack of All Trades" }, "*", false]);
 ok("A3b as printed", /reduce that Class Bonus by 1, to a minimum of \+0\. This reduction applies only to skill checks/.test(DS) && /You may attempt skill actions that normally require you to be trained even if you possess no ranks/.test(DS));
 equal("A4 Versatility: +1 Conviction", [fl("Versatility").convictionPool, /Increase both your Conviction Pool and your maximum Conviction Points by 1/.test(book.Dilettante.abilities.Versatility.text.join(" "))], [1, true]);
 {

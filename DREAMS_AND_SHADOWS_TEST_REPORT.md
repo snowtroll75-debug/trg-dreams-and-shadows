@@ -101,3 +101,37 @@ Test world, GM (Testing Dude). Snapshot before; restored exactly afterwards (19 
 - The test characters needed skill ranks for Feint, Identify Power and Hide's companions: the core's Trained rule. At 1st level ranks are capped at 1, so the Linguistics path could only be shown "unavailable (ranks 1 below 2 PP)" and taken as a GM-allowed attempt; the available case is in `verify-block3` R7.
 - On the setup screen the console lists stray folders in the systems and modules directories (old `trg-prime` work copies, SceneForge, TownForge). They predate this work.
 
+
+## Block 4 — 13 December 2026: the Nightblade and the Dilettante (0.5.0 on core 3.721.49)
+
+Installed with Graham's go-ahead (core 3.721.49; Dreams & Shadows 0.5.0, the two changed compendiums copied with the world closed, then a Foundry restart). Test world, GM "Testing Dude". Two temporary level 1 characters made from the compendium (ZZ DS Dilettante, ZZ DS Nightblade); the world was snapshotted first and restored exactly afterwards (19 actors, 3,254 messages, time 122, paused; the test characters, combats and scene light deleted; the snapshot flag removed).
+
+| Feature | Result |
+|---|---|
+| Classes from the compendium | Grant path gives Jack of All Trades, Current Obsession, Versatility (Dilettante); Shadow Bond, Silent Caster, Shadow Attack, Specialist Spells (Nightblade) |
+| Jack of All Trades | All 26 skills are class skills; each shows "Class skill (Dilettante; Jack of All Trades -1)" at +1 instead of +2. Decipher Writing (Trained) with 0 Linguistics: the Dilettante rolls it, the Nightblade is refused |
+| Current Obsession | Daily preparation asks for the skill (every skill offered); card posted. **Defect found and fixed** (see 1). After the fix Stealth reads +2, the others +1. Its Use button does nothing while a skill is chosen |
+| Versatility | Conviction max 2 |
+| General bonus feats | Feat banner: "Dilettante bonus feats (General)", 1 at 1st level; none for the Nightblade |
+| Eclectic Magic | First picks: 120 PP 2 spells offered across all four traditions, no High Magic; after an Arcane first pick, the 8 Arcane-only spells drop out and the 112 others stay |
+| Shadow Bond | Spell Adder asked on the cast ("From: Shadow Bond +1") and paid the 2 PP; the visible-shadow tickbox added +1 (18 → 19); with the token in Dim Light (level 5) the +1 applied with the tickbox left unticked (10 → 11) |
+| Silent Caster | On the Casting Conditions prompt of Mage Armour (arcane, ethereal); the result card says "Silent Caster: cast with a Mind component in place of its verbal component, without speech." Not offered while Fixated |
+| Mind component (core D6) | Under "Cannot Use Verbal Components": the Nightblade's Ethereal spell passes; an Arcane-only spell, the Dilettante, and the Nightblade while Fixated are refused |
+| Shadow Attack | Ordinary hit on a Flat-Footed creature: "1d4 + 1d6 … Shadow Attack — +1d6 precision damage"; the second hit that round 1d4 only; a critical: "2d4 + 1d6"; round 1 of a fresh combat the same. See 4 |
+
+### Defects found and fixed (0.5.0 and core 3.721.49, not yet installed where noted)
+
+1. **Current Obsession's choice did not reach the sheet.** The *Abilities* compendium extends the core's abilities, so every copy takes the compendium entry's declarations when the sheet is prepared, and the entry's empty exempt list replaced the one Current Obsession wrote. Fixed: Jack of All Trades declares `codexInherit: false` (the core's existing opt-out). Confirmed live on the test character's copy.
+2. **The Explorer, Vexblade and Nightblade lost their last two class skills** (Block 3 and Block 4). The book prints "…Stealth, Survival and Thievery." and the core reads a comma list, so "Stealth and Thievery." was no skill at all. Fixed: the class items carry the same skills as a comma list (each checked against the core's skills); the book's sentence moves into the description. Confirmed live on the test character's class.
+3. **Chapter 4's nine actions were never gated as Trained** (Block 1). They declared `minRank: 1`, but the core's rank gate starts at 2; one rank is `proficiency: "trained"`. Fixed and installed: the Nightblade with no Survival is refused Secure Campsite; the Dilettante (Jack of All Trades) rolls it.
+4. **Core tooltip:** the class-skill tooltip said "+2" under a +1 total. Fixed in 3.721.49 and installed: "Class skill from Dilettante +1 (Jack of All Trades -1)."
+
+Fixes 1 and 2 change the *Classes* and *Abilities* compendiums, so they need one more copy with the world closed.
+
+### Seen once, not reproduced
+
+- The very first Strike (a critical that killed ZZ SW Foe Near) dealt 2d4 with no Shadow Attack die and marked no round. Four repeats (ordinary hits, a critical, round 1 of a fresh combat, two targets) all gave the die. No console error was recorded.
+
+### Observations, no change
+
+- Mage Armour's Casting Conditions prompt also offers Eldritch Arts' Spell Trickery, as it should.

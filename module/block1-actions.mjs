@@ -11,7 +11,7 @@
  * against a fresh extraction.
  *
  * Chapter 4: "All of the actions in this chapter require the character to
- * be trained in the skill (minimum of 1 rank)" — `minRank: 1` on each.
+ * be trained in the skill (minimum of 1 rank)" — `proficiency: "trained"` on each.
  *
  * Result rows the book does not print follow Graham's standing rule (7
  * December 2026): a missing Heroic reads the Critical, a Blunder the Fumble
@@ -69,7 +69,9 @@ const base = (key, o) => ({
   key,
   checkType: "skill",
   outcomesApplied: true,
-  minRank: 1,
+  // "Trained" is the core's `proficiency: "trained"` gate; its `minRank` gate starts at 2 ranks, so `minRank: 1`
+  // gated nothing (found in the Block 4 live test, 13 Dec 2026).
+  proficiency: "trained",
   traits: traitsOf(key),
   apCost: meta(key, "Action"),
   requirements: ["Trained: at least 1 rank (Chapter 4).", meta(key, "Requirement")].filter(Boolean).join(" "),

@@ -139,7 +139,7 @@ equal("E10 a Focus ability is ready with a use left", [auto.focusReady({ system:
 /* F — the actions */
 const { ACTIONS, GRANTED_ACTIONS, ACTION_KEYS } = await import(path.join(ROOT, "module/block1-actions.mjs"));
 equal("F1 Chapter 4's nine actions and the two granted", ACTION_KEYS, ["dsEstablishCover", "dsMingle", "dsInterpretDream", "dsFindTheSeam", "dsSurveillance", "dsShadowTarget", "dsSecureCampsite", "dsChartRoute", "dsPlantObject", "dsJuryRig", "dsDeadDrop"]);
-ok("F2 Chapter 4: every one needs 1 rank", ACTIONS.every((a) => a.minRank === 1));
+ok("F2 Chapter 4: every one is a Trained action (the core's 1-rank gate)", ACTIONS.every((a) => a.proficiency === "trained" && !a.minRank)); // re-pinned at 0.5.0: minRank 1 gated nothing
 for (const a of ACTIONS) {
   const k = Object.keys(book.actions).find((x) => book.actions[x].name === a.name);
   for (const d of ["critical", "success", "partial", "failure", "fumble"]) equal(`F3 ${a.name} ${d}: the book's row`, a.outcomes[d], bookPlain(book.actions[k].outcomes[d]));

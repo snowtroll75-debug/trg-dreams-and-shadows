@@ -62,6 +62,18 @@ export function skillKey(label) {
   return key;
 }
 
+/**
+ * A class's printed CLASS SKILLS sentence as the list the core reads ("A, B and
+ * C." → "A, B, C"): the core splits on commas only, so "Stealth and Thievery."
+ * would be one unknown name. Every name must be a skill (throws otherwise).
+ * The same skills, in the book's order and words.
+ */
+export function classSkillList(text) {
+  const names = String(text).trim().replace(/\.$/, "").split(/,\s*|\s+and\s+/).map((n) => n.trim()).filter(Boolean);
+  for (const n of names) skillKey(n);
+  return names.join(", ");
+}
+
 /** "Con +1, Wis +1, Cha +1, Str -1" → [{key, value}] */
 export function parseAbilityModifiers(text) {
   return String(text ?? "").split(",").map((part) => part.trim()).filter(Boolean).map((part) => {

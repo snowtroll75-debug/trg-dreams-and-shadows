@@ -15,7 +15,7 @@
  *   - a class wealth score. The classes carry none.
  */
 import fs from "node:fs";
-import { classItem, classAbility, changesEffect } from "./builders.mjs";
+import { classItem, classAbility, changesEffect, classSkillList } from "./builders.mjs";
 import { md } from "./markdown.mjs";
 
 const BOOK = JSON.parse(fs.readFileSync(new URL("./book-text-block3.json", import.meta.url), "utf8"));
@@ -34,6 +34,7 @@ const abilityText = (cls, name, extra) => {
 const rows = (table) => table.map((r) => [...r, 0, 0, 0]);
 const classDescription = (cls) => md([
   ...clean(BOOK[cls].sections.DESCRIPTION),
+  "**CLASS SKILLS**", section(cls, "CLASS SKILLS"),
   "**BONUS FEATS**", section(cls, "BONUS FEATS"),
   "**MAGICAL TRADITION**", section(cls, "MAGICAL TRADITION")
 ].join("\n\n"));
@@ -51,7 +52,7 @@ export const CLASSES_B3 = [
     name: "Explorer",
     classType: section("Explorer", "CLASS TYPE"),
     keyAbilityScores: section("Explorer", "KEY ABILITY SCORES"),
-    classSkills: section("Explorer", "CLASS SKILLS"),
+    classSkills: classSkillList(section("Explorer", "CLASS SKILLS")),
     proficiencies: section("Explorer", "PROFICIENCIES"),
     hitPoints: 8,
     skillPoints: 8,
@@ -70,7 +71,7 @@ export const CLASSES_B3 = [
     name: "Vexblade",
     classType: section("Vexblade", "CLASS TYPE"),
     keyAbilityScores: section("Vexblade", "KEY ABILITY SCORES"),
-    classSkills: section("Vexblade", "CLASS SKILLS"),
+    classSkills: classSkillList(section("Vexblade", "CLASS SKILLS")),
     proficiencies: section("Vexblade", "PROFICIENCIES"),
     hitPoints: 8,
     skillPoints: 6,

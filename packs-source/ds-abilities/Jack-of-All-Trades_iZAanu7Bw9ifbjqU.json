@@ -39,7 +39,8 @@
         "exempt": [],
         "label": "Jack of All Trades"
       },
-      "untrainedActions": "*"
+      "untrainedActions": "*",
+      "codexInherit": false
     }
   },
   "_stats": {

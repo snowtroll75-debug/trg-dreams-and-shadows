@@ -41,6 +41,7 @@ equal("T4 the book's own summary names the same features", [
   /\| Vexblade\s+\| Expert; non-caster\s+\| Combat Glide; Veiled Strike; Step of the Shadow; False Opening/.test(read("tools/inventory/ds.txt"))], [true, true]);
 
 /* C — the classes */
+const B = await import(pathToFileURL(path.join(ROOT, "tools/content/builders.mjs")).href);
 const docs = (pack) => fs.readdirSync(path.join(ROOT, "packs-source", pack)).filter((f) => f.endsWith(".json")).map((f) => JSON.parse(read("packs-source", pack, f)));
 // Block 3's two classes; later blocks add their own (re-scoped at 0.5.0).
 const B3 = ["Explorer", "Vexblade"];
@@ -53,7 +54,11 @@ for (const [name, spec] of Object.entries({
 })) {
   const c = classes[name]; const s = c.system; const b = book[name];
   const sec = (h) => plain(b.sections[h].filter((l) => l !== "#").join(" "));
-  equal(`C2 ${name}: type, key abilities, skills, proficiencies as printed`, [plain(s.classType), plain(s.keyAbilityScores), plain(s.classSkills), plain(s.proficiencies)], [sec("CLASS TYPE"), sec("KEY ABILITY SCORES"), sec("CLASS SKILLS"), sec("PROFICIENCIES")]);
+  equal(`C2 ${name}: type, key abilities and proficiencies as printed`, [plain(s.classType), plain(s.keyAbilityScores), plain(s.proficiencies)], [sec("CLASS TYPE"), sec("KEY ABILITY SCORES"), sec("PROFICIENCIES")]);
+  // THE CLASS SKILLS AS A LIST THE CORE READS (0.5.0, found live 13 Dec): the core splits on commas only, so the
+  // book's "…Stealth, Survival and Thievery." lost its last two skills. Same names, in order; the sentence stays in the description.
+  equal(`C2b ${name}: the class skills, every one the book names, as a comma list`, s.classSkills.split(", "), sec("CLASS SKILLS").replace(/\.$/, "").split(/, | and /));
+  ok(`C2c ${name}: each is a skill, and the book's sentence is on the sheet`, s.classSkills.split(", ").every((n) => B.SKILL_KEYS[n.toLowerCase()]) && text(s.description).includes(sec("CLASS SKILLS")));
   equal(`C3 ${name}: Hit Points and skill points`, [s.hitPoints, s.skillPoints, sec("HIT POINTS"), sec("SKILL POINTS")], [spec.hp, spec.sp, `${spec.hp} + Con per level`, `${spec.sp} + Int per level`]);
   equal(`C4 ${name}: the granted feats`, s.grantedFeats, spec.feats);
   ok(`C4b ${name}: and they are the feats the book names`, spec.feats.split(", ").every((f) => sec("BONUS FEATS").includes(f.slice(3))));

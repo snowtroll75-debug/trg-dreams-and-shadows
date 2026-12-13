@@ -14,7 +14,7 @@
  *   - a class wealth score (an open note for the sourcebook).
  */
 import fs from "node:fs";
-import { classItem, classAbility, conditional } from "./builders.mjs";
+import { classItem, classAbility, conditional, classSkillList } from "./builders.mjs";
 import { md } from "./markdown.mjs";
 
 const BOOK = JSON.parse(fs.readFileSync(new URL("./book-text-block4.json", import.meta.url), "utf8"));
@@ -94,7 +94,7 @@ export const CLASSES_B4 = [
     name: "Nightblade",
     classType: section("Nightblade", "CLASS TYPE"),
     keyAbilityScores: section("Nightblade", "KEY ABILITY SCORES"),
-    classSkills: section("Nightblade", "CLASS SKILLS"),
+    classSkills: classSkillList(section("Nightblade", "CLASS SKILLS")),
     proficiencies: section("Nightblade", "PROFICIENCIES"),
     hitPoints: 8,
     skillPoints: 8,
@@ -105,7 +105,7 @@ export const CLASSES_B4 = [
     cantripsKnown: 2,
     wealth: "",
     table: BOOK.Nightblade.table,
-    description: describe("Nightblade", ["BONUS FEATS", "MAGICAL TRADITION", "CANTRIPS", "MAGICAL ABILITY SCORE"]),
+    description: describe("Nightblade", ["CLASS SKILLS", "BONUS FEATS", "MAGICAL TRADITION", "CANTRIPS", "MAGICAL ABILITY SCORE"]),
     flags: {
       bonusFeatsNote: section("Nightblade", "BONUS FEATS"),
       magicalNote: [section("Nightblade", "MAGICAL TRADITION"), section("Nightblade", "CANTRIPS"), section("Nightblade", "MAGICAL ABILITY SCORE")].join("\n\n"),
@@ -126,7 +126,10 @@ export const CLASS_ABILITIES_B4 = [
     ]),
     flags: {
       classSkillBonusAdjust: { value: -1, min: 0, exempt: [], label: "Jack of All Trades" },
-      untrainedActions: "*"
+      untrainedActions: "*",
+      // Current Obsession writes the exempt skills on the character's copy at daily preparation. This pack extends the
+      // core's abilities, so without this the copy would take the compendium's empty list back (found live, 13 Dec).
+      codexInherit: false
     }
   }),
   classAbility({

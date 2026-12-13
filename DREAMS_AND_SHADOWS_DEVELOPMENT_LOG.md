@@ -95,3 +95,10 @@ Graham's rulings on `DREAMS_AND_SHADOWS_UNRESOLVED.md` U1–U8, then Block 1 (Ch
 - **Not printed, not invented:** ability levels (all at 1st) and class wealth (none set).
 - **Harness:** `tools/verify-block4.mjs` (86 checks), `tools/mutate-block4.mjs` (43 of 43 caught). verify-block3 re-scoped to its own two classes; verify-block1 now 793.
 - **Not yet done:** install and live test (needs Graham's go-ahead). Nothing is pushed.
+
+## Block 4, continued — 13 December 2026: installed and live-tested
+
+- **Graham:** a Strike at 0 AP stays as it is ("a number of abilities allow a 0 AP strike"); install and test.
+- **Installed:** core 3.721.49 and Dreams & Shadows 0.5.0, the two changed compendiums copied with the world closed, then a Foundry restart.
+- **Live test:** every Block 4 ability (`DREAMS_AND_SHADOWS_TEST_REPORT.md`). Four defects fixed: Current Obsession's choice (`codexInherit: false`), class-skill lists (Block 3 too), Chapter 4's Trained gate (Block 1), the core's class-skill tooltip. One missing Shadow Attack die seen once and not reproduced. World restored exactly.
+- **Not yet done:** copying the corrected *Classes* and *Abilities* compendiums (world closed); merging and publishing core 3.721.49 (needs Graham's go-ahead). Nothing is pushed.

@@ -47,6 +47,7 @@ const MUTATIONS = [
   [C, "Jack of All Trades −2", "classSkillBonusAdjust: { value: -1, min: 0,", "classSkillBonusAdjust: { value: -2, min: 0,"],
   [C, "Jack of All Trades below +0", "classSkillBonusAdjust: { value: -1, min: 0,", "classSkillBonusAdjust: { value: -1, min: -1,"],
   [C, "Trained actions stay closed", "untrainedActions: \"*\"", "untrainedActions: \"\""],
+  [C, "Jack of All Trades takes the compendium's list back", "      codexInherit: false", "      codexInherit: true"],
   [C, "Versatility +2", "flags: { convictionPool: 1 }", "flags: { convictionPool: 2 }"],
   [C, "Shadow Bond in Twilight", "export const DIM_OR_DARKER = Object.freeze([1, 2, 3, 4, 5]);", "export const DIM_OR_DARKER = Object.freeze([1, 2, 3, 4, 5, 6]);"],
   [C, "Shadow Bond a +2 Spell Adder", "spellAdder: 1,", "spellAdder: 2,"],
@@ -54,6 +55,7 @@ const MUTATIONS = [
   [C, "Shadow Attack every hit", "melee: true, ranged: \"first\", oncePerRound: true", "melee: true, ranged: \"first\", oncePerRound: false"],
   [C, "Shadow Attack at any range", "melee: true, ranged: \"first\",", "melee: true, ranged: \"any\","],
   [C, "Shadow Attack every 5 ranks", "from: 4, every: 4, max: 5", "from: 5, every: 5, max: 5"],
+  [C, "the Nightblade's list as the book's sentence", "classSkills: classSkillList(section(\"Nightblade\", \"CLASS SKILLS\")),", "classSkills: section(\"Nightblade\", \"CLASS SKILLS\"),"],
   [C, "Silent Caster on any tradition (content)", "traditions: Object.freeze([\"ethereal\"])", "traditions: Object.freeze([])"]
 ];
 const build = () => execFileSync(process.execPath, [path.join(ROOT, "tools/build-packs.mjs")], { stdio: "pipe" });

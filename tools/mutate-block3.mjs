@@ -63,6 +63,7 @@ const MUTATIONS = [
   [G, "no False Opening step", "  for (const [name, run] of Object.entries(B3_REACTION_STEPS)) api.registerReactionStep(name, run, moduleId);\n", ""],
   [S, "the Strike hook unbound", "Hooks.on(\"trgPrimeStrikeResolved\", (ctx) => { onStrikeResolvedB3(ctx)", "Hooks.on(\"trgPrimeStrikeResolvedX\", (ctx) => { onStrikeResolvedB3(ctx)"],
   [S, "the old core accepted", "export const REQUIRED_SYSTEM = \"3.721.49\";", "export const REQUIRED_SYSTEM = \"3.721.47\";"],
+  [C, "the Explorer's list as the book's sentence", "classSkills: classSkillList(section(\"Explorer\", \"CLASS SKILLS\")),", "classSkills: section(\"Explorer\", \"CLASS SKILLS\"),"],
   [C, "Explorer HP 10", "    hitPoints: 8,\n    skillPoints: 8,", "    hitPoints: 10,\n    skillPoints: 8,"],
   [C, "Vexblade skill points 8", "    hitPoints: 8,\n    skillPoints: 6,", "    hitPoints: 8,\n    skillPoints: 8,"],
   [C, "Use Magic Device not granted", "\"1: Favoured Terrain, 1: Use Magic Device\"", "\"1: Favoured Terrain\""],
