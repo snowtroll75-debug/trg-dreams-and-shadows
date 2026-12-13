@@ -1,0 +1,125 @@
+{
+  "_id": "gtdPDfUhBiEfGO9S",
+  "name": "Third Eye",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Mindweaver 1st level",
+    "active": true,
+    "description": "<p><strong>ETHEREAL INSIGHT MENTAL</strong></p>\n<p>Your inner perception extends beyond ordinary sight. You gain a +1-class bonus to Perception checks. In addition, you possess all-around awareness within 10 feet: a creature you can perceive within this distance cannot Flank you. Third Eye does not function while you are Unconscious or Stunned.</p>\n<p><em>Applied automatically: +1 class bonus to Perception; you cannot be flanked, except while Unconscious or Stunned. The 10-foot range and \"a creature you can perceive\" are the table's: a flanker is almost always within 10 feet.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Mindweaver",
+    "traits": "Ethereal, Insight, Mental",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "dNG9sSHJeX95qtr4",
+      "name": "Third Eye: skill bonuses",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.skills.perception.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "+1 class bonus to Perception.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.42",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!gtdPDfUhBiEfGO9S.dNG9sSHJeX95qtr4"
+    },
+    {
+      "_id": "EZuCAWbltvDMMRbm",
+      "name": "Third Eye: all-around awareness",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true,
+          "creatureAbility": {
+            "derives": {
+              "cannotBeFlanked": true
+            }
+          },
+          "thirdEye": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Cannot be flanked (off while Unconscious or Stunned).",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.42",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!gtdPDfUhBiEfGO9S.EZuCAWbltvDMMRbm"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Mindweaver",
+        "level": 1
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!gtdPDfUhBiEfGO9S"
+}

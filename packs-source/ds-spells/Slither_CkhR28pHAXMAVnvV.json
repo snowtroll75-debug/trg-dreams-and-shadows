@@ -1,0 +1,77 @@
+{
+  "_id": "CkhR28pHAXMAVnvV",
+  "name": "Slither",
+  "img": "icons/svg/daze.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 3,
+    "castAP": 1,
+    "range": "",
+    "area": "",
+    "targets": "",
+    "duration": "1 round",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "A shadowy form: through tiny continuous openings with your gear; no physical Strikes; only spells without somatic components."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 4,
+        "text": "increase the duration to 1 minute.",
+        "mods": {
+          "durationText": "1 minute"
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "Nightblade",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": false,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Alteration, Morph, Shadow, Utility",
+    "description": "<p><strong>ALTERATION MORPH NIGHTBLADE SHADOW UTILITY</strong></p>\n<p><strong>Cast</strong> 1 AP (somatic)</p>\n<p><strong>Duration</strong> 1 round</p>\n<p>You momentarily assume a shadowy form, allowing you to slip through tiny existing openings such as a crack beneath a door, taking your gear with you. You retain your normal Speed and can move through openings that provide an actual continuous passage. You cannot pass through solid matter. While transformed, you may breathe and speak but cannot make physical Strikes. You may cast spells without somatic components. If the spell ends while you occupy a space too small for your normal body, you are moved to the nearest unoccupied space on the side from which you entered and take 4d6 bludgeoning damage (basic Fortitude against your spell Save DC). This does not destroy the obstruction or transport you across planes.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+4 PP:</strong> increase the duration to 1 minute.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!CkhR28pHAXMAVnvV"
+}

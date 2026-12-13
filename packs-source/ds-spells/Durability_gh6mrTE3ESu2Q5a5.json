@@ -1,0 +1,96 @@
+{
+  "_id": "gh6mrTE3ESu2Q5a5",
+  "name": "Durability",
+  "img": "icons/svg/daze.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 1,
+    "castAP": 2,
+    "range": "",
+    "area": "",
+    "targets": "",
+    "duration": "10 minutes",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "bonus",
+        "target": "self",
+        "slot": "naturalArmourBase",
+        "bonusType": "natural",
+        "value": 1
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "increase the duration to 1 hour.",
+        "mods": {
+          "durationText": "1 hour"
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "increase the Base DR by 1.",
+        "mods": {
+          "bonusValue": 1
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "you gain resistance to either acid, cold, electricity, fire or sonic damage equal to the Base DR provided by this spell x5.",
+        "mods": {}
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Alteration, Utility",
+    "description": "<p><strong>ALTERATION MINDWEAVER UNDYING UTILITY</strong></p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Duration</strong> 10 minutes</p>\n<p>Your skin hardens granting you’re a Base Natural DR of 1.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> increase the duration to 1 hour.</p>\n<p><strong>+4 PP:</strong> increase the Base DR by 1.</p>\n<p><strong>+4 PP:</strong> you gain resistance to either acid, cold, electricity, fire or sonic damage equal to the Base DR provided by this spell x5.</p>\n<p><em>The resistance warp (acid, cold, electricity, fire or sonic, equal to the Base DR × 5) is applied by the table.</em></p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "awakening": "Undying"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!gh6mrTE3ESu2Q5a5"
+}

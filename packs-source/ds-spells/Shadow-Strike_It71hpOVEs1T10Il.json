@@ -1,0 +1,86 @@
+{
+  "_id": "It71hpOVEs1T10Il",
+  "name": "Shadow Strike",
+  "img": "icons/svg/daze.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 7,
+    "castAP": 2,
+    "range": "",
+    "area": "",
+    "targets": "",
+    "duration": "1 minute (D)",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Your melee Strikes ignore DR and physical resistance against a creature casting a discernible shadow (not immunity). Tick \"Shadow Strike\" on the Strike."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 4,
+        "text": "the spell also affects physical ranged attacks (not spells).",
+        "mods": {}
+      },
+      {
+        "ppCost": 4,
+        "text": "increase the duration of the spell to 10 minutes.",
+        "mods": {
+          "durationText": "10 minutes"
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "Nightblade",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Shadow, Soul, Utility",
+    "description": "<p><strong>NIGHTBLADE SHADOW SOUL UTILITY</strong></p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Duration</strong> 1 minute (D)</p>\n<p>After casting Shadow Strike, a mysterious aura envelops your hands and melee weapons, granting you the power to harm others by targeting their shadows instead of their physical bodies. This allows your melee strikes to bypass all DR and physical resistance. This applies only against a creature casting a discernible shadow. It does not bypass immunity.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+4 PP:</strong> the spell also affects physical ranged attacks (not spells).</p>\n<p><strong>+4 PP:</strong> increase the duration of the spell to 10 minutes.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "shadowStrike": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!It71hpOVEs1T10Il"
+}

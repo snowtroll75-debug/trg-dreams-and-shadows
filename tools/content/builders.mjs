@@ -174,8 +174,10 @@ export function resistanceEffect(ownerId, ownerName, type) {
 const BONUS_TYPE_ALIASES = Object.freeze({ racial: "race" });
 
 /** Conditionals live in flags on the item — see TRG Prime's conditionals.mjs. */
-export function conditional({ kind, value, valueFrom, sign, type, label, scope, auto = false, when, oneShot }) {
+export function conditional({ kind, value, valueFrom, sign, type, label, scope, auto = false, when, oneShot, cost }) {
   const c = { kind, label, scope, auto, when };
+  // A PAID ROW (TRG Prime 3.721.50, D9): `cost: { pp }`, paid when ticked.
+  if (cost) c.cost = { ...cost };
   if (kind === "modifier") {
     if (valueFrom) { c.valueFrom = valueFrom; if (sign === -1) c.sign = -1; } else c.value = value;
     // THE CORE'S KEY IS "race" (dice/resolution.mjs BONUS_TYPES). The book

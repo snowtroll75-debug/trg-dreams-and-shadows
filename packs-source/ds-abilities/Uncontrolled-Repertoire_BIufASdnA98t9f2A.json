@@ -1,0 +1,49 @@
+{
+  "_id": "BIufASdnA98t9f2A",
+  "name": "Uncontrolled Repertoire",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Mindweaver 1st level",
+    "active": true,
+    "description": "<p>Unlike other Psychic Awakenings, you do not gain a fixed sequence of bonus spells. At 1st level and every two levels thereafter until 15th level, randomly determine the tradition of the bonus spell using the table below. The GM then randomly selects an appropriate spell from that tradition at the PP cost shown. Once gained, the spell remains permanently in your repertoire and counts as a Mindweaver spell for you.</p>\n<p><em>At 1st level and every two levels to 15th, Use: the d20 tradition roll, then a random Core Rulebook spell of that tradition at the printed PP. The GM sees \"Grant\" or \"Draw again\" before it is added; it then counts as a Mindweaver spell.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Mindweaver",
+    "traits": "",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Mindweaver",
+        "level": 1
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!BIufASdnA98t9f2A"
+}

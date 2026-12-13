@@ -1,0 +1,108 @@
+{
+  "_id": "2JETQdFsjm4H2Z5Q",
+  "name": "Metamorphosis",
+  "img": "icons/svg/daze.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 1,
+    "castAP": 2,
+    "range": "",
+    "area": "",
+    "targets": "",
+    "duration": "10 minutes",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "your size also increases by one step.",
+        "mods": {}
+      },
+      {
+        "ppCost": 4,
+        "text": "Instead of granting the natural attack, the spell functions as Shape of the Aberrant (Core), using an aberration of Level 5. The duration remains 10 minutes.",
+        "mods": {}
+      },
+      {
+        "ppCost": 1,
+        "text": "increase the level of your aberrant form by 1.",
+        "mods": {}
+      },
+      {
+        "ppCost": 12,
+        "text": "you may increase or decrease the size of the form by one step.",
+        "mods": {}
+      },
+      {
+        "ppCost": 16,
+        "text": "you may increase or decrease the size of the form by two steps.",
+        "mods": {}
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Alteration, Morph, Utility",
+    "description": "<p><strong>ALTERATION MINDWEAVER MORPH OUTLANDER UTILITY</strong></p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Duration</strong> 10 minutes</p>\n<p>Your flesh warps and mutates as it changes form. You gain either a medium claw or medium bite attack. This is a physical mutation, and the exact changes are left up to you (GM discretion). The attacks use your Spellcraft bonus when making attack checks and have their damage bonus based upon Charisma rather than Strength.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> your size also increases by one step.</p>\n<p><strong>+4 PP:</strong> Instead of granting the natural attack, the spell functions as Shape of the Aberrant (Core), using an aberration of Level 5. The duration remains 10 minutes.</p>\n<p><strong>+1 PP:</strong> increase the level of your aberrant form by 1.</p>\n<p><strong>PP 12:</strong> you may increase or decrease the size of the form by one step.</p>\n<p><strong>PP 16:</strong> you may increase or decrease the size of the form by two steps.</p>\n<p><em>Choose a medium claw or bite when casting: the weapon is added for 10 minutes, attacks with your Spellcraft bonus and adds Charisma to its damage (TRG Prime 3.721.50, D11). The size and Shape of the Aberrant warps are applied by the table.</em></p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "awakening": "Outlander",
+      "naturalAttack": {
+        "choices": [
+          {
+            "label": "Claw",
+            "formula": "1d6",
+            "type": "slashing"
+          },
+          {
+            "label": "Bite",
+            "formula": "1d6",
+            "type": "piercing"
+          }
+        ]
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!2JETQdFsjm4H2Z5Q"
+}

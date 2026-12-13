@@ -102,3 +102,12 @@ Graham's rulings on `DREAMS_AND_SHADOWS_UNRESOLVED.md` U1–U8, then Block 1 (Ch
 - **Installed:** core 3.721.49 and Dreams & Shadows 0.5.0, the two changed compendiums copied with the world closed, then a Foundry restart.
 - **Live test:** every Block 4 ability (`DREAMS_AND_SHADOWS_TEST_REPORT.md`). Four defects fixed: Current Obsession's choice (`codexInherit: false`), class-skill lists (Block 3 too), Chapter 4's Trained gate (Block 1), the core's class-skill tooltip. One missing Shadow Attack die seen once and not reproduced. World restored exactly.
 - **Not yet done:** copying the corrected *Classes* and *Abilities* compendiums (world closed); merging and publishing core 3.721.49 (needs Graham's go-ahead). Nothing is pushed.
+
+## Block 5 — 13 December 2026: the Mindweaver, its Awakenings and the specialist spells (Chapters 3 and 8)
+
+- **Rulings:** "As recommended", Q1–Q12 (`docs/blocks/BLOCK5_AUDIT.md` §8), and the Starting Wealth appendix (`docs/supplied/starting-wealth-2026-12-13.md`). Block 1's background builder had defaulted every background to wealth 1; the three that differ are corrected.
+- **Core:** branch `fix/mindweaver-seams` from `main` (3.721.49), version 3.721.50, R-0111: D7, D9, D10, D11, D12, D13, E5. Not merged or published.
+- **Module 0.6.0:** the Mindweaver in `ds-classes`; sixteen abilities in `ds-abilities`; a new `ds-spells` pack (26 spells). `module/block5.mjs` (pure) and `module/block5-workflow.mjs`; `module/block5-text.mjs` generated from the book.
+- **Corrections to the audit** (§9): Inner Voice is a Sensitive spell; four Nightblade spells are PP 1, not five; D12 and D13 added; five spells built lower than graded, as cards.
+- **Harness:** `tools/verify-block5.mjs` (109 checks), `tools/mutate-block5.mjs` (72 of 72 caught). verify-block1 and verify-block4 re-scoped for the new class, pack and registrations.
+- **Not yet done:** install and live test (needs Graham's go-ahead). Nothing is pushed.

@@ -1,0 +1,94 @@
+{
+  "_id": "jL1VgkerBC91KUIM",
+  "name": "Cerebral Blast",
+  "img": "icons/svg/daze.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "save",
+    "level": 0,
+    "ppCost": 7,
+    "castAP": 2,
+    "range": "",
+    "area": "30-foot cone",
+    "targets": "",
+    "duration": "",
+    "defence": "Basic Will",
+    "baseDamage": "1d10",
+    "damage": {
+      "formula": "5d10",
+      "type": "mental",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "forcedMove",
+        "target": "targets",
+        "label": "Cerebral Blast",
+        "feet": 10,
+        "direction": "away",
+        "onSave": [
+          "failure"
+        ]
+      },
+      {
+        "kind": "forcedMove",
+        "target": "targets",
+        "label": "Cerebral Blast",
+        "feet": 20,
+        "direction": "away",
+        "onSave": [
+          "fumble"
+        ]
+      },
+      {
+        "kind": "condition",
+        "target": "targets",
+        "condition": "prone",
+        "onSave": [
+          "failure",
+          "fumble"
+        ]
+      }
+    ],
+    "warps": [],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "Mindweaver",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Invocation, Mental, Save",
+    "description": "<p><strong>INVOCATION MENTAL MINDWEAVER SAVE</strong></p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Area</strong> 30-foot cone</p>\n<p><strong>Saving Throw</strong> Basic Will</p>\n<p><strong>Base Damage</strong> 1d10</p>\n<p>You unleash a powerful blast of mental energy. All targets in the area of effect take 5d10 mental damage. On a failed saving throw, a target is pushed back 10 feet (20 feet on a fumble) and falls prone.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!jL1VgkerBC91KUIM"
+}

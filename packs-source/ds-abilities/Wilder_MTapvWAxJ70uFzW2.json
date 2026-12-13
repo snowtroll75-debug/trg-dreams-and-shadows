@@ -1,0 +1,53 @@
+{
+  "_id": "MTapvWAxJ70uFzW2",
+  "name": "Wilder",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Mindweaver 1st level",
+    "active": true,
+    "description": "<p>Your psychic power did not awaken cleanly. It erupted. Wilders rarely possess the careful control of other Mindweavers, but their minds are exceptionally difficult to predict, and their spell repertoire can manifest powers from traditions that should be inaccessible to them.</p>\n<p><strong>Bonus Skill</strong> Survival</p>\n<p><strong>Specialist Spell</strong> Random PP 1 Specialist Spell; see Wild Specialist below</p>\n<p><strong>Random Tradition</strong></p>\n<p>1-10: Ethereal</p>\n<p>11-16: Arcane</p>\n<p>17-19: Verdant</p>\n<p>20: Divinity</p>\n<p><strong>Bonus Spells</strong></p>\n<p>1: PP 0, PP 2</p>\n<p>3: PP 4</p>\n<p>5: PP 6</p>\n<p>7: PP 8</p>\n<p>9: PP 10</p>\n<p>11: PP 12</p>\n<p>13: PP 14</p>\n<p>15: PP 16</p>\n<p><em>Granted: Survival as a class skill and the four Wilder abilities. The Specialist Spell is Wild Specialist's daily draw; the bonus spells are Uncontrolled Repertoire's.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Mindweaver",
+    "traits": "",
+    "grantedSpells": "",
+    "grantedAbilities": "Chaotic Thoughts, Wild Psion, Wild Specialist, Uncontrolled Repertoire",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Mindweaver",
+        "level": 1
+      },
+      "classSkills": [
+        "Survival"
+      ],
+      "awakening": "Wilder"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!MTapvWAxJ70uFzW2"
+}

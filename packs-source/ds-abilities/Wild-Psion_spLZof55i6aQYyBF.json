@@ -1,0 +1,49 @@
+{
+  "_id": "spLZof55i6aQYyBF",
+  "name": "Wild Psion",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Mindweaver 1st level",
+    "active": true,
+    "description": "<p>Whenever your Cast a Spell check with a PP 2 or greater Mindweaver spell produces a Chaos result, replace the normal Resonance event with a roll on the Psychic Surge table below. The surge occurs whether the spell itself ultimately helps or harms you.</p>\n<p><em>Automatic: a Chaos result on the casting check of a Mindweaver spell of PP 2 or more (one cast through the class, not an item or an innate spell) rolls the Psychic Surge table instead of a Resonance event. The card shows the d20 and applies the result where it can.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Mindweaver",
+    "traits": "",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Mindweaver",
+        "level": 1
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!spLZof55i6aQYyBF"
+}

@@ -1,0 +1,95 @@
+{
+  "_id": "FkoLhXoBaCXCQAmz",
+  "name": "Flood of Emotions",
+  "img": "icons/svg/daze.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "save",
+    "level": 0,
+    "ppCost": 1,
+    "castAP": 2,
+    "range": "30 feet",
+    "area": "",
+    "targets": "1 living target",
+    "duration": "",
+    "defence": "Will",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Choose Depression, Elation or Enrage when casting. Depression: on a Failure, Speed −10 feet until the start of your next turn; on a Fumble, also no reactions. Elation (no save): Advantage on Mental saves until the start of your next turn. Enrage: on a Failure, the target makes an attack of opportunity at +2 against a random creature in range, or is Stunned 1 if none is (Stunned 2 on a Fumble)."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "increase the range to 120 feet.",
+        "mods": {
+          "rangeOverride": "120 feet"
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "affect an additional target.",
+        "mods": {
+          "extraTargets": 1
+        }
+      },
+      {
+        "ppCost": 8,
+        "text": "Affect all creatures of your choice in a 20-foot emanation.",
+        "mods": {
+          "areaOverride": "20-foot emanation"
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Enchantment, Emotion, Mental, Save",
+    "description": "<p><strong>ENCHANTMENT EMOTION MENTAL MINDWEAVER SAVE SENSITIVE</strong></p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 30 feet; Targets 1 living target</p>\n<p><strong>Saving Throw</strong> Will</p>\n<p>You manipulate the emotional responses of the target. Select one of the following effects when you cast the spell.</p>\n<p>Depression</p>\n<p><strong>Success</strong> the target is unaffected.</p>\n<p><strong>Failure</strong> the target had their speed reduced by 10 feet until the beginning of your next turn.</p>\n<p><strong>Fumble</strong> as failure but the target cannot use reactions until the beginning of your next turn.</p>\n<p>Elation</p>\n<p>The spell becomes utility and the target gains advantage on all saving throws with the mental trait until the beginning of your next turn.</p>\n<p>Enrage</p>\n<p><strong>Success</strong> the target is unaffected.</p>\n<p><strong>Failure</strong> the target must make an attack of opportunity against one random target within range with a +2-circumstance bonus. If there are no targets within range, the target is stunned 1.</p>\n<p><strong>Fumble</strong> as failure but the target is stunned 2 if no targets are within range.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> increase the range to 120 feet.</p>\n<p><strong>+2 PP:</strong> affect an additional target.</p>\n<p><strong>+8 PP:</strong> Affect all creatures of your choice in a 20-foot emanation.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "awakening": "Sensitive"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!FkoLhXoBaCXCQAmz"
+}

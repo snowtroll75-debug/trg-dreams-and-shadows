@@ -1,0 +1,107 @@
+{
+  "_id": "MZrcZyDRFgYIdOyW",
+  "name": "Enfeeble",
+  "img": "icons/svg/daze.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "save",
+    "level": 0,
+    "ppCost": 1,
+    "castAP": 2,
+    "range": "touch",
+    "area": "",
+    "targets": "1 living target",
+    "duration": "",
+    "defence": "Fortitude",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "criticalInjury",
+        "target": "targets",
+        "onSave": [
+          "partial"
+        ],
+        "damageType": "essence",
+        "severity": "minor"
+      },
+      {
+        "kind": "criticalInjury",
+        "target": "targets",
+        "onSave": [
+          "failure"
+        ],
+        "damageType": "essence",
+        "severity": "serious"
+      },
+      {
+        "kind": "criticalInjury",
+        "target": "targets",
+        "onSave": [
+          "fumble"
+        ],
+        "damageType": "essence",
+        "severity": "deadly"
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "you increase the range to 30 feet.",
+        "mods": {
+          "rangeOverride": "30 feet"
+        }
+      },
+      {
+        "ppCost": 8,
+        "text": "you affect all targets in a 30’ radius.",
+        "mods": {
+          "areaOverride": "30-foot radius"
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "Mindweaver",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Essence, Save, Soul",
+    "description": "<p><strong>ESSENCE MINDWEAVER SAVE SOUL</strong></p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> touch; Targets 1 living target</p>\n<p><strong>Saving Throw</strong> Fortitude</p>\n<p>You touch your target and release psionic energy into their body in an attempt to disrupt vital organs and muscles. The result of the spell is determined by the targets saving throw:</p>\n<p><strong>Critical</strong> The target is unaffected.</p>\n<p><strong>Success</strong> the target is unaffected.</p>\n<p><strong>Partial</strong> the target takes a Minor Essence Critical.</p>\n<p><strong>Failure</strong> the target takes a Serious Essence Critical.</p>\n<p><strong>Fumble</strong> the target takes a Deadly Essence Critical.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> you increase the range to 30 feet.</p>\n<p><strong>+8 PP:</strong> you affect all targets in a 30’ radius.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!MZrcZyDRFgYIdOyW"
+}

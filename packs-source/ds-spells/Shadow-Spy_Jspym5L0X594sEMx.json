@@ -1,0 +1,111 @@
+{
+  "_id": "Jspym5L0X594sEMx",
+  "name": "Shadow Spy",
+  "img": "icons/svg/daze.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 1,
+    "castAP": 2,
+    "range": "",
+    "area": "",
+    "targets": "your shadow bond",
+    "duration": "1 minute (S)",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Your shadow bond becomes a Shadow (Fiends & Fables) with the Minion trait that can only move, up to 1 mile away; sustain to make Perception checks through it. Damage it takes is transferred to you when the spell ends."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 1,
+        "text": "increase the duration of the spell to 10 minutes.",
+        "mods": {
+          "durationText": "10 minutes"
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "increase the duration of the spell to 1 hour.",
+        "mods": {
+          "durationText": "1 hour"
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "Your Shadow Spy can use Attack actions.",
+        "mods": {}
+      },
+      {
+        "ppCost": 4,
+        "text": "your Shadow Spy can communicate with you verbally.",
+        "mods": {}
+      },
+      {
+        "ppCost": 4,
+        "text": "your Shadow Spy gains the physical characteristics of a Greater Shadow.",
+        "mods": {}
+      },
+      {
+        "ppCost": 8,
+        "text": "your Shadow Spy gains the physical characteristics of a Major Shadow.",
+        "mods": {}
+      },
+      {
+        "ppCost": 8,
+        "text": "Increase the duration to 8 hours (S). Normal sustained spell PP and exhaustion rules apply.",
+        "mods": {
+          "durationText": "8 hours"
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": true,
+    "sustainType": "duration",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "Nightblade",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Shadow, Soul, Utility",
+    "description": "<p><strong>NIGHTBLADE SHADOW SOUL UTILITY</strong></p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Targets</strong> your shadow bond</p>\n<p><strong>Duration</strong> 1 minute (S)</p>\n<p>You imbue your shadow bond a semblance of life, allowing it to slip under doors and spy for you. It gains the physical characteristics of a Shadow (see Fiends & Fables) and gains the Minion Trait. Your Shadow Spy can only use actions with the Move trait and cannot attack or communicate with other creatures. When you sustain the spell, you may make Perception skill checks from its location uses its senses (not your own).</p>\n<p>Your Shadow Spy may move up to 1 mile away from you and if it moves beyond this range, the spell ends.</p>\n<p>Be aware that your Shadow Spy is an extension of your will and any damage or wounds that it takes are transferred to you when the spell ends.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+1 PP:</strong> increase the duration of the spell to 10 minutes.</p>\n<p><strong>+2 PP:</strong> increase the duration of the spell to 1 hour.</p>\n<p><strong>+2 PP:</strong> Your Shadow Spy can use Attack actions.</p>\n<p><strong>+4 PP:</strong> your Shadow Spy can communicate with you verbally.</p>\n<p><strong>+4 PP:</strong> your Shadow Spy gains the physical characteristics of a Greater Shadow.</p>\n<p><strong>+8 PP:</strong> your Shadow Spy gains the physical characteristics of a Major Shadow.</p>\n<p><strong>+8 PP:</strong> Increase the duration to 8 hours (S). Normal sustained spell PP and exhaustion rules apply.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Jspym5L0X594sEMx"
+}

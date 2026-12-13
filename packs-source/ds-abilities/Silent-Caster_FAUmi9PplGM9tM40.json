@@ -1,0 +1,55 @@
+{
+  "_id": "FAUmi9PplGM9tM40",
+  "name": "Silent Caster",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Mindweaver 1st level",
+    "active": true,
+    "description": "<p>You have learned to cast without giving your position away through speech. When casting an Ethereal spell, you may replace its verbal component with a Mind component.</p>\n<p><strong>CONCENTRATE MENTAL</strong></p>\n<p>A Mind component is a purely mental act. You cannot use a Mind component while you are unable to perform actions with the Concentrate or Mental traits. A Mind component cannot replace a costly material component.</p>\n<p><em>Offered on the Casting Conditions prompt of an Ethereal spell with a verbal component: \"Silent Caster: Mind component in place of verbal\". It is not offered while you cannot take Concentrate or Mental actions (Fixated, or raging). The card says the spell was cast without speech.</em></p>\n<p><em>Applied automatically: an Ethereal spell is not stopped by a critical injury's \"cannot use verbal components\", and casting it does not cost your held breath underwater, as long as you can take Concentrate and Mental actions.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Mindweaver",
+    "traits": "",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Mindweaver",
+        "level": 1
+      },
+      "mindComponent": {
+        "label": "Silent Caster",
+        "traditions": [
+          "ethereal"
+        ]
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!FAUmi9PplGM9tM40"
+}

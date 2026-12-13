@@ -1,0 +1,53 @@
+{
+  "_id": "pQuGqhFTosRnlFfl",
+  "name": "Sensitive",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Mindweaver 1st level",
+    "active": true,
+    "description": "<p>Your psychic power emerges through emotion. You experience feeling as something almost tangible and have learned to read, influence and eventually reshape the emotional states of others.</p>\n<p><strong>Bonus Skill</strong> Sense Motive</p>\n<p><strong>Specialist Spell</strong> Inner Voice (PP 1)</p>\n<p><strong>Bonus Spells</strong></p>\n<p>1: Read Aura (0), Charm Kind (2)</p>\n<p>3: Calm (4)</p>\n<p>5: Courage (6)</p>\n<p>7: Suggestion (8)</p>\n<p>9: Crushing Despair (10)</p>\n<p>11: Serenity (12)</p>\n<p>13: Dominate (14)</p>\n<p>15: Foe to Friend (16)</p>\n<p><em>Granted: Sense Motive as a class skill, Aura Vision, Inner Voice, and the bonus spells as you reach their levels.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Mindweaver",
+    "traits": "",
+    "grantedSpells": "1: Inner Voice, 1: Read Aura, 1: Charm Kind, 3: Calm, 5: Courage, 7: Suggestion, 9: Crushing Despair, 11: Serenity, 13: Dominate, 15: Foe to Friend",
+    "grantedAbilities": "Aura Vision",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Mindweaver",
+        "level": 1
+      },
+      "classSkills": [
+        "Sense Motive"
+      ],
+      "awakening": "Sensitive"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!pQuGqhFTosRnlFfl"
+}

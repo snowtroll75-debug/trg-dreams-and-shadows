@@ -1,0 +1,77 @@
+{
+  "_id": "Qvgsnw1DR4AsJUpQ",
+  "name": "Echo of Lynxara",
+  "img": "icons/svg/daze.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 1,
+    "castAP": 2,
+    "range": "50 feet",
+    "area": "",
+    "targets": "",
+    "duration": "1 minute (S)",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [],
+    "warps": [
+      {
+        "ppCost": 1,
+        "text": "Increase the creature’s Level by 1, to a maximum of your Caster Level. Use the appropriate creature scaling rules.",
+        "mods": {}
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": true,
+    "sustainType": "duration",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": false,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Soul, Utility",
+    "description": "<p><strong>ETHEREAL FELINARIS SOUL UTILITY</strong></p>\n<p><strong>Cast</strong> 2 AP (mind, somatic)</p>\n<p><strong>Range</strong> 50 feet; Duration 1 minute (S)</p>\n<p><strong>Requirements</strong> You possess the Echo of Lynxara racial feat.</p>\n<p>You call forth the spirit of an ancient feline to aid you. Summon a Level 1 Lynxara (Fiends & Fables) in an unoccupied space within range. It possesses the Conjured trait and is commanded using the normal rules for summoned creatures.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+1 PP:</strong> Increase the creature’s Level by 1, to a maximum of your Caster Level. Use the appropriate creature scaling rules.</p>\n<p><em>Printed with a Mind component (\"mind, somatic\"): it needs no speech. The Lynxara comes from whichever loaded compendium has it (Q12); otherwise the card names it.</em></p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "racialSpecialist": "Felinaris",
+      "summon": {
+        "creature": "Lynxara"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Qvgsnw1DR4AsJUpQ"
+}

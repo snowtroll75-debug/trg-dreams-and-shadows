@@ -1,0 +1,122 @@
+{
+  "_id": "CkSeoUGhNKUVXgWj",
+  "name": "Calming Mantle",
+  "img": "icons/svg/daze.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 7,
+    "castAP": 2,
+    "range": "",
+    "area": "10-foot emanation",
+    "targets": "",
+    "duration": "1 minute",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "conditional",
+        "target": "targets",
+        "label": "Calming Mantle",
+        "grants": [
+          {
+            "kind": "advantage",
+            "label": "Calming Mantle",
+            "scope": "Will saves",
+            "when": {
+              "checkTypes": [
+                "save"
+              ],
+              "subjects": [
+                "will"
+              ]
+            },
+            "auto": true
+          }
+        ]
+      },
+      {
+        "kind": "note",
+        "text": "Only allies you have studied (the +2 PP warp: any willing creature of your choice in the emanation)."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "increase the emanation by 10 feet (max 50 feet).",
+        "mods": {
+          "areaGrowth": 10,
+          "areaMax": 50
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "increase the duration to 10 minutes.",
+        "mods": {
+          "durationText": "10 minutes"
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "Affect any willing creatures of your choice within the emanation instead of only allies you have studied.",
+        "mods": {}
+      },
+      {
+        "ppCost": 6,
+        "text": "increase the duration to 1 hour.",
+        "mods": {
+          "durationText": "1 hour"
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Enchantment, Mental, Utility",
+    "description": "<p><strong>ENCHANTMENT MENTAL MINDWEAVER SENSITIVE UTILITY</strong></p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Area</strong> 10-foot emanation</p>\n<p><strong>Duration</strong> 1 minute</p>\n<p>You exude an aura of calm to all of your allies within the radius of the spell. All studied targets with the spells effect make all Will saves with advantage.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> increase the emanation by 10 feet (max 50 feet).</p>\n<p><strong>+2 PP:</strong> increase the duration to 10 minutes.</p>\n<p><strong>+2 PP:</strong> Affect any willing creatures of your choice within the emanation instead of only allies you have studied.</p>\n<p><strong>+6 PP:</strong> increase the duration to 1 hour.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "awakening": "Sensitive"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!CkSeoUGhNKUVXgWj"
+}

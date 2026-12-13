@@ -1,0 +1,98 @@
+{
+  "_id": "E1OFKZD8Tu0MKOpM",
+  "name": "Transfer",
+  "img": "icons/svg/daze.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 1,
+    "castAP": 2,
+    "range": "touch",
+    "area": "",
+    "targets": "1 studied humanoid creature",
+    "duration": "",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Heal the target of up to 20 HP (your choice) and take that much damage yourself, bypassing every resistance and immunity. The transfer is applied from the card."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 1,
+        "text": "increase the hit points transferred by 5.",
+        "mods": {
+          "healBonus": 5
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "when you transfer hit point damage you gain fast healing 1 for 1 minute.",
+        "mods": {}
+      },
+      {
+        "ppCost": 2,
+        "text": "increase your fast healing by 1.",
+        "mods": {}
+      },
+      {
+        "ppCost": 4,
+        "text": "For every 10 HP transferred, you may also transfer 1 point of Bleeding or one transferable condition of the GM’s determination. Transferred conditions retain their remaining duration and value; they cannot be removed simply because you are immune to them.",
+        "mods": {}
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "Healer, Mindweaver",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": false,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Soul, Utility",
+    "description": "<p><strong>HEALER MINDWEAVER SOUL UTILITY</strong></p>\n<p><strong>Cast</strong> 2 AP (somatic)</p>\n<p><strong>Range</strong> touch; Targets 1 studied humanoid creature</p>\n<p>You transfer an injury from the target to yourself. When you touch the target, you immediately heal them of an amount of up to 20 hit points of damage, transferring the damage to yourself (bypassing all resistances and immunities).</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+1 PP:</strong> increase the hit points transferred by 5.</p>\n<p><strong>+2 PP:</strong> when you transfer hit point damage you gain fast healing 1 for 1 minute.</p>\n<p><strong>+2 PP:</strong> increase your fast healing by 1.</p>\n<p><strong>+4 PP:</strong> For every 10 HP transferred, you may also transfer 1 point of Bleeding or one transferable condition of the GM’s determination. Transferred conditions retain their remaining duration and value; they cannot be removed simply because you are immune to them.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "transfer": {
+        "amount": 20
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!E1OFKZD8Tu0MKOpM"
+}

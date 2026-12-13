@@ -1,0 +1,103 @@
+{
+  "_id": "OCdSRrRTbWZsTA6E",
+  "name": "Celerity",
+  "img": "icons/svg/daze.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 1,
+    "castAP": 2,
+    "range": "",
+    "area": "",
+    "targets": "",
+    "duration": "10 minutes",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "bonus",
+        "target": "self",
+        "slot": "speed",
+        "bonusType": "status",
+        "value": 10
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "increase your speed by an additional 10-ft (max +40).",
+        "mods": {
+          "bonusValue": 10,
+          "bonusMax": 40
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "your first move action each turn ignores difficult terrain and treats formidable terrain as difficult.",
+        "mods": {}
+      },
+      {
+        "ppCost": 2,
+        "text": "increase the duration to 1 hour.",
+        "mods": {
+          "durationText": "1 hour"
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "your first move action each turn does not provoke reactions.",
+        "mods": {}
+      },
+      {
+        "ppCost": 6,
+        "text": "you gain advantage on all reflex saving throws.",
+        "mods": {}
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "Mindweaver",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Alteration, Utility",
+    "description": "<p><strong>ALTERATION MINDWEAVER UTILITY</strong></p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Duration</strong> 10 minutes</p>\n<p>You increase you Speed by 10-ft for the duration of the spell.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> increase your speed by an additional 10-ft (max +40).</p>\n<p><strong>+2 PP:</strong> your first move action each turn ignores difficult terrain and treats formidable terrain as difficult.</p>\n<p><strong>+2 PP:</strong> increase the duration to 1 hour.</p>\n<p><strong>+4 PP:</strong> your first move action each turn does not provoke reactions.</p>\n<p><strong>+6 PP:</strong> you gain advantage on all reflex saving throws.</p>\n<p><em>The terrain, no-reaction and Reflex-Advantage warps are stated on the card for the table.</em></p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!OCdSRrRTbWZsTA6E"
+}

@@ -1,0 +1,56 @@
+{
+  "_id": "y69ctiiUX2anEDBx",
+  "name": "Psychic Awakening",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Mindweaver 1st level",
+    "active": true,
+    "description": "<p>Psionic potential does not awaken in the same way for every mind. At 1st level, select one Psychic Awakening: Illuminated, Outlander, Sensitive, Undying or Wilder. Your Awakening grants a bonus class skill, a unique ability, one Specialist Spell and a sequence of bonus spells that are added automatically to your repertoire. Bonus spells do not count against the spells you select through the Mindweaver class.</p>\n<p><em>Use: choose your Awakening. It brings its bonus class skill, its ability, its Specialist Spell and its bonus spells as you reach their levels. To choose again, delete the Awakening from your sheet.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Mindweaver",
+    "traits": "",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Mindweaver",
+        "level": 1
+      },
+      "abilityChoices": [
+        "Illuminated",
+        "Outlander",
+        "Sensitive",
+        "Undying",
+        "Wilder"
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!y69ctiiUX2anEDBx"
+}

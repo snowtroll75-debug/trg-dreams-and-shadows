@@ -9,6 +9,10 @@ import { DREAM_ACTIONS, DREAM_ROUTE, RESIST_STEP, dreamItemRefusal } from "./dre
 import { RISING_HOSTILITY, mentalInterference } from "./shadows-workflow.mjs";
 import { B3_AUTOMATIONS, B3_REACTION_STEPS, B3_SKILL_SUBSTITUTIONS, CLASS_REGISTRATIONS_B3, artifactExpertPath } from "./block3-workflow.mjs";
 import { B4_AUTOMATIONS, CLASS_REGISTRATIONS_B4, SILENT_CASTER_OPTION, dilettantePicks } from "./block4-workflow.mjs";
+import {
+  B5_AUTOMATIONS, CHAOTIC_THOUGHTS, CLASS_REGISTRATIONS_B5, FOCUSED_RECOVERY_ACTION, UNDYING_HP,
+  aberrantCastRefusal, specialistAccessB5, surgeCostModifier, wildPsionSuppressor
+} from "./block5-workflow.mjs";
 
 /** Racial and heritage Power Points per level (Somnari "+1"; Morasha "+0 to +1"). */
 export const RACIAL_PP = Object.freeze({ Somnari: 1, Morasha: 1 });
@@ -60,4 +64,15 @@ export function registerContent(api, moduleId) {
   api.registerCastOption?.("ds-silent-caster", SILENT_CASTER_OPTION, moduleId);
   api.registerFeatPickBonus?.("ds-dilettante-general", (actor) => dilettantePicks(actor), moduleId);
   for (const [name, entry] of Object.entries(B4_AUTOMATIONS)) api.registerFeatAutomation(name, entry, moduleId);
+  // BLOCK 5 (0.6.0): the Mindweaver and its Awakenings, on core 3.721.50's D7, D9-D13 and E5. Undying's table, paid
+  // Charisma tick boxes and martial weapons, Third Eye, Aura Vision and the bonus spells are declarations on the content.
+  for (const [name, spec] of Object.entries(CLASS_REGISTRATIONS_B5)) api.registerClass(name, { ...spec, proficiency: { ...spec.proficiency } }, moduleId);
+  api.registerPPGrant(UNDYING_HP.name, { perLevel: UNDYING_HP.perLevel, stat: "hp", label: "Undying Training (+2 HP per level)" }, moduleId);
+  api.registerSkillActions([{ ...FOCUSED_RECOVERY_ACTION, outcomes: { ...FOCUSED_RECOVERY_ACTION.outcomes } }], moduleId);
+  api.registerSpecialistAccess?.("ds-awakening-spells", (actor, spell) => specialistAccessB5(actor, spell), moduleId);
+  api.registerResonanceSuppressor?.("ds-wild-psion", (ctx) => wildPsionSuppressor(ctx), moduleId);
+  api.registerCastCostModifier?.("ds-psychic-surge", (ctx) => surgeCostModifier(ctx), moduleId);
+  api.registerCastRefusal?.("ds-aberrant-shape", (ctx) => aberrantCastRefusal(ctx), moduleId);
+  api.registerCheckReaction("ds-chaotic-thoughts", { after: (ctx) => CHAOTIC_THOUGHTS.after(ctx) }, moduleId);
+  for (const [name, entry] of Object.entries(B5_AUTOMATIONS)) api.registerFeatAutomation(name, entry, moduleId);
 }

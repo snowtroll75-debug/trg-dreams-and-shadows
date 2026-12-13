@@ -1,0 +1,312 @@
+{
+  "_id": "MMvHHNmkBfxrTC1I",
+  "name": "Mindweaver",
+  "img": "icons/svg/book.svg",
+  "type": "class",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "",
+    "tier": "Adept",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>Your mind does not merely interpret reality. It presses back.</p>\n<p>Mindweavers possess instinctive psychic abilities that allow thought, emotion and will to manifest as supernatural force. Some move objects without touching them. Some hear emotions as clearly as speech, impose commands directly upon another consciousness or glimpse the shape of events before they occur. Others discover something far less comfortable waiting behind their own thoughts.</p>\n<p>Unlike a Wizard, you do not learn magic from formulae. Unlike a Cleric or Druid, you do not receive it through faith or communion. Your Ethereal magic comes from the architecture of your own consciousness, awakened through discipline, trauma, alien influence, emotional sensitivity or an uncontrolled eruption of power.</p>\n<p>Mindweavers are the definitive pure Ethereal casters in TRG Prime. Their repertoire is narrower than the flexible preparation of a learned caster, but their spells are always available, and their Psychic Awakening gives each Mindweaver a strongly differentiated relationship with psychic power.</p>\n<p>You may want to play a Mindweaver if you enjoy instinctive full spellcasting, telepathy, telekinesis, mental effects, psychic resilience and a subclass that substantially changes the way your character experiences their power.</p>\n<p><strong>CLASS SKILLS</strong></p>\n<p>Culture, Deception, Diplomacy, Intimidate, Linguistics, Mental Focus, Meditation, Occultism and Power Manipulation.</p>\n<p><strong>CLASS ABILITIES</strong></p>\n<p>At 1st level, you must select a Psychic Awakening. You also gain the following abilities as a Mindweaver as you advance in levels.</p>\n<p><strong>MAGICAL TRADITION</strong></p>\n<p>You are a pure instinctive spellcaster and draw your spells from the Ethereal tradition.</p>\n<p>At 1st level, select any two PP 2 Ethereal spells and add them to your repertoire. Each time you gain a Mindweaver level, select one additional Ethereal spell that you are capable of casting and add it to your repertoire.</p>\n<p>At 3rd level and every two levels thereafter, you may exchange one spell in your repertoire for another Ethereal spell that you are capable of casting. Your Psychic Awakening also grants bonus spells that do not count against these selections.</p>\n<p><strong>CANTRIPS</strong></p>\n<p>You know two Ethereal cantrips, plus any bonus cantrip granted by your Psychic Awakening. Whenever you gain a level, you may exchange one normally selected cantrip for another Ethereal cantrip.</p>\n<p><strong>MAGICAL ABILITY SCORE</strong></p>\n<p>Charisma is your magical ability score. Add your Charisma modifier to your Spellcraft bonus and as a static bonus to your Power Points.</p>\n<p><strong>SPECIALIST SPELLS</strong></p>\n<p>Your Psychic Awakening grants a Specialist Spell at 1st level. Additional Mindweaver Specialist Spells may be selected through the Specialist Spell feat, subject to any Awakening traits or prerequisites.</p>\n<p><strong>PSYCHIC AWAKENING</strong></p>\n<p>Psionic potential does not awaken in the same way for every mind. At 1st level, select one Psychic Awakening: Illuminated, Outlander, Sensitive, Undying or Wilder. Your Awakening grants a bonus class skill, a unique ability, one Specialist Spell and a sequence of bonus spells that are added automatically to your repertoire. Bonus spells do not count against the spells you select through the Mindweaver class.</p>\n<p><em>To exchange a cantrip when you gain a level, remove it from the sheet and choose again from the Magic tab.</em></p>",
+    "classType": "Adept",
+    "keyAbilityScores": "Charisma (min +2), Intelligence, Wisdom",
+    "classSkills": "Culture, Deception, Diplomacy, Intimidate, Linguistics, Mental Focus, Meditation, Occultism, Power Manipulation",
+    "grantedFeats": "",
+    "classAbilities": "1: Silent Caster, 1: Focused Recovery, 1: Psychic Awakening",
+    "proficiencies": "You are proficient with light armour. You are proficient with all simple weapons.",
+    "hitPoints": 6,
+    "skillPoints": 4,
+    "magicalTradition": "ethereal",
+    "magicalAbility": "charisma",
+    "casterStyle": "instinctive",
+    "repertoireCategory": "",
+    "memorisationStyle": "",
+    "cantripsPerDay": 0,
+    "spellBookFirstPicks": 0,
+    "grantedGear": "",
+    "grantedSpells": "",
+    "progression": [
+      {
+        "level": 1,
+        "bab": 0,
+        "bdb": 0,
+        "fortitude": 3,
+        "reflex": 0,
+        "will": 6,
+        "bonusFeats": null,
+        "casterLevel": 1,
+        "pp": 4,
+        "bsb": 1
+      },
+      {
+        "level": 2,
+        "bab": 1,
+        "bdb": 1,
+        "fortitude": 4,
+        "reflex": 1,
+        "will": 7,
+        "bonusFeats": null,
+        "casterLevel": 2,
+        "pp": 8,
+        "bsb": 2
+      },
+      {
+        "level": 3,
+        "bab": 1,
+        "bdb": 1,
+        "fortitude": 5,
+        "reflex": 2,
+        "will": 8,
+        "bonusFeats": null,
+        "casterLevel": 3,
+        "pp": 12,
+        "bsb": 3
+      },
+      {
+        "level": 4,
+        "bab": 2,
+        "bdb": 2,
+        "fortitude": 6,
+        "reflex": 3,
+        "will": 9,
+        "bonusFeats": null,
+        "casterLevel": 4,
+        "pp": 16,
+        "bsb": 4
+      },
+      {
+        "level": 5,
+        "bab": 2,
+        "bdb": 2,
+        "fortitude": 7,
+        "reflex": 4,
+        "will": 10,
+        "bonusFeats": null,
+        "casterLevel": 5,
+        "pp": 20,
+        "bsb": 5
+      },
+      {
+        "level": 6,
+        "bab": 3,
+        "bdb": 3,
+        "fortitude": 8,
+        "reflex": 5,
+        "will": 11,
+        "bonusFeats": null,
+        "casterLevel": 6,
+        "pp": 24,
+        "bsb": 6
+      },
+      {
+        "level": 7,
+        "bab": 3,
+        "bdb": 3,
+        "fortitude": 9,
+        "reflex": 6,
+        "will": 12,
+        "bonusFeats": null,
+        "casterLevel": 7,
+        "pp": 28,
+        "bsb": 7
+      },
+      {
+        "level": 8,
+        "bab": 4,
+        "bdb": 4,
+        "fortitude": 10,
+        "reflex": 7,
+        "will": 13,
+        "bonusFeats": null,
+        "casterLevel": 8,
+        "pp": 32,
+        "bsb": 8
+      },
+      {
+        "level": 9,
+        "bab": 4,
+        "bdb": 4,
+        "fortitude": 11,
+        "reflex": 8,
+        "will": 14,
+        "bonusFeats": null,
+        "casterLevel": 9,
+        "pp": 36,
+        "bsb": 9
+      },
+      {
+        "level": 10,
+        "bab": 5,
+        "bdb": 5,
+        "fortitude": 12,
+        "reflex": 9,
+        "will": 15,
+        "bonusFeats": null,
+        "casterLevel": 10,
+        "pp": 40,
+        "bsb": 10
+      },
+      {
+        "level": 11,
+        "bab": 5,
+        "bdb": 5,
+        "fortitude": 13,
+        "reflex": 10,
+        "will": 16,
+        "bonusFeats": null,
+        "casterLevel": 11,
+        "pp": 44,
+        "bsb": 11
+      },
+      {
+        "level": 12,
+        "bab": 6,
+        "bdb": 6,
+        "fortitude": 14,
+        "reflex": 11,
+        "will": 17,
+        "bonusFeats": null,
+        "casterLevel": 12,
+        "pp": 48,
+        "bsb": 12
+      },
+      {
+        "level": 13,
+        "bab": 6,
+        "bdb": 6,
+        "fortitude": 15,
+        "reflex": 12,
+        "will": 18,
+        "bonusFeats": null,
+        "casterLevel": 13,
+        "pp": 52,
+        "bsb": 13
+      },
+      {
+        "level": 14,
+        "bab": 7,
+        "bdb": 7,
+        "fortitude": 16,
+        "reflex": 13,
+        "will": 19,
+        "bonusFeats": null,
+        "casterLevel": 14,
+        "pp": 56,
+        "bsb": 14
+      },
+      {
+        "level": 15,
+        "bab": 7,
+        "bdb": 7,
+        "fortitude": 17,
+        "reflex": 14,
+        "will": 20,
+        "bonusFeats": null,
+        "casterLevel": 15,
+        "pp": 60,
+        "bsb": 15
+      },
+      {
+        "level": 16,
+        "bab": 8,
+        "bdb": 8,
+        "fortitude": 18,
+        "reflex": 15,
+        "will": 21,
+        "bonusFeats": null,
+        "casterLevel": 16,
+        "pp": 64,
+        "bsb": 16
+      },
+      {
+        "level": 17,
+        "bab": 8,
+        "bdb": 8,
+        "fortitude": 19,
+        "reflex": 16,
+        "will": 22,
+        "bonusFeats": null,
+        "casterLevel": 17,
+        "pp": 68,
+        "bsb": 17
+      },
+      {
+        "level": 18,
+        "bab": 9,
+        "bdb": 9,
+        "fortitude": 20,
+        "reflex": 17,
+        "will": 23,
+        "bonusFeats": null,
+        "casterLevel": 18,
+        "pp": 72,
+        "bsb": 18
+      },
+      {
+        "level": 19,
+        "bab": 9,
+        "bdb": 9,
+        "fortitude": 21,
+        "reflex": 18,
+        "will": 24,
+        "bonusFeats": null,
+        "casterLevel": 19,
+        "pp": 76,
+        "bsb": 19
+      },
+      {
+        "level": 20,
+        "bab": 10,
+        "bdb": 10,
+        "fortitude": 22,
+        "reflex": 19,
+        "will": 25,
+        "bonusFeats": null,
+        "casterLevel": 20,
+        "pp": 80,
+        "bsb": 20
+      }
+    ],
+    "cantripsKnown": 2,
+    "wealth": "1"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "abilityLevels": {
+        "Silent Caster": 1,
+        "Focused Recovery": 1,
+        "Psychic Awakening": 1
+      },
+      "magicalNote": "You are a pure instinctive spellcaster and draw your spells from the Ethereal tradition.\n\nAt 1st level, select any two PP 2 Ethereal spells and add them to your repertoire. Each time you gain a Mindweaver level, select one additional Ethereal spell that you are capable of casting and add it to your repertoire.\n\nAt 3rd level and every two levels thereafter, you may exchange one spell in your repertoire for another Ethereal spell that you are capable of casting. Your Psychic Awakening also grants bonus spells that do not count against these selections.\n\nYou know two Ethereal cantrips, plus any bonus cantrip granted by your Psychic Awakening. Whenever you gain a level, you may exchange one normally selected cantrip for another Ethereal cantrip.\n\nCharisma is your magical ability score. Add your Charisma modifier to your Spellcraft bonus and as a static bonus to your Power Points.",
+      "minimumAbilities": {
+        "charisma": 2
+      },
+      "repertoire": {
+        "pickStep": 1,
+        "pickFrom": 2,
+        "swapStep": 2,
+        "swapFrom": 3
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!MMvHHNmkBfxrTC1I"
+}

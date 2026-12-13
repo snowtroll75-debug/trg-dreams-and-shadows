@@ -1,0 +1,1384 @@
+{
+ "Mindweaver": {
+  "sections": {
+   "CLASS TYPE": [
+    "Adept"
+   ],
+   "DESCRIPTION": [
+    "Your mind does not merely interpret reality. It presses back.",
+    "Mindweavers possess instinctive psychic abilities that allow thought, emotion and will to manifest as supernatural force. Some move objects without touching them. Some hear emotions as clearly as speech, impose commands directly upon another consciousness or glimpse the shape of events before they occur. Others discover something far less comfortable waiting behind their own thoughts.",
+    "Unlike a Wizard, you do not learn magic from formulae. Unlike a Cleric or Druid, you do not receive it through faith or communion. Your Ethereal magic comes from the architecture of your own consciousness, awakened through discipline, trauma, alien influence, emotional sensitivity or an uncontrolled eruption of power.",
+    "Mindweavers are the definitive pure Ethereal casters in TRG Prime. Their repertoire is narrower than the flexible preparation of a learned caster, but their spells are always available, and their Psychic Awakening gives each Mindweaver a strongly differentiated relationship with psychic power.",
+    "You may want to play a Mindweaver if you enjoy instinctive full spellcasting, telepathy, telekinesis, mental effects, psychic resilience and a subclass that substantially changes the way your character experiences their power."
+   ],
+   "KEY ABILITY SCORES": [
+    "Charisma (min +2), Intelligence, Wisdom"
+   ],
+   "PROFICIENCIES": [
+    "You are proficient with light armour. You are proficient with all simple weapons."
+   ],
+   "CLASS SKILLS": [
+    "Culture, Deception, Diplomacy, Intimidate, Linguistics, Mental Focus, Meditation, Occultism and Power Manipulation."
+   ],
+   "SKILL POINTS": [
+    "4 + Int per level"
+   ],
+   "HIT POINTS": [
+    "6 + Con per level"
+   ],
+   "CLASS ABILITIES": [
+    "At 1st level, you must select a Psychic Awakening. You also gain the following abilities as a Mindweaver as you advance in levels."
+   ],
+   "MAGICAL TRADITION": [
+    "You are a pure instinctive spellcaster and draw your spells from the Ethereal tradition.",
+    "At 1st level, select any two PP 2 Ethereal spells and add them to your repertoire. Each time you gain a Mindweaver level, select one additional Ethereal spell that you are capable of casting and add it to your repertoire.",
+    "At 3rd level and every two levels thereafter, you may exchange one spell in your repertoire for another Ethereal spell that you are capable of casting. Your Psychic Awakening also grants bonus spells that do not count against these selections."
+   ],
+   "CANTRIPS": [
+    "You know two Ethereal cantrips, plus any bonus cantrip granted by your Psychic Awakening. Whenever you gain a level, you may exchange one normally selected cantrip for another Ethereal cantrip."
+   ],
+   "MAGICAL ABILITY SCORE": [
+    "Charisma is your magical ability score. Add your Charisma modifier to your Spellcraft bonus and as a static bonus to your Power Points."
+   ],
+   "SPECIALIST SPELLS": [
+    "Your Psychic Awakening grants a Specialist Spell at 1st level. Additional Mindweaver Specialist Spells may be selected through the Specialist Spell feat, subject to any Awakening traits or prerequisites."
+   ]
+  },
+  "abilities": {
+   "Silent Caster": {
+    "traitsLine": "",
+    "text": [
+     "You have learned to cast without giving your position away through speech. When casting an Ethereal spell, you may replace its verbal component with a Mind component.",
+     "**CONCENTRATE MENTAL**",
+     "A Mind component is a purely mental act. You cannot use a Mind component while you are unable to perform actions with the Concentrate or Mental traits. A Mind component cannot replace a costly material component."
+    ]
+   },
+   "Focused Recovery": {
+    "traitsLine": "CONCENTRATE FOCUS MENTAL",
+    "text": [
+     "**Action** 1 AP",
+     "**Requirements** You have successfully cast an Ethereal spell costing at least 2 PP since the beginning of your previous turn.",
+     "You draw the psychic residue of your most recent spell back into yourself. Make a Medium (DC +0) level-based Mental Focus check.",
+     "**Critical** Regain PP equal to half the PP expended on the qualifying spell, rounded down.",
+     "**Success** Regain 1 PP.",
+     "**Partial** No effect.",
+     "**Failure** No effect.",
+     "**Fumble** You take mental damage equal to the PP cost of the qualifying spell."
+    ]
+   }
+  },
+  "order": [
+   "Silent Caster",
+   "Focused Recovery"
+  ],
+  "table": [
+   [
+    0,
+    0,
+    3,
+    0,
+    6,
+    1,
+    4,
+    1
+   ],
+   [
+    1,
+    1,
+    4,
+    1,
+    7,
+    2,
+    8,
+    2
+   ],
+   [
+    1,
+    1,
+    5,
+    2,
+    8,
+    3,
+    12,
+    3
+   ],
+   [
+    2,
+    2,
+    6,
+    3,
+    9,
+    4,
+    16,
+    4
+   ],
+   [
+    2,
+    2,
+    7,
+    4,
+    10,
+    5,
+    20,
+    5
+   ],
+   [
+    3,
+    3,
+    8,
+    5,
+    11,
+    6,
+    24,
+    6
+   ],
+   [
+    3,
+    3,
+    9,
+    6,
+    12,
+    7,
+    28,
+    7
+   ],
+   [
+    4,
+    4,
+    10,
+    7,
+    13,
+    8,
+    32,
+    8
+   ],
+   [
+    4,
+    4,
+    11,
+    8,
+    14,
+    9,
+    36,
+    9
+   ],
+   [
+    5,
+    5,
+    12,
+    9,
+    15,
+    10,
+    40,
+    10
+   ],
+   [
+    5,
+    5,
+    13,
+    10,
+    16,
+    11,
+    44,
+    11
+   ],
+   [
+    6,
+    6,
+    14,
+    11,
+    17,
+    12,
+    48,
+    12
+   ],
+   [
+    6,
+    6,
+    15,
+    12,
+    18,
+    13,
+    52,
+    13
+   ],
+   [
+    7,
+    7,
+    16,
+    13,
+    19,
+    14,
+    56,
+    14
+   ],
+   [
+    7,
+    7,
+    17,
+    14,
+    20,
+    15,
+    60,
+    15
+   ],
+   [
+    8,
+    8,
+    18,
+    15,
+    21,
+    16,
+    64,
+    16
+   ],
+   [
+    8,
+    8,
+    19,
+    16,
+    22,
+    17,
+    68,
+    17
+   ],
+   [
+    9,
+    9,
+    20,
+    17,
+    23,
+    18,
+    72,
+    18
+   ],
+   [
+    9,
+    9,
+    21,
+    18,
+    24,
+    19,
+    76,
+    19
+   ],
+   [
+    10,
+    10,
+    22,
+    19,
+    25,
+    20,
+    80,
+    20
+   ]
+  ],
+  "awakeningIntro": [
+   "Psionic potential does not awaken in the same way for every mind. At 1st level, select one Psychic Awakening: Illuminated, Outlander, Sensitive, Undying or Wilder. Your Awakening grants a bonus class skill, a unique ability, one Specialist Spell and a sequence of bonus spells that are added automatically to your repertoire. Bonus spells do not count against the spells you select through the Mindweaver class."
+  ]
+ },
+ "awakenings": {
+  "Illuminated": {
+   "intro": [
+    "Illuminated Mindweavers refine their psychic potential through deliberate training, meditation and repeated mental discipline. Their power is controlled, patient and unnervingly precise."
+   ],
+   "bonusSkill": "Perception",
+   "specialistSpell": "Precognition (PP 1)",
+   "abilities": {
+    "Third Eye": {
+     "traitsLine": "ETHEREAL INSIGHT MENTAL",
+     "text": [
+      "Your inner perception extends beyond ordinary sight. You gain a +1-class bonus to Perception checks. In addition, you possess all-around awareness within 10 feet: a creature you can perceive within this distance cannot Flank you. Third Eye does not function while you are Unconscious or Stunned."
+     ]
+    }
+   },
+   "order": [
+    "Third Eye"
+   ],
+   "bonusSpells": [
+    [
+     1,
+     [
+      "Hurling (0)",
+      "Heightened Awareness (2)"
+     ]
+    ],
+    [
+     3,
+     [
+      "Levitate (4)"
+     ]
+    ],
+    [
+     5,
+     [
+      "Slow (6)"
+     ]
+    ],
+    [
+     7,
+     [
+      "Resilient Sphere (8)"
+     ]
+    ],
+    [
+     9,
+     [
+      "Telekinetic Haul (10)"
+     ]
+    ],
+    [
+     11,
+     [
+      "Wall of Force (12)"
+     ]
+    ],
+    [
+     13,
+     [
+      "True Seeing (14)"
+     ]
+    ],
+    [
+     15,
+     [
+      "Observe the Weave (16)"
+     ]
+    ]
+   ],
+   "randomTradition": []
+  },
+  "Outlander": {
+   "intro": [
+    "Your power entered from somewhere else. Exposure to an Astral anomaly, aberrant experimentation, a mind from another plane or some other impossible influence has left something alien threaded through your consciousness."
+   ],
+   "bonusSkill": "Planes",
+   "specialistSpell": "Metamorphosis (PP 1)",
+   "abilities": {
+    "Aberrant Shape": {
+     "traitsLine": "ALTERATION ETHEREAL MORPH",
+     "text": [
+      "When your PP are reduced to 0, the alien structure inside your mind manifests through your body and you immediately assume an Aberrant Shape. Its appearance is determined by you and should reflect the source of your Awakening.",
+      "While in Aberrant Shape, you cannot cast non-innate spells. You gain a +1-status bonus to Strength, Dexterity and Constitution, Base DR 2 and two tentacle natural attacks. The tentacles deal 1d6 mental damage and possess the Agile and Finesse traits; you may use your Spellcraft bonus in place of AB when attacking with them.",
+      "You remain in Aberrant Shape while you have 0 PP. As soon as you regain at least 1 PP, you may dismiss the shape as a 0 AP action; otherwise, it ends automatically at the end of your next turn."
+     ]
+    }
+   },
+   "order": [
+    "Aberrant Shape"
+   ],
+   "bonusSpells": [
+    [
+     1,
+     [
+      "Sudden Claw (0)",
+      "Dark Tendrils (2)"
+     ]
+    ],
+    [
+     3,
+     [
+      "Spider Climb (4)"
+     ]
+    ],
+    [
+     5,
+     [
+      "Planar Enquiry (6)"
+     ]
+    ],
+    [
+     7,
+     [
+      "Warp Space (8)"
+     ]
+    ],
+    [
+     9,
+     [
+      "Shadow Walk (10)"
+     ]
+    ],
+    [
+     11,
+     [
+      "Conjure Entity (12)"
+     ]
+    ],
+    [
+     13,
+     [
+      "Disturbing Tentacles (14)"
+     ]
+    ],
+    [
+     15,
+     [
+      "Astral Conclave (16)"
+     ]
+    ]
+   ],
+   "randomTradition": []
+  },
+  "Sensitive": {
+   "intro": [
+    "Your psychic power emerges through emotion. You experience feeling as something almost tangible and have learned to read, influence and eventually reshape the emotional states of others."
+   ],
+   "bonusSkill": "Sense Motive",
+   "specialistSpell": "Inner Voice (PP 1)",
+   "abilities": {
+    "Aura Vision": {
+     "traitsLine": "ETHEREAL INSIGHT MENTAL",
+     "text": [
+      "You perceive strong emotion as colour and pressure surrounding living minds. You gain a +1-class bonus to Sense Motive checks and gain Emotional Sense as a tertiary sense with a range of 30 feet.",
+      "Emotional Sense reveals only a creature's broad dominant emotion, such as fear, anger, grief, affection or joy. It does not reveal thoughts, the cause of an emotion or whether the creature is lying. A creature deliberately concealing its emotional state may oppose you with Deception. You also gain Detect Aura as an innate spell with the focus trait."
+     ]
+    }
+   },
+   "order": [
+    "Aura Vision"
+   ],
+   "bonusSpells": [
+    [
+     1,
+     [
+      "Read Aura (0)",
+      "Charm Kind (2)"
+     ]
+    ],
+    [
+     3,
+     [
+      "Calm (4)"
+     ]
+    ],
+    [
+     5,
+     [
+      "Courage (6)"
+     ]
+    ],
+    [
+     7,
+     [
+      "Suggestion (8)"
+     ]
+    ],
+    [
+     9,
+     [
+      "Crushing Despair (10)"
+     ]
+    ],
+    [
+     11,
+     [
+      "Serenity (12)"
+     ]
+    ],
+    [
+     13,
+     [
+      "Dominate (14)"
+     ]
+    ],
+    [
+     15,
+     [
+      "Foe to Friend (16)"
+     ]
+    ]
+   ],
+   "randomTradition": []
+  },
+  "Undying": {
+   "intro": [
+    "Undying Mindweavers train body and mind as a single weapon. Their psychic talent is deliberately redirected into resilience, mobility and martial performance, producing a far more physical form of psionic discipline."
+   ],
+   "bonusSkill": "Acrobatics and Athletics",
+   "specialistSpell": "Durability (PP 1)",
+   "abilities": {
+    "Undying Training": {
+     "traitsLine": "",
+     "text": [
+      "You gain proficiency with all martial weapons and gain an additional 2 HP per Mindweaver level.",
+      "Replace the Mindweaver BAB and BDB values in the Mindweaver Table with Secondary progression. Replace your BSB with Secondary progression and reduce the PP gained from each Mindweaver level from 4 to 3. These changes apply from 1st level onward.",
+      "See Appendix for Undying revised class table.",
+      "When you make a skill check using Strength or Dexterity, you may spend 1 PP before rolling to use Charisma in place of the normal ability score for that check."
+     ]
+    }
+   },
+   "order": [
+    "Undying Training"
+   ],
+   "bonusSpells": [
+    [
+     1,
+     [
+      "Natural Defence (0)",
+      "Jump (2)"
+     ]
+    ],
+    [
+     3,
+     [
+      "Blur (4)"
+     ]
+    ],
+    [
+     5,
+     [
+      "Haste (6)"
+     ]
+    ],
+    [
+     7,
+     [
+      "Stun Relief (8)"
+     ]
+    ],
+    [
+     9,
+     [
+      "Death Ward (10)"
+     ]
+    ],
+    [
+     11,
+     [
+      "Mislead (12)"
+     ]
+    ],
+    [
+     13,
+     [
+      "Spell Turning (14)"
+     ]
+    ],
+    [
+     15,
+     [
+      "Wind Walk (16)"
+     ]
+    ]
+   ],
+   "randomTradition": []
+  },
+  "Wilder": {
+   "intro": [
+    "Your psychic power did not awaken cleanly. It erupted. Wilders rarely possess the careful control of other Mindweavers, but their minds are exceptionally difficult to predict, and their spell repertoire can manifest powers from traditions that should be inaccessible to them."
+   ],
+   "bonusSkill": "Survival",
+   "specialistSpell": "Random PP 1 Specialist Spell; see Wild Specialist below",
+   "abilities": {
+    "Chaotic Thoughts": {
+     "traitsLine": "",
+     "text": [
+      "You gain Advantage on saving throws against effects with the Mental trait. Once per round, when you achieve a Critical or Heroic result on such a saving throw against an effect created by another creature, you may spend 1 PP as a reaction to inflict 1d6 mental damage upon that creature. The target makes a basic Will save against this damage."
+     ]
+    },
+    "Wild Psion": {
+     "traitsLine": "",
+     "text": [
+      "Whenever your Cast a Spell check with a PP 2 or greater Mindweaver spell produces a Chaos result, replace the normal Resonance event with a roll on the Psychic Surge table below. The surge occurs whether the spell itself ultimately helps or harms you."
+     ]
+    },
+    "Wild Specialist": {
+     "traitsLine": "",
+     "text": [
+      "During each daily preparation, randomly determine one PP 1 Specialist Spell from any class. You know that spell as a Mindweaver Specialist Spell until your next daily preparation, after which it is lost and replaced by a new random result."
+     ]
+    },
+    "Uncontrolled Repertoire": {
+     "traitsLine": "",
+     "text": [
+      "Unlike other Psychic Awakenings, you do not gain a fixed sequence of bonus spells. At 1st level and every two levels thereafter until 15th level, randomly determine the tradition of the bonus spell using the table below. The GM then randomly selects an appropriate spell from that tradition at the PP cost shown. Once gained, the spell remains permanently in your repertoire and counts as a Mindweaver spell for you."
+     ]
+    }
+   },
+   "order": [
+    "Chaotic Thoughts",
+    "Wild Psion",
+    "Wild Specialist",
+    "Uncontrolled Repertoire"
+   ],
+   "bonusSpells": [
+    [
+     1,
+     [
+      "PP 0",
+      "PP 2"
+     ]
+    ],
+    [
+     3,
+     [
+      "PP 4"
+     ]
+    ],
+    [
+     5,
+     [
+      "PP 6"
+     ]
+    ],
+    [
+     7,
+     [
+      "PP 8"
+     ]
+    ],
+    [
+     9,
+     [
+      "PP 10"
+     ]
+    ],
+    [
+     11,
+     [
+      "PP 12"
+     ]
+    ],
+    [
+     13,
+     [
+      "PP 14"
+     ]
+    ],
+    [
+     15,
+     [
+      "PP 16"
+     ]
+    ]
+   ],
+   "randomTradition": [
+    [
+     "1-10",
+     "Ethereal"
+    ],
+    [
+     "11-16",
+     "Arcane"
+    ],
+    [
+     "17-19",
+     "Verdant"
+    ],
+    [
+     "20",
+     "Divinity"
+    ]
+   ]
+  }
+ },
+ "surge": [
+  [
+   1,
+   "For 1 minute, roll again on this table at the start of each of your turns. Ignore further results of 1."
+  ],
+  [
+   2,
+   "You immediately regain HP as though affected by a Self-Healing spell with a PP value equal to the triggering spell."
+  ],
+  [
+   3,
+   "You teleport 30 feet in a random horizontal direction. If the destination is occupied or unsafe, the GM moves you to the nearest legal space."
+  ],
+  [
+   4,
+   "A shifting barrier surrounds you. Gain +2 status DR for 1d4 minutes."
+  ],
+  [
+   5,
+   "An aberrant creature of your level -2 (minimum 1) selected by the GM appears in an unoccupied space within 30 feet and acts randomly for 1 minute."
+  ],
+  [
+   6,
+   "You can perceive invisible creatures for 1 minute."
+  ],
+  [
+   7,
+   "For 1 hour, you can speak only one randomly determined language that you know. If you know only one language, your speech becomes incomprehensible instead."
+  ],
+  [
+   8,
+   "You gain Fast Healing 5 for 1 minute."
+  ],
+  [
+   9,
+   "Roll 1d10. On an even result, regain that many PP; on an odd result, lose that many PP, to a minimum of 0."
+  ],
+  [
+   10,
+   "Roll 1d20. On an even result, regain that many HP; on an odd result, take that much mental damage."
+  ],
+  [
+   11,
+   "Your body shifts unpredictably. Roll 1d20: on an even result gain Advantage on physical skill checks for 1 hour; on an odd result suffer Disadvantage."
+  ],
+  [
+   12,
+   "You float a few inches above the ground for 1 hour. This does not grant a Fly Speed, but you ignore minor surface hazards that require direct contact with the ground."
+  ],
+  [
+   13,
+   "All skills are treated as class skills for you for 1d6 x 10 minutes. Jack of All Trades or similar effects do not further modify this result."
+  ],
+  [
+   14,
+   "Choose up to three creatures within 30 feet. Each takes 3d10 mental damage with a basic Will save."
+  ],
+  [
+   15,
+   "Up to three random allies within 30 feet take 3d10 mental damage with a basic Will save. If no ally is present, you take the damage and become Stunned 1."
+  ],
+  [
+   16,
+   "One randomly determined ability score gains a +1-status bonus for 1 hour."
+  ],
+  [
+   17,
+   "One randomly determined ability score suffers a -1-status penalty for 1 hour."
+  ],
+  [
+   18,
+   "For 1 minute, every spell you cast costs an additional 1d4 PP. This can force you to overcast if you choose to continue casting."
+  ],
+  [
+   19,
+   "For 1 minute, reduce the PP cost of every spell you cast by 1d4, to a minimum of 0. This does not reduce its effective PP for determining effects or prerequisites."
+  ],
+  [
+   20,
+   "Roll twice on this table and apply both results. If either new roll is also 20, resolve one normal Resonance event instead of rolling again."
+  ]
+ ],
+ "surgeIntro": [
+  "A Psychic Surge is a violent manifestation of the Wilder's uncontrolled mind. Unless a result states otherwise, a surge occurs immediately after the Chaos result that triggered it. If a result refers to the spell's PP cost, use the Total PP cost after warping options."
+ ],
+ "undyingTable": [
+  [
+   0,
+   0,
+   3,
+   0,
+   6,
+   1,
+   3,
+   0
+  ],
+  [
+   1,
+   1,
+   4,
+   1,
+   7,
+   2,
+   6,
+   1
+  ],
+  [
+   2,
+   2,
+   5,
+   2,
+   8,
+   3,
+   9,
+   2
+  ],
+  [
+   3,
+   3,
+   6,
+   3,
+   9,
+   4,
+   12,
+   3
+  ],
+  [
+   3,
+   3,
+   7,
+   4,
+   10,
+   5,
+   15,
+   3
+  ],
+  [
+   4,
+   4,
+   8,
+   5,
+   11,
+   6,
+   18,
+   4
+  ],
+  [
+   5,
+   5,
+   9,
+   6,
+   12,
+   7,
+   21,
+   5
+  ],
+  [
+   6,
+   6,
+   10,
+   7,
+   13,
+   8,
+   24,
+   6
+  ],
+  [
+   6,
+   6,
+   11,
+   8,
+   14,
+   9,
+   27,
+   6
+  ],
+  [
+   7,
+   7,
+   12,
+   9,
+   15,
+   10,
+   30,
+   7
+  ],
+  [
+   8,
+   8,
+   13,
+   10,
+   16,
+   11,
+   33,
+   8
+  ],
+  [
+   9,
+   9,
+   14,
+   11,
+   17,
+   12,
+   36,
+   9
+  ],
+  [
+   9,
+   9,
+   15,
+   12,
+   18,
+   13,
+   39,
+   9
+  ],
+  [
+   10,
+   10,
+   16,
+   13,
+   19,
+   14,
+   42,
+   10
+  ],
+  [
+   11,
+   11,
+   17,
+   14,
+   20,
+   15,
+   45,
+   11
+  ],
+  [
+   12,
+   12,
+   18,
+   15,
+   21,
+   16,
+   48,
+   12
+  ],
+  [
+   12,
+   12,
+   19,
+   16,
+   22,
+   17,
+   51,
+   12
+  ],
+  [
+   13,
+   13,
+   20,
+   17,
+   23,
+   18,
+   54,
+   13
+  ],
+  [
+   14,
+   14,
+   21,
+   18,
+   24,
+   19,
+   57,
+   14
+  ],
+  [
+   15,
+   15,
+   22,
+   19,
+   25,
+   20,
+   60,
+   15
+  ]
+ ],
+ "specialist": {
+  "intro": [
+   "These spells are gained through the class or racial feature that grants access to them, or through a feat that specifically permits their selection. They use the normal Specialist Spell casting rules. A specialist spell does not acquire a general Tradition entry merely because the caster uses that tradition."
+  ],
+  "spells": {
+   "Body": {
+    "pp": 1,
+    "traitsLine": "ALTERATION MINDWEAVER UTILITY",
+    "lines": [
+     "**Cast** 2 AP (somatic)",
+     "**Duration** 1 round",
+     "You are imbued with a surge of psionic energy which enhances one of your physical ability scores. You gain a +1-status bonus to any one physical ability score (Str, Dex or Con), selected when casting.",
+     "WARPING OPTIONS",
+     "**+2 PP:** you increase the range to touch.",
+     "**+2 PP:** you increase the duration to 1 minute.",
+     "**+4 PP:** you increase the status bonus by +1 (max +5).",
+     "**+4 PP:** you increase the range to 30 feet.",
+     "**+2 PP:** you affect an additional ability score.",
+     "**+6 PP:** you increase the duration to 1 hour.",
+     "**+8 PP:** Affect all willing creatures of your choice in a 30-foot emanation instead of the single target."
+    ]
+   },
+   "Calming Mantle": {
+    "pp": 7,
+    "traitsLine": "ENCHANTMENT MENTAL MINDWEAVER SENSITIVE UTILITY",
+    "lines": [
+     "**Cast** 2 AP (somatic, verbal)",
+     "**Area** 10-foot emanation",
+     "**Duration** 1 minute",
+     "You exude an aura of calm to all of your allies within the radius of the spell. All studied targets with the spells effect make all Will saves with advantage.",
+     "WARPING OPTIONS",
+     "**+2 PP:** increase the emanation by 10 feet (max 50 feet).",
+     "**+2 PP:** increase the duration to 10 minutes.",
+     "**+2 PP:** Affect any willing creatures of your choice within the emanation instead of only allies you have studied.",
+     "**+6 PP:** increase the duration to 1 hour."
+    ]
+   },
+   "Celerity": {
+    "pp": 1,
+    "traitsLine": "ALTERATION MINDWEAVER UTILITY",
+    "lines": [
+     "**Cast** 2 AP (somatic, verbal)",
+     "**Duration** 10 minutes",
+     "You increase you Speed by 10-ft for the duration of the spell.",
+     "WARPING OPTIONS",
+     "**+2 PP:** increase your speed by an additional 10-ft (max +40).",
+     "**+2 PP:** your first move action each turn ignores difficult terrain and treats formidable terrain as difficult.",
+     "**+2 PP:** increase the duration to 1 hour.",
+     "**+4 PP:** your first move action each turn does not provoke reactions.",
+     "**+6 PP:** you gain advantage on all reflex saving throws."
+    ]
+   },
+   "Cerebral Blast": {
+    "pp": 7,
+    "traitsLine": "INVOCATION MENTAL MINDWEAVER SAVE",
+    "lines": [
+     "**Cast** 2 AP (somatic, verbal)",
+     "**Area** 30-foot cone",
+     "**Saving Throw** Basic Will",
+     "**Base Damage** 1d10",
+     "You unleash a powerful blast of mental energy. All targets in the area of effect take 5d10 mental damage. On a failed saving throw, a target is pushed back 10 feet (20 feet on a fumble) and falls prone."
+    ]
+   },
+   "Compelling Fate": {
+    "pp": 7,
+    "traitsLine": "INSIGHT MENTAL SAVE NIGHTBLADE",
+    "lines": [
+     "**Cast** 2 AP (somatic, verbal)",
+     "**Range** 30 feet; Targets 1 creature",
+     "**Saving Throw** Will",
+     "**Duration** varies",
+     "You reach into the target’s mind to anticipate its actions. Depending on the result of its saving throw, you gain one or more of the following benefits:",
+     "The creature is flat-footed against your attacks",
+     "You gain a bonus reaction which allows you to take a Step action if the target creature uses any action with the Move trait.",
+     "You may use a Reaction to make an Aid Defensive or Aid Offensive check against the target.",
+     "You gain a +4-circumstance bonus to DB against attacks and Saving Throws against spells that originate from the target.",
+     "The duration of the spell is based upon the result of the targets saving throw.",
+     "**Critical** The creature is unaffected.",
+     "**Success** You may select one of the benefits from the above list which lasts until the beginning of your next turn.",
+     "**Partial** As success, but the benefit lasts until the end of your next turn.",
+     "**Failure** As partial, but you gain all benefits.",
+     "**Fumble** As failure but the results last for 1 minute.",
+     "**Blunder** The target transmits their intentions to all of your allies who gain the benefit of the success result of this spell against the target. You treat this result as fumble above.",
+     "WARPING OPTIONS",
+     "**+2 PP:** affect an additional target."
+    ]
+   },
+   "Compelling Question": {
+    "pp": 1,
+    "traitsLine": "ENCHANTMENT LINGUISTIC MENTAL NIGHTBLADE SAVE",
+    "lines": [
+     "**Cast** 2 AP (somatic, verbal)",
+     "**Range** 30 feet; Targets 1 creature",
+     "**Saving Throw** Will",
+     "You pose a single straightforward question to another creature, requiring a brief one-word response. If the target fails their saving throw on their next turn, they must answer your query as accurately as they can, doing their best to provide a truthful response. The GM may apply modifiers to the saving throw based on the significance of the information being asked. For instance, inquiries about closely guarded secrets, such as whether someone is the king's murderer, grant the target a +4-circumstance bonus to their saving throw.",
+     "WARPING OPTIONS",
+     "**+1 PP:** pose an additional question (max 5).",
+     "**+2 PP:** affect an additional target."
+    ]
+   },
+   "Conjure Shadow": {
+    "pp": 5,
+    "traitsLine": "NIGHTBLADE SOUL UTILITY",
+    "lines": [
+     "**Cast** 2 AP (somatic, verbal)",
+     "**Range** 30 feet; Duration 1 minute (S)",
+     "You summon forth spirits from around you and form them into an undead shadow (4th level creature). By sustaining the spell, you may command the creature to act. The creature has the Conjured trait (see Chapter 11).",
+     "WARPING OPTIONS",
+     "**+2 PP:** you may summon an additional shadow.",
+     "**+3 PP:** you may summon a greater shadow (7th level creature).",
+     "**+6 PP:** you may summon a major shadow (12th level creature)."
+    ]
+   },
+   "Consume Light": {
+    "pp": 1,
+    "traitsLine": "SOUL UTILITY NIGHTBLADE",
+    "lines": [
+     "**Cast** 2 AP (somatic, verbal)",
+     "**Range** 30 feet; Targets 1 non-magical light source",
+     "You draw the energy from a light source no bigger than a torch or lantern. The spell extinguishes the light source and heals you of 1d6 HP.",
+     "WARPING OPTIONS",
+     "**+1 PP:** you may extinguish an additional light source which heals you of an additional 1d6 HP (max 10).",
+     "**+2 PP:** you may instead extinguish a larger light source such as a campfire. Instead of healing HP, this reduces your bleeding condition by 1."
+    ]
+   },
+   "Durability": {
+    "pp": 1,
+    "traitsLine": "ALTERATION MINDWEAVER UNDYING UTILITY",
+    "lines": [
+     "**Cast** 2 AP (somatic, verbal)",
+     "**Duration** 10 minutes",
+     "Your skin hardens granting you’re a Base Natural DR of 1.",
+     "WARPING OPTIONS",
+     "**+2 PP:** increase the duration to 1 hour.",
+     "**+4 PP:** increase the Base DR by 1.",
+     "**+4 PP:** you gain resistance to either acid, cold, electricity, fire or sonic damage equal to the Base DR provided by this spell x5."
+    ]
+   },
+   "Echo of Lynxara": {
+    "pp": 1,
+    "traitsLine": "ETHEREAL FELINARIS SOUL UTILITY",
+    "lines": [
+     "**Cast** 2 AP (mind, somatic)",
+     "**Range** 50 feet; Duration 1 minute (S)",
+     "**Requirements** You possess the Echo of Lynxara racial feat.",
+     "You call forth the spirit of an ancient feline to aid you. Summon a Level 1 Lynxara (Fiends & Fables) in an unoccupied space within range. It possesses the Conjured trait and is commanded using the normal rules for summoned creatures.",
+     "WARPING OPTIONS",
+     "**+1 PP:** Increase the creature’s Level by 1, to a maximum of your Caster Level. Use the appropriate creature scaling rules."
+    ]
+   },
+   "Enfeeble": {
+    "pp": 1,
+    "traitsLine": "ESSENCE MINDWEAVER SAVE SOUL",
+    "lines": [
+     "**Cast** 2 AP (somatic, verbal)",
+     "**Range** touch; Targets 1 living target",
+     "**Saving Throw** Fortitude",
+     "You touch your target and release psionic energy into their body in an attempt to disrupt vital organs and muscles. The result of the spell is determined by the targets saving throw:",
+     "**Critical** The target is unaffected.",
+     "**Success** the target is unaffected.",
+     "**Partial** the target takes a Minor Essence Critical.",
+     "**Failure** the target takes a Serious Essence Critical.",
+     "**Fumble** the target takes a Deadly Essence Critical.",
+     "WARPING OPTIONS",
+     "**+2 PP:** you increase the range to 30 feet.",
+     "**+8 PP:** you affect all targets in a 30’ radius."
+    ]
+   },
+   "Flood of Emotions": {
+    "pp": 1,
+    "traitsLine": "ENCHANTMENT EMOTION MENTAL MINDWEAVER SAVE SENSITIVE",
+    "lines": [
+     "**Cast** 2 AP (somatic, verbal)",
+     "**Range** 30 feet; Targets 1 living target",
+     "**Saving Throw** Will",
+     "You manipulate the emotional responses of the target. Select one of the following effects when you cast the spell.",
+     "Depression",
+     "**Success** the target is unaffected.",
+     "**Failure** the target had their speed reduced by 10 feet until the beginning of your next turn.",
+     "**Fumble** as failure but the target cannot use reactions until the beginning of your next turn.",
+     "Elation",
+     "The spell becomes utility and the target gains advantage on all saving throws with the mental trait until the beginning of your next turn.",
+     "Enrage",
+     "**Success** the target is unaffected.",
+     "**Failure** the target must make an attack of opportunity against one random target within range with a +2-circumstance bonus. If there are no targets within range, the target is stunned 1.",
+     "**Fumble** as failure but the target is stunned 2 if no targets are within range.",
+     "WARPING OPTIONS",
+     "**+2 PP:** increase the range to 120 feet.",
+     "**+2 PP:** affect an additional target.",
+     "**+8 PP:** Affect all creatures of your choice in a 20-foot emanation."
+    ]
+   },
+   "Inner Voice": {
+    "pp": 1,
+    "traitsLine": "INSIGHT LINGUISTIC MENTAL MINDWEAVER SENSITIVE UTILITY",
+    "lines": [
+     "**Cast** 2 AP (somatic, verbal)",
+     "**Duration** 1 minute",
+     "You can telepathically communicate with creatures of your race type (usually humanoid) within a range of 30 feet. This allows for one way communication only and the target cannot respond in the same way. The target must share a common language with you.",
+     "WARPING OPTIONS",
+     "**+1 PP:** speak with an additional target.",
+     "**+2 PP:** increase the range to 120 feet.",
+     "**+2 PP:** telepathically communicate with a different race type.",
+     "**+2 PP:** the target may respond and converse with you for the duration.",
+     "**+2 PP:** increase the duration to 10 minutes.",
+     "**+4 PP:** increase the range to 1,000 feet (target must be stored).",
+     "**+6 PP:** increase the range to 1 mile (target must be stored).",
+     "**+6 PP:** the spell loses the linguistic trait, and you no longer have to share a language.",
+     "**+10 PP:** increase the range to 10 miles (target must be stored).",
+     "**+12 PP:** increase the range to 100 miles (target must be stored).",
+     "**+14 PP:** you may communicate with any stored target on the same plane of existence.",
+     "**+18 PP:** you may communicate with any stored target regardless of location."
+    ]
+   },
+   "Malicious Shadow": {
+    "pp": 7,
+    "traitsLine": "NIGHTBLADE SPECIALIST SPELL",
+    "lines": [
+     "Use the Malicious Shadow hex published in Eldritch Arts, including its warping options. For a Nightblade it is a Specialist Spell rather than a hex; remove the Hex trait. Its casting and sustained Strike procedure are otherwise unchanged."
+    ]
+   },
+   "Mental Thrust": {
+    "pp": 1,
+    "traitsLine": "ATTACK INVOCATION MENTAL MINDWEAVER",
+    "lines": [
+     "**Cast** 1 AP (somatic)",
+     "**Range** 30 feet; Targets 1 target",
+     "**Base Damage** 1d10",
+     "You focus your mind and manifest a bolt of mental force at your target. The bolt inflicts 2d10 mental damage."
+    ]
+   },
+   "Metamorphosis": {
+    "pp": 1,
+    "traitsLine": "ALTERATION MINDWEAVER MORPH OUTLANDER UTILITY",
+    "lines": [
+     "**Cast** 2 AP (somatic, verbal)",
+     "**Duration** 10 minutes",
+     "Your flesh warps and mutates as it changes form. You gain either a medium claw or medium bite attack. This is a physical mutation, and the exact changes are left up to you (GM discretion). The attacks use your Spellcraft bonus when making attack checks and have their damage bonus based upon Charisma rather than Strength.",
+     "WARPING OPTIONS",
+     "**+2 PP:** your size also increases by one step.",
+     "**+4 PP:** Instead of granting the natural attack, the spell functions as Shape of the Aberrant (Core), using an aberration of Level 5. The duration remains 10 minutes.",
+     "**+1 PP:** increase the level of your aberrant form by 1.",
+     "**PP 12:** you may increase or decrease the size of the form by one step.",
+     "**PP 16:** you may increase or decrease the size of the form by two steps."
+    ]
+   },
+   "Mind": {
+    "pp": 1,
+    "traitsLine": "ALTERATION MINDWEAVER UTILITY",
+    "lines": [
+     "**Cast** 2 AP (verbal)",
+     "**Duration** 1 round",
+     "You are imbued with a surge of psionic energy which enhances one of your mental ability scores. You gain a +1-status bonus to any one mental ability score (Int, Wis or Cha), selected when casting.",
+     "WARPING OPTIONS",
+     "**+2 PP:** you increase the range to touch.",
+     "**+2 PP:** you increase the duration to 1 minute.",
+     "**+4 PP:** you increase the status bonus by +1 (max +5).",
+     "**+4 PP:** you increase the range to 30 feet.",
+     "**+2 PP:** you affect an additional ability score.",
+     "**+6 PP:** you increase the duration to 1 hour.",
+     "**+8 PP:** Affect all willing creatures of your choice in a 30-foot emanation instead of the single target."
+    ]
+   },
+   "Precognition": {
+    "pp": 1,
+    "traitsLine": "ILLUMINATED INSIGHT MINDWEAVER UTILITY",
+    "lines": [
+     "**Cast** 1 minute (somatic, verbal)",
+     "**Duration** 1 hour",
+     "Your ability to sense danger and pre-empt attacks becomes superhuman. You can always act in a surprise round at the beginning of a combat and also add your Charisma ability score x5 to your Initiative value.",
+     "WARPING OPTIONS",
+     "**+2 PP:** increase the duration to until next daily preparation.",
+     "**+4 PP:** As a reaction when an attack hits you, apply a -4-circumstance penalty to that attack roll and recalculate its result.",
+     "**+4 PP:** as a reaction, when you are hit by a critical, you may lower the severity by one step.",
+     "**+8 PP:** you gain an additional AP during the surprise round."
+    ]
+   },
+   "Psychic Crush": {
+    "pp": 7,
+    "traitsLine": "INVOCATION MENTAL MINDWEAVER SAVE",
+    "lines": [
+     "**Cast** 2 AP (somatic)",
+     "**Range** 60 feet; Targets 1 target",
+     "**Saving Throw** Will",
+     "**Base Damage** 1d10",
+     "**Duration** Sustained (1 minute)",
+     "You exert you will upon the target inflicting sustained mental torment. Upon casting the spell, the result is dependent upon the result of the targets saving throw.",
+     "**Critical** the target is unaffected.",
+     "**Success** the target takes 2d10 mental damage.",
+     "**Partial** the target takes 3d10 mental damage and a Minor Mental Critical.",
+     "**Failure** The target takes 4d10 mental damage and a Serious Mental Critical.",
+     "**Fumble** The target takes 5d10 mental damage and a Serious Mental Critical.",
+     "You may sustain the spell each round and force the target to make a new saving throw. If the target gets a critical result on their saving throw, the spell ends immediately."
+    ]
+   },
+   "Shadow Jump": {
+    "pp": 3,
+    "traitsLine": "NIGHTBLADE SHADOW TRANSLOCATION UTILITY",
+    "lines": [
+     "**Cast** 1-3 AP (somatic)",
+     "You must begin in Dim Light or Darkness. You teleport to an unoccupied space in Dim Light or Darkness that you can see on the same plane. For each AP used to cast this spell, the maximum distance you may travel is equal to your Speed. This spell cannot cross a planar boundary.",
+     "WARPING OPTIONS",
+     "**+2 PP:** double the distance that you can move. Select only one distance option.",
+     "**+4 PP:** triple the distance that you can move. Select only one distance option."
+    ]
+   },
+   "Shadow Spy": {
+    "pp": 1,
+    "traitsLine": "NIGHTBLADE SHADOW SOUL UTILITY",
+    "lines": [
+     "**Cast** 2 AP (somatic, verbal)",
+     "**Targets** your shadow bond",
+     "**Duration** 1 minute (S)",
+     "You imbue your shadow bond a semblance of life, allowing it to slip under doors and spy for you. It gains the physical characteristics of a Shadow (see Fiends & Fables) and gains the Minion Trait. Your Shadow Spy can only use actions with the Move trait and cannot attack or communicate with other creatures. When you sustain the spell, you may make Perception skill checks from its location uses its senses (not your own).",
+     "Your Shadow Spy may move up to 1 mile away from you and if it moves beyond this range, the spell ends.",
+     "Be aware that your Shadow Spy is an extension of your will and any damage or wounds that it takes are transferred to you when the spell ends.",
+     "WARPING OPTIONS",
+     "**+1 PP:** increase the duration of the spell to 10 minutes.",
+     "**+2 PP:** increase the duration of the spell to 1 hour.",
+     "**+2 PP:** Your Shadow Spy can use Attack actions.",
+     "**+4 PP:** your Shadow Spy can communicate with you verbally.",
+     "**+4 PP:** your Shadow Spy gains the physical characteristics of a Greater Shadow.",
+     "**+8 PP:** your Shadow Spy gains the physical characteristics of a Major Shadow.",
+     "**+8 PP:** Increase the duration to 8 hours (S). Normal sustained spell PP and exhaustion rules apply."
+    ]
+   },
+   "Shadow Strike": {
+    "pp": 7,
+    "traitsLine": "NIGHTBLADE SHADOW SOUL UTILITY",
+    "lines": [
+     "**Cast** 2 AP (somatic, verbal)",
+     "**Duration** 1 minute (D)",
+     "After casting Shadow Strike, a mysterious aura envelops your hands and melee weapons, granting you the power to harm others by targeting their shadows instead of their physical bodies. This allows your melee strikes to bypass all DR and physical resistance. This applies only against a creature casting a discernible shadow. It does not bypass immunity.",
+     "WARPING OPTIONS",
+     "**+4 PP:** the spell also affects physical ranged attacks (not spells).",
+     "**+4 PP:** increase the duration of the spell to 10 minutes."
+    ]
+   },
+   "Silent Combat": {
+    "pp": 1,
+    "traitsLine": "ALTERATION UTILITY NIGHTBLADE",
+    "lines": [
+     "**Cast** 2 AP (somatic, verbal)",
+     "**Area** 10-foot emanation centred on you",
+     "**Duration** 10 minutes",
+     "You make yourself a silent killer when in combat. The spell silences any noises made as a result of combat such as rattling armour, clashing armour, screams and the sound of a body falling. The spell does not prevent normal conversation or verbal spell components.",
+     "WARPING OPTIONS",
+     "**+2 PP:** increase the duration to 1 hour."
+    ]
+   },
+   "Slither": {
+    "pp": 3,
+    "traitsLine": "ALTERATION MORPH NIGHTBLADE SHADOW UTILITY",
+    "lines": [
+     "**Cast** 1 AP (somatic)",
+     "**Duration** 1 round",
+     "You momentarily assume a shadowy form, allowing you to slip through tiny existing openings such as a crack beneath a door, taking your gear with you. You retain your normal Speed and can move through openings that provide an actual continuous passage. You cannot pass through solid matter. While transformed, you may breathe and speak but cannot make physical Strikes. You may cast spells without somatic components. If the spell ends while you occupy a space too small for your normal body, you are moved to the nearest unoccupied space on the side from which you entered and take 4d6 bludgeoning damage (basic Fortitude against your spell Save DC). This does not destroy the obstruction or transport you across planes.",
+     "WARPING OPTIONS",
+     "**+4 PP:** increase the duration to 1 minute."
+    ]
+   },
+   "Transfer": {
+    "pp": 1,
+    "traitsLine": "HEALER MINDWEAVER SOUL UTILITY",
+    "lines": [
+     "**Cast** 2 AP (somatic)",
+     "**Range** touch; Targets 1 studied humanoid creature",
+     "You transfer an injury from the target to yourself. When you touch the target, you immediately heal them of an amount of up to 20 hit points of damage, transferring the damage to yourself (bypassing all resistances and immunities).",
+     "WARPING OPTIONS",
+     "**+1 PP:** increase the hit points transferred by 5.",
+     "**+2 PP:** when you transfer hit point damage you gain fast healing 1 for 1 minute.",
+     "**+2 PP:** increase your fast healing by 1.",
+     "**+4 PP:** For every 10 HP transferred, you may also transfer 1 point of Bleeding or one transferable condition of the GM’s determination. Transferred conditions retain their remaining duration and value; they cannot be removed simply because you are immune to them."
+    ]
+   }
+  },
+  "order": [
+   "Body",
+   "Calming Mantle",
+   "Celerity",
+   "Cerebral Blast",
+   "Compelling Fate",
+   "Compelling Question",
+   "Conjure Shadow",
+   "Consume Light",
+   "Durability",
+   "Echo of Lynxara",
+   "Enfeeble",
+   "Flood of Emotions",
+   "Inner Voice",
+   "Malicious Shadow",
+   "Mental Thrust",
+   "Metamorphosis",
+   "Mind",
+   "Precognition",
+   "Psychic Crush",
+   "Shadow Jump",
+   "Shadow Spy",
+   "Shadow Strike",
+   "Silent Combat",
+   "Slither",
+   "Transfer"
+  ]
+ },
+ "warpSpace": {
+  "pp": 8,
+  "traitsLine": "COLD DARKNESS SAVE TRANSLOCATION",
+  "lines": [
+   "**Tradition** ethereal",
+   "**Cast** 2 AP (somatic, verbal)",
+   "**Range** 100 feet; Area 20-foot radius",
+   "**Duration** Sustained (1 minute)",
+   "**Saving Throw** Fortitude & Reflex",
+   "You conjure a portal to the mysterious void, a realm teeming with enigmatic horrors. A sphere of absolute darkness and bone-chilling cold materializes within the range of the spell. This eerie void is filled with unsettling whispers and eerie slurping sounds, audible up to a distance of 30 feet. The darkness created by this spell is Abyssal Darkness (No Visibility).",
+   "The void distorts the very fabric of space, making the terrain within it treacherous and difficult to traverse. Any creature that begins its turn within the area suffers 2d6 points of cold damage (basic Fortitude). Furthermore, any creature that ends its turn inside the void must make a basic Reflex saving throw to avoid 2d6 points of acid damage as strange, ghostly tentacles brushes against it.",
+   "WARPING OPTIONS",
+   "**+2 PP:** Increase the radius by 10 feet (maximum 50 feet).",
+   "**+2 PP:** Change the duration to 1 minute (not sustained).",
+   "**+6 PP:** Change the duration to 1 hour (not sustained). Choose only one duration option."
+  ]
+ }
+}

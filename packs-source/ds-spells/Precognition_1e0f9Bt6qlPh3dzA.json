@@ -1,0 +1,107 @@
+{
+  "_id": "1e0f9Bt6qlPh3dzA",
+  "name": "Precognition",
+  "img": "icons/svg/daze.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 1,
+    "castAP": "1 minute",
+    "range": "",
+    "area": "",
+    "targets": "",
+    "duration": "1 hour",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "bonus",
+        "target": "self",
+        "slot": "initiative",
+        "bonusType": "untyped",
+        "value": 0,
+        "valueFrom": {
+          "ability": "charisma",
+          "times": 5
+        }
+      },
+      {
+        "kind": "note",
+        "text": "You can always act in a surprise round at the beginning of a combat."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "increase the duration to until next daily preparation.",
+        "mods": {
+          "durationText": "until your next daily preparation"
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "As a reaction when an attack hits you, apply a -4-circumstance penalty to that attack roll and recalculate its result.",
+        "mods": {}
+      },
+      {
+        "ppCost": 4,
+        "text": "as a reaction, when you are hit by a critical, you may lower the severity by one step.",
+        "mods": {}
+      },
+      {
+        "ppCost": 8,
+        "text": "you gain an additional AP during the surprise round.",
+        "mods": {}
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Insight, Utility",
+    "description": "<p><strong>ILLUMINATED INSIGHT MINDWEAVER UTILITY</strong></p>\n<p><strong>Cast</strong> 1 minute (somatic, verbal)</p>\n<p><strong>Duration</strong> 1 hour</p>\n<p>Your ability to sense danger and pre-empt attacks becomes superhuman. You can always act in a surprise round at the beginning of a combat and also add your Charisma ability score x5 to your Initiative value.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> increase the duration to until next daily preparation.</p>\n<p><strong>+4 PP:</strong> As a reaction when an attack hits you, apply a -4-circumstance penalty to that attack roll and recalculate its result.</p>\n<p><strong>+4 PP:</strong> as a reaction, when you are hit by a critical, you may lower the severity by one step.</p>\n<p><strong>+8 PP:</strong> you gain an additional AP during the surprise round.</p>\n<p><em>The reaction and surprise-round warps are stated on the card for the table.</em></p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "awakening": "Illuminated"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!1e0f9Bt6qlPh3dzA"
+}

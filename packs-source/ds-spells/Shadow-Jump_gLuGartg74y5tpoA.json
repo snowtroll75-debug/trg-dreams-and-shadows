@@ -1,0 +1,80 @@
+{
+  "_id": "gLuGartg74y5tpoA",
+  "name": "Shadow Jump",
+  "img": "icons/svg/daze.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 3,
+    "castAP": "1-3 AP",
+    "range": "",
+    "area": "",
+    "targets": "",
+    "duration": "",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Start in Dim Light or Darkness and end in Dim Light or Darkness that you can see, up to your Speed for each AP spent (doubled or tripled by the warps). Move the token as a teleport."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "double the distance that you can move. Select only one distance option.",
+        "mods": {}
+      },
+      {
+        "ppCost": 4,
+        "text": "triple the distance that you can move. Select only one distance option.",
+        "mods": {}
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "Nightblade",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": false,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Shadow, Translocation, Utility",
+    "description": "<p><strong>NIGHTBLADE SHADOW TRANSLOCATION UTILITY</strong></p>\n<p><strong>Cast</strong> 1-3 AP (somatic)</p>\n<p>You must begin in Dim Light or Darkness. You teleport to an unoccupied space in Dim Light or Darkness that you can see on the same plane. For each AP used to cast this spell, the maximum distance you may travel is equal to your Speed. This spell cannot cross a planar boundary.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> double the distance that you can move. Select only one distance option.</p>\n<p><strong>+4 PP:</strong> triple the distance that you can move. Select only one distance option.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!gLuGartg74y5tpoA"
+}

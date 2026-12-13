@@ -1,0 +1,54 @@
+{
+  "_id": "Def5BpUTwQtg2t6N",
+  "name": "Undying",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Mindweaver 1st level",
+    "active": true,
+    "description": "<p>Undying Mindweavers train body and mind as a single weapon. Their psychic talent is deliberately redirected into resilience, mobility and martial performance, producing a far more physical form of psionic discipline.</p>\n<p><strong>Bonus Skill</strong> Acrobatics and Athletics</p>\n<p><strong>Specialist Spell</strong> Durability (PP 1)</p>\n<p><strong>Bonus Spells</strong></p>\n<p>1: Natural Defence (0), Jump (2)</p>\n<p>3: Blur (4)</p>\n<p>5: Haste (6)</p>\n<p>7: Stun Relief (8)</p>\n<p>9: Death Ward (10)</p>\n<p>11: Mislead (12)</p>\n<p>13: Spell Turning (14)</p>\n<p>15: Wind Walk (16)</p>\n<p><em>Granted: Acrobatics and Athletics as class skills, Undying Training, Durability, and the bonus spells as you reach their levels.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Mindweaver",
+    "traits": "",
+    "grantedSpells": "1: Durability, 1: Natural Defence, 1: Jump, 3: Blur, 5: Haste, 7: Stun Relief, 9: Death Ward, 11: Mislead, 13: Spell Turning, 15: Wind Walk",
+    "grantedAbilities": "Undying Training",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Mindweaver",
+        "level": 1
+      },
+      "classSkills": [
+        "Acrobatics",
+        "Athletics"
+      ],
+      "awakening": "Undying"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Def5BpUTwQtg2t6N"
+}

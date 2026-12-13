@@ -167,10 +167,10 @@ equal("G1 the sourcebook", called("registerSourcebook").map((c) => c[2]), ["Drea
 equal("G2 the Dream trait", called("registerTraits").map((c) => c[1]), [["Dream"]]);
 equal("G3 Corven and Somnic", called("registerLanguage").map((c) => c[1]).sort(), ["Corven", "Somnic"]);
 equal("G4 Somnari and Morasha +1 PP per level", called("registerRacialPP").map((c) => [c[1], c[2]]), [["Somnari", 1], ["Morasha", 1]]);
-equal("G5 Korth +2 HP per level through registerPPGrant (Q4: no new core register needed)", called("registerPPGrant").map((c) => [c[1], c[2].perLevel, c[2].stat, c[2].types]), [["Korth", 2, "hp", ["heritage"]]]);
+equal("G5 Korth +2 HP per level through registerPPGrant (Q4: no new core register needed)", called("registerPPGrant").filter((c) => c[1] === "Korth").map((c) => [c[1], c[2].perLevel, c[2].stat, c[2].types]), [["Korth", 2, "hp", ["heritage"]]]); // re-scoped at 0.6.0: Undying Training joins
 equal("G6 the skill substitutions (Block 1's; later blocks add their own)", called("registerSkillSubstitution").map((c) => c[1]).slice(0, 2), ["Fine Mechanisms", "Rumour Network"]);
-equal("G7 eleven actions in one call", called("registerSkillActions").map((c) => c[1].length), [11]);
-equal("G8 the check reactions and their steps", [called("registerCheckReaction").map((c) => c[1]), called("registerReactionStep").map((c) => c[1]).slice(0, 3)], [["ds-lucid-awakening", "ds-naruun"], ["ds-goblin-defiance", "ds-lucid-awakening-spend", "ds-resist-shaping"]]);
+equal("G7 eleven actions in one call", called("registerSkillActions").slice(0, 1).map((c) => c[1].length), [11]); // re-scoped at 0.6.0: Focused Recovery is Block 5's own call
+equal("G8 the check reactions and their steps", [called("registerCheckReaction").map((c) => c[1]).slice(0, 2), called("registerReactionStep").map((c) => c[1]).slice(0, 3)], [["ds-lucid-awakening", "ds-naruun"], ["ds-goblin-defiance", "ds-lucid-awakening-spend", "ds-resist-shaping"]]);
 
 /* G9–G11 — the reaction steps, called as the core calls them (0.1.1).
  * The core runs a step as `run(actor, answer, data)` (reactions/
@@ -232,7 +232,7 @@ const entry = fs.readFileSync(path.join(ROOT, "scripts/dreams-and-shadows.mjs"),
   const min = manifest.relationships.systems[0].compatibility.minimum, req = /REQUIRED_SYSTEM = "([^"]+)"/.exec(entry)?.[1];
   ok("H1 the core it needs, in the manifest and the entry point", min === req && atLeast(min, "3.721.42"), `${min} / ${req}`);
 }
-equal("H2 every Item pack federates with its core pack", manifest.packs.filter((p) => (p.type ?? "Item") === "Item").map((p) => [p.name, p.flags["trg-prime"].extends]).filter(([n]) => n !== "ds-classes"), [["ds-races", "races"], ["ds-heritages", "heritages"], ["ds-abilities", "abilities"], ["ds-backgrounds", "backgrounds"], ["ds-feats", "feats"], ["ds-companions", "companions"], ["ds-gear", "gear"]]);
+equal("H2 every Item pack federates with its core pack", manifest.packs.filter((p) => (p.type ?? "Item") === "Item").map((p) => [p.name, p.flags["trg-prime"].extends]).filter(([n]) => n !== "ds-classes" && n !== "ds-spells"), [["ds-races", "races"], ["ds-heritages", "heritages"], ["ds-abilities", "abilities"], ["ds-backgrounds", "backgrounds"], ["ds-feats", "feats"], ["ds-companions", "companions"], ["ds-gear", "gear"]]);
 
 fs.rmSync(tmp, { recursive: true, force: true });
 if (failures.length) { console.log(`verify-block1: ${checks} checks — ${failures.length} FAILED`); for (const f of failures) console.log(`  ✗ ${f}`); process.exitCode = 1; }

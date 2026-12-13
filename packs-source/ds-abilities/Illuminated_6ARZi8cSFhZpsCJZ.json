@@ -1,0 +1,53 @@
+{
+  "_id": "6ARZi8cSFhZpsCJZ",
+  "name": "Illuminated",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Mindweaver 1st level",
+    "active": true,
+    "description": "<p>Illuminated Mindweavers refine their psychic potential through deliberate training, meditation and repeated mental discipline. Their power is controlled, patient and unnervingly precise.</p>\n<p><strong>Bonus Skill</strong> Perception</p>\n<p><strong>Specialist Spell</strong> Precognition (PP 1)</p>\n<p><strong>Bonus Spells</strong></p>\n<p>1: Hurling (0), Heightened Awareness (2)</p>\n<p>3: Levitate (4)</p>\n<p>5: Slow (6)</p>\n<p>7: Resilient Sphere (8)</p>\n<p>9: Telekinetic Haul (10)</p>\n<p>11: Wall of Force (12)</p>\n<p>13: True Seeing (14)</p>\n<p>15: Observe the Weave (16)</p>\n<p><em>Granted: Perception as a class skill, Third Eye, Precognition, and the bonus spells as you reach their levels. Observe the Weave (15th) is an Eldritch Arts spell: without that module it is listed here and not granted.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Mindweaver",
+    "traits": "",
+    "grantedSpells": "1: Precognition, 1: Hurling, 1: Heightened Awareness, 3: Levitate, 5: Slow, 7: Resilient Sphere, 9: Telekinetic Haul, 11: Wall of Force, 13: True Seeing, 15: Observe the Weave",
+    "grantedAbilities": "Third Eye",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Mindweaver",
+        "level": 1
+      },
+      "classSkills": [
+        "Perception"
+      ],
+      "awakening": "Illuminated"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!6ARZi8cSFhZpsCJZ"
+}

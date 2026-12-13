@@ -1,0 +1,82 @@
+{
+  "_id": "2nsFFC9xZynmk3rq",
+  "name": "Compelling Question",
+  "img": "icons/svg/daze.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "save",
+    "level": 0,
+    "ppCost": 1,
+    "castAP": 2,
+    "range": "30 feet",
+    "area": "",
+    "targets": "1 creature",
+    "duration": "",
+    "defence": "Will",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "On a failed save the target answers one straightforward question on its next turn, as truthfully as it can. The GM may modify the save for the significance of the question."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 1,
+        "text": "pose an additional question (max 5).",
+        "mods": {}
+      },
+      {
+        "ppCost": 2,
+        "text": "affect an additional target.",
+        "mods": {
+          "extraTargets": 1
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "Nightblade",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Enchantment, Linguistic, Mental, Save",
+    "description": "<p><strong>ENCHANTMENT LINGUISTIC MENTAL NIGHTBLADE SAVE</strong></p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 30 feet; Targets 1 creature</p>\n<p><strong>Saving Throw</strong> Will</p>\n<p>You pose a single straightforward question to another creature, requiring a brief one-word response. If the target fails their saving throw on their next turn, they must answer your query as accurately as they can, doing their best to provide a truthful response. The GM may apply modifiers to the saving throw based on the significance of the information being asked. For instance, inquiries about closely guarded secrets, such as whether someone is the king's murderer, grant the target a +4-circumstance bonus to their saving throw.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+1 PP:</strong> pose an additional question (max 5).</p>\n<p><strong>+2 PP:</strong> affect an additional target.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!2nsFFC9xZynmk3rq"
+}

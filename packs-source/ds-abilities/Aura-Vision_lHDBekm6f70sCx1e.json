@@ -1,0 +1,89 @@
+{
+  "_id": "lHDBekm6f70sCx1e",
+  "name": "Aura Vision",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Mindweaver 1st level",
+    "active": true,
+    "description": "<p><strong>ETHEREAL INSIGHT MENTAL</strong></p>\n<p>You perceive strong emotion as colour and pressure surrounding living minds. You gain a +1-class bonus to Sense Motive checks and gain Emotional Sense as a tertiary sense with a range of 30 feet.</p>\n<p>Emotional Sense reveals only a creature's broad dominant emotion, such as fear, anger, grief, affection or joy. It does not reveal thoughts, the cause of an emotion or whether the creature is lying. A creature deliberately concealing its emotional state may oppose you with Deception. You also gain Detect Aura as an innate spell with the focus trait.</p>\n<p><em>Applied automatically: +1 class bonus to Sense Motive, and Emotional Sense as a tertiary sense (the core's tertiary range, as ruled for Block 1). Detect Aura is granted as an innate spell with the Focus trait. Concealing an emotion with Deception is the table's.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Mindweaver",
+    "traits": "Ethereal, Insight, Mental",
+    "grantedSpells": "1: Detect Aura",
+    "grantedAbilities": "Emotional Sense",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "DT3AoEiBfTKbWQ5o",
+      "name": "Aura Vision: skill bonuses",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.skills.senseMotive.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "+1 class bonus to Sense Motive.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.42",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!lHDBekm6f70sCx1e.DT3AoEiBfTKbWQ5o"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Mindweaver",
+        "level": 1
+      },
+      "grantInnate": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!lHDBekm6f70sCx1e"
+}

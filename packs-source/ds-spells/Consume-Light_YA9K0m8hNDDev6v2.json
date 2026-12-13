@@ -1,0 +1,87 @@
+{
+  "_id": "YA9K0m8hNDDev6v2",
+  "name": "Consume Light",
+  "img": "icons/svg/daze.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 1,
+    "castAP": 2,
+    "range": "30 feet",
+    "area": "",
+    "targets": "1 non-magical light source",
+    "duration": "",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "heal",
+        "target": "self",
+        "formula": "1d6"
+      },
+      {
+        "kind": "note",
+        "text": "The light source (no bigger than a torch or lantern) is extinguished by the GM. The campfire warp reduces Bleeding by 1 instead of healing."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 1,
+        "text": "you may extinguish an additional light source which heals you of an additional 1d6 HP (max 10).",
+        "mods": {
+          "healDice": "1d6"
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "you may instead extinguish a larger light source such as a campfire. Instead of healing HP, this reduces your bleeding condition by 1.",
+        "mods": {}
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "Nightblade",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Soul, Utility",
+    "description": "<p><strong>SOUL UTILITY NIGHTBLADE</strong></p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 30 feet; Targets 1 non-magical light source</p>\n<p>You draw the energy from a light source no bigger than a torch or lantern. The spell extinguishes the light source and heals you of 1d6 HP.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+1 PP:</strong> you may extinguish an additional light source which heals you of an additional 1d6 HP (max 10).</p>\n<p><strong>+2 PP:</strong> you may instead extinguish a larger light source such as a campfire. Instead of healing HP, this reduces your bleeding condition by 1.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!YA9K0m8hNDDev6v2"
+}

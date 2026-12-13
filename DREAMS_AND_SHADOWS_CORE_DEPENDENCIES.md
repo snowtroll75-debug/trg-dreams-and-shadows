@@ -18,13 +18,27 @@ As with Echoes of Steel, each one is confirmed in its block's audit, then built 
 | E3 (Block 3 build) | Mobile Strike; Veiled Strike | **Made in 3.721.48**: `flatFootedAfterStride` (Stride only, Q2); `strikeDamageRider` with `flat` / `flatFrom`, `precision` and `targetFlatFooted`; `targetFlatFooted` on `trgPrimeStrikeResolved`. | — |
 | E4 (Block 4 audit) | Shadow Attack | **Made in 3.721.49**: `flags["trg-prime"].precisionDice = { label, base, perRanks, melee, ranged, oncePerRound }`, joined to the Strike's precision dice beside Sneak Attack (they stack, Q4), against a target flanked by any two allies or Flat-Footed for any reason (Q5), the round marked on a hit that rolls damage. | — |
 | D6 | Silent Caster's Mind component (Block 4) | **Made in 3.721.49**: `flags["trg-prime"].mindComponent = { label, traditions }`. The audit said the core never gates a verbal component; it does, twice: a critical injury's "cannot use verbal components" and casting while holding your breath underwater. A declared Mind component passes both for a spell of its tradition unless the caster is Fixated or raging. The Casting Conditions option (Q7) is the module's, on `registerCastOption`. | — |
-| D7 | Mindweaver Undying (Block 5) | A subclass can't replace the class's BAB, BDB, BSB and PP-per-level columns. | A progression override keyed by an ability on the actor. |
-| D8 | Outlander's Aberrant Shape (Block 5) | No hook when PP reach 0. | A `trgPrimeResourceDepleted` hook, or a PP-threshold register. |
+| D7 | Mindweaver Undying (Block 5) | A subclass can't replace the class's BAB, BDB, BSB and PP-per-level columns. | A progression override keyed by an ability on the actor.  **Built in 3.721.50 (R-0111):** `flags.trg-prime.progressionOverride`. |
+| D8 | Outlander's Aberrant Shape (Block 5) | No hook when PP reach 0. | A `trgPrimeResourceDepleted` hook, or a PP-threshold register.  **Not needed:** the module watches the actor's PP (`updateActor`). |
 | E1 | Winged Descent, Cat's Landing (Block 1) | Falls are reduced only by flat feet (`declaredFallReduction`). | A halving declaration, applied before the flat reductions (Block 1 audit Q2). |
 | E2 | Korth +2 HP per level (Block 1) | No racial HP per level; Echoes of Steel keeps Mithgarim's in its own script. | `registerRacialHP(name, perLevel)`, mirroring `registerRacialPP` (Block 1 audit Q4). **Not needed:** `registerPPGrant(name, { stat: "hp", types: ["heritage"] })` already does it; seen live (Korth 32 HP against 30). |
 | E3 | Fruga's "+1 to Aid received" (Block 1) | Aid's grant was the aider's alone. | Built in 3.721.42 (R-0102): `aidReceivedBoost` on the recipient. The card naming each recipient's own value was added on 11 Dec after the live test. |
 
 E1 and E3 are built on `fix/fall-halving-declaration` (core 3.721.42, unpublished) and were seen working live on 11 December 2026.
+
+## Built for Block 5 (core 3.721.50, R-0111)
+
+| # | For | Seam |
+|---|---|---|
+| D7 | Undying table | `flags.trg-prime.progressionOverride` on a feature: the columns it names replace the class's. |
+| D9 | Undying's Charisma (Q3) | A conditional's `cost: { pp }`: a tick box paid when ticked. |
+| D10 | Undying's martial weapons | `flags.trg-prime.proficiencyGrant` on a feature. |
+| D11 | Metamorphosis | `flags.trg-prime.damageAbility` on a weapon. |
+| D12 | Body | `chooseFrom: "physical"` on a spell bonus row. |
+| D13 | Precognition | A spell bonus row's `valueFrom: { ability, times }`. |
+| E5 | Wild Psion | The Resonance suppressor's context: `trigger`, `pp`, `cast`, `highMagic`. |
+
+Wanted later (not built): a declared "this Strike ignores DR and physical resistance" for Shadow Strike (audit §9).
 
 ## Found in the core during the live test (11 December 2026)
 
@@ -37,8 +51,8 @@ Not changed; each needs Graham's approval.
 
 **Probably already covered by the existing API** (to be confirmed in each block):
 - Expedition Expertise: `registerDegreeUpgrades`.
-- Psychic Surge in place of Resonance: `registerResonanceModifier`.
-- Specialist access for Shadow Initiate, Wild Specialist and the Awakenings: `registerSpecialistAccess`.
+- Psychic Surge in place of Resonance: `registerResonanceSuppressor`, with E5 (built 0.6.0).
+- Specialist access for Shadow Initiate and the Awakenings: `registerSpecialistAccess` (the Awakenings built 0.6.0). Wild Specialist grants its spell directly.
 - Nimble Escape, False Opening, Lucid Awakening and other reactions: `registerCheckReaction`, `registerReactionStep`, `askReactor`.
 - Shadow Bond's Spell Adder: core Spell Adder support.
 - Mnethri Perfect Recollection: core Study Target.

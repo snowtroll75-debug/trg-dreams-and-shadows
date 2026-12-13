@@ -1,0 +1,53 @@
+{
+  "_id": "CrBiLEJvk7gfTJ7R",
+  "name": "Outlander",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Mindweaver 1st level",
+    "active": true,
+    "description": "<p>Your power entered from somewhere else. Exposure to an Astral anomaly, aberrant experimentation, a mind from another plane or some other impossible influence has left something alien threaded through your consciousness.</p>\n<p><strong>Bonus Skill</strong> Planes</p>\n<p><strong>Specialist Spell</strong> Metamorphosis (PP 1)</p>\n<p><strong>Bonus Spells</strong></p>\n<p>1: Sudden Claw (0), Dark Tendrils (2)</p>\n<p>3: Spider Climb (4)</p>\n<p>5: Planar Enquiry (6)</p>\n<p>7: Warp Space (8)</p>\n<p>9: Shadow Walk (10)</p>\n<p>11: Conjure Entity (12)</p>\n<p>13: Disturbing Tentacles (14)</p>\n<p>15: Astral Conclave (16)</p>\n<p><em>Granted: Planes as a class skill, Aberrant Shape, Metamorphosis, and the bonus spells as you reach their levels (Warp Space is this book's, from the Grimoire).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Mindweaver",
+    "traits": "",
+    "grantedSpells": "1: Metamorphosis, 1: Sudden Claw, 1: Dark Tendrils, 3: Spider Climb, 5: Planar Enquiry, 7: Warp Space, 9: Shadow Walk, 11: Conjure Entity, 13: Disturbing Tentacles, 15: Astral Conclave",
+    "grantedAbilities": "Aberrant Shape",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Mindweaver",
+        "level": 1
+      },
+      "classSkills": [
+        "Planes"
+      ],
+      "awakening": "Outlander"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!CrBiLEJvk7gfTJ7R"
+}

@@ -1,0 +1,65 @@
+{
+  "_id": "D4AhHpzHhVRy4ku0",
+  "name": "Chaotic Thoughts",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Mindweaver 1st level",
+    "active": true,
+    "description": "<p>You gain Advantage on saving throws against effects with the Mental trait. Once per round, when you achieve a Critical or Heroic result on such a saving throw against an effect created by another creature, you may spend 1 PP as a reaction to inflict 1d6 mental damage upon that creature. The target makes a basic Will save against this damage.</p>\n<p><em>Applied automatically: Advantage on saving throws against Mental effects.</em></p>\n<p><em>After a Critical or Heroic result on such a save against another creature's effect, once a round, you are asked: spend 1 PP as a reaction for 1d6 mental damage to that creature (basic Will save against your Level DC).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Mindweaver",
+    "traits": "",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Mindweaver",
+        "level": 1
+      },
+      "conditionals": [
+        {
+          "kind": "advantage",
+          "label": "Chaotic Thoughts",
+          "scope": "saving throws against Mental effects",
+          "auto": true,
+          "when": {
+            "checkTypes": [
+              "save"
+            ],
+            "traits": [
+              "mental"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!D4AhHpzHhVRy4ku0"
+}

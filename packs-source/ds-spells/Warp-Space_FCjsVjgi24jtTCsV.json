@@ -1,0 +1,112 @@
+{
+  "_id": "FCjsVjgi24jtTCsV",
+  "name": "Warp Space",
+  "img": "icons/svg/daze.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "ethereal",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 8,
+    "castAP": 2,
+    "range": "100 feet",
+    "area": "20-foot radius",
+    "targets": "",
+    "duration": "Sustained (1 minute)",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "hazard",
+        "target": "area",
+        "label": "Warp Space (cold)",
+        "damage": "2d6",
+        "damageType": "cold",
+        "save": "fortitude",
+        "basic": true,
+        "on": "startOfTurn"
+      },
+      {
+        "kind": "hazard",
+        "target": "area",
+        "label": "Warp Space (acid)",
+        "damage": "2d6",
+        "damageType": "acid",
+        "save": "reflex",
+        "basic": true,
+        "on": "endOfTurn"
+      },
+      {
+        "kind": "note",
+        "text": "Abyssal Darkness (no visibility) fills the sphere and the area is difficult terrain."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "Increase the radius by 10 feet (maximum 50 feet).",
+        "mods": {
+          "areaGrowth": 10,
+          "areaMax": 50
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "Change the duration to 1 minute (not sustained).",
+        "mods": {
+          "durationText": "1 minute"
+        }
+      },
+      {
+        "ppCost": 6,
+        "text": "Change the duration to 1 hour (not sustained). Choose only one duration option.",
+        "mods": {
+          "durationText": "1 hour"
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": true,
+    "sustainType": "duration",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Cold, Darkness, Save, Translocation",
+    "description": "<p><strong>COLD DARKNESS SAVE TRANSLOCATION</strong></p>\n<p><strong>Tradition</strong> ethereal</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 100 feet; Area 20-foot radius</p>\n<p><strong>Duration</strong> Sustained (1 minute)</p>\n<p><strong>Saving Throw</strong> Fortitude & Reflex</p>\n<p>You conjure a portal to the mysterious void, a realm teeming with enigmatic horrors. A sphere of absolute darkness and bone-chilling cold materializes within the range of the spell. This eerie void is filled with unsettling whispers and eerie slurping sounds, audible up to a distance of 30 feet. The darkness created by this spell is Abyssal Darkness (No Visibility).</p>\n<p>The void distorts the very fabric of space, making the terrain within it treacherous and difficult to traverse. Any creature that begins its turn within the area suffers 2d6 points of cold damage (basic Fortitude). Furthermore, any creature that ends its turn inside the void must make a basic Reflex saving throw to avoid 2d6 points of acid damage as strange, ghostly tentacles brushes against it.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> Increase the radius by 10 feet (maximum 50 feet).</p>\n<p><strong>+2 PP:</strong> Change the duration to 1 minute (not sustained).</p>\n<p><strong>+6 PP:</strong> Change the duration to 1 hour (not sustained). Choose only one duration option.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!FCjsVjgi24jtTCsV"
+}

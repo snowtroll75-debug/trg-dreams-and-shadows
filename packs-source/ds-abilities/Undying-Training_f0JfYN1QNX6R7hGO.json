@@ -1,0 +1,244 @@
+{
+  "_id": "f0JfYN1QNX6R7hGO",
+  "name": "Undying Training",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Mindweaver 1st level",
+    "active": true,
+    "description": "<p>You gain proficiency with all martial weapons and gain an additional 2 HP per Mindweaver level.</p>\n<p>Replace the Mindweaver BAB and BDB values in the Mindweaver Table with Secondary progression. Replace your BSB with Secondary progression and reduce the PP gained from each Mindweaver level from 4 to 3. These changes apply from 1st level onward.</p>\n<p>See Appendix for Undying revised class table.</p>\n<p>When you make a skill check using Strength or Dexterity, you may spend 1 PP before rolling to use Charisma in place of the normal ability score for that check.</p>\n<p><em>Applied automatically: proficiency with all martial weapons; +2 HP per level; the Undying table (Appendix) for BAB, BDB, BSB and PP, with Caster Level unchanged.</em></p>\n<p><em>On a Strength- or Dexterity-based skill check, a tickbox before the roll: \"Undying Training: Charisma in place of Strength (1 PP)\" (or Dexterity). Ticking it spends the PP.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Mindweaver",
+    "traits": "",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Mindweaver",
+        "level": 1
+      },
+      "proficiencyGrant": {
+        "label": "Undying Training",
+        "weaponCategories": [
+          "Martial"
+        ]
+      },
+      "progressionOverride": {
+        "class": "Mindweaver",
+        "label": "Undying",
+        "rows": [
+          {
+            "level": 1,
+            "bab": 0,
+            "bdb": 0,
+            "pp": 3,
+            "bsb": 0
+          },
+          {
+            "level": 2,
+            "bab": 1,
+            "bdb": 1,
+            "pp": 6,
+            "bsb": 1
+          },
+          {
+            "level": 3,
+            "bab": 2,
+            "bdb": 2,
+            "pp": 9,
+            "bsb": 2
+          },
+          {
+            "level": 4,
+            "bab": 3,
+            "bdb": 3,
+            "pp": 12,
+            "bsb": 3
+          },
+          {
+            "level": 5,
+            "bab": 3,
+            "bdb": 3,
+            "pp": 15,
+            "bsb": 3
+          },
+          {
+            "level": 6,
+            "bab": 4,
+            "bdb": 4,
+            "pp": 18,
+            "bsb": 4
+          },
+          {
+            "level": 7,
+            "bab": 5,
+            "bdb": 5,
+            "pp": 21,
+            "bsb": 5
+          },
+          {
+            "level": 8,
+            "bab": 6,
+            "bdb": 6,
+            "pp": 24,
+            "bsb": 6
+          },
+          {
+            "level": 9,
+            "bab": 6,
+            "bdb": 6,
+            "pp": 27,
+            "bsb": 6
+          },
+          {
+            "level": 10,
+            "bab": 7,
+            "bdb": 7,
+            "pp": 30,
+            "bsb": 7
+          },
+          {
+            "level": 11,
+            "bab": 8,
+            "bdb": 8,
+            "pp": 33,
+            "bsb": 8
+          },
+          {
+            "level": 12,
+            "bab": 9,
+            "bdb": 9,
+            "pp": 36,
+            "bsb": 9
+          },
+          {
+            "level": 13,
+            "bab": 9,
+            "bdb": 9,
+            "pp": 39,
+            "bsb": 9
+          },
+          {
+            "level": 14,
+            "bab": 10,
+            "bdb": 10,
+            "pp": 42,
+            "bsb": 10
+          },
+          {
+            "level": 15,
+            "bab": 11,
+            "bdb": 11,
+            "pp": 45,
+            "bsb": 11
+          },
+          {
+            "level": 16,
+            "bab": 12,
+            "bdb": 12,
+            "pp": 48,
+            "bsb": 12
+          },
+          {
+            "level": 17,
+            "bab": 12,
+            "bdb": 12,
+            "pp": 51,
+            "bsb": 12
+          },
+          {
+            "level": 18,
+            "bab": 13,
+            "bdb": 13,
+            "pp": 54,
+            "bsb": 13
+          },
+          {
+            "level": 19,
+            "bab": 14,
+            "bdb": 14,
+            "pp": 57,
+            "bsb": 14
+          },
+          {
+            "level": 20,
+            "bab": 15,
+            "bdb": 15,
+            "pp": 60,
+            "bsb": 15
+          }
+        ]
+      },
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Undying Training: Charisma in place of Strength (1 PP)",
+          "scope": "Strength-based skill checks",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "subjects": [
+              "athletics"
+            ]
+          },
+          "cost": {
+            "pp": 1
+          },
+          "valueFrom": "charisma-strength",
+          "type": "untyped"
+        },
+        {
+          "kind": "modifier",
+          "label": "Undying Training: Charisma in place of Dexterity (1 PP)",
+          "scope": "Dexterity-based skill checks",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "subjects": [
+              "acrobatics",
+              "climbing",
+              "stealth",
+              "thievery"
+            ]
+          },
+          "cost": {
+            "pp": 1
+          },
+          "valueFrom": "charisma-dexterity",
+          "type": "untyped"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!f0JfYN1QNX6R7hGO"
+}

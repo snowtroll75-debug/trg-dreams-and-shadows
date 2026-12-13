@@ -177,7 +177,7 @@ export const CLASS_ABILITIES_B4 = [
   classAbility({
     name: "Specialist Spells", sourceClass: "Nightblade",
     description: abilityText("Nightblade", "Specialist Spells", [
-      "The Nightblade Specialist Spells arrive with the Mindweaver's in a later release of this module; this ability will then offer the PP 1 pick. Until then, the GM adds the spell by hand."
+      "Use: choose your PP 1 Nightblade Specialist Spell (Compelling Question, Consume Light, Shadow Spy or Silent Combat; Chapter 8). Further Nightblade Specialist Spells come through the Specialist Spell feat."
     ])
   })
 ];

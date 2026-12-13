@@ -1,0 +1,49 @@
+{
+  "_id": "CrzIXXydAW5SlBVn",
+  "name": "Wild Specialist",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Mindweaver 1st level",
+    "active": true,
+    "description": "<p>During each daily preparation, randomly determine one PP 1 Specialist Spell from any class. You know that spell as a Mindweaver Specialist Spell until your next daily preparation, after which it is lost and replaced by a new random result.</p>\n<p><em>Automatic: at each daily preparation, a random PP 1 Specialist Spell from the Core Rulebook's classes (Graham's ruling, 11 December 2026), requirements bypassed, replaces the previous day's.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Mindweaver",
+    "traits": "",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Mindweaver",
+        "level": 1
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!CrzIXXydAW5SlBVn"
+}

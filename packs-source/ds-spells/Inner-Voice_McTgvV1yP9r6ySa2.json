@@ -1,0 +1,140 @@
+{
+  "_id": "McTgvV1yP9r6ySa2",
+  "name": "Inner Voice",
+  "img": "icons/svg/daze.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 1,
+    "castAP": 2,
+    "range": "",
+    "area": "",
+    "targets": "",
+    "duration": "1 minute",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "One-way telepathy with a creature of your race type within 30 feet that shares a language with you. The warps (range, targets, replies, other races, no shared language) are applied by the table."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 1,
+        "text": "speak with an additional target.",
+        "mods": {
+          "extraTargets": 1
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "increase the range to 120 feet.",
+        "mods": {
+          "rangeOverride": "120 feet"
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "telepathically communicate with a different race type.",
+        "mods": {}
+      },
+      {
+        "ppCost": 2,
+        "text": "the target may respond and converse with you for the duration.",
+        "mods": {}
+      },
+      {
+        "ppCost": 2,
+        "text": "increase the duration to 10 minutes.",
+        "mods": {
+          "durationText": "10 minutes"
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "increase the range to 1,000 feet (target must be stored).",
+        "mods": {}
+      },
+      {
+        "ppCost": 6,
+        "text": "increase the range to 1 mile (target must be stored).",
+        "mods": {}
+      },
+      {
+        "ppCost": 6,
+        "text": "the spell loses the linguistic trait, and you no longer have to share a language.",
+        "mods": {}
+      },
+      {
+        "ppCost": 10,
+        "text": "increase the range to 10 miles (target must be stored).",
+        "mods": {}
+      },
+      {
+        "ppCost": 12,
+        "text": "increase the range to 100 miles (target must be stored).",
+        "mods": {}
+      },
+      {
+        "ppCost": 14,
+        "text": "you may communicate with any stored target on the same plane of existence.",
+        "mods": {}
+      },
+      {
+        "ppCost": 18,
+        "text": "you may communicate with any stored target regardless of location.",
+        "mods": {}
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Insight, Linguistic, Mental, Utility",
+    "description": "<p><strong>INSIGHT LINGUISTIC MENTAL MINDWEAVER SENSITIVE UTILITY</strong></p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Duration</strong> 1 minute</p>\n<p>You can telepathically communicate with creatures of your race type (usually humanoid) within a range of 30 feet. This allows for one way communication only and the target cannot respond in the same way. The target must share a common language with you.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+1 PP:</strong> speak with an additional target.</p>\n<p><strong>+2 PP:</strong> increase the range to 120 feet.</p>\n<p><strong>+2 PP:</strong> telepathically communicate with a different race type.</p>\n<p><strong>+2 PP:</strong> the target may respond and converse with you for the duration.</p>\n<p><strong>+2 PP:</strong> increase the duration to 10 minutes.</p>\n<p><strong>+4 PP:</strong> increase the range to 1,000 feet (target must be stored).</p>\n<p><strong>+6 PP:</strong> increase the range to 1 mile (target must be stored).</p>\n<p><strong>+6 PP:</strong> the spell loses the linguistic trait, and you no longer have to share a language.</p>\n<p><strong>+10 PP:</strong> increase the range to 10 miles (target must be stored).</p>\n<p><strong>+12 PP:</strong> increase the range to 100 miles (target must be stored).</p>\n<p><strong>+14 PP:</strong> you may communicate with any stored target on the same plane of existence.</p>\n<p><strong>+18 PP:</strong> you may communicate with any stored target regardless of location.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "awakening": "Sensitive"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!McTgvV1yP9r6ySa2"
+}

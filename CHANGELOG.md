@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.6.0 — 13 December 2026: Block 5, the Mindweaver, its Awakenings and the specialist spells
+
+Needs TRG Prime 3.721.50. Audit and Graham's rulings: `docs/blocks/BLOCK5_AUDIT.md`. Notes: `docs/releases/0.6.0.md`.
+
+- **The Mindweaver** in *Classes*; its sixteen abilities (Psychic Awakening and the five Awakenings) in *Abilities*.
+- **A new *Spells* compendium:** Chapter 8's 25 specialist spells and the Grimoire's Warp Space.
+- **Automatic:** the Undying table, martial weapons, +2 HP a level and paid Charisma tick boxes; Third Eye; Aura Vision; Chaotic Thoughts' Advantage; Aberrant Shape at 0 PP; Wild Psion's Psychic Surge; Wild Specialist at daily preparation; Awakening-only specialist spells; most specialist spells' effects.
+- **Offered:** Focused Recovery (an action), Chaotic Thoughts' reaction, Uncontrolled Repertoire's draw (the GM grants), the Nightblade's PP 1 specialist pick, Metamorphosis' claw or bite, the summons' creature links.
+- **Cards only:** Compelling Fate, Compelling Question, Flood of Emotions, Inner Voice, Shadow Jump, Shadow Spy, Shadow Strike, Silent Combat, Slither.
+
 ## 0.5.0 — 13 December 2026: Block 4, the Nightblade and the Dilettante (Chapter 3)
 
 Needs TRG Prime 3.721.49. Audit and Graham's rulings: `docs/blocks/BLOCK4_AUDIT.md`. Notes: `docs/releases/0.5.0.md`.

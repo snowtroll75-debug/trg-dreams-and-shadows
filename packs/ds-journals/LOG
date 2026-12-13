@@ -1,5 +1,5 @@
-2026/12/13-17:52:07.331600 7f268b7fe6c0 Delete type=3 #1
-2026/12/13-17:52:07.332411 7f268affd6c0 Level-0 table #5: started
-2026/12/13-17:52:07.332769 7f268affd6c0 Level-0 table #5: 2176 bytes OK
-2026/12/13-17:52:07.332922 7f268affd6c0 Delete type=0 #3
-2026/12/13-17:52:07.333030 7f268affd6c0 Manual compaction at level-0 from '!journal!DsFalsePercept01' @ 72057594037927935 : 1 .. '!journal.pages!DsFalsePercept01.DsFalsePercPage1' @ 0 : 0; will stop at (end)
+2026/12/13-18:21:25.674223 7f76877fe6c0 Delete type=3 #1
+2026/12/13-18:21:25.675202 7f76867fc6c0 Level-0 table #5: started
+2026/12/13-18:21:25.675568 7f76867fc6c0 Level-0 table #5: 2176 bytes OK
+2026/12/13-18:21:25.675706 7f76867fc6c0 Delete type=0 #3
+2026/12/13-18:21:25.675793 7f76867fc6c0 Manual compaction at level-0 from '!journal!DsFalsePercept01' @ 72057594037927935 : 1 .. '!journal.pages!DsFalsePercept01.DsFalsePercPage1' @ 0 : 0; will stop at (end)

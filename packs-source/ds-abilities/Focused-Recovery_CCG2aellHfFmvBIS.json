@@ -1,0 +1,49 @@
+{
+  "_id": "CCG2aellHfFmvBIS",
+  "name": "Focused Recovery",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Mindweaver 1st level",
+    "active": true,
+    "description": "<p><strong>CONCENTRATE FOCUS MENTAL</strong></p>\n<p><strong>Action</strong> 1 AP</p>\n<p><strong>Requirements</strong> You have successfully cast an Ethereal spell costing at least 2 PP since the beginning of your previous turn.</p>\n<p>You draw the psychic residue of your most recent spell back into yourself. Make a Medium (DC +0) level-based Mental Focus check.</p>\n<p><strong>Critical</strong> Regain PP equal to half the PP expended on the qualifying spell, rounded down.</p>\n<p><strong>Success</strong> Regain 1 PP.</p>\n<p><strong>Partial</strong> No effect.</p>\n<p><strong>Failure</strong> No effect.</p>\n<p><strong>Fumble</strong> You take mental damage equal to the PP cost of the qualifying spell.</p>\n<p><em>On the Actions tab while an Ethereal spell of 2 PP or more that you cast successfully, since the start of your previous turn, qualifies (in combat, by rounds and turns; outside combat, within the last minute). Rolls the Mental Focus check against your Level DC and applies the result: half that spell's PP back on a Critical, 1 PP on a Success, mental damage equal to its PP on a Fumble. One use, renewed at daily preparation (Focus).</em></p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "",
+    "sourceClass": "Mindweaver",
+    "traits": "Concentrate, Focus, Mental",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Mindweaver",
+        "level": 1
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!CCG2aellHfFmvBIS"
+}

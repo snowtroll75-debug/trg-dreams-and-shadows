@@ -1,0 +1,86 @@
+{
+  "_id": "1jV1ppfYAtAP06cJ",
+  "name": "Psychic Crush",
+  "img": "icons/svg/daze.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "save",
+    "level": 0,
+    "ppCost": 7,
+    "castAP": 2,
+    "range": "60 feet",
+    "area": "",
+    "targets": "1 target",
+    "duration": "Sustained (1 minute)",
+    "defence": "Will",
+    "baseDamage": "1d10",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "saveLadder",
+        "target": "targets",
+        "damageType": "mental",
+        "ladder": {
+          "critical": "",
+          "success": "2d10",
+          "partial": "3d10",
+          "failure": "4d10",
+          "fumble": "5d10"
+        },
+        "criticalOn": {
+          "partial": "minor",
+          "failure": "serious",
+          "fumble": "serious"
+        }
+      },
+      {
+        "kind": "note",
+        "text": "Sustain each round to force a new save; a Critical save ends the spell at once."
+      }
+    ],
+    "warps": [],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": true,
+    "sustainType": "duration",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "Mindweaver",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": false,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Invocation, Mental, Save",
+    "description": "<p><strong>INVOCATION MENTAL MINDWEAVER SAVE</strong></p>\n<p><strong>Cast</strong> 2 AP (somatic)</p>\n<p><strong>Range</strong> 60 feet; Targets 1 target</p>\n<p><strong>Saving Throw</strong> Will</p>\n<p><strong>Base Damage</strong> 1d10</p>\n<p><strong>Duration</strong> Sustained (1 minute)</p>\n<p>You exert you will upon the target inflicting sustained mental torment. Upon casting the spell, the result is dependent upon the result of the targets saving throw.</p>\n<p><strong>Critical</strong> the target is unaffected.</p>\n<p><strong>Success</strong> the target takes 2d10 mental damage.</p>\n<p><strong>Partial</strong> the target takes 3d10 mental damage and a Minor Mental Critical.</p>\n<p><strong>Failure</strong> The target takes 4d10 mental damage and a Serious Mental Critical.</p>\n<p><strong>Fumble</strong> The target takes 5d10 mental damage and a Serious Mental Critical.</p>\n<p>You may sustain the spell each round and force the target to make a new saving throw. If the target gets a critical result on their saving throw, the spell ends immediately.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!1jV1ppfYAtAP06cJ"
+}

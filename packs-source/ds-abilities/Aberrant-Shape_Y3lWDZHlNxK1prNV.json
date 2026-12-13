@@ -1,0 +1,49 @@
+{
+  "_id": "Y3lWDZHlNxK1prNV",
+  "name": "Aberrant Shape",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Mindweaver 1st level",
+    "active": true,
+    "description": "<p><strong>ALTERATION ETHEREAL MORPH</strong></p>\n<p>When your PP are reduced to 0, the alien structure inside your mind manifests through your body and you immediately assume an Aberrant Shape. Its appearance is determined by you and should reflect the source of your Awakening.</p>\n<p>While in Aberrant Shape, you cannot cast non-innate spells. You gain a +1-status bonus to Strength, Dexterity and Constitution, Base DR 2 and two tentacle natural attacks. The tentacles deal 1d6 mental damage and possess the Agile and Finesse traits; you may use your Spellcraft bonus in place of AB when attacking with them.</p>\n<p>You remain in Aberrant Shape while you have 0 PP. As soon as you regain at least 1 PP, you may dismiss the shape as a 0 AP action; otherwise, it ends automatically at the end of your next turn.</p>\n<p><em>Automatic: when your PP reach 0, the shape begins (an effect: +1 status to Strength, Dexterity and Constitution, Base DR 2, and two tentacle attacks using your Spellcraft bonus, 1d6 mental, Agile and Finesse). While it lasts, only innate spells can be cast. Once you have 1 PP or more, a card offers \"Dismiss Aberrant Shape (0 AP)\"; otherwise it ends at the end of your next turn.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Mindweaver",
+    "traits": "Alteration, Ethereal, Morph",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Mindweaver",
+        "level": 1
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Y3lWDZHlNxK1prNV"
+}

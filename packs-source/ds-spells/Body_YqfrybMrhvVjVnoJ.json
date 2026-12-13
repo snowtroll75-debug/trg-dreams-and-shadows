@@ -1,0 +1,126 @@
+{
+  "_id": "YqfrybMrhvVjVnoJ",
+  "name": "Body",
+  "img": "icons/svg/daze.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 1,
+    "castAP": 2,
+    "range": "self",
+    "area": "",
+    "targets": "",
+    "duration": "1 round",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "bonus",
+        "target": "self",
+        "chooseFrom": "physical",
+        "value": 1,
+        "bonusType": "status"
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "you increase the range to touch.",
+        "mods": {
+          "rangeOverride": "touch",
+          "retargetSelfRows": true
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "you increase the duration to 1 minute.",
+        "mods": {
+          "durationText": "1 minute"
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "you increase the status bonus by +1 (max +5).",
+        "mods": {
+          "bonusValue": 1,
+          "bonusMax": 5
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "you increase the range to 30 feet.",
+        "mods": {
+          "rangeOverride": "30 feet",
+          "retargetSelfRows": true
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "you affect an additional ability score.",
+        "mods": {
+          "choiceExtra": 1
+        }
+      },
+      {
+        "ppCost": 6,
+        "text": "you increase the duration to 1 hour.",
+        "mods": {
+          "durationText": "1 hour"
+        }
+      },
+      {
+        "ppCost": 8,
+        "text": "Affect all willing creatures of your choice in a 30-foot emanation instead of the single target.",
+        "mods": {
+          "areaOverride": "30-foot emanation",
+          "retargetSelfRows": true
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "Mindweaver",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": false,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Alteration, Utility",
+    "description": "<p><strong>ALTERATION MINDWEAVER UTILITY</strong></p>\n<p><strong>Cast</strong> 2 AP (somatic)</p>\n<p><strong>Duration</strong> 1 round</p>\n<p>You are imbued with a surge of psionic energy which enhances one of your physical ability scores. You gain a +1-status bonus to any one physical ability score (Str, Dex or Con), selected when casting.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> you increase the range to touch.</p>\n<p><strong>+2 PP:</strong> you increase the duration to 1 minute.</p>\n<p><strong>+4 PP:</strong> you increase the status bonus by +1 (max +5).</p>\n<p><strong>+4 PP:</strong> you increase the range to 30 feet.</p>\n<p><strong>+2 PP:</strong> you affect an additional ability score.</p>\n<p><strong>+6 PP:</strong> you increase the duration to 1 hour.</p>\n<p><strong>+8 PP:</strong> Affect all willing creatures of your choice in a 30-foot emanation instead of the single target.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!YqfrybMrhvVjVnoJ"
+}

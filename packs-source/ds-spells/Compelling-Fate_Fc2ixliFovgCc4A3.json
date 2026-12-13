@@ -1,0 +1,77 @@
+{
+  "_id": "Fc2ixliFovgCc4A3",
+  "name": "Compelling Fate",
+  "img": "icons/svg/daze.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "save",
+    "level": 0,
+    "ppCost": 7,
+    "castAP": 2,
+    "range": "30 feet",
+    "area": "",
+    "targets": "1 creature",
+    "duration": "varies",
+    "defence": "Will",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Success: choose one benefit until the start of your next turn. Partial: one benefit until the end of your next turn. Failure: all four until the end of your next turn. Fumble: all four for 1 minute. Blunder: your allies also gain the Success benefit. The benefits (a bonus reaction against the target, Flat-Footed against you, the Aid reaction, +4 DB against it) are applied by the table."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "affect an additional target.",
+        "mods": {
+          "extraTargets": 1
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "Nightblade",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Insight, Mental, Save",
+    "description": "<p><strong>INSIGHT MENTAL SAVE NIGHTBLADE</strong></p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 30 feet; Targets 1 creature</p>\n<p><strong>Saving Throw</strong> Will</p>\n<p><strong>Duration</strong> varies</p>\n<p>You reach into the target’s mind to anticipate its actions. Depending on the result of its saving throw, you gain one or more of the following benefits:</p>\n<p>The creature is flat-footed against your attacks</p>\n<p>You gain a bonus reaction which allows you to take a Step action if the target creature uses any action with the Move trait.</p>\n<p>You may use a Reaction to make an Aid Defensive or Aid Offensive check against the target.</p>\n<p>You gain a +4-circumstance bonus to DB against attacks and Saving Throws against spells that originate from the target.</p>\n<p>The duration of the spell is based upon the result of the targets saving throw.</p>\n<p><strong>Critical</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> You may select one of the benefits from the above list which lasts until the beginning of your next turn.</p>\n<p><strong>Partial</strong> As success, but the benefit lasts until the end of your next turn.</p>\n<p><strong>Failure</strong> As partial, but you gain all benefits.</p>\n<p><strong>Fumble</strong> As failure but the results last for 1 minute.</p>\n<p><strong>Blunder</strong> The target transmits their intentions to all of your allies who gain the benefit of the success result of this spell against the target. You treat this result as fumble above.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> affect an additional target.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Fc2ixliFovgCc4A3"
+}

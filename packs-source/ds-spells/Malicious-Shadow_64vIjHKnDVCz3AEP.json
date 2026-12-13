@@ -1,0 +1,80 @@
+{
+  "_id": "64vIjHKnDVCz3AEP",
+  "name": "Malicious Shadow",
+  "img": "icons/svg/daze.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 7,
+    "castAP": "",
+    "range": "",
+    "area": "",
+    "targets": "",
+    "duration": "",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "This is Eldritch Arts' Malicious Shadow (Graham's Q11). With Eldritch Arts active, the Nightblade's copy is that spell without the Hex trait; without Eldritch Arts, use the book's text."
+      }
+    ],
+    "warps": [],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "Nightblade",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": false,
+      "verbal": false,
+      "material": false,
+      "focus": false
+    },
+    "traits": "",
+    "description": "<p><strong>NIGHTBLADE SPECIALIST SPELL</strong></p>\n<p>Use the Malicious Shadow hex published in Eldritch Arts, including its warping options. For a Nightblade it is a Specialist Spell rather than a hex; remove the Hex trait. Its casting and sustained Strike procedure are otherwise unchanged.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "externalSpell": {
+        "module": "trg-eldritch-arts",
+        "name": "Malicious Shadow",
+        "removeTraits": [
+          "Hex"
+        ],
+        "specialistClass": "Nightblade"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!64vIjHKnDVCz3AEP"
+}

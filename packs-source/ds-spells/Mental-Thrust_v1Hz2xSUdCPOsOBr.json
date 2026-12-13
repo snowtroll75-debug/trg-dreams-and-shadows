@@ -1,0 +1,64 @@
+{
+  "_id": "v1Hz2xSUdCPOsOBr",
+  "name": "Mental Thrust",
+  "img": "icons/svg/daze.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "attack",
+    "level": 0,
+    "ppCost": 1,
+    "castAP": 1,
+    "range": "30 feet",
+    "area": "",
+    "targets": "1 target",
+    "duration": "",
+    "defence": "",
+    "baseDamage": "1d10",
+    "damage": {
+      "formula": "2d10",
+      "type": "mental",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [],
+    "warps": [],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "Mindweaver",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": false,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Attack, Invocation, Mental",
+    "description": "<p><strong>ATTACK INVOCATION MENTAL MINDWEAVER</strong></p>\n<p><strong>Cast</strong> 1 AP (somatic)</p>\n<p><strong>Range</strong> 30 feet; Targets 1 target</p>\n<p><strong>Base Damage</strong> 1d10</p>\n<p>You focus your mind and manifest a bolt of mental force at your target. The bolt inflicts 2d10 mental damage.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!v1Hz2xSUdCPOsOBr"
+}

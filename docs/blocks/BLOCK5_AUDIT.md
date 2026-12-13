@@ -196,3 +196,24 @@ All twelve as recommended:
 
 **Starting wealth (supplied the same day, `docs/supplied/starting-wealth-2026-12-13.md`).** Class wealth: Dilettante 1, Explorer 2, Mindweaver 1, Nightblade 2, Vexblade 2. Background wealth: Cartographer 1, Cipher Courier 1, Dream Scribe 1, Dreamscarred 0, Expedition Quartermaster 2, Information Broker 2, Infiltrator 1, Locksmith 1, Threshold Surveyor 1.
 - **Found while recording it:** Block 1's background builder defaulted every background to wealth 1, a value the book did not print. Dreamscarred (0), Expedition Quartermaster (2) and Information Broker (2) were therefore wrong. All nine now carry the supplied values, and the builder no longer has a default.
+
+## 9. Built — 13 December 2026 (0.6.0 on core 3.721.50)
+
+**Corrections to this audit, found while building:**
+
+- **Inner Voice carries the SENSITIVE trait** (its trait line: "INSIGHT LINGUISTIC MENTAL MINDWEAVER SENSITIVE UTILITY"). Section 3 listed it as a plain Mindweaver spell. By Q9 it opens to a Sensitive only, like Calming Mantle and Flood of Emotions. It is the Sensitive's own Specialist Spell anyway.
+- **Four Nightblade spells are PP 1, not five.** Slither is PP 3 (its heading and the quick reference agree). The Nightblade's 1st-level pick offers Compelling Question, Consume Light, Shadow Spy and Silent Combat.
+- **Two more small core seams** (no new ruling needed): D12, `chooseFrom: "physical"` for Body's Strength, Dexterity or Constitution (Wits already had the mental list for Mind); D13, a bonus row's `valueFrom: { ability: "charisma", times: 5 }` for Precognition's Initiative.
+- **An Awakening spell carries no class tag.** The Mindweaver tag would have opened it to every Mindweaver through the core's own rule, which only opens, never closes. The module's specialist access opens it to its Awakening (Q9).
+
+**Lower than graded here** (the card states the rest; each can be raised later with a seam if Graham wants it):
+
+| Spell | Graded | Built | What is missing |
+|---|---|---|---|
+| Compelling Fate | B | D (Will save; the card lists the benefits by degree) | The benefits are not applied. |
+| Flood of Emotions | B | D (Will save; the three modes on the card) | No mode chooser; Depression's Speed and Enrage's attack are the GM's. |
+| Shadow Strike | B | C (a card note) | The core has no declared "this Strike ignores DR". It needs a seam. |
+| Shadow Jump | B | C (a card note) | The light at both ends is not checked; the token is moved by hand. |
+| Transfer | A/B | B | The full amount (up to 20, never more than the target's damage) is taken; no amount prompt. |
+
+**Built as graded:** everything else in sections 1–3, including the Psychic Surge rows (5, 6 and 12 as cards; 3 and 7 roll the direction and the language and leave the placing to the GM).

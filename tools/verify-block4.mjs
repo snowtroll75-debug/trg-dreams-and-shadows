@@ -48,7 +48,7 @@ const docs = (pack) => fs.readdirSync(path.join(ROOT, "packs-source", pack)).fil
 const B4 = ["Dilettante", "Nightblade"];
 const classes = Object.fromEntries(docs("ds-classes").filter((d) => B4.includes(d.name)).map((d) => [d.name, d]));
 const abilities = Object.fromEntries(docs("ds-abilities").filter((d) => B4.includes(d.system.sourceClass)).map((d) => [d.name, d]));
-equal("C1 two classes, seven abilities; four classes in the pack", [Object.keys(classes).sort(), Object.keys(abilities).length, docs("ds-classes").length], [B4, 7, 4]);
+equal("C1 two classes, seven abilities; four classes in the pack", [Object.keys(classes).sort(), Object.keys(abilities).length, docs("ds-classes").length >= 4], [B4, 7, true]); // re-scoped at 0.6.0: the Mindweaver joins
 const sec = (cls, h) => plain(book[cls].sections[h].filter((l) => l !== "#").join(" "));
 for (const [name, spec] of Object.entries({
   Dilettante: { hp: 8, sp: 6, skills: "All", tradition: "", first: [0, 0, 3, 3, 3, 0, 1, 1, 0], last: [15, 15, 22, 22, 22, 0, 10, 20, 10] },
@@ -101,7 +101,7 @@ ok("A7b as printed", /Once per round, when you Strike a creature that is Flanked
 equal("A8 Silent Caster (core D6): a Mind component for an Ethereal spell's verbal one", fl("Silent Caster").mindComponent, { label: "Silent Caster", traditions: ["ethereal"] });
 ok("A8b as printed", /When casting an Ethereal spell, you may replace its verbal component with a Mind component\./.test(book.Nightblade.abilities["Silent Caster"].text.join(" ")) && /You cannot use a Mind component while you are unable to perform actio/.test(book.Nightblade.abilities["Silent Caster"].text.join(" ")));
 ok("A9 only those carry a core declaration", Object.values(abilities).filter((a) => Object.keys(a.flags["trg-prime"]).some((k) => k !== "classAbility")).map((a) => a.name).sort().join() === "Jack of All Trades,Shadow Attack,Shadow Bond,Silent Caster,Versatility");
-ok("A10 Specialist Spells says it waits for its spells", /arrive with the Mindweaver's in a later release/.test(text(abilities["Specialist Spells"].system.description)));
+ok("A10 Specialist Spells offers the PP 1 pick", /Use: choose your PP 1 Nightblade Specialist Spell/.test(text(abilities["Specialist Spells"].system.description))); // re-pinned at 0.6.0: the spells arrived
 
 /* R — the pure rules */
 const R = await import(pathToFileURL(path.join(ROOT, "module/block4.mjs")).href);
@@ -142,7 +142,7 @@ equal("R7 the Dilettante's General picks: the column's running total at the leve
   registerContent(api, "trg-dreams-and-shadows");
   const of = (n) => calls.filter((c) => c[0] === n);
   const cls = Object.fromEntries(of("registerClass").map((c) => [c[1], c[2]]));
-  equal("G1 all four classes", Object.keys(cls).sort(), ["Dilettante", "Explorer", "Nightblade", "Vexblade"]);
+  equal("G1 all four classes", Object.keys(cls).filter((n) => n !== "Mindweaver").sort(), ["Dilettante", "Explorer", "Nightblade", "Vexblade"]); // re-scoped at 0.6.0
   const pr = (n) => [cls[n].proficiency.armourCategories, cls[n].proficiency.shieldCategories, cls[n].proficiency.weaponCategories, cls[n].proficiency.weaponRules];
   equal("G2 Dilettante: light armour, bucklers, simple weapons", pr("Dilettante"), [["Light"], ["buckler"], ["Simple"], []]);
   equal("G3 Nightblade: light armour, no shield, simple and martial weapons", pr("Nightblade"), [["Light"], [], ["Simple", "Martial"], []]);
@@ -166,7 +166,8 @@ equal("R7 the Dilettante's General picks: the column's running total at the leve
 /* M — manifest and records */
 {
   const m = JSON.parse(read("module.json"));
-  equal("M1 the version and the core", [m.version, m.relationships.systems[0].compatibility.minimum, /REQUIRED_SYSTEM = "([^"]+)"/.exec(read("scripts/dreams-and-shadows.mjs"))?.[1], JSON.parse(read("package.json")).version], ["0.5.0", "3.721.49", "3.721.49", "0.5.0"]);
+  const num = (x) => String(x).split(".").map(Number).reduce((t, n) => t * 10000 + n, 0);
+  equal("M1 the version and the core", [num(m.version) >= num("0.5.0"), num(m.relationships.systems[0].compatibility.minimum) >= num("3.721.49"), m.relationships.systems[0].compatibility.minimum === /REQUIRED_SYSTEM = "([^"]+)"/.exec(read("scripts/dreams-and-shadows.mjs"))?.[1], JSON.parse(read("package.json")).version === m.version], [true, true, true, true]); // re-scoped at 0.6.0
   ok("M2 the release notes and the changelog", /Nightblade/.test(read("docs/releases/0.5.0.md")) && /## 0\.5\.0/.test(read("CHANGELOG.md")));
   ok("M3 the rulings are on record", /Q8\*\* Current Obsession is asked at daily preparation/.test(read("docs/blocks/BLOCK4_AUDIT.md")));
   ok("M4 the core dependencies name D6", /D6/.test(read("DREAMS_AND_SHADOWS_CORE_DEPENDENCIES.md")) && /3\.721\.49/.test(read("DREAMS_AND_SHADOWS_CORE_DEPENDENCIES.md")));

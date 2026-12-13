@@ -1,0 +1,90 @@
+{
+  "_id": "GVWJCCskpB6hITv3",
+  "name": "Conjure Shadow",
+  "img": "icons/svg/daze.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 5,
+    "castAP": 2,
+    "range": "30 feet",
+    "area": "",
+    "targets": "",
+    "duration": "1 minute (S)",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "you may summon an additional shadow.",
+        "mods": {}
+      },
+      {
+        "ppCost": 3,
+        "text": "you may summon a greater shadow (7th level creature).",
+        "mods": {
+          "conjuredLabel": "Greater Shadow"
+        }
+      },
+      {
+        "ppCost": 6,
+        "text": "you may summon a major shadow (12th level creature).",
+        "mods": {
+          "conjuredLabel": "Major Shadow"
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": true,
+    "sustainType": "duration",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "Nightblade",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Soul, Utility",
+    "description": "<p><strong>NIGHTBLADE SOUL UTILITY</strong></p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 30 feet; Duration 1 minute (S)</p>\n<p>You summon forth spirits from around you and form them into an undead shadow (4th level creature). By sustaining the spell, you may command the creature to act. The creature has the Conjured trait (see Chapter 11).</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> you may summon an additional shadow.</p>\n<p><strong>+3 PP:</strong> you may summon a greater shadow (7th level creature).</p>\n<p><strong>+6 PP:</strong> you may summon a major shadow (12th level creature).</p>\n<p><em>The Shadow comes from whichever loaded compendium has it (Graham's Q12); if none does, the card names it for the GM.</em></p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "summon": {
+        "creature": "Shadow"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!GVWJCCskpB6hITv3"
+}

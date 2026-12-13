@@ -13,9 +13,13 @@ import {
 } from "../module/dreamscape-workflow.mjs";
 import { onStrikeResolvedB3, onTokenMovedB3, bindCardButtonsB3 } from "../module/block3-workflow.mjs";
 import { onDailyPreparationB4 } from "../module/block4-workflow.mjs";
+import {
+  onActorUpdatedB5, onPreUpdateActorB5, onTurnEndedB5, onCombatUpdatedB5, onWorldTimeB5, syncThirdEye, focusedRecoveryAttempt,
+  onActionResolvedB5, onSpellSettledB5, onDailyPreparationB5, bindCardButtonsB5, onItemCreatedB5
+} from "../module/block5-workflow.mjs";
 
 const MODULE_ID = "trg-dreams-and-shadows";
-export const REQUIRED_SYSTEM = "3.721.49";
+export const REQUIRED_SYSTEM = "3.721.50";
 
 Hooks.on("trgPrime.registerContent", (api) => registerContent(api, MODULE_ID));
 
@@ -69,3 +73,20 @@ Hooks.on("renderChatMessageHTML", (message, html) => { try { bindCardButtonsB3(m
 
 // Block 4: the Nightblade and the Dilettante (Chapter 3).
 Hooks.on("trgPrimeDailyPreparation", (ctx) => { onDailyPreparationB4(ctx).catch((err) => console.warn("Dreams & Shadows | Current Obsession", err)); });
+
+// Block 5: the Mindweaver, its Psychic Awakenings and Chapter 8's specialist spells.
+const b5 = (what) => (err) => console.warn(`Dreams & Shadows | ${what}`, err);
+Hooks.on("trgPrimeDailyPreparation", (ctx) => { onDailyPreparationB5(ctx).catch(b5("Wild Specialist")); });
+Hooks.on("trgPrimeActionAttempt", (attempt) => focusedRecoveryAttempt(attempt));
+Hooks.on("trgPrimeActionResolved", (ctx) => { onActionResolvedB5(ctx).catch(b5("Focused Recovery")); });
+Hooks.on("trgPrimeSpellSettled", (ctx) => { onSpellSettledB5(ctx).catch(b5("a settled spell")); });
+Hooks.on("trgPrimeTurnEnded", (ctx) => { onTurnEndedB5(ctx).catch(b5("Aberrant Shape's end")); });
+Hooks.on("updateCombat", (combat, changes) => { onCombatUpdatedB5(combat, changes).catch(b5("Psychic Surge repeat")); });
+Hooks.on("updateWorldTime", () => { onWorldTimeB5().catch(b5("timed Block 5 items")); });
+Hooks.on("preUpdateActor", (actor, changes, options) => { onPreUpdateActorB5(actor, changes, options); });
+Hooks.on("updateActor", (actor, changes, options) => { onActorUpdatedB5(actor, changes, options).catch(b5("Aberrant Shape")); });
+for (const hook of ["createActiveEffect", "deleteActiveEffect", "updateActiveEffect"]) {
+  Hooks.on(hook, (effect) => { const actor = effect?.parent; if (actor?.documentName === "Actor") syncThirdEye(actor).catch(b5("Third Eye")); });
+}
+Hooks.on("createItem", (item, options, userId) => { onItemCreatedB5(item, options, userId).catch(b5("Malicious Shadow")); });
+Hooks.on("renderChatMessageHTML", (message, html) => { try { bindCardButtonsB5(html); } catch (err) { b5("card buttons")(err); } });
