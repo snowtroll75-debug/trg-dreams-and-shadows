@@ -77,3 +77,11 @@ Graham's rulings on `DREAMS_AND_SHADOWS_UNRESOLVED.md` U1–U8, then Block 1 (Ch
 - **Not printed, not invented:** ability levels (all granted at 1st) and class wealth (none set). Both are for Graham to rule.
 - **Harness:** `tools/verify-block3.mjs` (124 checks), `tools/mutate-block3.mjs` (67 of 67 caught). verify-block1 now 770 checks.
 - **Not yet done:** install and live test (needs Graham's go-ahead). Nothing is pushed.
+
+## Block 3, continued — 13 December 2026: installed and live-tested
+
+- **Graham:** every ability at 1st level is right; class wealth he will add to the sourcebook (open note).
+- **Installed** with his go-ahead: core 3.721.48 and Dreams & Shadows 0.4.0; the three open compendiums copied with the world closed, which also delivered the five Block 1 item notes.
+- **Live test:** all nine abilities and both classes (`DREAMS_AND_SHADOWS_TEST_REPORT.md`). One core defect fixed (a Strike spent Danger Sense's point). World restored exactly.
+- **Not yet done:** merging and publishing core 3.721.48 (needs Graham's go-ahead). Nothing is pushed.
+

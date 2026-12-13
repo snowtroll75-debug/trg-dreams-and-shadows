@@ -65,3 +65,39 @@ verify-block1: 743 checks, all green (736 at 0.1.0).
 ### Not run live
 
 The other fourteen heritages; Nimble Escape's step; Mimicry's and Keen Eyes' ticks; Morasha's spell DC; Corax's Initiative; Moned's climb; the senses (Emotional Sense, Ethereal Awareness); Shared Dream; Perfect Recollection; the backgrounds; the substitutions in a roll; Mingle, Shadow Target, Surveillance, Find the Seam, Secure Campsite, Plant Object; Jury-Rig and Dead Drop; Goblin Defiance's +1 on an actual attack and its end at the end of the next turn; the Dream trait in trait lists and against Sleep immunity. The sheet's own buttons were not clicked: the functions behind them were.
+
+## Block 3 — 13 December 2026: Explorer and Vexblade (0.4.0 on core 3.721.48)
+
+Test world, GM (Testing Dude). Snapshot before; restored exactly afterwards (19 actors, 3,254 messages, two scenes, time 122, paused; the test actors, combats and tokens removed). Foundry made its own backup of the world before the 3.721.47 → 3.721.48 migration prompt ("Before TRG Prime 3.721.48 / Dreams & Shadows 0.4.0 live test").
+
+**Install:** core 3.721.48 code over published 3.721.47 (the installed code matched it exactly); the module's code, `module.json` and the new Classes pack while the world ran; Abilities, Heritages and Feats with the world closed (rehearsed on copies first; every pack read back identical to the build). This also delivered the five Block 1 item notes held since 11 December.
+
+| Feature | Result |
+|---|---|
+| Classes from the compendium | Grant path gives Favoured Terrain, Use Magic Device and five abilities (Explorer); Weapon Finesse and four (Vexblade) |
+| Proficiencies | Explorer: martial yes, buckler/light/heavy yes, tower no, medium armour no. Vexblade: Rapier and martial thrown yes, Greatsword no, any shield no |
+| Obsessive Resolve | Conviction max 2 (Explorer) against 1 (Vexblade) |
+| Danger Sense, surprised | Turn not skipped; 1 AP, restricted. **Defect found and fixed:** a Strike spent the point (see below). After the fix the Strike is refused before anything is spent; Hide pays with the point |
+| Danger Sense, not surprised | 3 AP (2 + 1 restricted); gone in round 2; the Vexblade has 2 AP |
+| Mobile Strike | After 10 ft of Stride: "treated as flat-footed (Mobile Strike) +2" on the card; the turn's second melee Strike does not get it |
+| Veiled Strike | +5 precision (Dex 3 + Class Bonus 2) on the first hit on a Flat-Footed foe; the second hit that round gets nothing |
+| Veiled Strike's Feint | Offered after 10 ft of movement; rolled at 0 AP against the struck foe (needs Deception ranks, as the core's Trained rule says) |
+| Combat Glide | Offered on the hit; Focus spent; the 5-foot move cost no AP |
+| Step of the Shadow | Card after the first move of the turn, not the second; Focus spent; Hide at 0 AP |
+| False Opening | Asked after a melee miss by a creature in reach; yes spends the reaction and Focus; Feint at 0 AP against the attacker; the reaction is gone afterwards |
+| Expedition Expertise | Use chooses Survival; button on a Survival Failure within the Level DC; spent once pressed; absent on a Partial, above the Level DC and for an unchosen skill |
+| Artifact Expert | Identify Power under Culture with "Very Hard (DC +5) −5"; a wand offers "Linguistics (Artifact Expert) — hard" with the tradition skill's terms, and releases through it |
+
+### Defect found and fixed (core 3.721.48)
+
+1. **A Strike spent Danger Sense's point.** A Strike has no AP gate of its own, so the restricted point was spent on an Attack. Fixed in the core: a Strike asks the standard "Not Enough AP" question when restricted points that cannot buy it are all the pool holds. Retested live: refused, nothing spent, the point still there for a Hide.
+
+### Not changed, for Graham
+
+2. **A Strike with an empty pool is never refused** (core, before this block). The fix above is deliberately narrow.
+
+### Observations, no change
+
+- The test characters needed skill ranks for Feint, Identify Power and Hide's companions: the core's Trained rule. At 1st level ranks are capped at 1, so the Linguistics path could only be shown "unavailable (ranks 1 below 2 PP)" and taken as a GM-allowed attempt; the available case is in `verify-block3` R7.
+- On the setup screen the console lists stray folders in the systems and modules directories (old `trg-prime` work copies, SceneForge, TownForge). They predate this work.
+
