@@ -90,3 +90,18 @@ Identify Power is not on the list: it already offers all four tradition skills t
 - **Q6 — Shadow Bond's +1 to Spellcraft.** Recommended: automatic when the token stands in Dim Light or Darkness, and a tickbox on the check for "your shadow is clearly visible on a surface".
 - **Q7 — Silent Caster.** Recommended: a Casting Conditions option on Ethereal spells. It is refused while the Nightblade can't take Concentrate or Mental actions, and the card says the spell was cast without speech. Since the core doesn't gate verbal components, it changes nothing else; the effect on being noticed stays with the GM.
 - **Q8 — Current Obsession.** Recommended: asked at daily preparation (one skill, two from 10th level), with the ability's Use button only for a character who has none chosen yet.
+
+## 7. Graham's rulings — 13 December 2026
+
+"Your recommendation on all":
+
+- **Q1** A spell's own tradition counts for anything about that spell (Warping options, component waivers). For items and prerequisites, a Dilettante counts as a caster of each tradition it knows a non-cantrip Dilettante spell from.
+- **Q2** Jack of All Trades' −1 is a core seam, shown on the sheet's skill totals as well as on rolls.
+- **Q3** "All skills" includes specialist skills.
+- **Q4** Shadow Attack stacks with Sneak Attack or Stealthy Strike.
+- **Q5** Shadow Attack's "Flanked" is the core's Sneak Attack test (flanked by any two allies), or Flat-Footed for any reason.
+- **Q6** Shadow Bond's +1 is automatic in Dim Light or Darkness, with a tickbox for a visible shadow.
+- **Q7** Silent Caster is a Casting Conditions option on Ethereal spells, refused when Concentrate or Mental actions are barred; the card notes the silent cast.
+- **Q8** Current Obsession is asked at daily preparation, with a Use button only while none is chosen.
+
+The readings in section 5 stand.
