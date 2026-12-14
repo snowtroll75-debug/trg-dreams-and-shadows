@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.6.1 — 14 December 2026: the compendiums in one folder
+
+Needs TRG Prime 3.721.50. No content changes.
+
+- The eleven Dreams & Shadows compendiums now sit in a **Dreams & Shadows** folder in the Compendium sidebar, like Eldritch Arts, Inner Tempest and Pillars of Faith (Graham, 14 Dec 2026). Order: races, heritages, backgrounds, classes, abilities, feats, spells, companions, gear, disturbances, journals.
+- `tools/verify-pack-folder.mjs` checks every compendium is in the folder exactly once.
+
 ## 0.6.0 — 13 December 2026: Block 5, the Mindweaver, its Awakenings and the specialist spells
 
 Needs TRG Prime 3.721.50. Audit and Graham's rulings: `docs/blocks/BLOCK5_AUDIT.md`. Notes: `docs/releases/0.6.0.md`.

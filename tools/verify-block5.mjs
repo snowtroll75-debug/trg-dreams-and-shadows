@@ -227,7 +227,8 @@ ok("W10 the entry script requires core 3.721.50 and wires the hooks", /REQUIRED_
 /* M — manifest and records */
 {
   const m = JSON.parse(read("module.json"));
-  equal("M1 0.6.0 on core 3.721.50", [m.version, m.relationships.systems[0].compatibility.minimum, JSON.parse(read("package.json")).version], ["0.6.0", "3.721.50", "0.6.0"]);
+  // 0.6.1 (the compendium folder, 14 Dec 2026) needs nothing newer from the core.
+  { const v = m.version; ok("M1 0.6.0 or 0.6.1 on core 3.721.50, in both places", ["0.6.0", "0.6.1"].includes(v) && m.relationships.systems[0].compatibility.minimum === "3.721.50" && JSON.parse(read("package.json")).version === v); }
   equal("M2 the spells pack federates with the core's", m.packs.filter((p) => p.name === "ds-spells").map((p) => [p.type, p.flags["trg-prime"].extends]), [["Item", "spells"]]);
   ok("M3 the release notes and the changelog", fs.existsSync(path.join(ROOT, "docs/releases/0.6.0.md")) && /Mindweaver/.test(read("docs/releases/0.6.0.md")) && /## 0\.6\.0/.test(read("CHANGELOG.md")));
   ok("M4 the rulings are on record", /Graham's rulings — 13 December 2026/.test(read("docs/blocks/BLOCK5_AUDIT.md")));
