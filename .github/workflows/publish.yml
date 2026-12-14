@@ -1,0 +1,134 @@
+name: Publish Dreams & Shadows for Foundry
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "incoming/*.zip"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dreams-and-shadows-release
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Locate latest uploaded ZIP
+        id: source
+        shell: bash
+        run: |
+          set -euo pipefail
+          shopt -s nullglob
+          files=(incoming/*.zip)
+          if (( ${#files[@]} == 0 )); then
+            echo "No ZIP found in incoming/" >&2
+            exit 1
+          fi
+          source=$(printf '%s\n' "${files[@]}" | sort -V | tail -n 1)
+          echo "path=$source" >> "$GITHUB_OUTPUT"
+
+      - name: Validate and build Foundry package
+        id: package
+        shell: bash
+        env:
+          SOURCE_ZIP: ${{ steps.source.outputs.path }}
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json, os, pathlib, re, shutil, zipfile
+          source=pathlib.Path(os.environ["SOURCE_ZIP"])
+          folder=pathlib.Path("build")
+          folder.mkdir(exist_ok=True)
+          with zipfile.ZipFile(source) as source_zip:
+              raw_names=source_zip.namelist()
+              if source_zip.testzip():
+                  raise SystemExit("Module ZIP contains a damaged file")
+              for name in raw_names:
+                  p=pathlib.PurePosixPath(name)
+                  if p.is_absolute() or ".." in p.parts or "\\" in name:
+                      raise SystemExit(f"Unsafe ZIP path: {name}")
+              prefix=""
+              if "module.json" not in raw_names:
+                  candidates=[p for p in raw_names if p.endswith("/module.json") and p.count("/")==1]
+                  if len(candidates)!=1:
+                      raise SystemExit("Expected module.json at root or in one enclosing module directory")
+                  prefix=candidates[0].removesuffix("module.json")
+                  if any(not n.startswith(prefix) for n in raw_names):
+                      raise SystemExit("Unexpected files outside enclosing module directory")
+              entries=[(old,old[len(prefix):]) for old in raw_names if old.startswith(prefix)]
+              names=[name for _,name in entries]
+              manifest=json.loads(source_zip.read(prefix+"module.json"))
+              if manifest.get("id")!="trg-dreams-and-shadows":
+                  raise SystemExit("Incorrect Foundry module ID")
+              version=manifest.get("version","")
+              if not re.fullmatch(r"\d+\.\d+\.\d+",version):
+                  raise SystemExit("Version must be numeric X.Y.Z")
+              packs=manifest.get("packs",[])
+              if not packs:
+                  raise SystemExit("No compendium packs declared")
+              for pack in packs:
+                  path=pack["path"].rstrip("/")+"/"
+                  if not any(n.startswith(path) for n in names):
+                      raise SystemExit(f"Missing compendium data: {path}")
+              for script in manifest.get("esmodules",[]):
+                  if script not in names:
+                      raise SystemExit(f"Missing entry script: {script}")
+              base="https://github.com/snowtroll75-debug/trg-dreams-and-shadows"
+              manifest["url"]=base
+              manifest["manifest"]="https://raw.githubusercontent.com/snowtroll75-debug/trg-dreams-and-shadows/main/module.json"
+              manifest["download"]=f"{base}/releases/download/v{version}/trg-dreams-and-shadows.zip"
+              for old,name in entries:
+                  if not name or name.endswith("/") or name=="module.json":
+                      continue
+                  # Shadow LevelDB/backup directories are not live compendium data.
+                  if any(p in ("_shadow","shadow","leveldb-shadow") for p in pathlib.PurePosixPath(name).parts):
+                      continue
+                  dest=folder/name
+                  dest.parent.mkdir(parents=True,exist_ok=True)
+                  with source_zip.open(old) as inp, dest.open("wb") as out:
+                      shutil.copyfileobj(inp,out)
+              result=json.dumps(manifest,indent=2,ensure_ascii=False)+"\n"
+              (folder/"module.json").write_text(result,encoding="utf-8")
+              pathlib.Path("module.json").write_text(result,encoding="utf-8")
+              with zipfile.ZipFile("trg-dreams-and-shadows.zip","w",zipfile.ZIP_DEFLATED) as archive:
+                  for f in sorted(folder.rglob("*")):
+                      if f.is_file():
+                          archive.write(f,f.relative_to(folder).as_posix())
+              with open(os.environ["GITHUB_OUTPUT"],"a") as f:
+                  print(f"version={version}",file=f)
+                  print(f"tag=v{version}",file=f)
+          PY
+
+      - name: Update permanent manifest
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add module.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update Dreams & Shadows manifest v${{ steps.package.outputs.version }}"
+            git push origin HEAD:main
+          fi
+
+      - name: Publish release
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.package.outputs.tag }}
+        run: |
+          set -euo pipefail
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" trg-dreams-and-shadows.zip --clobber
+          else
+            gh release create "$TAG" trg-dreams-and-shadows.zip --target main --title "Dreams & Shadows $TAG" --notes "TRG Prime Dreams & Shadows for Foundry VTT V14."
+          fi
