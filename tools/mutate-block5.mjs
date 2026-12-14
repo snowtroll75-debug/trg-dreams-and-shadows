@@ -14,7 +14,7 @@ const S = path.join(ROOT, "scripts/dreams-and-shadows.mjs");
 const T = path.join(ROOT, "module/block5-text.mjs");
 /** Content mutations rebuild the packs' source before the check. */
 const MUTATIONS = [
-  [W, "row 13 doubles the class bonus", ".filter(([, sk]) => !sk?.isClassSkill).map(([k]) => k);", ".map(([k]) => k);"],
+  [W, "row 13 skips skills already class skills", "const keys = Object.keys(actor.system?.skills ?? {});", "const keys = Object.entries(actor.system?.skills ?? {}).filter(([, sk]) => !sk?.isClassSkill).map(([k]) => k);"],
   [W, "the pick offers every spell in the pack", "index.filter((e) => NIGHTBLADE_PP1.includes(e.name) && !known.has(e.name))", "index.filter((e) => !known.has(e.name))"],
   [W, "the Nightblade's entry undeclared", "    sourceClass: \"Nightblade\",\n", ""],
   [R, "a record without a round read as round 0", "if (inCombat && record.round !== null && record.round !== undefined && Number.isFinite(Number(record.round))) {", "if (inCombat && Number.isFinite(Number(record.round))) {"],

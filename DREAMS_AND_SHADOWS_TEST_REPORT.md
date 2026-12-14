@@ -201,11 +201,11 @@ Test world, GM "Testing Dude". The world was snapshotted first and restored exac
   - The tentacles and Metamorphosis' weapon were category "Natural", which read as non-proficient (−4). They are now Unarmed/Brawling, like every natural attack.
   - Surge row 15 applied Stunned through a status toggle, which opened a value dialog. It now applies Stunned 1 directly.
   - Focused Recovery refused a cast made outside combat once a combat was running: a missing round read as round 0.
-  - Surge row 13 declared skills that were already class skills, which gave a second +2. It now adds only the others.
+  - Surge row 13 declared skills that were already class skills, which gave a second +2. I changed it to add only the others, then reverted that on Graham's ruling (14 Dec): class bonuses from different sources stack, so the second +2 is right.
   - Wild Psion's reason ended with a doubled full stop.
 
 ### Observations, no change
 
 - **Proficiency source label:** the Undying's martial weapons appear under "Mindweaver: Simple, Martial weapons" rather than under Undying Training.
 - **Surge row 18's card:** it says "2 PP spent" while 3 were paid. The surcharge line beside it shows the +1.
-- **Class bonus stacking:** a class skill declared by a feature onto a skill that is already a class skill stacks a second class bonus (core). Row 13 now avoids it; Graham may want the core to treat the class bonus as one.
+- **Class bonus stacking:** a class skill declared by a feature onto a skill that is already a class skill stacks a second class bonus. Graham, 14 Dec: "Class bonuses stack from different sources so these should stack." The core is right and row 13 names every skill.

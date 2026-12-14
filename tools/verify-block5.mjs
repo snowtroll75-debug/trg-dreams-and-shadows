@@ -198,7 +198,7 @@ ok("W8 granted spells do not count against the repertoire (grantedBy, not repert
 ok("W9 Malicious Shadow becomes Eldritch Arts' spell only when that module is active", /game\.modules\.get\(ext\.module\)\?\.active/.test(W));
 ok("W13 the tentacles and Metamorphosis' weapon are Unarmed, Brawling: proficient for every character (live, 14 Dec)", (W.match(/category: "Unarmed", group: "Brawling"/g) ?? []).length === 2 && !/category: "Natural"/.test(W));
 ok("W14 the Nightblade's pick reads this module's spells pack, PP 1 Nightblade spells only (live, 14 Dec)", /game\.packs\.get\(`\$\{MODULE_ID\}\.ds-spells`\)/.test(W) && /NIGHTBLADE_PP1\.includes\(e\.name\) && !known\.has\(e\.name\)/.test(W) && !/h\(\)\.chooseSpell/.test(W));
-ok("W15 row 13 adds only the skills not yet class skills (no second class bonus; live, 14 Dec)", /filter\(\(\[, sk\]\) => !sk\?\.isClassSkill\)/.test(W));
+ok("W15 row 13 names every skill: class bonuses from different sources stack (Graham, 14 Dec)", /const keys = Object\.keys\(actor\.system\?\.skills \?\? \{\}\);/.test(W) && !/!sk\?\.isClassSkill/.test(W));
 ok("W11 row 15 applies Stunned 1 through the core's valued conditions (live, 14 Dec)", /applyConditionTagsTo\(actor, \[\{ key: "stunned", label: "Stunned", value: 1 \}\]\)/.test(W) && !/toggleStatusEffect/.test(W));
 equal("W12 Wild Psion's reason has no full stop of its own (the core adds one; live, 14 Dec)", R.WILD_PSION_REASON.endsWith("."), false);
 ok("W10 the entry script requires core 3.721.50 and wires the hooks", /REQUIRED_SYSTEM = "3\.721\.50"/.test(read("scripts/dreams-and-shadows.mjs"))

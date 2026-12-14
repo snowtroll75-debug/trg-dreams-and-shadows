@@ -218,8 +218,9 @@ async function surgeRow(actor, row, { pp }) {
     }
     case "allClassSkills": {
       const tens = (await roll("1d6")).total;
-      // ONLY THE SKILLS NOT ALREADY CLASS SKILLS: two class sources added two class bonuses (found live, 14 Dec 2026).
-      const keys = Object.entries(actor.system?.skills ?? {}).filter(([, sk]) => !sk?.isClassSkill).map(([k]) => k);
+      // EVERY SKILL, ONE MORE SOURCE: class bonuses from different sources stack (Graham, 14 Dec 2026), so a skill that
+      // is already a class skill gains this source's bonus as well.
+      const keys = Object.keys(actor.system?.skills ?? {});
       const [item] = await actor.createEmbeddedDocuments("Item", [{
         name: "Psychic Surge: every skill a class skill", type: "ability", img: "icons/svg/daze.svg",
         system: { description: "<p>All skills are class skills (Psychic Surge 13). Removed when the time runs out.</p>", category: "Class", active: true },
