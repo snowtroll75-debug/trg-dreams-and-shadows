@@ -218,7 +218,8 @@ async function surgeRow(actor, row, { pp }) {
     }
     case "allClassSkills": {
       const tens = (await roll("1d6")).total;
-      const keys = Object.keys(actor.system?.skills ?? {});
+      // ONLY THE SKILLS NOT ALREADY CLASS SKILLS: two class sources added two class bonuses (found live, 14 Dec 2026).
+      const keys = Object.entries(actor.system?.skills ?? {}).filter(([, sk]) => !sk?.isClassSkill).map(([k]) => k);
       const [item] = await actor.createEmbeddedDocuments("Item", [{
         name: "Psychic Surge: every skill a class skill", type: "ability", img: "icons/svg/daze.svg",
         system: { description: "<p>All skills are class skills (Psychic Surge 13). Removed when the time runs out.</p>", category: "Class", active: true },
@@ -267,7 +268,8 @@ async function allyBlast(actor) {
   const dc = h().levelDC(levelOf(actor));
   if (!chosen.length) {
     const out = await h().basicSaveHit({ caster: actor, target: actor, save: "will", dc, label: "Psychic Surge", formula: "3d10", type: "mental" });
-    await actor.toggleStatusEffect?.("stunned", { active: true });
+    // STUNNED 1, through the core's valued conditions (a status toggle asks for the value; found live 14 Dec 2026).
+    await h().applyConditionTagsTo(actor, [{ key: "stunned", label: "Stunned", value: 1 }]);
     lines.push(p(`No ally within 30 feet: ${out?.line ?? "you take the damage"}; you are <strong>Stunned 1</strong>.`));
     return lines;
   }
@@ -355,7 +357,8 @@ export function onPreUpdateActorB5(actor, changes, options) {
 async function enterAberrantShape(actor) {
   const tentacle = {
     name: "Aberrant Tentacle", type: "weapon", img: "icons/svg/pawprint.svg",
-    system: { natural: true, damage: "1d6", damageType: "mental", traits: "Agile, Finesse", attackMode: "melee", equipped: true, category: "Natural", description: "<p>Aberrant Shape: a tentacle natural attack using your Spellcraft bonus in place of your attack bonus.</p>" },
+    // UNARMED CATEGORY, BRAWLING GROUP: the shape the core keeps natural attacks in, which every character is proficient with (found live, 14 Dec 2026: "Natural" read as non-proficient, −4).
+    system: { natural: true, damage: "1d6", damageType: "mental", traits: "Agile, Finesse", attackMode: "melee", equipped: true, category: "Unarmed", group: "Brawling", size: "medium", hands: 0, fumbleDC: 5, description: "<p>Aberrant Shape: a tentacle natural attack using your Spellcraft bonus in place of your attack bonus.</p>" },
     flags: { [SYSTEM_ID]: { attackBase: "spellcraft" }, [MODULE_ID]: { b5Source: ABERRANT_KEY } }
   };
   await actor.createEmbeddedDocuments("Item", [{ ...tentacle }, { ...tentacle, name: "Aberrant Tentacle (second)" }]);
@@ -553,7 +556,7 @@ async function metamorphosis(actor, spell) {
   const type = choice === "Claw" ? "slashing" : "piercing";
   await actor.createEmbeddedDocuments("Item", [{
     name: `Metamorphosis ${choice}`, type: "weapon", img: "icons/svg/pawprint.svg",
-    system: { natural: true, damage: "1d6", damageType: type, attackMode: "melee", equipped: true, category: "Natural", size: "medium", description: "<p>Metamorphosis: Spellcraft to hit, Charisma to damage, 10 minutes.</p>" },
+    system: { natural: true, damage: "1d6", damageType: type, attackMode: "melee", equipped: true, category: "Unarmed", group: "Brawling", size: "medium", hands: 0, fumbleDC: 5, description: "<p>Metamorphosis: Spellcraft to hit, Charisma to damage, 10 minutes.</p>" },
     flags: { [SYSTEM_ID]: { attackBase: "spellcraft", damageAbility: "charisma" }, [MODULE_ID]: { b5Expires: worldTime() + 600, b5Source: "metamorphosis" } }
   }]);
   return card(actor, "Metamorphosis", [p(`A medium <strong>${choice.toLowerCase()}</strong> (1d6 ${type}) for 10 minutes: Spellcraft to hit, Charisma to damage.`)]);
@@ -634,14 +637,41 @@ async function uncontrolledDraw(actor, slot, tradition) {
   ], { gmOnly: true });
 }
 
+/**
+ * The Nightblade's 1st-level pick: "any one PP 1 Nightblade Specialist Spell",
+ * from this module's spells pack (the core's spell chooser reads only the
+ * core's pack, and leaves specialist spells out; found live, 14 Dec 2026).
+ * Pressing again replaces the pick.
+ */
+async function pickNightbladeSpecialist(actor, item) {
+  const pack = globalThis.game.packs.get(`${MODULE_ID}.ds-spells`);
+  if (!pack) return warn("Specialist Spells: the Dreams & Shadows spells pack is missing.");
+  const index = Array.from(await pack.getIndex());
+  const previous = Array.from(actor.items ?? []).filter((i) => i.type === "spell" && i.getFlag?.(MODULE_ID, "nightbladeFirstPick"));
+  const known = new Set(Array.from(actor.items ?? []).filter((i) => i.type === "spell" && !previous.includes(i)).map((i) => i.name));
+  const options = index.filter((e) => NIGHTBLADE_PP1.includes(e.name) && !known.has(e.name)).sort((a, b) => a.name.localeCompare(b.name));
+  if (!options.length) return warn("Specialist Spells: no PP 1 Nightblade specialist spell is left to choose.");
+  const id = await h().chooseFromList("Specialist Spells", "Your 1st-level Nightblade specialist spell (PP 1):", options.map((e) => [e._id, e.name]));
+  if (!id) return false;
+  const doc = await pack.getDocument(id);
+  const data = doc.toObject();
+  delete data._id;
+  foundry.utils.setProperty(data, `flags.${SYSTEM_ID}.grantedBy`, { sourceId: item.id, sourceName: item.name, requested: doc.name });
+  foundry.utils.setProperty(data, `flags.${MODULE_ID}.nightbladeFirstPick`, true);
+  if (previous.length) await actor.deleteEmbeddedDocuments("Item", previous.map((i) => i.id));
+  await actor.createEmbeddedDocuments("Item", [data]);
+  await card(actor, "Specialist Spells", [p(`<strong>${esc(doc.name)}</strong> added${previous.length ? ` in place of ${esc(previous.map((x) => x.name).join(", "))}` : ""}. Further Nightblade Specialist Spells come through the Specialist Spell feat.`)]);
+  return true;
+}
+
 export const B5_AUTOMATIONS = Object.freeze({
+  // THE NIGHTBLADE'S (core D15): Echoes of Steel's Warmage has an ability of the same name.
   "specialist spells": {
+    sourceClass: "Nightblade",
     hint: "Choose your PP 1 Nightblade Specialist Spell (once).",
     async use(actor, item) {
       if (String(item?.system?.sourceClass ?? "") !== "Nightblade") { globalThis.ui?.notifications?.info(`${item?.name}: nothing to choose here.`); return false; }
-      const have = Array.from(actor.items ?? []).some((i) => i.type === "spell" && NIGHTBLADE_PP1.includes(i.name) && i.getFlag?.(SYSTEM_ID, "backgroundSpell"));
-      if (have) { globalThis.ui?.notifications?.info("Your 1st-level Nightblade Specialist Spell is already chosen."); return false; }
-      return h().chooseSpell(actor, item, { names: [...NIGHTBLADE_PP1], note: "Your 1st-level Nightblade Specialist Spell." });
+      return pickNightbladeSpecialist(actor, item);
     }
   },
   "uncontrolled repertoire": {

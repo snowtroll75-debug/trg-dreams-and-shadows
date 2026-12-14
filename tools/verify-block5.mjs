@@ -178,6 +178,7 @@ equal("P19 Focused Recovery's window (reading 6)", [
   R.focusedRecoveryQualifies(rec, { inCombat: true, round: 5, myTurnIndex: 3 }), R.focusedRecoveryQualifies(rec, { inCombat: true, round: 6, myTurnIndex: 0 }),
   R.focusedRecoveryQualifies({ ...rec, round: null }, { time: 150 }), R.focusedRecoveryQualifies({ ...rec, round: null }, { time: 170 }), R.focusedRecoveryQualifies({ ...rec, pp: 1 }, { inCombat: true, round: 4 })],
   [true, true, false, false, true, false, false]);
+equal("P19b a cast outside combat keeps its minute when a combat has started since (live, 14 Dec)", [R.focusedRecoveryQualifies({ pp: 2, round: null, turnIndex: null, time: 122 }, { inCombat: true, round: 2, time: 130 }), R.focusedRecoveryQualifies({ pp: 2, round: null, turnIndex: null, time: 122 }, { inCombat: true, round: 2, time: 190 })], [true, false]);
 equal("P20 Focused Recovery's ladder", ["critical", "heroic", "success", "partial", "failure", "fumble", "blunder"].map((d) => R.focusedRecoveryResult(d, 7)),
   [{ regain: 3, damage: 0 }, { regain: 3, damage: 0 }, { regain: 1, damage: 0 }, { regain: 0, damage: 0 }, { regain: 0, damage: 0 }, { regain: 0, damage: 7 }, { regain: 0, damage: 7 }]);
 equal("P21 a qualifying cast: Ethereal, PP 2+, a success", [R.qualifyingEtherealCast({ traditions: ["ethereal"], degree: "success", totalPP: 2 }), R.qualifyingEtherealCast({ traditions: ["arcane"], degree: "success", totalPP: 4 }), R.qualifyingEtherealCast({ traditions: ["ethereal"], degree: "partial", totalPP: 4 }), R.qualifyingEtherealCast({ traditions: ["ethereal"], degree: "critical", totalPP: 1 })], [true, false, false, false]);
@@ -195,6 +196,11 @@ ok("W6 Wild Specialist replaces yesterday's spell", /wildSpecialist"\)\)\.map\(\
 ok("W7 Uncontrolled Repertoire: the GM grants or draws again", /"ur-grant"/.test(W) && /"ur-draw"/.test(W) && /globalThis\.game\.user\.isGM/.test(W));
 ok("W8 granted spells do not count against the repertoire (grantedBy, not repertoirePick)", /grantedBy/.test(W) && !/repertoirePick/.test(W));
 ok("W9 Malicious Shadow becomes Eldritch Arts' spell only when that module is active", /game\.modules\.get\(ext\.module\)\?\.active/.test(W));
+ok("W13 the tentacles and Metamorphosis' weapon are Unarmed, Brawling: proficient for every character (live, 14 Dec)", (W.match(/category: "Unarmed", group: "Brawling"/g) ?? []).length === 2 && !/category: "Natural"/.test(W));
+ok("W14 the Nightblade's pick reads this module's spells pack, PP 1 Nightblade spells only (live, 14 Dec)", /game\.packs\.get\(`\$\{MODULE_ID\}\.ds-spells`\)/.test(W) && /NIGHTBLADE_PP1\.includes\(e\.name\) && !known\.has\(e\.name\)/.test(W) && !/h\(\)\.chooseSpell/.test(W));
+ok("W15 row 13 adds only the skills not yet class skills (no second class bonus; live, 14 Dec)", /filter\(\(\[, sk\]\) => !sk\?\.isClassSkill\)/.test(W));
+ok("W11 row 15 applies Stunned 1 through the core's valued conditions (live, 14 Dec)", /applyConditionTagsTo\(actor, \[\{ key: "stunned", label: "Stunned", value: 1 \}\]\)/.test(W) && !/toggleStatusEffect/.test(W));
+equal("W12 Wild Psion's reason has no full stop of its own (the core adds one; live, 14 Dec)", R.WILD_PSION_REASON.endsWith("."), false);
 ok("W10 the entry script requires core 3.721.50 and wires the hooks", /REQUIRED_SYSTEM = "3\.721\.50"/.test(read("scripts/dreams-and-shadows.mjs"))
   && ["trgPrimeSpellSettled", "trgPrimeTurnEnded", "updateCombat", "preUpdateActor", "updateActor", "createItem"].every((hk) => new RegExp(`Hooks\\.on\\("${hk}"[^\\n]*B5|Hooks\\.on\\("${hk}", \\([^)]*\\) => \\{ on[A-Za-z]*B5`).test(read("scripts/dreams-and-shadows.mjs"))));
 
@@ -214,6 +220,7 @@ ok("W10 the entry script requires core 3.721.50 and wires the hooks", /REQUIRED_
   equal("G4 the registers", ["registerSpecialistAccess", "registerResonanceSuppressor", "registerCastCostModifier", "registerCastRefusal"].map((n) => of(n).map((c) => c[1])),
     [["ds-awakening-spells"], ["ds-wild-psion"], ["ds-psychic-surge"], ["ds-aberrant-shape"]]);
   ok("G5 Chaotic Thoughts is a check reaction (after)", of("registerCheckReaction").some((c) => c[1] === "ds-chaotic-thoughts" && typeof c[2].after === "function"));
+  ok("G6b the Nightblade's Specialist Spells declares its class (core D15; the Warmage has the same name; live, 14 Dec)", of("registerFeatAutomation").some((c) => c[1] === "specialist spells" && c[2].sourceClass === "Nightblade"));
   ok("G6 the Use buttons", ["specialist spells", "uncontrolled repertoire", "aberrant shape"].every((n) => of("registerFeatAutomation").some((c) => c[1] === n && typeof c[2].use === "function")));
 }
 

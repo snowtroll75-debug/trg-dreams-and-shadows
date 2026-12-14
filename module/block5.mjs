@@ -36,7 +36,8 @@ export function wildPsionReplaces({ hasWildPsion = false, trigger = "", pp = 0, 
   return Boolean(hasWildPsion) && trigger === "chaos" && Number(pp) >= 2 && Boolean(mindweaver);
 }
 
-export const WILD_PSION_REASON = "Wild Psion: a Psychic Surge replaces the Resonance event.";
+// No full stop: the core's card ends the reason with its own (found live, 14 Dec 2026).
+export const WILD_PSION_REASON = "Wild Psion: a Psychic Surge replaces the Resonance event";
 
 /**
  * What one Psychic Surge resolves to, given the d20 and (for 20) the two
@@ -251,7 +252,8 @@ export function awakeningOpens(spellAwakening, actorAwakenings = []) {
  */
 export function focusedRecoveryQualifies(record, { inCombat = false, round = 0, turnIndex = 0, myTurnIndex = 0, time = 0 } = {}) {
   if (!record || Number(record.pp) < 2) return false;
-  if (inCombat && Number.isFinite(Number(record.round))) {
+  // A RECORD MADE OUTSIDE COMBAT has no round (null, which Number() reads as 0; found live, 14 Dec 2026): it keeps the minute.
+  if (inCombat && record.round !== null && record.round !== undefined && Number.isFinite(Number(record.round))) {
     const r = Number(record.round);
     if (r === round) return true;
     return r === round - 1 && Number(record.turnIndex) >= Number(myTurnIndex);

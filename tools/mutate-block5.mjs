@@ -14,6 +14,13 @@ const S = path.join(ROOT, "scripts/dreams-and-shadows.mjs");
 const T = path.join(ROOT, "module/block5-text.mjs");
 /** Content mutations rebuild the packs' source before the check. */
 const MUTATIONS = [
+  [W, "row 13 doubles the class bonus", ".filter(([, sk]) => !sk?.isClassSkill).map(([k]) => k);", ".map(([k]) => k);"],
+  [W, "the pick offers every spell in the pack", "index.filter((e) => NIGHTBLADE_PP1.includes(e.name) && !known.has(e.name))", "index.filter((e) => !known.has(e.name))"],
+  [W, "the Nightblade's entry undeclared", "    sourceClass: \"Nightblade\",\n", ""],
+  [R, "a record without a round read as round 0", "if (inCombat && record.round !== null && record.round !== undefined && Number.isFinite(Number(record.round))) {", "if (inCombat && Number.isFinite(Number(record.round))) {"],
+  [W, "the tentacles non-proficient", "traits: \"Agile, Finesse\", attackMode: \"melee\", equipped: true, category: \"Unarmed\"", "traits: \"Agile, Finesse\", attackMode: \"melee\", equipped: true, category: \"Natural\""],
+  [W, "row 15 toggles a status", "await h().applyConditionTagsTo(actor, [{ key: \"stunned\", label: \"Stunned\", value: 1 }]);", "await actor.toggleStatusEffect?.(\"stunned\", { active: true });"],
+  [R, "the reason ends with a full stop", "replaces the Resonance event\";", "replaces the Resonance event.\";"],
   [R, "an innate spell is a Mindweaver spell", "return Boolean(hasMindweaver) && !innate && !itemCast", "return Boolean(hasMindweaver) && !itemCast"],
   [R, "an item cast is a Mindweaver spell", "&& !innate && !itemCast && !ritual", "&& !innate && !ritual"],
   [R, "Wild Psion on any Resonance", "&& trigger === \"chaos\" &&", "&&"],
@@ -57,7 +64,7 @@ const MUTATIONS = [
   [W, "Third Eye switches the Perception bonus too", "e.getFlag?.(SYSTEM_ID, \"thirdEye\") && e.disabled === works", "e.disabled === works"],
   [W, "Metamorphosis on Strength", "attackBase: \"spellcraft\", damageAbility: \"charisma\"", "attackBase: \"spellcraft\""],
   [W, "Wild Specialist keeps yesterday's spell", "  if (old.length) await actor.deleteEmbeddedDocuments(\"Item\", old);\n", ""],
-  [W, "granted spells count as repertoire picks", "flags.${SYSTEM_ID}.grantedBy`", "flags.${SYSTEM_ID}.repertoirePick`"],
+  [W, "granted spells count as repertoire picks", "flags.${SYSTEM_ID}.grantedBy`, { sourceId: source.id", "flags.${SYSTEM_ID}.repertoirePick`, { sourceId: source.id"],
   [W, "Malicious Shadow swapped without Eldritch Arts", "if (!ext || !globalThis.game.modules.get(ext.module)?.active) return;", "if (!ext) return;"],
   [W, "the Mindweaver gets martial weapons", "weaponCategories: [\"Simple\"], weaponNames: [],\n      weaponRules: [],\n      deityWeapons: false\n    }\n  }\n});\n\n/** Undying", "weaponCategories: [\"Simple\", \"Martial\"], weaponNames: [],\n      weaponRules: [],\n      deityWeapons: false\n    }\n  }\n});\n\n/** Undying"],
   [W, "Undying +3 HP", "perLevel: 2 });", "perLevel: 3 });"],

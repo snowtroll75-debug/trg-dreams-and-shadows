@@ -135,3 +135,77 @@ Fixes 1 and 2 change the *Classes* and *Abilities* compendiums, so they need one
 ### Observations, no change
 
 - Mage Armour's Casting Conditions prompt also offers Eldritch Arts' Spell Trickery, as it should.
+
+## Block 5 — 14 December 2026: the Mindweaver, its Awakenings and the specialist spells (0.6.0 on core 3.721.50)
+
+Test world, GM "Testing Dude". The world was snapshotted first and restored exactly afterwards: 19 actors, 11 tokens and 3,254 messages as before; world time 122; paused. "Chaos results" was turned on for the Wild Psion test and turned off again. The seven ZZ D5 test characters were deleted.
+
+**Passed:**
+- **Building a Mindweaver:** the class grants Silent Caster, Focused Recovery and Psychic Awakening. Psychic Awakening's Use offers the five Awakenings, and the chosen one brings its class skill, spells and ability.
+- **Undying:**
+  - The table override works (PP 3 a level, BAB/BDB/BSB Secondary) and the Caster Level stays full.
+  - It adds +2 HP, and the Mindweaver is proficient with a martial Scimitar.
+  - The Charisma tick box is offered unticked at +3 (Charisma 3 − Strength 0). Ticked, it added +3 to Athletics and spent 1 PP.
+  - Durability added Base Natural DR 1.
+- **Illuminated:**
+  - Third Eye gives +1 class Perception.
+  - Cannot be flanked: true, then false while Stunned, then true again.
+  - Precognition added +10 Initiative (Charisma 2 × 5).
+- **Sensitive:** +1 Sense Motive; Detect Aura granted innate; Emotional Sense granted.
+- **Outlander:**
+  - At 0 PP the shape starts: +1 Strength/Dexterity/Constitution, Base DR 2, two tentacles.
+  - Non-innate casting is refused with the shape's message.
+  - A tentacle Strike used Spellcraft (+4) in place of the attack bonus.
+  - At 1 PP during its own turn the dismiss card appears, and the shape ends at the end of the next turn (round 2).
+  - The Dismiss button ends it at once.
+  - Metamorphosis asks claw or bite; the claw's damage added Charisma (+3) with Strength at −1.
+- **Wilder:**
+  - **Wild Specialist:** daily preparation granted a random core PP 1 specialist spell, and replaced it the next time.
+  - **Uncontrolled Repertoire:** rolled ethereal at PP 0. "Draw again" redrew and "Grant" added Forbidding Ward (not a repertoire pick). The next Use moved on to the PP 2 slot.
+  - **Wild Psion:** a forced Chaos result on Fear (PP 2) replaced the Resonance event and rolled the surge.
+  - **Surge rows checked:**
+    - 2: healed as Self Healing at PP 6, 4d8.
+    - 4: +2 status DR.
+    - 8: Fast Healing 5.
+    - 9: PP 2 → 6.
+    - 10: 7 mental damage.
+    - 11: Disadvantage offered on Acrobatics.
+    - 13: every skill a class skill.
+    - 16: Charisma +1.
+    - 18: +1d4 PP on the next cast; 3 PP were paid for a 2 PP spell.
+    - 20: rolled twice, and a further 20 gave one Resonance event.
+  - **Chaotic Thoughts:**
+    - Advantage on the Will save against Psychic Crush.
+    - On the Critical it asked to spend 1 PP (4 → 3).
+    - The caster then saved against 1d6 mental.
+  - **Focused Recovery:** refused without a qualifying cast. After a Fear cast, a Critical regained 1 PP (half of 2) and spent its one daily use.
+- **Spells:**
+  - **Cerebral Blast:** 30-foot cone; 22 mental on a Failure; pushed 10 feet and Prone.
+  - **Enfeeble:** a Fumble rolled a deadly Essence critical.
+  - **Psychic Crush:** the ladder applied and it was sustained.
+  - **Mental Thrust:** an attack for 2d10 mental.
+  - **Transfer:** moved 12 HP of damage.
+  - **Conjure Shadow:** the card linked Fiends & Fables' Shadow.
+  - **Body:** +1 Dexterity, chosen at the cast.
+- **The Nightblade's Specialist Spells:** offers Compelling Question, Consume Light, Shadow Spy and Silent Combat; Consume Light was added.
+- **Malicious Shadow:** became Eldritch Arts' spell with the Hex trait removed, tagged Nightblade.
+- **The Warmage (Echoes of Steel):** still offered its own four spells.
+
+### Defects found and fixed (installed during the test)
+
+- **Core D14:** a cast cost modifier could only take PP off, so surge row 18 (+1d4 PP) did nothing. A positive `ppDelta` now adds to the price.
+- **Core D15:** Echoes of Steel's Warmage and the Nightblade both have "Specialist Spells". The second registration silently replaced the first, so the Nightblade was offered Warmage spells. Same-named Use buttons are now kept and picked by the item's class; the Nightblade's entry declares it.
+- **Core (D12's wording):** Body's prompt asked "Which saving throw?" with "Protect". It now asks "Which ability score?".
+- **Module:**
+  - The Nightblade's pick used the core spell chooser, which reads only the core's pack and leaves out specialist spells. It now reads Dreams & Shadows' Spells pack.
+  - The tentacles and Metamorphosis' weapon were category "Natural", which read as non-proficient (−4). They are now Unarmed/Brawling, like every natural attack.
+  - Surge row 15 applied Stunned through a status toggle, which opened a value dialog. It now applies Stunned 1 directly.
+  - Focused Recovery refused a cast made outside combat once a combat was running: a missing round read as round 0.
+  - Surge row 13 declared skills that were already class skills, which gave a second +2. It now adds only the others.
+  - Wild Psion's reason ended with a doubled full stop.
+
+### Observations, no change
+
+- **Proficiency source label:** the Undying's martial weapons appear under "Mindweaver: Simple, Martial weapons" rather than under Undying Training.
+- **Surge row 18's card:** it says "2 PP spent" while 3 were paid. The surcharge line beside it shows the +1.
+- **Class bonus stacking:** a class skill declared by a feature onto a skill that is already a class skill stacks a second class bonus (core). Row 13 now avoids it; Graham may want the core to treat the class bonus as one.

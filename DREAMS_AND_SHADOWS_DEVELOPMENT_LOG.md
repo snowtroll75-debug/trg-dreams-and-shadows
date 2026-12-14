@@ -76,7 +76,7 @@ Graham's rulings on `DREAMS_AND_SHADOWS_UNRESOLVED.md` U1–U8, then Block 1 (Ch
 - **Module 0.4.0:** two classes in the new `ds-classes` pack; nine class abilities in `ds-abilities`. Four abilities are declarations the core reads; the rest are offers in `module/block3-workflow.mjs`.
 - **Not printed, not invented:** ability levels (all granted at 1st) and class wealth (none set). Both are for Graham to rule.
 - **Harness:** `tools/verify-block3.mjs` (124 checks), `tools/mutate-block3.mjs` (67 of 67 caught). verify-block1 now 770 checks.
-- **Not yet done:** install and live test (needs Graham's go-ahead). Nothing is pushed.
+- **Installed and live tested, 14 December 2026** (Graham: "Yes, please install and then live test"). Nine defects were found and fixed during the test, three of them in the core (D14, D15, Body's prompt); see the test report. The world was restored exactly. Nothing is pushed; core 3.721.50 is not merged.
 
 ## Block 3, continued — 13 December 2026: installed and live-tested
 
@@ -94,7 +94,7 @@ Graham's rulings on `DREAMS_AND_SHADOWS_UNRESOLVED.md` U1–U8, then Block 1 (Ch
 - **Module 0.5.0:** two classes added to `ds-classes`; seven class abilities in `ds-abilities`. Five abilities are declarations the core reads; Silent Caster's option, Current Obsession and the General bonus feats are in `module/block4-workflow.mjs`.
 - **Not printed, not invented:** ability levels (all at 1st) and class wealth (none set).
 - **Harness:** `tools/verify-block4.mjs` (86 checks), `tools/mutate-block4.mjs` (43 of 43 caught). verify-block3 re-scoped to its own two classes; verify-block1 now 793.
-- **Not yet done:** install and live test (needs Graham's go-ahead). Nothing is pushed.
+- **Installed and live tested, 14 December 2026** (Graham: "Yes, please install and then live test"). Nine defects were found and fixed during the test, three of them in the core (D14, D15, Body's prompt); see the test report. The world was restored exactly. Nothing is pushed; core 3.721.50 is not merged.
 
 ## Block 4, continued — 13 December 2026: installed and live-tested
 
@@ -110,4 +110,4 @@ Graham's rulings on `DREAMS_AND_SHADOWS_UNRESOLVED.md` U1–U8, then Block 1 (Ch
 - **Module 0.6.0:** the Mindweaver in `ds-classes`; sixteen abilities in `ds-abilities`; a new `ds-spells` pack (26 spells). `module/block5.mjs` (pure) and `module/block5-workflow.mjs`; `module/block5-text.mjs` generated from the book.
 - **Corrections to the audit** (§9): Inner Voice is a Sensitive spell; four Nightblade spells are PP 1, not five; D12 and D13 added; five spells built lower than graded, as cards.
 - **Harness:** `tools/verify-block5.mjs` (109 checks), `tools/mutate-block5.mjs` (72 of 72 caught). verify-block1 and verify-block4 re-scoped for the new class, pack and registrations.
-- **Not yet done:** install and live test (needs Graham's go-ahead). Nothing is pushed.
+- **Installed and live tested, 14 December 2026** (Graham: "Yes, please install and then live test"). Nine defects were found and fixed during the test, three of them in the core (D14, D15, Body's prompt); see the test report. The world was restored exactly. Nothing is pushed; core 3.721.50 is not merged.
