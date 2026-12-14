@@ -111,3 +111,12 @@ Graham's rulings on `DREAMS_AND_SHADOWS_UNRESOLVED.md` U1–U8, then Block 1 (Ch
 - **Corrections to the audit** (§9): Inner Voice is a Sensitive spell; four Nightblade spells are PP 1, not five; D12 and D13 added; five spells built lower than graded, as cards.
 - **Harness:** `tools/verify-block5.mjs` (109 checks), `tools/mutate-block5.mjs` (72 of 72 caught). verify-block1 and verify-block4 re-scoped for the new class, pack and registrations.
 - **Installed and live tested, 14 December 2026** (Graham: "Yes, please install and then live test"). Nine defects were found and fixed during the test, three of them in the core (D14, D15, Body's prompt); see the test report. The world was restored exactly. Nothing is pushed; core 3.721.50 is not merged.
+
+## Block 6 — 14 December 2026: the racial feats (Chapter 5)
+
+- **Rulings:** "Go with your recommendations for all" — Q1–Q6, seams C1–C9 and the readings (`docs/blocks/BLOCK6_AUDIT.md` §7).
+- **Core:** branch `fix/ds-block6-seams` from `main` (3.721.52), version 3.721.53, R-0114: C1–C9. Not merged or published.
+- **Module 0.7.0:** 72 racial feats in `ds-feats` (Shattered Mind as rewritten, A5); Bite (Goblin) and Talons (Corveth) in `ds-companions`. `module/block6.mjs` (pure), `module/block6-workflow.mjs`, `module/block6-data.mjs`; Block 1's Jury-Rig, Goblin Defiance, Lucid Awakening, Establish Cover and Find the Seam read the feats that change them.
+- **Harness:** `tools/verify-block6.mjs` (72 checks), `tools/mutate-block6.mjs` (41 of 41 caught). verify-block1 (A4, D17) and verify-block5 (W10, M1) re-scoped; the mutants' core requirement re-anchored.
+- Not installed, not live tested, nothing pushed.
+
