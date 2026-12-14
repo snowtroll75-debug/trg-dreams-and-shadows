@@ -1,0 +1,70 @@
+name: Publish Foundry Module
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Identify module version
+        id: version
+        shell: bash
+        run: |
+          version=$(node -p "JSON.parse(require('fs').readFileSync('module.json', 'utf8')).version")
+          echo "tag=v${version}" >> "$GITHUB_OUTPUT"
+      - name: Check release doesn't already exist
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.version.outputs.tag }}
+        run: |
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            echo "Release $TAG already exists; no changes published."
+            echo "skip=true" >> "$GITHUB_ENV"
+          fi
+      - name: Check manifest links match the version
+        if: env.skip != 'true'
+        env:
+          TAG: ${{ steps.version.outputs.tag }}
+        run: |
+          node -e "
+            const m = JSON.parse(require('fs').readFileSync('module.json', 'utf8'));
+            const tag = process.env.TAG;
+            if (m.id !== 'trg-dreams-and-shadows') { console.error('id is ' + m.id); process.exit(1); }
+            if (!m.manifest || !m.manifest.endsWith('/main/module.json')) { console.error('manifest link missing or wrong'); process.exit(1); }
+            if (!m.download || !m.download.includes('/releases/download/' + tag + '/trg-dreams-and-shadows.zip')) { console.error('download link does not name ' + tag); process.exit(1); }
+          "
+      - name: Build installable ZIP
+        if: env.skip != 'true'
+        run: |
+          mkdir -p dist
+          cp module.json dist/
+          for f in README.md CHANGELOG.md; do
+            if [ -f "$f" ]; then cp "$f" dist/; fi
+          done
+          for dir in lang module packs scripts styles templates assets; do
+            if [ -d "$dir" ]; then cp -a "$dir" dist/; fi
+          done
+          cd dist
+          zip -qr ../trg-dreams-and-shadows.zip .
+          cd ..
+          unzip -p trg-dreams-and-shadows.zip module.json | node -e "let s='';process.stdin.on('data',b=>s+=b).on('end',()=>{const m=JSON.parse(s);if(m.id!=='trg-dreams-and-shadows')process.exit(1);})"
+      - name: Create tagged GitHub release
+        if: env.skip != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.version.outputs.tag }}
+        run: |
+          MIN=$(node -p "JSON.parse(require('fs').readFileSync('module.json', 'utf8')).relationships.systems[0].compatibility.minimum")
+          gh release create "$TAG" trg-dreams-and-shadows.zip --target "$GITHUB_SHA" --title "$TAG" --notes "TRG Prime: Dreams & Shadows module $TAG. Requires TRG Prime system $MIN or later."
+      - uses: actions/upload-artifact@v4
+        if: env.skip != 'true'
+        with:
+          name: trg-dreams-and-shadows-package
+          path: trg-dreams-and-shadows.zip

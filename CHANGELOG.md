@@ -1,5 +1,10 @@
 # Changelog
 
+## Publishing — 14 December 2026
+
+- The module is on GitHub (`snowtroll75-debug/trg-dreams-and-shadows`) and publishes like the other rulebooks: a push to `main` builds the zip and creates release `v<version>` unless it already exists (`.github/workflows/release.yml`). `module.json` names its manifest (`main/module.json`) and the version's download. 0.6.1 was the first release there.
+- `tools/verify-release-links.mjs` checks the links name the version before a push.
+
 ## 0.6.1 — 14 December 2026: the compendiums in one folder
 
 Needs TRG Prime 3.721.50. No content changes.

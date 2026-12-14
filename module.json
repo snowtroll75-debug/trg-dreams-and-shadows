@@ -176,5 +176,7 @@
     "trg-prime": {
       "sourcebook": "Dreams & Shadows"
     }
-  }
+  },
+  "manifest": "https://raw.githubusercontent.com/snowtroll75-debug/trg-dreams-and-shadows/main/module.json",
+  "download": "https://github.com/snowtroll75-debug/trg-dreams-and-shadows/releases/download/v0.6.1/trg-dreams-and-shadows.zip"
 }
