@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.7.0 — 14 December 2026: Block 6, the racial feats (Chapter 5)
+
+Needs TRG Prime 3.721.53. Audit and Graham's rulings: `docs/blocks/BLOCK6_AUDIT.md`. Notes: `docs/releases/0.7.0.md`.
+
+- **All 72 racial feats** in *Feats* (category Racial); Shattered Mind as Graham rewrote it (A5). **Bite (Goblin)** and **Talons (Corveth)** in *Companions*.
+- **Automatic:** the bonuses, Advantage and stance rows; Softwing Landing's quarter fall and Free Faller's 20 feet; Memory Palace; Sovereign of the Veil's Hidden stance; Pack Hunter's flanking animals; Lucky Cat's Conviction; the innate spells; Claw Mastery, Scuttle!, Veil Piercer; Versatile Claws' and Skyborn's speeds; Good Enough!, Spiteful Defiance, Fortress of Self, Borrowed Identity and Oneiric Wayfinder on Block 1's abilities; five skill substitutions.
+- **Offered:** Crackcrawler, Roost Consensus, Nightmare Hunter, Unconventional Mastery, Hard to Hold, Shattered Mind's reroll, Nine Lives (on the dying check), Umbral Interposition (a defence reaction), Blackwing Omen (at Initiative).
+- **Use buttons:** Forgot I Had This, Wingborn Glide, Pouncing Assault, Small Shadow, Big Surprise, Cat Nap, Adaptive Technique, Shadow's Witness, Shattered Mind.
+- Earlier suites re-scoped: verify-block1 A4 and D17 (the feats and companions packs now hold Block 6's too), verify-block5 W10 and M1, the mutants' core requirement.
+
 ## Publishing — 14 December 2026
 
 - The module is on GitHub (`snowtroll75-debug/trg-dreams-and-shadows`) and publishes like the other rulebooks: a push to `main` builds the zip and creates release `v<version>` unless it already exists (`.github/workflows/release.yml`). `module.json` names its manifest (`main/module.json`) and the version's download. 0.6.1 was the first release there.

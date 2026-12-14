@@ -1,0 +1,63 @@
+{
+  "_id": "FetpkrOjlHUKVO50",
+  "name": "Branch-Runner",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 5, Acrobatics 4 ranks",
+    "active": true,
+    "description": "<p><strong>ELF MOVEMENT</strong></p>\n<p><em>You move through the tangled branches and crowded undergrowth of the forest with a grace rarely seen among shorter-lived peoples.</em></p>\n<p><strong>Prerequisites</strong> Level 5, Acrobatics 4 ranks</p>\n<p>You may ignore the first 5 feet of movement penalties imposed by natural undergrowth or vegetation during each Stride.</p>\n<p>Furthermore, you gain a +2 racial bonus to Balance (Acrobatics) checks made while moving along natural branches, fallen trees or similarly narrow natural surfaces. This ability does not negate magical difficult terrain or other environmental hazards.</p>\n<p><em>Offered as a tick box on Balance: +2 racial bonus on natural branches, fallen trees and similar.</em></p>\n<p><em>By hand: the first 5 feet of natural undergrowth each Stride.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Elf",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Movement",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Branch-Runner",
+          "scope": "Balance (Acrobatics) along natural branches, fallen trees or similarly narrow natural surfaces",
+          "auto": false,
+          "when": {
+            "actions": [
+              "balance"
+            ]
+          },
+          "value": 2,
+          "type": "race"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!FetpkrOjlHUKVO50"
+}

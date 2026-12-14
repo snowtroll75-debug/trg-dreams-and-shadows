@@ -1,0 +1,45 @@
+{
+  "_id": "woiD062etrwFa2mN",
+  "name": "Forgot I Had This",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>GOBLIN HALFLING</strong></p>\n<p><em>You tend to collect random items and stash them in your pack for later use, you never know when you may need something.</em></p>\n<p><strong>Action</strong> 1 minute</p>\n<p><strong>Requirements</strong> you have access to a backpack, travelling pack or similar container containing your accumulated possessions.</p>\n<p>You rummage through your belongings before triumphantly producing something you picked up, traded for, borrowed, salvaged or otherwise acquired somewhere along your travels.</p>\n<p>Choose a mundane, non-magical item that could reasonably fit inside your pack. The item must have a listed value of no more than 10 gp × your Level and not be currency, gems, trade goods, magical equipment, special materials, alchemical items, poisons or similarly restricted goods.</p>\n<p>You may use Forgot I Had This multiple times, but the combined listed value of all items produced with this feat cannot exceed 10 gp × your Level between Daily Preparations.</p>\n<p><em>Use button (1 minute): choose a mundane item from the gear compendiums worth no more than 10 gp × your Level; currency, gems, trade goods, magic, special materials, alchemical items and poisons are not offered. The total produced is kept until your next daily preparation and cannot exceed 10 gp × your Level. Whether it would fit in your pack is the GM's call.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Goblin, Halfling",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!woiD062etrwFa2mN"
+}

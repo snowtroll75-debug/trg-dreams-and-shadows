@@ -1,0 +1,66 @@
+{
+  "_id": "BXF8egDCJaAcVvCv",
+  "name": "High Perch",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>CORVETH</strong></p>\n<p><em>Corveth learned long ago that most places make considerably more sense when viewed from above.</em></p>\n<p>When you are at least 10 feet above the area or creature you are observing and possess a reasonably unobstructed view, the racial bonus granted by Keen Eyes increases from +1 to +2.</p>\n<p>Furthermore, when you use Surveillance from such an elevated position, a normal 10-minute observation gains the one-step difficulty reduction normally granted by observing for 1 hour. Spending 1 hour does not reduce the difficulty a second time through this feat.</p>\n<p><em>Offered as a tick box on Perception: Keen Eyes' +1 becomes +2 when you are 10 feet or more above what you watch.</em></p>\n<p><em>By hand: a 10-minute Surveillance from such a perch counts as an hour's for its difficulty.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Corveth",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "High Perch",
+          "scope": "Visual Perception checks from at least 10 feet above what you observe (Keen Eyes +1 becomes +2)",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "subjects": [
+              "perception"
+            ]
+          },
+          "value": 2,
+          "type": "race"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!BXF8egDCJaAcVvCv"
+}

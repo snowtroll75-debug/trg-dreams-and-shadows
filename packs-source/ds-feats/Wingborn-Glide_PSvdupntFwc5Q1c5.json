@@ -1,0 +1,45 @@
+{
+  "_id": "PSvdupntFwc5Q1c5",
+  "name": "Wingborn Glide",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 5",
+    "active": true,
+    "description": "<p><strong>CORVETH MOVEMENT</strong></p>\n<p><em>Your wings have strengthened sufficiently to carry you across considerable distances, though you cannot yet truly climb into the air.</em></p>\n<p><strong>Prerequisites</strong> Level 5</p>\n<p><strong>Action</strong> 1 AP</p>\n<p><strong>Requirements</strong> you are airborne, your wings are free to move, and you are not Encumbered.</p>\n<p>You spread your wings and glide through the air. Move horizontally up to your Speed, but you must descend at least 5 feet for every 10 feet of horizontal movement.</p>\n<p>You cannot gain altitude or hover while Gliding. You may turn normally during the movement provided there is sufficient space for your wings.</p>\n<p>If you reach the ground during a Glide, you land safely and take no falling damage.</p>\n<p>You may begin a Glide whenever you deliberately leap from a sufficiently elevated position or when you would otherwise begin falling.</p>\n<p><em>Use button (1 AP): glide up to your Speed horizontally, descending 5 feet for every 10; you land safely, with no falling damage.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Corveth",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Movement",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!PSvdupntFwc5Q1c5"
+}

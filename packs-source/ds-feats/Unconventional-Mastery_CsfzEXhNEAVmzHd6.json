@@ -1,0 +1,45 @@
+{
+  "_id": "CsfzEXhNEAVmzHd6",
+  "name": "Unconventional Mastery",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 15, Adaptive Technique, five different skills with at least 8 ranks each",
+    "active": true,
+    "description": "<p><strong>HUMAN FOCUS</strong></p>\n<p><em>Your greatest accomplishments have come when experience, improvisation and instinct combined to produce a solution nobody else considered.</em></p>\n<p><strong>Prerequisites</strong> Level 15, Adaptive Technique, five different skills with at least 8 ranks each</p>\n<p><strong>Action</strong> R; <strong>Trigger</strong> You make a skill check using a skill in which you have at least 8 ranks.</p>\n<p>Before the result is determined, you may apply a +3-circumstance bonus to the triggering check.</p>\n<p>You must describe how your character applies an unconventional technique or combines knowledge from another discipline.</p>\n<p>This feat does not remove skill requirements or alter the normal consequences of the action.</p>\n<p><em>Offered on a skill check with a skill of 8 or more ranks (reaction, Focus): +3 circumstance, before the result. Describe the unconventional technique.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Human",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Focus",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!CsfzEXhNEAVmzHd6"
+}

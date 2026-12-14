@@ -1,0 +1,45 @@
+{
+  "_id": "YzGTQTu2f5qWwRtR",
+  "name": "Crackcrawler",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Zhulgrik Heritage",
+    "active": true,
+    "description": "<p><strong>GOBLIN</strong></p>\n<p><em>There are very few openings you consider too small. Most other creatures simply lack ambition.</em></p>\n<p><strong>Prerequisites</strong> Zhulgrik Heritage</p>\n<p>When Squeezing through a space suitable for a creature one size category smaller than you, you may move at your full Speed rather than half your Speed.</p>\n<p>Furthermore, if a Squeeze check is required and you Fumble, treat the result as a Failure instead.</p>\n<p><em>Applied automatically: a Fumble on a Squeeze check is treated as a Failure.</em></p>\n<p><em>By hand: Squeezing at your full Speed rather than half.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Goblin",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!YzGTQTu2f5qWwRtR"
+}

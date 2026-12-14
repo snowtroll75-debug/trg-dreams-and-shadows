@@ -1,0 +1,819 @@
+{
+ "feats": {
+  "A Face for Every Place": {
+   "heading": "A FACE FOR EVERY PLACE",
+   "traitsLine": "HUMAN",
+   "lines": [
+    "*Humans can be found almost everywhere, and you have learned how easily an ordinary face can become whatever those around it expect to see.*",
+    "You gain a +2 racial bonus to Establish Cover checks.",
+    "Furthermore, while acting under an identity that you have successfully established using Establish Cover, you also gain a +2 racial bonus to Mingle checks made in a gathering where that identity could reasonably belong.",
+    "This benefit does not help if your assumed identity is obviously inappropriate to the surroundings."
+   ]
+  },
+  "A Story Attached": {
+   "heading": "A STORY ATTACHED",
+   "traitsLine": "CORVETH",
+   "lines": [
+    "*An object without a history is merely a possession. You have learned how to find the question attached to almost anything.*",
+    "Whenever you successfully Study Target upon a creature, location or object, you gain a +2 racial bonus to Recall Knowledge checks made specifically to discover its history, provenance, previous ownership or significant past use while it remains one of your Studied Targets.",
+    "This feat does not reveal information that could not reasonably be discovered through the skill being used and does not replace Identify Power or other abilities required to analyse magical properties."
+   ]
+  },
+  "Adaptive Technique": {
+   "heading": "ADAPTIVE TECHNIQUE",
+   "traitsLine": "HUMAN CONCENTRATE",
+   "lines": [
+    "*Your willingness to abandon an unsuccessful approach often allows you to overcome obstacles that would defeat more rigidly trained individuals.*",
+    "**Prerequisites** Level 5, three different skills with at least 3 ranks each",
+    "**Action** 1 AP",
+    "Choose a skill in which you have at least 1 rank.",
+    "Until the end of your next turn, you may use a different approach to a task involving that skill, provided the GM agrees that the alternative method is plausible.",
+    "You gain a +2-circumstance bonus to your next check using the chosen skill, but only when attempting an action in a materially different way from your previous attempt.",
+    "You cannot use this feat to repeat an identical failed check, bypass skill requirements or substitute one skill for another without an appropriate action or rule."
+   ]
+  },
+  "Big Ears": {
+   "heading": "BIG EARS",
+   "traitsLine": "GOBLIN",
+   "lines": [
+    "*Goblin ears are not merely decorative. Yours are particularly impressive.*",
+    "You gain a +2 racial bonus to Perception checks that rely primarily upon hearing.",
+    "This bonus applies when attempting to notice or locate creatures, movement, speech, unusual sounds or other audible disturbances, but does not apply when hearing is only incidental to the check.",
+    "If a Perception check relies upon several senses at once, the bonus applies only if hearing is the primary means by which the information could be detected."
+   ]
+  },
+  "Blackwing Omen": {
+   "heading": "BLACKWING OMEN",
+   "traitsLine": "CORVETH",
+   "lines": [
+    "*The first warning is rarely a prophecy. It is the loose stone, the wrong silence, the hand that moves half a heartbeat too early.*",
+    "**Prerequisites** Corax Heritage, Level 5",
+    "Whenever Initiative is rolled, choose one creature or obvious source of danger that you can perceive.",
+    "Until the beginning of your second turn, you gain a +2 racial bonus to DB and saving throws against attacks and effects originating from that chosen source.",
+    "Blackwing Omen does not reveal a creature or hazard that you have failed to perceive."
+   ]
+  },
+  "Borrowed Identity": {
+   "heading": "BORROWED IDENTITY",
+   "traitsLine": "CORVETH",
+   "lines": [
+    "*A convincing disguise changes the face. A Corvi knows that the voice is what makes people believe it.*",
+    "**Prerequisites** Corvi Heritage, Deception 2 ranks",
+    "When using Establish Cover to impersonate a specific creature whose voice you have heard for long enough to reproduce with Mimicry, the action requires only 10 minutes rather than 1 hour.",
+    "Furthermore, your racial bonus from Mimicry applies to Bluff (Deception) checks made to maintain that identity whenever your imitation of the creature's voice is directly relevant.",
+    "Borrowed Identity cannot reproduce physical features, mannerisms or knowledge that you do not possess."
+   ]
+  },
+  "Borrowed Mannerisms": {
+   "heading": "BORROWED MANNERISMS",
+   "traitsLine": "MIRAKU",
+   "lines": [
+    "*Changing the face is easy. Learning when that face smiles, where its eyes wander and how its owner holds a cup requires rather more practice.*",
+    "**Prerequisites** Perfected Form",
+    "When using Fluid Form to reproduce a creature you possess as a Studied Target, you may also reproduce its ordinary posture, accent, habitual gestures and patterns of speech that you personally observed while studying it.",
+    "You gain a +2 racial bonus to Establish Cover when establishing a cover identity as that individual.",
+    "Furthermore, a creature does not gain an additional circumstance bonus to recognise your impersonation solely because it is casually familiar with the individual. Close friends, family members and others possessing intimate knowledge of the target may still gain an appropriate bonus at the GM's discretion.",
+    "Borrowed Mannerisms does not provide any of the target's memories, knowledge, passwords, relationships or information you did not personally observe."
+   ]
+  },
+  "Branch-Runner": {
+   "heading": "BRANCH-RUNNER",
+   "traitsLine": "ELF MOVEMENT",
+   "lines": [
+    "*You move through the tangled branches and crowded undergrowth of the forest with a grace rarely seen among shorter-lived peoples.*",
+    "**Prerequisites** Level 5, Acrobatics 4 ranks",
+    "You may ignore the first 5 feet of movement penalties imposed by natural undergrowth or vegetation during each Stride.",
+    "Furthermore, you gain a +2 racial bonus to Balance (Acrobatics) checks made while moving along natural branches, fallen trees or similarly narrow natural surfaces. This ability does not negate magical difficult terrain or other environmental hazards."
+   ]
+  },
+  "Cat Nap": {
+   "heading": "CAT NAP",
+   "traitsLine": "FELINARIS",
+   "lines": [
+    "*You can benefit from healing by taking a quick nap.*",
+    "**Frequency** 1/hour",
+    "You rest for 10 minutes and gain the benefits of an hour’s rest for the purposes of healing only."
+   ]
+  },
+  "Claw Mastery": {
+   "heading": "CLAW MASTERY",
+   "traitsLine": "FELINARIS",
+   "lines": [
+    "*Your claws are either sharper, longer, stronger or you simply know how to inflict damage with them.*",
+    "Your claws inflict an additional 2 points of base damage."
+   ]
+  },
+  "Crackcrawler": {
+   "heading": "CRACKCRAWLER",
+   "traitsLine": "GOBLIN",
+   "lines": [
+    "*There are very few openings you consider too small. Most other creatures simply lack ambition.*",
+    "**Prerequisites** Zhulgrik Heritage",
+    "When Squeezing through a space suitable for a creature one size category smaller than you, you may move at your full Speed rather than half your Speed.",
+    "Furthermore, if a Squeeze check is required and you Fumble, treat the result as a Failure instead."
+   ]
+  },
+  "Curio's Tale": {
+   "heading": "CURIO'S TALE",
+   "traitsLine": "CORVETH",
+   "lines": [
+    "*A scratch beside a hinge, a maker’s mark beneath the grime, a mismatched rivet—objects are rarely as silent as other people think.*",
+    "**Prerequisites** Pica Heritage",
+    "After examining a non-living object for at least 1 minute, you may use Curio Lore in place of Culture, Crafting or another appropriate Lore skill to Recall Knowledge about the object's purpose, approximate age, origin, construction or ordinary use.",
+    "On a Critical result, you also recognise whether the object has been deliberately altered, repaired or rebuilt, and may identify a concealed compartment or similar physical feature if evidence of it is present.",
+    "Curio's Tale does not reveal magical properties. Such properties must still be identified normally."
+   ]
+  },
+  "Dreamer's Memory": {
+   "heading": "DREAMER'S MEMORY",
+   "traitsLine": "SOMNARI",
+   "lines": [
+    "*Most dreams fade with waking. Yours remain clear enough to be examined like footprints left across the mind.*",
+    "Whenever you wake from an ordinary dream, Shared Dream or supernatural Dreamscape, you retain an unusually clear memory of what you personally experienced until your next daily preparations.",
+    "You gain a +2 racial bonus to Interpret Dream when analysing a dream that you personally experienced. You may accurately recount its sequence of events, obvious imagery and words that you consciously heard, but this does not reveal hidden details, forgotten information or meanings that were not apparent to you at the time."
+   ]
+  },
+  "Dreamspeech": {
+   "heading": "DREAMSPEECH",
+   "traitsLine": "SOMNARI",
+   "lines": [
+    "*Words are inventions of the waking world. Within a shared dream, meaning can arrive before language.*",
+    "Creatures participating in a Shared Dream that you created may understand one another's spoken communication even if they do not share a language.",
+    "Dreamspeech conveys only meaning that a participant deliberately expresses. It does not reveal thoughts or memories, translate written material, decipher codes or secret languages, or allow a creature to communicate concepts that it does not itself understand."
+   ]
+  },
+  "Dreams of Other Lives": {
+   "heading": "DREAMS OF OTHER LIVES",
+   "traitsLine": "RHEVANI",
+   "lines": [
+    "*Sometimes the stranger in your dream is not a stranger. Sometimes you simply have not been them for several centuries.*",
+    "When you begin an Interpret Dream action, you may expend Past-Life Echo and apply it to either Occultism or Dream Lore, provided that skill is otherwise eligible for Past-Life Echo.",
+    "When used in this way, the benefit of Past-Life Echo remains active for the entire Interpret Dream action, regardless of its normal duration.",
+    "Furthermore, on a Success or Critical result, you can identify whether a significant person, place, sensation or event appearing within the dream originates from a genuine memory of one of your former lives, where such a connection exists.",
+    "You do not automatically remember the complete event or gain information that the former incarnation did not possess. You merely recognise the imagery as memory rather than dream symbolism or external invention."
+   ]
+  },
+  "Dreaming Trance": {
+   "heading": "DREAMING TRANCE",
+   "traitsLine": "ELF",
+   "lines": [
+    "*Elves do not ordinarily sleep, but you have learned to loosen the discipline of your trance and allow your consciousness to wander where mortal dreamers go naturally.*",
+    "When entering your normal four-hour elven trance, you may choose to spend part or all of that time in a Dreaming Trance.",
+    "During this period, you may experience dreams and can be affected by supernatural phenomena that specifically interact with dreams or Dreamscapes. For rules that require a creature to be dreaming, you count as dreaming while in a Dreaming Trance. You do not count as sleeping for an effect that specifically requires a sleeping creature, and you remain trancing for all other purposes, retaining the normal benefits of Fey Blood.",
+    "You remember dreams experienced during your Dreaming Trance with exceptional clarity and gain a +2 racial bonus to Interpret Dream checks made to analyse them.",
+    "Dreaming Trance does not prevent you from gaining the normal benefits of your four-hour rest."
+   ]
+  },
+  "Dreamward": {
+   "heading": "DREAMWARD",
+   "traitsLine": "SOMNARI",
+   "lines": [
+    "*Sleep leaves most minds undefended. Yours has learned to bar the door behind it.*",
+    "**Prerequisites** Level 5",
+    "While you are asleep or personally present within a supernatural Dreamscape, the racial bonus granted by Oneiric Mind increases from +1 to +2 against effects with the Dream, Mental or Sleep trait.",
+    "This does not stack with another increase to the same racial bonus. If another Somnari ability already grants you a +2 racial bonus against the triggering effect, use the better applicable benefit rather than adding them together."
+   ]
+  },
+  "Echo of Lynxara": {
+   "heading": "ECHO OF LYNXARA",
+   "traitsLine": "FELINARIS",
+   "lines": [
+    "*You can summon a spectral feline to aid you in your time of need.*",
+    "**Prerequisites** Morasha heritage",
+    "You gain the Echo of Lynxara racial specialist spell (see chapter 8)."
+   ]
+  },
+  "Emotional Resonance": {
+   "heading": "EMOTIONAL RESONANCE",
+   "traitsLine": "SOMNARI",
+   "lines": [
+    "*Knowing that someone is afraid is useful. Knowing how to speak to the fear is a skill of its own.*",
+    "**Prerequisites** Sylari Heritage, Sense Motive 2 ranks",
+    "After Emotional Sense successfully identifies a creature's dominant emotion, you gain a +2-circumstance bonus to the first Deception, Diplomacy, Intimidate or Perform check you make to influence that creature within the next minute, provided that your approach meaningfully responds to the emotion you sensed.",
+    "After you use this benefit against a creature, you cannot use Emotional Resonance against that creature again for 10 minutes unless its dominant emotion substantially changes."
+   ]
+  },
+  "Experience Beyond Training": {
+   "heading": "EXPERIENCE BEYOND TRAINING",
+   "traitsLine": "HUMAN",
+   "lines": [
+    "*You have learned lessons from soldiers, scholars, travellers and craftsmen, gathering practical techniques that conventional instruction often overlooks.*",
+    "**Prerequisites** Level 10, Learned by Observation",
+    "Choose two skills in which you have at least 5 ranks.",
+    "Whenever you successfully Aid an ally using either chosen skill, the ally also gains a +1-circumstance bonus to their next check using a different skill that is directly related to the same task.",
+    "The GM determines whether the two checks are sufficiently connected.",
+    "The additional bonus lasts until the end of the ally’s next turn and does not apply to attack rolls or saving throws."
+   ]
+  },
+  "Feline Empathy": {
+   "heading": "FELINE EMPATHY",
+   "traitsLine": "FELINARIS",
+   "lines": [
+    "*You can influence the actions of feline creatures.*",
+    "**Prerequisites** Morasha heritage, level 5",
+    "You may cast Charm Animal as an innate spell with the focus trait. This spell only effects feline creatures (GM discretion) of the Animal type."
+   ]
+  },
+  "Feral Instincts": {
+   "heading": "FERAL INSTINCTS",
+   "traitsLine": "FELINARIS",
+   "lines": [
+    "*You are always ready for danger.*",
+    "**Prerequisites** Korth heritage, level 5",
+    "You gain advantage on all initiative checks."
+   ]
+  },
+  "Free Faller": {
+   "heading": "FREE FALLER",
+   "traitsLine": "FELINARIS",
+   "lines": [
+    "*Some think that you are insane, but you simply take this in your stride.*",
+    "**Prerequisites** Saline heritage, level 5",
+    "You have advantage on all Catfall (Acrobatics) checks and ignore the first 20 feet when determining damage from a fall."
+   ]
+  },
+  "Forgot I Had This": {
+   "heading": "FORGOT I HAD THIS",
+   "traitsLine": "GOBLIN HALFLING",
+   "lines": [
+    "*You tend to collect random items and stash them in your pack for later use, you never know when you may need something.*",
+    "**Action** 1 minute",
+    "**Requirements** you have access to a backpack, travelling pack or similar container containing your accumulated possessions.",
+    "You rummage through your belongings before triumphantly producing something you picked up, traded for, borrowed, salvaged or otherwise acquired somewhere along your travels.",
+    "Choose a mundane, non-magical item that could reasonably fit inside your pack. The item must have a listed value of no more than 10 gp × your Level and not be currency, gems, trade goods, magical equipment, special materials, alchemical items, poisons or similarly restricted goods.",
+    "You may use Forgot I Had This multiple times, but the combined listed value of all items produced with this feat cannot exceed 10 gp × your Level between Daily Preparations."
+   ]
+  },
+  "Fortress of Self": {
+   "heading": "FORTRESS OF SELF",
+   "traitsLine": "MENTAL SOMNARI",
+   "lines": [
+    "*The intruder reaches for your thoughts and discovers that every door opens inward.*",
+    "**Prerequisites** Aelun Heritage, Level 5, Lucid Awakening",
+    "When you use Lucid Awakening, you gain a +2-circumstance bonus to the rerolled saving throw.",
+    "If the new result is a Critical or Heroic success, Lucid Awakening does not become expended and remains ready for another use. All other rules for Lucid Awakening remain unchanged."
+   ]
+  },
+  "Goblin Pockets": {
+   "heading": "GOBLIN POCKETS",
+   "traitsLine": "GOBLIN",
+   "lines": [
+    "*You appear to possess considerably more pockets than your clothing could reasonably support.*",
+    "**Action** Free; **Frequency** once per round",
+    "You may draw a Tiny or smaller non-weapon item weighing no more than 1 lb that you are carrying in an accessible pocket, pouch, belt-loop or similar location.",
+    "This does not reduce the AP required to activate or otherwise use the item and cannot be used to retrieve something stored inside a backpack, closed container or extradimensional space."
+   ]
+  },
+  "Gone in the Gloom": {
+   "heading": "GONE IN THE GLOOM",
+   "traitsLine": "GOBLIN",
+   "lines": [
+    "*For a Nazhkir, darkness is less a place to hide than a direction in which to leave.*",
+    "**Prerequisites** Nazhkir Heritage, Level 5",
+    "When you use the Sneak granted by your Nazhkir Heritage after a successful Nimble Escape, you may move up to your full Speed without taking the normal -4 circumstance penalty for Sneaking at full Speed.",
+    "This benefit applies only to that Sneak and only while you are in Dim Light or Darkness."
+   ]
+  },
+  "Good Enough!": {
+   "heading": "GOOD ENOUGH!",
+   "traitsLine": "GOBLIN",
+   "lines": [
+    "*There is a considerable difference between repaired and working. You have never understood why other people care so much about it.*",
+    "**Prerequisites** Skavrik Heritage, Jury-Rig",
+    "Your temporary repairs are remarkably persistent. When you use Jury-Rig, alter its results as follows:",
+    "**Critical** The item is repaired normally, as usual.",
+    "**Success** The item functions normally until your next daily preparations.",
+    "**Partial** The item functions normally for 1 hour.",
+    "**Failure** The item functions normally for 10 minutes.",
+    "**Fumble** You fail to repair the item, but do not cause any additional damage or consequence.",
+    "An item temporarily repaired in this way still cannot benefit from Jury-Rig again until it has received a proper Repair."
+   ]
+  },
+  "Hard to Hold": {
+   "heading": "HARD TO HOLD",
+   "traitsLine": "GOBLIN",
+   "lines": [
+    "*Grabbing a Goblin and keeping hold of one are very different achievements.*",
+    "You gain a +2-racial bonus to Escape checks made against the Grabbed or Immobilised condition when the source of that condition is a creature larger than you.",
+    "Furthermore, when you achieve a Success on such an Escape check, you may immediately Step 5 feet as a 0 AP action."
+   ]
+  },
+  "Hide Behind the Big Folk": {
+   "heading": "HIDE BEHIND THE BIG FOLK",
+   "traitsLine": "GOBLIN",
+   "lines": [
+    "*Other people call them companions. You occasionally call them portable scenery.*",
+    "When a creature at least one size larger than you provides lesser cover, you may use that creature's body as sufficient cover to attempt Hide.",
+    "The creature still provides only lesser cover and therefore does not increase its normal cover bonus; this feat merely allows you to Hide where lesser cover would not normally be sufficient."
+   ]
+  },
+  "High Perch": {
+   "heading": "HIGH PERCH",
+   "traitsLine": "CORVETH",
+   "lines": [
+    "*Corveth learned long ago that most places make considerably more sense when viewed from above.*",
+    "When you are at least 10 feet above the area or creature you are observing and possess a reasonably unobstructed view, the racial bonus granted by Keen Eyes increases from +1 to +2.",
+    "Furthermore, when you use Surveillance from such an elevated position, a normal 10-minute observation gains the one-step difficulty reduction normally granted by observing for 1 hour. Spending 1 hour does not reduce the difficulty a second time through this feat."
+   ]
+  },
+  "Hunter's Gaze": {
+   "heading": "HUNTER’S GAZE",
+   "traitsLine": "FELINARIS",
+   "lines": [
+    "*You can immobilize your prey with a stare.*",
+    "**Prerequisites** level 5",
+    "You may cast Hold Animal as an innate spell with the focus trait. When casting this spell, it loses its normal components and is considered to be a 2 AP (concentrate, visual) action."
+   ]
+  },
+  "Keeper of Confidences": {
+   "heading": "KEEPER OF CONFIDENCES",
+   "traitsLine": "CORVETH",
+   "lines": [
+    "*A secret discovered is a prize. A secret entrusted is a debt.*",
+    "You gain a +2 racial bonus to Deception checks made specifically to conceal information that another creature deliberately entrusted to you in confidence.",
+    "You also gain a +2 racial bonus to Will saving throws against Mental effects that would directly compel you to reveal such entrusted information.",
+    "The GM determines whether information qualifies as a confidence. Information that you stole, overheard or discovered for yourself does not receive these benefits."
+   ]
+  },
+  "Learned by Observation": {
+   "heading": "LEARNED BY OBSERVATION",
+   "traitsLine": "HUMAN",
+   "lines": [
+    "*You have always believed that the fastest way to master something new is to watch somebody who already knows how to do it.*",
+    "When you successfully Aid another creature’s skill check, you may designate the skill used by that creature as your observed skill.",
+    "Until your next daily preparations, you gain a +1-circumstance bonus to when using that skill.",
+    "You may have only one observed skill at a time. Designating another replaces the previous selection. This benefit does not allow you to use actions requiring skill ranks you do not possess."
+   ]
+  },
+  "Lucky Cat": {
+   "heading": "LUCKY CAT",
+   "traitsLine": "CONVICTION FELINARIS",
+   "lines": [
+    "*You are luckier than others.*",
+    "You increase both your starting conviction and maximum conviction by one."
+   ]
+  },
+  "Memory of the Wild": {
+   "heading": "MEMORY OF THE WILD",
+   "traitsLine": "ELF",
+   "lines": [
+    "*An ancient forest is never truly unfamiliar to you. Its trees, stones and waterways preserve patterns that your people have studied for generations.*",
+    "**Prerequisites** Nature 10 ranks, Survival 10 ranks",
+    "After spending 10 minutes examining a natural environment (which then becomes a Studied Target), you can establish a mental record of its significant terrain features. For the next 24 hours, you gain a +2 racial bonus to Survival checks made to navigate within that area.",
+    "Furthermore, when you return to a previously examined location during this period, you can recognise significant changes to its natural geography without requiring a check, provided those changes are visible and within your normal ability to perceive.",
+    "This feat does not detect invisible creatures, magical illusions or changes that leave no observable evidence."
+   ]
+  },
+  "Memory Palace": {
+   "heading": "MEMORY PALACE",
+   "traitsLine": "SOMNARI",
+   "lines": [
+    "*You do not merely remember events. You arrange them, label them and return to them when required.*",
+    "**Prerequisites** Mnethri Heritage, Perfect Recollection",
+    "You may maintain two additional Studied Targets beyond your normal maximum.",
+    "Furthermore, when you use Study Target in only 1 round, you ignore the normal -2 circumstance penalty for reducing the action to that duration. You must still personally perceive the target and make the Study Target check normally.",
+    "Memory Palace does not allow Perfect Recollection to reveal anything that you could not originally perceive."
+   ]
+  },
+  "Needle-Toothed": {
+   "heading": "NEEDLE-TOOTHED",
+   "traitsLine": "GOBLIN",
+   "lines": [
+    "*Your grin contains rather more weaponry than most people find reassuring.*",
+    "You gain a Bite natural attack that inflicts 1d4 piercing damage and possesses the Agile, Finesse and Unarmed traits.",
+    "Your Bite is a natural attack rather than a weapon and follows the normal rules for natural attacks."
+   ]
+  },
+  "Nightmare Hunter": {
+   "heading": "NIGHTMARE HUNTER",
+   "traitsLine": "SOMNARI",
+   "lines": [
+    "*Fear tells you where the danger is. Once you have heard the lesson, there is little reason to keep listening.*",
+    "**Prerequisites** Naruun Heritage, Level 5",
+    "Whenever you successfully save against a Fear effect created by a creature you can perceive, you gain a +2-circumstance bonus to AB and Intimidate checks against that creature until the end of your next turn.",
+    "This benefit applies only to the creature responsible for the Fear effect and does not reveal its location if you could not otherwise perceive it."
+   ]
+  },
+  "Nine Lives": {
+   "heading": "NINE LIVES",
+   "traitsLine": "CONVICTION FELINARIS",
+   "lines": [
+    "*You just won’t die, some say that you have many lives, you say that it is nine.*",
+    "**Action** Free; **Trigger** you have to make a dying check.",
+    "You may expend a conviction point to treat the check as a Critical Result and immediately restore yourself to a minimum of 1 HP.",
+    "Be aware that you may only this ability nine times."
+   ]
+  },
+  "Oneiric Instinct": {
+   "heading": "ONEIRIC INSTINCT",
+   "traitsLine": "SOMNARI",
+   "lines": [
+    "*The architecture of dreams has patterns. You have spent long enough among them to recognise when the floor is about to become a wall.*",
+    "The racial bonus granted by Dream Awareness increases from +1 to +2 when making checks to recognise, understand or navigate dreams and supernatural Dreamscapes.",
+    "This increased bonus applies to Interpret Dream, Discern Dream Law, checks made to navigate a Dream Route, and Find the Seam when the dream, route, boundary or supernatural phenomenon being examined is directly connected to a Dreamscape. It does not apply to Shape the Dream unless another ability explicitly says otherwise."
+   ]
+  },
+  "Oneiric Wayfinder": {
+   "heading": "ONEIRIC WAYFINDER",
+   "traitsLine": "SOMNARI",
+   "lines": [
+    "*A Dreamscape rarely has roads, but it still has edges, pressure points and places where waking reality shows through.*",
+    "**Prerequisites** Level 5, Occultism 2 ranks",
+    "When you use Find the Seam to locate a boundary involving a supernatural Dreamscape, the action requires only 1 minute rather than 10 minutes.",
+    "On a Success, you also learn whether the boundary is stable or unstable and whether passage through it is currently possible. A Critical result functions normally, including any bonus granted by Find the Seam.",
+    "Oneiric Wayfinder does not open a sealed boundary, reveal what lies beyond it or allow you to travel through a Dreamscape without whatever means would normally be required."
+   ]
+  },
+  "Pack Hunter": {
+   "heading": "PACK HUNTER",
+   "traitsLine": "GOBLIN",
+   "lines": [
+    "*You learned to hunt beside creatures that never needed anybody to explain what surround it meant.*",
+    "**Prerequisites** Rukkar Heritage",
+    "When you and a friendly wolf, dog, warg or similar canine creature both threaten the same enemy, you may treat that enemy as Flanked for your own attacks, even if your relative positions would not normally satisfy the requirements for flanking.",
+    "This benefit applies only to you. It does not cause the canine creature or any other ally to treat the target as Flanked."
+   ]
+  },
+  "Pouncing Assault": {
+   "heading": "POUNCING ASSAULT",
+   "traitsLine": "ATTACK FELINARIS FLOURISH MOVEMENT",
+   "lines": [
+    "*You have always been great at springing into action.*",
+    "**Prerequisites** Athletics rank 5",
+    "**Action** 1 AP",
+    "You can leap 20 feet towards an enemy and make a melee strike action as part of this action."
+   ]
+  },
+  "Raking Talons": {
+   "heading": "RAKING TALONS",
+   "traitsLine": "CORVETH",
+   "lines": [
+    "*Your powerful avian feet are as capable of tearing flesh as gripping a branch.*",
+    "You gain a Talon natural attack that inflicts 1d6 piercing damage and possesses the Agile, Finesse and Unarmed traits.",
+    "Your Talons are natural attacks rather than weapons and follow the normal rules for natural attacks."
+   ]
+  },
+  "Roost Consensus": {
+   "heading": "ROOST CONSENSUS",
+   "traitsLine": "CORVETH",
+   "lines": [
+    "*A Fruga does not mistake asking for help for weakness. A poor answer shared by several minds is often better than a perfect answer reached too late.*",
+    "**Prerequisites** Fruga Heritage, Level 5",
+    "Once every 10 minutes, when another creature successfully uses Aid to assist one of your skill checks and your final result would be a Failure, you may treat that result as a Partial instead if the action being attempted has a Partial result.",
+    "If the action has no Partial result, Roost Consensus has no effect.",
+    "This feat does not alter a Fumble or Blunder."
+   ]
+  },
+  "Scuttle!": {
+   "heading": "SCUTTLE!",
+   "traitsLine": "GOBLIN",
+   "lines": [
+    "*When danger arrives, you are rarely where it expected you to be.*",
+    "**Prerequisites** Level 5, Nimble Escape",
+    "When you use Nimble Escape, you may Step up to 10 feet rather than 5 feet.",
+    "This remains a Step and therefore follows all of the normal restrictions of that action."
+   ]
+  },
+  "Shadow's Witness": {
+   "heading": "SHADOW’S WITNESS",
+   "traitsLine": "KORNARGON CONCENTRATE SHADOW",
+   "lines": [
+    "*You can interpret the movement of shadows with remarkable accuracy, noticing their response to creatures and objects that remain hidden from ordinary sight.*",
+    "**Prerequisites** Perception 8 ranks",
+    "**Action** 1 AP",
+    "**Duration** Until the beginning of your next turn",
+    "You study the surrounding shadows, looking for unnatural movement or disruption.",
+    "You gain a +2-circumstance bonus to Perception checks made to locate hidden creatures or objects within 30 feet that cast a physical shadow.",
+    "This feat does not reveal invisible creatures automatically, see through solid barriers or detect creatures that cast no shadow."
+   ]
+  },
+  "Shadowbound Silence": {
+   "heading": "SHADOWBOUND SILENCE",
+   "traitsLine": "KORNARGON SHADOW",
+   "lines": [
+    "*The shadows surrounding you seem to swallow the smallest noises, muffling the scrape of boots and the rustle of clothing.*",
+    "While you are concealed by Shadow Stance, you gain a +2-circumstance bonus to Sneak (Stealth) checks made to avoid detection through sound.",
+    "This benefit applies only while you remain concealed by Shadow Stance. It does not protect you from magical detection or creatures that can perceive you through other senses."
+   ]
+  },
+  "Shadow Compass": {
+   "heading": "SHADOW COMPASS",
+   "traitsLine": "KORNARGON",
+   "lines": [
+    "*The Shadescape does not feel alien to you. Even where its presence is almost imperceptible, something in your shadow recognises the way home.*",
+    "When using Find the Seam to investigate a boundary involving the Shadescape, you may use Shadow Lore instead of Occultism.",
+    "In addition, when you achieve a Partial result while using Shadow Lore in this way, you not only know that an active boundary lies nearby and its general direction but can also correctly determine that the disturbance is associated with the Shadescape.",
+    "On a Success or better, you can determine which side of the boundary is presently under the stronger influence of the Shadescape."
+   ]
+  },
+  "Shared Vigil": {
+   "heading": "SHARED VIGIL",
+   "traitsLine": "SOMNARI",
+   "lines": [
+    "*One sleeper waking in terror is an accident. Six sleepers waking together is a warning.*",
+    "While creatures are participating in a Shared Dream that you created, a participant who becomes aware of an external danger and wakes may deliberately sound an alarm through the fading dream.",
+    "Every willing participant still within range of your Shared Dream wakes immediately. Shared Vigil does not grant knowledge of the danger, improve Perception, alter Initiative or allow a creature to act in a Surprise Round if it could not normally do so."
+   ]
+  },
+  "Shattered Mind": {
+   "heading": "SHATTERED MIND",
+   "traitsLine": "RHEVANI",
+   "lines": [
+    "*Your mind is a labyrinth of fading knowledge, but in moments of stress or stillness, pieces of your former brilliance surface. Though your memory is unstable, your instincts remain razor sharp… when they choose to answer.*",
+    "Once per day, you may declare that you \"remember\" a spell or ability from your past. Choose one of the following options:",
+    "- Cast any spell from your tradition of a level you can cast, even if it’s not currently prepared.",
+    "- Reroll a failed Recall Knowledge check and treat a natural 1 as a 10 for that roll. On chaos result, the recall is unusually vivid—you do not expend your use of the ability for the day, but you lose an amount of PP equal to half your caster level.",
+    "- Immediately identify an undead creature within 60 feet, learning its name (if known), type and vulnerabilities."
+   ]
+  },
+  "Skyborn": {
+   "heading": "SKYBORN",
+   "traitsLine": "CORVETH",
+   "lines": [
+    "*What began as controlled descent has become true mastery of the air. Your wings are now strong enough to lift you from the ground and carry you wherever the wind permits.*",
+    "**Prerequisites** Level 10, Wingborn Glide",
+    "You gain a Fly Speed equal to your normal Speed.",
+    "You may therefore use the normal Fly action, including ascending, descending and hovering.",
+    "You cannot use your Fly Speed while Encumbered, while your wings are restrained, or where there is insufficient room for you to spread them.",
+    "Your Winged Descent and Wingborn Glide abilities remain available. You may still Glide rather than Fly when descending from height, allowing you to travel through the air without needing to maintain powered flight."
+   ]
+  },
+  "Small Shadow, Big Surprise": {
+   "heading": "SMALL SHADOW, BIG SURPRISE",
+   "traitsLine": "HALFLING ATTACK FLOURISH",
+   "lines": [
+    "*Enemies who overlook your position often discover their mistake when your weapon finds a gap in their defences.*",
+    "**Prerequisites** Stealth 5 ranks",
+    "**Action** 2 AP",
+    "**Requirements** You are hidden or undetected from your intended target, and the target is at least one size category larger than you.",
+    "Make a melee Strike against the target. If the Strike hits while the target is unaware of your position, it inflicts an additional 1d6 precision damage.",
+    "If the attack is a critical hit, the additional precision damage increases to 2d6. This additional damage applies only once per use and cannot be gained when the target is already aware of your exact location."
+   ]
+  },
+  "Softwing Landing": {
+   "heading": "SOFTWING LANDING",
+   "traitsLine": "CORVETH",
+   "lines": [
+    "*You have learned to bleed speed from a descent until the ground arrives as an inconvenience rather than an impact.*",
+    "When using Winged Descent, treat the distance you fall as one-quarter of its actual distance, rather than half, when determining falling damage and other consequences of the fall.",
+    "Provided you are conscious and capable of spreading your wings, you also land upon your feet unless the landing surface makes doing so impossible."
+   ]
+  },
+  "Sovereign of the Veil": {
+   "heading": "SOVEREIGN OF THE VEIL",
+   "traitsLine": "KORNARGON SHADOW",
+   "lines": [
+    "*Your connection to the Shadescape has become so instinctive that your own shadow responds to your intentions before your body begins to move.*",
+    "**Prerequisites** Level 15, Shadowbound Silence, Umbral Interposition",
+    "While benefiting from Shadow Stance, you instead gain the hidden condition instead of concealed.",
+    "You must still make the normal Sneak (Stealth) check to maintain, and you must meet every other requirement of Shadow Stance.",
+    "Furthermore, whenever you successfully use Umbral Interposition and the triggering attack misses, you may Step 5 feet as part of the same reaction. This movement must end in an unoccupied space."
+   ]
+  },
+  "Spiteful Defiance": {
+   "heading": "SPITEFUL DEFIANCE",
+   "traitsLine": "GOBLIN",
+   "lines": [
+    "*Being hit by something larger than you is painful. Allowing it to believe that worked is intolerable.*",
+    "**Prerequisites** Gharvok Heritage, Level 5, Goblin Defiance",
+    "When you use Goblin Defiance, its circumstance bonus to AB against the triggering creature increases from +1 to +2.",
+    "In addition, the first successful Strike you make against that creature before the end of your next turn inflicts +2 base damage.",
+    "Goblin Defiance remains a Focus ability and is expended normally after use."
+   ]
+  },
+  "Stone Remembers": {
+   "heading": "STONE REMEMBERS",
+   "traitsLine": "DWARF",
+   "lines": [
+    "*Stone records disturbances more faithfully than any written chronicle. You have learned to recognise when the world itself has left a scar upon it.*",
+    "**Prerequisites** Level 5, Stone Wise",
+    "When using Find the Seam within a natural cavern, stone structure or other location where the suspected boundary passes through substantial stonework, you may use Stone Lore instead of Occultism.",
+    "On a Success or better, you can also determine whether the surrounding stone has been physically affected by the boundary. This might reveal that masonry was built around an existing disturbance, that cracks or distortions appeared later, or that the stone has been repeatedly altered by fluctuations in the boundary.",
+    "This does not reveal the precise age, origin or creator of the boundary."
+   ]
+  },
+  "Throw the Voice": {
+   "heading": "THROW THE VOICE",
+   "traitsLine": "AUDITORY CORVETH",
+   "lines": [
+    "*The cry comes from the alley. The speaker is on the roof. By the time anyone understands the difference, you are usually elsewhere.*",
+    "**Prerequisites** Deception 1 rank",
+    "When you use Create a Diversion through a voice or sound that you can reproduce with Mimicry, you may make that sound appear to originate from any point within 30 feet that you can perceive.",
+    "Resolve the Deception check normally. On a successful check, affected observers initially attribute the sound to the chosen location rather than to you.",
+    "This feat cannot project sound through a barrier that would completely block it and cannot make a sound louder than you could normally produce."
+   ]
+  },
+  "Umbral Interposition": {
+   "heading": "UMBRAL INTERPOSITION",
+   "traitsLine": "KORNARGON DEFENCE SHADOW",
+   "lines": [
+    "*Your shadow reacts almost independently, briefly thickening between yourself and an incoming attack.*",
+    "**Prerequisites** Level 5, Shadowbound Silence",
+    "**Action** R; **Trigger** You are targeted by a physical attack while concealed by Shadow Stance.",
+    "Your shadow momentarily becomes dense enough to interfere with the attack. You gain a +2-circumstance bonus to DB against the triggering attack.",
+    "After the attack is resolved, you lose the concealed condition granted by Shadow Stance until it is restored through the normal requirements of that ability.",
+    "Be aware that you cannot use Umbral Interposition if you are not currently concealed by Shadow Stance."
+   ]
+  },
+  "Unblinking Observer": {
+   "heading": "UNBLINKING OBSERVER",
+   "traitsLine": "KYRAXI",
+   "lines": [
+    "*You do not become bored. You do not look away. You do not forget which window opened seventeen minutes ago.*",
+    "You gain a +2 racial bonus to Surveillance checks.",
+    "Furthermore, if you observe a location continuously for at least 1 hour, a Success also reveals one subtle weakness, irregularity or anomaly that could reasonably have been detected through observation.",
+    "This is in addition to the normal reduction in difficulty gained from conducting Surveillance for one hour.",
+    "Examples might include a guard who repeatedly abandons their post, a door used only at particular times, a window that is never watched or activity inconsistent with the apparent purpose of the location."
+   ]
+  },
+  "Unconventional Mastery": {
+   "heading": "UNCONVENTIONAL MASTERY",
+   "traitsLine": "HUMAN FOCUS",
+   "lines": [
+    "*Your greatest accomplishments have come when experience, improvisation and instinct combined to produce a solution nobody else considered.*",
+    "**Prerequisites** Level 15, Adaptive Technique, five different skills with at least 8 ranks each",
+    "**Action** R; **Trigger** You make a skill check using a skill in which you have at least 8 ranks.",
+    "Before the result is determined, you may apply a +3-circumstance bonus to the triggering check.",
+    "You must describe how your character applies an unconventional technique or combines knowledge from another discipline.",
+    "This feat does not remove skill requirements or alter the normal consequences of the action."
+   ]
+  },
+  "Underfoot Opportunist": {
+   "heading": "UNDERFOOT OPPORTUNIST",
+   "traitsLine": "HALFLING MOVEMENT",
+   "lines": [
+    "*Larger enemies tend to watch the space above your head, leaving you free to exploit the openings beneath their guard.*",
+    "When moving through a space threatened by a creature at least one size category larger than yourself, you gain a +1-circumstance bonus to Acrobatics checks made to Tumble through that creature’s threatened area.",
+    "Furthermore, you do not suffer penalties to this check merely because the creature is two or more size categories larger than you, although other applicable penalties remain."
+   ]
+  },
+  "Underfoot Scuttle": {
+   "heading": "UNDERFOOT SCUTTLE",
+   "traitsLine": "GOBLIN",
+   "lines": [
+    "*The larger the opponent, the more places they leave for you to slip through.*",
+    "When using Tumble to move through the space of a creature larger than you, you gain a +2 racial bonus to the Acrobatics check.",
+    "Furthermore, if you achieve a Success, you treat the creature's space as normal terrain rather than difficult terrain while completing that Tumble.",
+    "This does not allow you to end your movement in another creature's space."
+   ]
+  },
+  "Veil Piercer": {
+   "heading": "VEIL PIERCER",
+   "traitsLine": "SOMNARI",
+   "lines": [
+    "*What was once a pressure at the edge of perception has sharpened into shape, distance and direction.*",
+    "**Prerequisites** Eidrin Heritage, Level 5, Ethereal Awareness",
+    "Your Ethereal Awareness functions as a Secondary Sense rather than a Tertiary Sense within its normal range.",
+    "An Ethereal or incorporeal creature perceived entirely through Ethereal Awareness is therefore Hidden to you rather than merely Undetected, following the normal rules for Secondary Senses.",
+    "Veil Piercer does not overcome an effect that specifically conceals a creature from supernatural senses and does not allow you to see through solid barriers or ignore line of effect."
+   ]
+  },
+  "Versatile Claws": {
+   "heading": "VERSATILE CLAWS",
+   "traitsLine": "FELINARIS",
+   "lines": [
+    "*Your claws are more than just weapons.*",
+    "**Prerequisites** level 5",
+    "You gain a climb speed equal to half your speed."
+   ]
+  },
+  "Void Sense": {
+   "heading": "VOID SENSE",
+   "traitsLine": "NYRINN",
+   "lines": [
+    "*Reality already feels slightly wrong around you. When it becomes wrong in a different way, you notice.*",
+    "Whenever an active Dreamscape, Shadescape or other planar boundary enters the area of your Null Aura, you become aware that your aura is interacting with an unusual supernatural disturbance.",
+    "You do not automatically know its precise location, type or purpose.",
+    "When attempting Find the Seam, you may use Power Manipulation instead of Occultism.",
+    "On a Success or better, you also determine whether the boundary is being created or actively sustained by a magical effect, rather than existing naturally."
+   ]
+  },
+  "Wall to Wing": {
+   "heading": "WALL TO WING",
+   "traitsLine": "CORVETH MOVEMENT",
+   "lines": [
+    "*A wall is simply a road that has forgotten which way the ground lies.*",
+    "**Prerequisites** Moned Heritage",
+    "Once per round, after you complete a Climb action using your Climb Speed, you may deliberately release your grip and drop up to 10 feet as a 0 AP action.",
+    "You immediately apply Winged Descent to this drop and may move horizontally as that ability allows. You must end this movement on a surface capable of supporting you; otherwise, you continue falling normally.",
+    "This movement does not grant a Fly Speed and cannot be used to gain altitude."
+   ]
+  },
+  "Weave Tremor": {
+   "heading": "WEAVE TREMOR",
+   "traitsLine": "GNOME",
+   "lines": [
+    "*Magic rarely sits quietly around a gnome. Where reality has been folded, torn or stitched badly together, you can feel the Weave pulling in the wrong direction.*",
+    "When you use Sense Magic in an area containing an active supernatural boundary, planar seam, Dreamscape intrusion or similar magical distortion, you may recognise the abnormal tension in the Weave even when the boundary would not otherwise qualify as an ordinary active spell effect. This is a specific exception granted by Weave Tremor and applies only to the presence of the distortion; it does not make Sense Magic a general detector for dormant Psychic Imprints, mundane anomalies or other non-magical phenomena.",
+    "On a successful Sense Magic check, you recognise that the magical energies of the area are behaving abnormally. This does not reveal the boundary's exact location, state, destination or nature.",
+    "If you subsequently use Find the Seam to investigate the disturbance, you may use Power Manipulation instead of Occultism for the check.",
+    "You must still meet the normal requirements for Find the Seam."
+   ]
+  },
+  "Whisper of the Green": {
+   "heading": "WHISPER OF THE GREEN",
+   "traitsLine": "ELF VERDANT",
+   "lines": [
+    "*Your people understand the language of wind and leaves, recognising the warnings carried by a forest long before danger becomes visible.*",
+    "When travelling through a natural forest, woodland or similarly vegetated environment, you gain a +2 racial bonus to Survival checks made to identify signs of unusual disturbance.",
+    "On a successful check, you may determine whether nearby vegetation has recently been disturbed by a creature of Medium size or larger, provided physical evidence remains. This does not reveal the creature’s exact identity or location."
+   ]
+  },
+  "Whisper of the Wild": {
+   "heading": "WHISPER OF THE WILD",
+   "traitsLine": "FELINARIS",
+   "lines": [
+    "*You have always understood the noises that are made by feline animals.*",
+    "You gain Speak With Animals as an innate spell with the focus trait. This spell only effects feline creatures (GM discretion) of the Animal type."
+   ]
+  },
+  "Wingborn Glide": {
+   "heading": "WINGBORN GLIDE",
+   "traitsLine": "CORVETH MOVEMENT",
+   "lines": [
+    "*Your wings have strengthened sufficiently to carry you across considerable distances, though you cannot yet truly climb into the air.*",
+    "**Prerequisites** Level 5",
+    "**Action** 1 AP",
+    "**Requirements** you are airborne, your wings are free to move, and you are not Encumbered.",
+    "You spread your wings and glide through the air. Move horizontally up to your Speed, but you must descend at least 5 feet for every 10 feet of horizontal movement.",
+    "You cannot gain altitude or hover while Gliding. You may turn normally during the movement provided there is sufficient space for your wings.",
+    "If you reach the ground during a Glide, you land safely and take no falling damage.",
+    "You may begin a Glide whenever you deliberately leap from a sufficiently elevated position or when you would otherwise begin falling."
+   ]
+  }
+ },
+ "order": [
+  "A Face for Every Place",
+  "A Story Attached",
+  "Adaptive Technique",
+  "Big Ears",
+  "Blackwing Omen",
+  "Borrowed Identity",
+  "Borrowed Mannerisms",
+  "Branch-Runner",
+  "Cat Nap",
+  "Claw Mastery",
+  "Crackcrawler",
+  "Curio's Tale",
+  "Dreamer's Memory",
+  "Dreamspeech",
+  "Dreams of Other Lives",
+  "Dreaming Trance",
+  "Dreamward",
+  "Echo of Lynxara",
+  "Emotional Resonance",
+  "Experience Beyond Training",
+  "Feline Empathy",
+  "Feral Instincts",
+  "Free Faller",
+  "Forgot I Had This",
+  "Fortress of Self",
+  "Goblin Pockets",
+  "Gone in the Gloom",
+  "Good Enough!",
+  "Hard to Hold",
+  "Hide Behind the Big Folk",
+  "High Perch",
+  "Hunter's Gaze",
+  "Keeper of Confidences",
+  "Learned by Observation",
+  "Lucky Cat",
+  "Memory of the Wild",
+  "Memory Palace",
+  "Needle-Toothed",
+  "Nightmare Hunter",
+  "Nine Lives",
+  "Oneiric Instinct",
+  "Oneiric Wayfinder",
+  "Pack Hunter",
+  "Pouncing Assault",
+  "Raking Talons",
+  "Roost Consensus",
+  "Scuttle!",
+  "Shadow's Witness",
+  "Shadowbound Silence",
+  "Shadow Compass",
+  "Shared Vigil",
+  "Shattered Mind",
+  "Skyborn",
+  "Small Shadow, Big Surprise",
+  "Softwing Landing",
+  "Sovereign of the Veil",
+  "Spiteful Defiance",
+  "Stone Remembers",
+  "Throw the Voice",
+  "Umbral Interposition",
+  "Unblinking Observer",
+  "Unconventional Mastery",
+  "Underfoot Opportunist",
+  "Underfoot Scuttle",
+  "Veil Piercer",
+  "Versatile Claws",
+  "Void Sense",
+  "Wall to Wing",
+  "Weave Tremor",
+  "Whisper of the Green",
+  "Whisper of the Wild",
+  "Wingborn Glide"
+ ]
+}

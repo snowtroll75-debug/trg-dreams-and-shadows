@@ -1,0 +1,63 @@
+{
+  "_id": "FWykF7zpjuBVL1Fn",
+  "name": "Borrowed Identity",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Corvi Heritage, Deception 2 ranks",
+    "active": true,
+    "description": "<p><strong>CORVETH</strong></p>\n<p><em>A convincing disguise changes the face. A Corvi knows that the voice is what makes people believe it.</em></p>\n<p><strong>Prerequisites</strong> Corvi Heritage, Deception 2 ranks</p>\n<p>When using Establish Cover to impersonate a specific creature whose voice you have heard for long enough to reproduce with Mimicry, the action requires only 10 minutes rather than 1 hour.</p>\n<p>Furthermore, your racial bonus from Mimicry applies to Bluff (Deception) checks made to maintain that identity whenever your imitation of the creature's voice is directly relevant.</p>\n<p>Borrowed Identity cannot reproduce physical features, mannerisms or knowledge that you do not possess.</p>\n<p><em>Read by Establish Cover: the card reminds you that impersonating a voice you can Mimic takes 10 minutes.</em></p>\n<p><em>Offered as a tick box on Bluff: your Mimicry bonus on checks to maintain that identity.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Corveth",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Borrowed Identity",
+          "scope": "Bluff checks to maintain an identity whose voice you imitate (Mimicry's +2)",
+          "auto": false,
+          "when": {
+            "actions": [
+              "bluff"
+            ]
+          },
+          "value": 2,
+          "type": "race"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!FWykF7zpjuBVL1Fn"
+}

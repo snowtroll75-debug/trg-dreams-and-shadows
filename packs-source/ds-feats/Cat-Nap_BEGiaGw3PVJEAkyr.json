@@ -1,0 +1,45 @@
+{
+  "_id": "BEGiaGw3PVJEAkyr",
+  "name": "Cat Nap",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>FELINARIS</strong></p>\n<p><em>You can benefit from healing by taking a quick nap.</em></p>\n<p><strong>Frequency</strong> 1/hour</p>\n<p>You rest for 10 minutes and gain the benefits of an hour’s rest for the purposes of healing only.</p>\n<p><em>Use button (once an hour): a 10-minute rest that heals what an hour's rest heals (a tenth of your Total HP). Nothing else an hour's rest gives.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Felinaris",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!BEGiaGw3PVJEAkyr"
+}

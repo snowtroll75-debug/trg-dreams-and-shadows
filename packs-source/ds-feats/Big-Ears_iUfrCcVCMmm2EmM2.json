@@ -1,0 +1,66 @@
+{
+  "_id": "iUfrCcVCMmm2EmM2",
+  "name": "Big Ears",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>GOBLIN</strong></p>\n<p><em>Goblin ears are not merely decorative. Yours are particularly impressive.</em></p>\n<p>You gain a +2 racial bonus to Perception checks that rely primarily upon hearing.</p>\n<p>This bonus applies when attempting to notice or locate creatures, movement, speech, unusual sounds or other audible disturbances, but does not apply when hearing is only incidental to the check.</p>\n<p>If a Perception check relies upon several senses at once, the bonus applies only if hearing is the primary means by which the information could be detected.</p>\n<p><em>Offered as a tick box on Perception checks: +2 racial bonus when hearing is the primary sense. The roll cannot know which sense it uses.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Goblin",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Big Ears",
+          "scope": "Perception checks that rely primarily upon hearing",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "subjects": [
+              "perception"
+            ]
+          },
+          "value": 2,
+          "type": "race"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!iUfrCcVCMmm2EmM2"
+}

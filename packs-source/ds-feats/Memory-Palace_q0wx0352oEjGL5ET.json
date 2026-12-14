@@ -1,0 +1,84 @@
+{
+  "_id": "q0wx0352oEjGL5ET",
+  "name": "Memory Palace",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Mnethri Heritage, Perfect Recollection",
+    "active": true,
+    "description": "<p><strong>SOMNARI</strong></p>\n<p><em>You do not merely remember events. You arrange them, label them and return to them when required.</em></p>\n<p><strong>Prerequisites</strong> Mnethri Heritage, Perfect Recollection</p>\n<p>You may maintain two additional Studied Targets beyond your normal maximum.</p>\n<p>Furthermore, when you use Study Target in only 1 round, you ignore the normal -2 circumstance penalty for reducing the action to that duration. You must still personally perceive the target and make the Study Target check normally.</p>\n<p>Memory Palace does not allow Perfect Recollection to reveal anything that you could not originally perceive.</p>\n<p><em>Applied automatically: two more Studied Targets, and Study Target in 1 round has no −2.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Somnari",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "xC6DwDTOsLNC9A0a",
+      "name": "Memory Palace: Study Target",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true,
+          "studyTarget": {
+            "label": "Memory Palace",
+            "capacity": 2,
+            "timeModifiers": {
+              "round": 0
+            }
+          }
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Two additional Studied Targets; Study Target in 1 round without the −2 penalty.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.42",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!q0wx0352oEjGL5ET.xC6DwDTOsLNC9A0a"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!q0wx0352oEjGL5ET"
+}

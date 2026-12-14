@@ -1,0 +1,45 @@
+{
+  "_id": "aNpMqViyLrA3SXui",
+  "name": "Fortress of Self",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Aelun Heritage, Level 5, Lucid Awakening",
+    "active": true,
+    "description": "<p><strong>MENTAL SOMNARI</strong></p>\n<p><em>The intruder reaches for your thoughts and discovers that every door opens inward.</em></p>\n<p><strong>Prerequisites</strong> Aelun Heritage, Level 5, Lucid Awakening</p>\n<p>When you use Lucid Awakening, you gain a +2-circumstance bonus to the rerolled saving throw.</p>\n<p>If the new result is a Critical or Heroic success, Lucid Awakening does not become expended and remains ready for another use. All other rules for Lucid Awakening remain unchanged.</p>\n<p><em>Read by Lucid Awakening: +2 circumstance to the rerolled save; a Critical or Heroic leaves Lucid Awakening unspent.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Somnari",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Mental",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!aNpMqViyLrA3SXui"
+}

@@ -169,6 +169,6 @@ Every other feat uses a register or hook the core already has (conditionals with
 - **Q5 — Blackwing Omen's duration.** "Until the beginning of your second turn." Recommendation: counted from Initiative — it ends when your second turn of that combat begins.
 - **Q6 — Cat Nap's frequency.** "1/hour" and "rest for 10 minutes and gain the benefits of an hour's rest for healing only". Recommendation: the hour's natural healing (the core's rest rule), once per hour of game time; nothing else an hour's rest gives (PP, fatigue).
 
-## 7. Graham's rulings
+## 7. Graham's rulings — 14 December 2026
 
-(none yet)
+"Go with your recommendations for all": Q1–Q6 as recommended in §6; seams C1–C7 and the readings in §5 accepted.

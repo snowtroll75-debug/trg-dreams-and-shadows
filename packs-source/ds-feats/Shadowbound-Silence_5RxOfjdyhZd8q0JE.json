@@ -1,0 +1,63 @@
+{
+  "_id": "5RxOfjdyhZd8q0JE",
+  "name": "Shadowbound Silence",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>KORNARGON SHADOW</strong></p>\n<p><em>The shadows surrounding you seem to swallow the smallest noises, muffling the scrape of boots and the rustle of clothing.</em></p>\n<p>While you are concealed by Shadow Stance, you gain a +2-circumstance bonus to Sneak (Stealth) checks made to avoid detection through sound.</p>\n<p>This benefit applies only while you remain concealed by Shadow Stance. It does not protect you from magical detection or creatures that can perceive you through other senses.</p>\n<p><em>Offered as a tick box on Sneak while you are in Shadow Stance: +2 circumstance against detection by sound.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Kornargon",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Shadow",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "stanceConditionals": [
+        {
+          "kind": "modifier",
+          "label": "Shadowbound Silence",
+          "scope": "Sneak (Stealth) checks to avoid detection through sound, while concealed by Shadow Stance",
+          "auto": false,
+          "when": {
+            "actions": [
+              "sneak"
+            ]
+          },
+          "value": 2,
+          "type": "circumstance"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!5RxOfjdyhZd8q0JE"
+}

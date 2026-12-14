@@ -1,0 +1,45 @@
+{
+  "_id": "CF29680WvAgw3bUA",
+  "name": "Spiteful Defiance",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Gharvok Heritage, Level 5, Goblin Defiance",
+    "active": true,
+    "description": "<p><strong>GOBLIN</strong></p>\n<p><em>Being hit by something larger than you is painful. Allowing it to believe that worked is intolerable.</em></p>\n<p><strong>Prerequisites</strong> Gharvok Heritage, Level 5, Goblin Defiance</p>\n<p>When you use Goblin Defiance, its circumstance bonus to AB against the triggering creature increases from +1 to +2.</p>\n<p>In addition, the first successful Strike you make against that creature before the end of your next turn inflicts +2 base damage.</p>\n<p>Goblin Defiance remains a Focus ability and is expended normally after use.</p>\n<p><em>Read by Goblin Defiance: +2 circumstance (not +1) to Attack checks against that creature, and +2 damage on your first hit on it before the end of your next turn.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Goblin",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!CF29680WvAgw3bUA"
+}

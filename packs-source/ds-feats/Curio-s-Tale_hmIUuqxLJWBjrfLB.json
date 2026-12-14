@@ -1,0 +1,45 @@
+{
+  "_id": "hmIUuqxLJWBjrfLB",
+  "name": "Curio's Tale",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Pica Heritage",
+    "active": true,
+    "description": "<p><strong>CORVETH</strong></p>\n<p><em>A scratch beside a hinge, a maker’s mark beneath the grime, a mismatched rivet—objects are rarely as silent as other people think.</em></p>\n<p><strong>Prerequisites</strong> Pica Heritage</p>\n<p>After examining a non-living object for at least 1 minute, you may use Curio Lore in place of Culture, Crafting or another appropriate Lore skill to Recall Knowledge about the object's purpose, approximate age, origin, construction or ordinary use.</p>\n<p>On a Critical result, you also recognise whether the object has been deliberately altered, repaired or rebuilt, and may identify a concealed compartment or similar physical feature if evidence of it is present.</p>\n<p>Curio's Tale does not reveal magical properties. Such properties must still be identified normally.</p>\n<p><em>Applied automatically: Recall Knowledge about an object may be rolled with Curio Lore.</em></p>\n<p><em>By hand: what a Critical reveals.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Corveth",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!hmIUuqxLJWBjrfLB"
+}

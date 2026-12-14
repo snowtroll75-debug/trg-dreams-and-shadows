@@ -1,0 +1,51 @@
+{
+  "_id": "r8GdvahBuhQusquz",
+  "name": "Nine Lives",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>CONVICTION FELINARIS</strong></p>\n<p><em>You just won’t die, some say that you have many lives, you say that it is nine.</em></p>\n<p><strong>Action</strong> Free; <strong>Trigger</strong> you have to make a dying check.</p>\n<p>You may expend a conviction point to treat the check as a Critical Result and immediately restore yourself to a minimum of 1 HP.</p>\n<p>Be aware that you may only this ability nine times.</p>\n<p><em>Offered on your Dying Check, when it is not already a Critical: spend 1 Conviction to treat it as a Critical and be restored to at least 1 HP. Nine uses in your whole life; the feat counts them down.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Felinaris",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Conviction",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "dsNineLives": {
+        "uses": 9
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!r8GdvahBuhQusquz"
+}

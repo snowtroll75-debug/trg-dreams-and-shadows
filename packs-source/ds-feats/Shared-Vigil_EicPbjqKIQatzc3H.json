@@ -1,0 +1,45 @@
+{
+  "_id": "EicPbjqKIQatzc3H",
+  "name": "Shared Vigil",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>SOMNARI</strong></p>\n<p><em>One sleeper waking in terror is an accident. Six sleepers waking together is a warning.</em></p>\n<p>While creatures are participating in a Shared Dream that you created, a participant who becomes aware of an external danger and wakes may deliberately sound an alarm through the fading dream.</p>\n<p>Every willing participant still within range of your Shared Dream wakes immediately. Shared Vigil does not grant knowledge of the danger, improve Perception, alter Initiative or allow a creature to act in a Surprise Round if it could not normally do so.</p>\n<p><em>By hand: a participant who wakes to danger wakes every willing participant still in your Shared Dream.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Somnari",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!EicPbjqKIQatzc3H"
+}

@@ -1,0 +1,63 @@
+{
+  "_id": "PXqRNN1UgvsQFoKe",
+  "name": "A Story Attached",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>CORVETH</strong></p>\n<p><em>An object without a history is merely a possession. You have learned how to find the question attached to almost anything.</em></p>\n<p>Whenever you successfully Study Target upon a creature, location or object, you gain a +2 racial bonus to Recall Knowledge checks made specifically to discover its history, provenance, previous ownership or significant past use while it remains one of your Studied Targets.</p>\n<p>This feat does not reveal information that could not reasonably be discovered through the skill being used and does not replace Identify Power or other abilities required to analyse magical properties.</p>\n<p><em>Offered as a tick box on Recall Knowledge: +2 racial bonus when learning a Studied Target's history, provenance, previous ownership or significant past use.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Corveth",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "A Story Attached",
+          "scope": "Recall Knowledge about a Studied Target's history, provenance, previous ownership or past use",
+          "auto": false,
+          "when": {
+            "actions": [
+              "recallKnowledge"
+            ]
+          },
+          "value": 2,
+          "type": "race"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!PXqRNN1UgvsQFoKe"
+}

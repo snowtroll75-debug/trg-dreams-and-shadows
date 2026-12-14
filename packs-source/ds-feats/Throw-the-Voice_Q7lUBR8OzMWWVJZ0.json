@@ -1,0 +1,45 @@
+{
+  "_id": "Q7lUBR8OzMWWVJZ0",
+  "name": "Throw the Voice",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Deception 1 rank",
+    "active": true,
+    "description": "<p><strong>AUDITORY CORVETH</strong></p>\n<p><em>The cry comes from the alley. The speaker is on the roof. By the time anyone understands the difference, you are usually elsewhere.</em></p>\n<p><strong>Prerequisites</strong> Deception 1 rank</p>\n<p>When you use Create a Diversion through a voice or sound that you can reproduce with Mimicry, you may make that sound appear to originate from any point within 30 feet that you can perceive.</p>\n<p>Resolve the Deception check normally. On a successful check, affected observers initially attribute the sound to the chosen location rather than to you.</p>\n<p>This feat cannot project sound through a barrier that would completely block it and cannot make a sound louder than you could normally produce.</p>\n<p><em>By hand: on a successful Create a Diversion through a sound you can Mimic, observers place the sound where you chose (within 30 feet).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Corveth",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Auditory",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Q7lUBR8OzMWWVJZ0"
+}

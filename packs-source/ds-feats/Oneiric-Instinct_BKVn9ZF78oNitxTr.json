@@ -1,0 +1,76 @@
+{
+  "_id": "BKVn9ZF78oNitxTr",
+  "name": "Oneiric Instinct",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>SOMNARI</strong></p>\n<p><em>The architecture of dreams has patterns. You have spent long enough among them to recognise when the floor is about to become a wall.</em></p>\n<p>The racial bonus granted by Dream Awareness increases from +1 to +2 when making checks to recognise, understand or navigate dreams and supernatural Dreamscapes.</p>\n<p>This increased bonus applies to Interpret Dream, Discern Dream Law, checks made to navigate a Dream Route, and Find the Seam when the dream, route, boundary or supernatural phenomenon being examined is directly connected to a Dreamscape. It does not apply to Shape the Dream unless another ability explicitly says otherwise.</p>\n<p><em>Applied automatically: Dream Awareness's +1 is +2 on Interpret Dream; on Find the Seam at a Dreamscape boundary, the tick box gives +2.</em></p>\n<p><em>By hand: the +2 on Discern Dream Law and Dream Route navigation in a Dreamscape.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Somnari",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Oneiric Instinct",
+          "scope": "Interpret Dream (Dream Awareness +1 becomes +2)",
+          "auto": true,
+          "when": {
+            "actions": [
+              "dsInterpretDream"
+            ]
+          },
+          "value": 2,
+          "type": "race"
+        },
+        {
+          "kind": "modifier",
+          "label": "Oneiric Instinct",
+          "scope": "Find the Seam at a Dreamscape boundary (Dream Awareness +1 becomes +2)",
+          "auto": false,
+          "when": {
+            "actions": [
+              "dsFindTheSeam"
+            ]
+          },
+          "value": 2,
+          "type": "race"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!BKVn9ZF78oNitxTr"
+}

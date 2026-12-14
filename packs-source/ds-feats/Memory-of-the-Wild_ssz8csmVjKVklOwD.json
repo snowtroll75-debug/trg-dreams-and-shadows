@@ -1,0 +1,66 @@
+{
+  "_id": "ssz8csmVjKVklOwD",
+  "name": "Memory of the Wild",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Nature 10 ranks, Survival 10 ranks",
+    "active": true,
+    "description": "<p><strong>ELF</strong></p>\n<p><em>An ancient forest is never truly unfamiliar to you. Its trees, stones and waterways preserve patterns that your people have studied for generations.</em></p>\n<p><strong>Prerequisites</strong> Nature 10 ranks, Survival 10 ranks</p>\n<p>After spending 10 minutes examining a natural environment (which then becomes a Studied Target), you can establish a mental record of its significant terrain features. For the next 24 hours, you gain a +2 racial bonus to Survival checks made to navigate within that area.</p>\n<p>Furthermore, when you return to a previously examined location during this period, you can recognise significant changes to its natural geography without requiring a check, provided those changes are visible and within your normal ability to perceive.</p>\n<p>This feat does not detect invisible creatures, magical illusions or changes that leave no observable evidence.</p>\n<p><em>Offered as a tick box on Survival: +2 racial bonus to navigate an area you examined for 10 minutes within the last 24 hours.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Elf",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Memory of the Wild",
+          "scope": "Survival checks to navigate an area you examined (and made a Studied Target) in the last 24 hours",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "subjects": [
+              "survival"
+            ]
+          },
+          "value": 2,
+          "type": "race"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!ssz8csmVjKVklOwD"
+}

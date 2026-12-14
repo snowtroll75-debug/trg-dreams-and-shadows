@@ -1,0 +1,66 @@
+{
+  "_id": "1mUxDFF95U0EvjoB",
+  "name": "Whisper of the Green",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>ELF VERDANT</strong></p>\n<p><em>Your people understand the language of wind and leaves, recognising the warnings carried by a forest long before danger becomes visible.</em></p>\n<p>When travelling through a natural forest, woodland or similarly vegetated environment, you gain a +2 racial bonus to Survival checks made to identify signs of unusual disturbance.</p>\n<p>On a successful check, you may determine whether nearby vegetation has recently been disturbed by a creature of Medium size or larger, provided physical evidence remains. This does not reveal the creature’s exact identity or location.</p>\n<p><em>Offered as a tick box on Survival: +2 racial bonus to identify unusual disturbance in a forest or woodland.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Elf",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Verdant",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Whisper of the Green",
+          "scope": "Survival checks to identify unusual disturbance in a natural forest or woodland",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "subjects": [
+              "survival"
+            ]
+          },
+          "value": 2,
+          "type": "race"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!1mUxDFF95U0EvjoB"
+}

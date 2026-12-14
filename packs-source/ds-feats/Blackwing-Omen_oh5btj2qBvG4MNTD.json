@@ -1,0 +1,45 @@
+{
+  "_id": "oh5btj2qBvG4MNTD",
+  "name": "Blackwing Omen",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Corax Heritage, Level 5",
+    "active": true,
+    "description": "<p><strong>CORVETH</strong></p>\n<p><em>The first warning is rarely a prophecy. It is the loose stone, the wrong silence, the hand that moves half a heartbeat too early.</em></p>\n<p><strong>Prerequisites</strong> Corax Heritage, Level 5</p>\n<p>Whenever Initiative is rolled, choose one creature or obvious source of danger that you can perceive.</p>\n<p>Until the beginning of your second turn, you gain a +2 racial bonus to DB and saving throws against attacks and effects originating from that chosen source.</p>\n<p>Blackwing Omen does not reveal a creature or hazard that you have failed to perceive.</p>\n<p><em>Offered when you roll Initiative: choose a creature you can perceive. Until your second turn of the combat begins, +2 racial bonus to DB and saving throws against it (applied automatically to its attacks and the saves it forces).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Corveth",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!oh5btj2qBvG4MNTD"
+}

@@ -17,9 +17,12 @@ import {
   onActorUpdatedB5, onPreUpdateActorB5, onTurnEndedB5, onCombatUpdatedB5, onWorldTimeB5, syncThirdEye, focusedRecoveryAttempt,
   onActionResolvedB5, onSpellSettledB5, onDailyPreparationB5, bindCardButtonsB5, onItemCreatedB5
 } from "../module/block5-workflow.mjs";
+import {
+  onInitiativeRolledB6, onCombatUpdatedB6, onTurnEndedB6, onItemChangedB6, onStrikeResolvedB6, onCheckResolvedB6, onDailyPreparationB6
+} from "../module/block6-workflow.mjs";
 
 const MODULE_ID = "trg-dreams-and-shadows";
-export const REQUIRED_SYSTEM = "3.721.50";
+export const REQUIRED_SYSTEM = "3.721.53";
 
 Hooks.on("trgPrime.registerContent", (api) => registerContent(api, MODULE_ID));
 
@@ -27,7 +30,7 @@ Hooks.once("ready", () => {
   listenSocket();
   const have = String(game.system?.version ?? "0");
   if (foundry.utils.isNewerVersion(REQUIRED_SYSTEM, have)) {
-    ui.notifications.warn(`Dreams & Shadows needs TRG Prime ${REQUIRED_SYSTEM} or later (this world runs ${have}): the fall halving, the Fruga's Aid, the Dreamscapes, the Psychic Disturbances and the Explorer, Vexblade, Nightblade and Dilettante abilities will not work.`, { permanent: true });
+    ui.notifications.warn(`Dreams & Shadows needs TRG Prime ${REQUIRED_SYSTEM} or later (this world runs ${have}): the fall halving, the Fruga's Aid, the Dreamscapes, the Psychic Disturbances, the classes' abilities and the racial feats will not work.`, { permanent: true });
   }
 });
 
@@ -90,3 +93,14 @@ for (const hook of ["createActiveEffect", "deleteActiveEffect", "updateActiveEff
 }
 Hooks.on("createItem", (item, options, userId) => { onItemCreatedB5(item, options, userId).catch(b5("Malicious Shadow")); });
 Hooks.on("renderChatMessageHTML", (message, html) => { try { bindCardButtonsB5(html); } catch (err) { b5("card buttons")(err); } });
+
+// BLOCK 6 (0.7.0): the racial feats.
+const b6 = (what) => (err) => console.warn(`Dreams & Shadows | Block 6 (${what})`, err);
+Hooks.on("trgPrimeInitiativeRolled", (ctx) => { onInitiativeRolledB6(ctx).catch(b6("Blackwing Omen")); });
+Hooks.on("updateCombat", (combat, changes) => { onCombatUpdatedB6(combat, changes).catch(b6("Blackwing Omen's end")); });
+Hooks.on("trgPrimeTurnEnded", (ctx) => { onTurnEndedB6(ctx).catch(b6("Nightmare Hunter's end")); });
+Hooks.on("createItem", (item, options, userId) => { onItemChangedB6(item, options, userId).catch(b6("a feat that changes an ability")); });
+Hooks.on("deleteItem", (item, options, userId) => { onItemChangedB6(item, options, userId).catch(b6("a feat that changes an ability")); });
+Hooks.on("trgPrimeStrikeResolved", (ctx) => { onStrikeResolvedB6(ctx).catch(b6("Umbral Interposition")); });
+Hooks.on("trgPrimeCheckResolved", (ctx) => { onCheckResolvedB6(ctx).catch(b6("Fortress of Self")); });
+Hooks.on("trgPrimeDailyPreparation", (ctx) => { onDailyPreparationB6(ctx).catch(b6("daily preparation")); });

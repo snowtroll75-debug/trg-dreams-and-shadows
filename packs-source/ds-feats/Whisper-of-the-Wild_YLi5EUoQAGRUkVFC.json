@@ -1,0 +1,49 @@
+{
+  "_id": "YLi5EUoQAGRUkVFC",
+  "name": "Whisper of the Wild",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>FELINARIS</strong></p>\n<p><em>You have always understood the noises that are made by feline animals.</em></p>\n<p>You gain Speak With Animals as an innate spell with the focus trait. This spell only effects feline creatures (GM discretion) of the Animal type.</p>\n<p><em>Granted: Speak with Animals as an innate spell with the Focus trait.</em></p>\n<p><em>By hand: only with feline Animals (the GM's word).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Felinaris",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "Speak With Animals",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "grantInnate": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!YLi5EUoQAGRUkVFC"
+}

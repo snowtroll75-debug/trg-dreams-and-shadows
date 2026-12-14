@@ -1,0 +1,45 @@
+{
+  "_id": "kAyn3R9w1ZGPSUTU",
+  "name": "Stone Remembers",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 5, Stone Wise",
+    "active": true,
+    "description": "<p><strong>DWARF</strong></p>\n<p><em>Stone records disturbances more faithfully than any written chronicle. You have learned to recognise when the world itself has left a scar upon it.</em></p>\n<p><strong>Prerequisites</strong> Level 5, Stone Wise</p>\n<p>When using Find the Seam within a natural cavern, stone structure or other location where the suspected boundary passes through substantial stonework, you may use Stone Lore instead of Occultism.</p>\n<p>On a Success or better, you can also determine whether the surrounding stone has been physically affected by the boundary. This might reveal that masonry was built around an existing disturbance, that cracks or distortions appeared later, or that the stone has been repeatedly altered by fluctuations in the boundary.</p>\n<p>This does not reveal the precise age, origin or creator of the boundary.</p>\n<p><em>Applied automatically: Find the Seam may be rolled with Stone Lore.</em></p>\n<p><em>By hand: what a Success adds in stonework.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Dwarf",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!kAyn3R9w1ZGPSUTU"
+}

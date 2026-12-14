@@ -1,0 +1,63 @@
+{
+  "_id": "HG1t2RrtxEekO7bd",
+  "name": "Dreaming Trance",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>ELF</strong></p>\n<p><em>Elves do not ordinarily sleep, but you have learned to loosen the discipline of your trance and allow your consciousness to wander where mortal dreamers go naturally.</em></p>\n<p>When entering your normal four-hour elven trance, you may choose to spend part or all of that time in a Dreaming Trance.</p>\n<p>During this period, you may experience dreams and can be affected by supernatural phenomena that specifically interact with dreams or Dreamscapes. For rules that require a creature to be dreaming, you count as dreaming while in a Dreaming Trance. You do not count as sleeping for an effect that specifically requires a sleeping creature, and you remain trancing for all other purposes, retaining the normal benefits of Fey Blood.</p>\n<p>You remember dreams experienced during your Dreaming Trance with exceptional clarity and gain a +2 racial bonus to Interpret Dream checks made to analyse them.</p>\n<p>Dreaming Trance does not prevent you from gaining the normal benefits of your four-hour rest.</p>\n<p><em>Offered as a tick box on Interpret Dream: +2 racial bonus on a dream from your Dreaming Trance.</em></p>\n<p><em>By hand: choosing to dream during your trance; you count as dreaming, not sleeping.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Elf",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Dreaming Trance",
+          "scope": "Interpret Dream on a dream from your Dreaming Trance",
+          "auto": false,
+          "when": {
+            "actions": [
+              "dsInterpretDream"
+            ]
+          },
+          "value": 2,
+          "type": "race"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!HG1t2RrtxEekO7bd"
+}

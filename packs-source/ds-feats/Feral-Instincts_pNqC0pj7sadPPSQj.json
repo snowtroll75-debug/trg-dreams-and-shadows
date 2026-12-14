@@ -1,0 +1,61 @@
+{
+  "_id": "pNqC0pj7sadPPSQj",
+  "name": "Feral Instincts",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Korth heritage, level 5",
+    "active": true,
+    "description": "<p><strong>FELINARIS</strong></p>\n<p><em>You are always ready for danger.</em></p>\n<p><strong>Prerequisites</strong> Korth heritage, level 5</p>\n<p>You gain advantage on all initiative checks.</p>\n<p><em>Applied automatically: advantage on Initiative.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Felinaris",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "advantage",
+          "label": "Feral Instincts",
+          "scope": "Initiative checks",
+          "auto": true,
+          "when": {
+            "checkTypes": [
+              "initiative"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!pNqC0pj7sadPPSQj"
+}

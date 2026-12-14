@@ -1,0 +1,63 @@
+{
+  "_id": "DsafrD0Q76tCc6yw",
+  "name": "Learned by Observation",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>HUMAN</strong></p>\n<p><em>You have always believed that the fastest way to master something new is to watch somebody who already knows how to do it.</em></p>\n<p>When you successfully Aid another creature’s skill check, you may designate the skill used by that creature as your observed skill.</p>\n<p>Until your next daily preparations, you gain a +1-circumstance bonus to when using that skill.</p>\n<p>You may have only one observed skill at a time. Designating another replaces the previous selection. This benefit does not allow you to use actions requiring skill ranks you do not possess.</p>\n<p><em>By hand: after a successful Aid, name the skill observed; +1 circumstance with it until your next daily preparation (tick it on the check).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Human",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Learned by Observation",
+          "scope": "Checks with your observed skill (the last skill you successfully Aided), until daily preparation",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ]
+          },
+          "value": 1,
+          "type": "circumstance"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!DsafrD0Q76tCc6yw"
+}

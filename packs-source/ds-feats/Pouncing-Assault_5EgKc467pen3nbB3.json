@@ -1,0 +1,45 @@
+{
+  "_id": "5EgKc467pen3nbB3",
+  "name": "Pouncing Assault",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Athletics rank 5",
+    "active": true,
+    "description": "<p><strong>ATTACK FELINARIS FLOURISH MOVEMENT</strong></p>\n<p><em>You have always been great at springing into action.</em></p>\n<p><strong>Prerequisites</strong> Athletics rank 5</p>\n<p><strong>Action</strong> 1 AP</p>\n<p>You can leap 20 feet towards an enemy and make a melee strike action as part of this action.</p>\n<p><em>Use button (1 AP): leap up to 20 feet toward an enemy (move your token) and make a melee Strike as part of the action.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Felinaris",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Attack, Flourish, Movement",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!5EgKc467pen3nbB3"
+}

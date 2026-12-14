@@ -1,0 +1,45 @@
+{
+  "_id": "MbkrujVmB5kA5GDb",
+  "name": "Veil Piercer",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Eidrin Heritage, Level 5, Ethereal Awareness",
+    "active": true,
+    "description": "<p><strong>SOMNARI</strong></p>\n<p><em>What was once a pressure at the edge of perception has sharpened into shape, distance and direction.</em></p>\n<p><strong>Prerequisites</strong> Eidrin Heritage, Level 5, Ethereal Awareness</p>\n<p>Your Ethereal Awareness functions as a Secondary Sense rather than a Tertiary Sense within its normal range.</p>\n<p>An Ethereal or incorporeal creature perceived entirely through Ethereal Awareness is therefore Hidden to you rather than merely Undetected, following the normal rules for Secondary Senses.</p>\n<p>Veil Piercer does not overcome an effect that specifically conceals a creature from supernatural senses and does not allow you to see through solid barriers or ignore line of effect.</p>\n<p><em>Applied automatically: your Ethereal Awareness detects as a Secondary Sense (Hidden, not Undetected) at its tertiary range.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Somnari",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!MbkrujVmB5kA5GDb"
+}

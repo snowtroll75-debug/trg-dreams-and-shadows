@@ -1,0 +1,45 @@
+{
+  "_id": "9lq4Vmp0HdVglzV9",
+  "name": "Dreamspeech",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>SOMNARI</strong></p>\n<p><em>Words are inventions of the waking world. Within a shared dream, meaning can arrive before language.</em></p>\n<p>Creatures participating in a Shared Dream that you created may understand one another's spoken communication even if they do not share a language.</p>\n<p>Dreamspeech conveys only meaning that a participant deliberately expresses. It does not reveal thoughts or memories, translate written material, decipher codes or secret languages, or allow a creature to communicate concepts that it does not itself understand.</p>\n<p><em>By hand: participants in a Shared Dream you create understand one another's speech.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Somnari",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!9lq4Vmp0HdVglzV9"
+}

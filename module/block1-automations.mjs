@@ -18,6 +18,9 @@
  */
 import { ACTION_KEYS } from "./block1-actions.mjs";
 
+// BLOCK 6 (0.7.0): racial feats that change these abilities (Good Enough!, Spiteful Defiance, Fortress of Self).
+import { goodEnoughSeconds, defianceBonus, spitefulDamageRow, FORTRESS_ROW } from "./block6.mjs";
+
 export const MODULE_ID = "trg-dreams-and-shadows";
 const SYSTEM_ID = "trg-prime";
 const SOURCE_FLAG = "dsSource";
@@ -178,6 +181,7 @@ export async function onActionResolvedB1({ actor, action, degree: rawDegree, res
 
   switch (key) {
     case "dsEstablishCover": {
+      if (has("Borrowed Identity")) say("<em>Borrowed Identity: impersonating a creature whose voice you can reproduce with Mimicry takes 10 minutes rather than 1 hour.</em>");
       const n = coverBonus(d);
       if (n) {
         await replaceOwn(actor, key, effectData(key, {
@@ -234,6 +238,7 @@ export async function onActionResolvedB1({ actor, action, degree: rawDegree, res
         say("<strong>+2 circumstance</strong> to your next check to interact with, enter, resist or navigate that boundary: ticked on the check.");
       }
       if (has("Seam Sense")) say("<em>Seam Sense: when a boundary has already alerted you, this took 1 minute.</em>");
+      if (has("Oneiric Wayfinder")) say("<em>Oneiric Wayfinder: at a Dreamscape boundary this took 1 minute" + (d === "success" ? "; you also learn whether the boundary is stable or unstable and whether passage through it is currently possible" : "") + ".</em>");
       // Block 2b (Graham's Q5): what the degree reveals about the nearest marked boundary.
       await (await import("./shadows-workflow.mjs")).seamReport(actor, d);
       break;
@@ -302,7 +307,10 @@ export async function onActionResolvedB1({ actor, action, degree: rawDegree, res
       break;
     }
     case "dsJuryRig": {
-      const seconds = juryRigSeconds(d);
+      // GOOD ENOUGH! (Block 6): its own five results; a Success lasts until the next daily preparation.
+      const goodEnough = has("Good Enough!");
+      const seconds = goodEnough ? goodEnoughSeconds(d) : juryRigSeconds(d);
+      if (goodEnough && d === "fumble") say("<strong>Good Enough!</strong> You fail to repair the item, but cause no further damage or consequence.");
       if (!seconds) break;
       const items = Array.from(actor.items ?? []).filter((i) => ["weapon", "armour", "shield", "gear", "equipment"].includes(i.type) && !i.getFlag(MODULE_ID, "juryRigged"));
       const options = items.map((i) => `<option value="${i.id}">${esc(i.name)}</option>`).join("");
@@ -318,12 +326,22 @@ export async function onActionResolvedB1({ actor, action, degree: rawDegree, res
         say(`<strong>${esc(item.name)}</strong> is repaired normally.`);
         break;
       }
+      if (seconds === "daily") {
+        await item.setFlag(MODULE_ID, "juryRigged", { until: "daily" });
+        await replaceOwn(actor, `${key}:${item.id}`, effectData(`${key}:${item.id}`, {
+          name: `Jury-Rigged: ${item.name}`,
+          description: `${item.name} functions normally until your next daily preparation (Good Enough!), then returns to its previous damaged state. It cannot be Jury-Rigged again until it has been properly repaired.`,
+          extra: { juryRigDaily: true }
+        }));
+        say(`<strong>${esc(item.name)}</strong> functions normally <strong>until your next daily preparation</strong> (Good Enough!; the effect ends itself then). It cannot be Jury-Rigged again until properly repaired.`);
+        break;
+      }
       await item.setFlag(MODULE_ID, "juryRigged", { until: Math.trunc(worldTime()) + seconds });
       await replaceOwn(actor, `${key}:${item.id}`, effectData(`${key}:${item.id}`, {
         name: `Jury-Rigged: ${item.name}`, seconds,
         description: `${item.name} functions normally until this effect ends (${seconds === 3600 ? "1 hour" : "10 minutes"}), then returns to its previous damaged state. It cannot be Jury-Rigged again until it has been properly repaired.`
       }));
-      say(`<strong>${esc(item.name)}</strong> functions normally for <strong>${seconds === 3600 ? "1 hour" : "10 minutes"}</strong> (the <em>Jury-Rigged</em> effect ends itself), then returns to its damaged state. It cannot be Jury-Rigged again until properly repaired: a successful Repair on it clears the mark.`);
+      say(`<strong>${esc(item.name)}</strong> functions normally${goodEnough ? " (Good Enough!)" : ""} for <strong>${seconds === 3600 ? "1 hour" : "10 minutes"}</strong> (the <em>Jury-Rigged</em> effect ends itself), then returns to its damaged state. It cannot be Jury-Rigged again until properly repaired: a successful Repair on it clears the mark.`);
       break;
     }
     default: break;
@@ -358,7 +376,7 @@ export async function onDamageAppliedB1({ actor, amount, sourceUuid } = {}) {
   if (!defianceApplies({ ownSize: actor.system?.identity?.size, sourceSize: sourceActor.system?.identity?.size, damage: amount })) return;
   await helpers().askReactor(actor, {
     title: "Goblin Defiance",
-    content: `<p><strong>${esc(sourceActor.name)}</strong> is larger than you and has just hurt you. Use Goblin Defiance (0 AP, Focus)? +1 circumstance to Attack checks against it until the end of your next turn.</p>`,
+    content: `<p><strong>${esc(sourceActor.name)}</strong> is larger than you and has just hurt you. Use Goblin Defiance (0 AP, Focus)? +${defianceBonus(Boolean(own(actor, "Spiteful Defiance")))} circumstance to Attack checks against it until the end of your next turn${own(actor, "Spiteful Defiance") ? ", and +2 damage on your first hit on it (Spiteful Defiance)" : ""}.</p>`,
     step: "ds-goblin-defiance",
     data: { actorUuid: actor.uuid, sourceUuid: sourceActor.uuid, sourceName: sourceActor.name }
   });
@@ -377,13 +395,19 @@ export async function goblinDefianceStep(reactor, answer, { actorUuid, sourceUui
   await item.update({ "system.usesValue": Math.max(0, Number(item.system.usesValue) - 1) });
   const combat = globalThis.game?.combat;
   const now = combat ? { combatId: combat.id, round: combat.round, turn: combat.turn } : null;
+  // SPITEFUL DEFIANCE (Block 6): +2 rather than +1, and +2 damage on the first hit on that creature.
+  const spiteful = Boolean(own(actor, "Spiteful Defiance"));
+  const bonus = defianceBonus(spiteful);
   await replaceOwn(actor, `ds-goblin-defiance`, effectData("ds-goblin-defiance", {
-    name: `Goblin Defiance (+1 AB vs ${sourceName})`, seconds: now ? 0 : 12,
-    description: `Goblin Defiance: +1 circumstance bonus to AB against ${sourceName} until the end of your next turn.`,
-    conditionals: [tickRow("Goblin Defiance", `Attack checks against ${sourceName}`, 1, { checkTypes: ["attack"], targetUuids: [sourceUuid] }, { auto: true })],
+    name: `Goblin Defiance (+${bonus} AB vs ${sourceName})`, seconds: now ? 0 : 12,
+    description: `Goblin Defiance: +${bonus} circumstance bonus to AB against ${sourceName} until the end of your next turn.${spiteful ? ` Spiteful Defiance: +2 base damage on your first successful Strike against ${sourceName} in that time.` : ""}`,
+    conditionals: [
+      tickRow("Goblin Defiance", `Attack checks against ${sourceName}`, bonus, { checkTypes: ["attack"], targetUuids: [sourceUuid] }, { auto: true }),
+      ...(spiteful ? [spitefulDamageRow(sourceUuid, sourceName)] : [])
+    ],
     extra: { [DEFIANCE_FLAG]: now }
   }));
-  await card(actor, "Goblin Defiance", [p(`Fear turns to indignation: <strong>+1 circumstance</strong> to Attack checks against <strong>${esc(sourceName)}</strong> until the end of your next turn. Focus spent.`)]);
+  await card(actor, "Goblin Defiance", [p(`Fear turns to indignation: <strong>+${bonus} circumstance</strong> to Attack checks against <strong>${esc(sourceName)}</strong> until the end of your next turn${spiteful ? ", and <strong>+2 damage</strong> on your first hit on it (Spiteful Defiance)" : ""}. Focus spent.`)]);
   return true;
 }
 
@@ -419,6 +443,11 @@ export const B1_CHECK_REACTIONS = Object.freeze({
         data: { actorUuid: ctx.actor.uuid }
       });
       if (out?.answer !== "yes") return null;
+      // FORTRESS OF SELF (Block 6): +2 circumstance on the reroll (core 3.721.53, C9), and a Critical keeps the use.
+      if (own(ctx.actor, "Fortress of Self")) {
+        await (await import("./block6-workflow.mjs")).markFortressReroll(ctx.actor);
+        return { reroll: true, label: "Lucid Awakening", modifiers: [{ ...FORTRESS_ROW }], line: "Lucid Awakening: your consciousness recoils from the intrusion. The save is rerolled with Fortress of Self's +2; on a Critical or Heroic, Lucid Awakening is not expended." };
+      }
       return { reroll: true, label: "Lucid Awakening", line: "Lucid Awakening: your consciousness recoils from the intrusion. The save is rerolled; the new result stands." };
     }
   },

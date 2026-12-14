@@ -1,0 +1,45 @@
+{
+  "_id": "GflAoBQKiTa3Fpmy",
+  "name": "Nightmare Hunter",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Naruun Heritage, Level 5",
+    "active": true,
+    "description": "<p><strong>SOMNARI</strong></p>\n<p><em>Fear tells you where the danger is. Once you have heard the lesson, there is little reason to keep listening.</em></p>\n<p><strong>Prerequisites</strong> Naruun Heritage, Level 5</p>\n<p>Whenever you successfully save against a Fear effect created by a creature you can perceive, you gain a +2-circumstance bonus to AB and Intimidate checks against that creature until the end of your next turn.</p>\n<p>This benefit applies only to the creature responsible for the Fear effect and does not reveal its location if you could not otherwise perceive it.</p>\n<p><em>Applied automatically: after you succeed at a save against a perceived creature's Fear effect, +2 circumstance to Attack and Intimidate checks against it until the end of your next turn.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Somnari",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!GflAoBQKiTa3Fpmy"
+}

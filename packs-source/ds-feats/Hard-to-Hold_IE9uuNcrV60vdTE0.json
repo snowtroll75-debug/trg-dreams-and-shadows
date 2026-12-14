@@ -1,0 +1,63 @@
+{
+  "_id": "IE9uuNcrV60vdTE0",
+  "name": "Hard to Hold",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>GOBLIN</strong></p>\n<p><em>Grabbing a Goblin and keeping hold of one are very different achievements.</em></p>\n<p>You gain a +2-racial bonus to Escape checks made against the Grabbed or Immobilised condition when the source of that condition is a creature larger than you.</p>\n<p>Furthermore, when you achieve a Success on such an Escape check, you may immediately Step 5 feet as a 0 AP action.</p>\n<p><em>Offered as a tick box on Escape: +2 racial bonus when what holds you is larger than you.</em></p>\n<p><em>Said on a successful Escape: you may Step 5 feet at 0 AP.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Goblin",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Hard to Hold",
+          "scope": "Escape checks against Grabbed or Immobilised from a creature larger than you",
+          "auto": false,
+          "when": {
+            "actions": [
+              "escape"
+            ]
+          },
+          "value": 2,
+          "type": "race"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!IE9uuNcrV60vdTE0"
+}

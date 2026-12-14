@@ -1,0 +1,45 @@
+{
+  "_id": "gaplGQ4UkkL2vc4I",
+  "name": "Echo of Lynxara",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Morasha heritage",
+    "active": true,
+    "description": "<p><strong>FELINARIS</strong></p>\n<p><em>You can summon a spectral feline to aid you in your time of need.</em></p>\n<p><strong>Prerequisites</strong> Morasha heritage</p>\n<p>You gain the Echo of Lynxara racial specialist spell (see chapter 8).</p>\n<p><em>Granted: the Echo of Lynxara racial specialist spell (Chapter 8).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Felinaris",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "Echo of Lynxara",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!gaplGQ4UkkL2vc4I"
+}

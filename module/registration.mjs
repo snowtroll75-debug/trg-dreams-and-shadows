@@ -13,6 +13,8 @@ import {
   B5_AUTOMATIONS, CHAOTIC_THOUGHTS, CLASS_REGISTRATIONS_B5, FOCUSED_RECOVERY_ACTION, UNDYING_HP,
   aberrantCastRefusal, specialistAccessB5, surgeCostModifier, wildPsionSuppressor
 } from "./block5-workflow.mjs";
+import { B6_AUTOMATIONS, B6_CHECK_REACTIONS, B6_REACTION_STEPS, UMBRAL_OFFER, nineLivesOffer } from "./block6-workflow.mjs";
+import { SKILL_SUBSTITUTIONS_B6 } from "./block6-data.mjs";
 
 /** Racial and heritage Power Points per level (Somnari "+1"; Morasha "+0 to +1"). */
 export const RACIAL_PP = Object.freeze({ Somnari: 1, Morasha: 1 });
@@ -75,4 +77,12 @@ export function registerContent(api, moduleId) {
   api.registerCastRefusal?.("ds-aberrant-shape", (ctx) => aberrantCastRefusal(ctx), moduleId);
   api.registerCheckReaction("ds-chaotic-thoughts", { after: (ctx) => CHAOTIC_THOUGHTS.after(ctx) }, moduleId);
   for (const [name, entry] of Object.entries(B5_AUTOMATIONS)) api.registerFeatAutomation(name, entry, moduleId);
+  // BLOCK 6 (0.7.0): Chapter 5's racial feats, on core 3.721.53's C1-C9. Bonuses, falls, Study Target, Shadow Stance,
+  // flanking, Conviction and the granted spells and natural attacks are declarations on the feats themselves.
+  for (const [key, spec] of Object.entries(B6_CHECK_REACTIONS)) api.registerCheckReaction(key, { ...spec }, moduleId);
+  for (const [name, run] of Object.entries(B6_REACTION_STEPS)) api.registerReactionStep(name, run, moduleId);
+  api.registerDyingCheckOffer?.("ds-nine-lives", (ctx) => nineLivesOffer(ctx), moduleId);
+  api.registerDefenceOffer?.("Umbral Interposition", { ...UMBRAL_OFFER }, moduleId);
+  for (const [name, entries] of Object.entries(SKILL_SUBSTITUTIONS_B6)) api.registerSkillSubstitution(name, entries.map((e) => ({ ...e })), moduleId);
+  for (const [name, entry] of Object.entries(B6_AUTOMATIONS)) api.registerFeatAutomation(name, entry, moduleId);
 }

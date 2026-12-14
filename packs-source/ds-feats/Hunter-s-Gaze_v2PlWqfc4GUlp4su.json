@@ -1,0 +1,59 @@
+{
+  "_id": "v2PlWqfc4GUlp4su",
+  "name": "Hunter's Gaze",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "level 5",
+    "active": true,
+    "description": "<p><strong>FELINARIS</strong></p>\n<p><em>You can immobilize your prey with a stare.</em></p>\n<p><strong>Prerequisites</strong> level 5</p>\n<p>You may cast Hold Animal as an innate spell with the focus trait. When casting this spell, it loses its normal components and is considered to be a 2 AP (concentrate, visual) action.</p>\n<p><em>Granted: Hold Animal as an innate spell with the Focus trait, cast with no components as a 2 AP action with the Concentrate and Visual traits.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Felinaris",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "Hold Animal",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "grantInnate": true,
+      "grantedSpellOverrides": {
+        "Hold Animal": {
+          "castAP": 2,
+          "components": "none",
+          "addTraits": [
+            "Concentrate",
+            "Visual"
+          ]
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!v2PlWqfc4GUlp4su"
+}

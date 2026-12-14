@@ -1,0 +1,45 @@
+{
+  "_id": "QPqJqY64vy718sCV",
+  "name": "Versatile Claws",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "level 5",
+    "active": true,
+    "description": "<p><strong>FELINARIS</strong></p>\n<p><em>Your claws are more than just weapons.</em></p>\n<p><strong>Prerequisites</strong> level 5</p>\n<p>You gain a climb speed equal to half your speed.</p>\n<p><em>Applied automatically: a Climb Speed equal to half your Speed.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Felinaris",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!QPqJqY64vy718sCV"
+}

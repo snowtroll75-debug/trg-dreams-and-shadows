@@ -1,0 +1,71 @@
+{
+  "_id": "wQH6u56jtv2MZKPn",
+  "name": "Dreamward",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 5",
+    "active": true,
+    "description": "<p><strong>SOMNARI</strong></p>\n<p><em>Sleep leaves most minds undefended. Yours has learned to bar the door behind it.</em></p>\n<p><strong>Prerequisites</strong> Level 5</p>\n<p>While you are asleep or personally present within a supernatural Dreamscape, the racial bonus granted by Oneiric Mind increases from +1 to +2 against effects with the Dream, Mental or Sleep trait.</p>\n<p>This does not stack with another increase to the same racial bonus. If another Somnari ability already grants you a +2 racial bonus against the triggering effect, use the better applicable benefit rather than adding them together.</p>\n<p><em>Offered as a tick box on Will saves against Dream, Mental and Sleep effects: Oneiric Mind's +1 becomes +2 while you are asleep or in a Dreamscape (racial bonuses do not stack: the +2 replaces the +1).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Somnari",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Dreamward",
+          "scope": "Will saves against Dream, Mental or Sleep effects while you are asleep or in a Dreamscape (Oneiric Mind +1 becomes +2)",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "save"
+            ],
+            "subjects": [
+              "will"
+            ],
+            "traits": [
+              "dream",
+              "mental",
+              "sleep"
+            ]
+          },
+          "value": 2,
+          "type": "race"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!wQH6u56jtv2MZKPn"
+}

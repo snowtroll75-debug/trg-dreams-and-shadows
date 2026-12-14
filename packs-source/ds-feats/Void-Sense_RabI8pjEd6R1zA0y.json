@@ -1,0 +1,45 @@
+{
+  "_id": "RabI8pjEd6R1zA0y",
+  "name": "Void Sense",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>NYRINN</strong></p>\n<p><em>Reality already feels slightly wrong around you. When it becomes wrong in a different way, you notice.</em></p>\n<p>Whenever an active Dreamscape, Shadescape or other planar boundary enters the area of your Null Aura, you become aware that your aura is interacting with an unusual supernatural disturbance.</p>\n<p>You do not automatically know its precise location, type or purpose.</p>\n<p>When attempting Find the Seam, you may use Power Manipulation instead of Occultism.</p>\n<p>On a Success or better, you also determine whether the boundary is being created or actively sustained by a magical effect, rather than existing naturally.</p>\n<p><em>Applied automatically: Find the Seam may be rolled with Power Manipulation.</em></p>\n<p><em>By hand: what your Null Aura notices. Needs Eldritch Arts (Null Aura).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Nyrinn",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!RabI8pjEd6R1zA0y"
+}

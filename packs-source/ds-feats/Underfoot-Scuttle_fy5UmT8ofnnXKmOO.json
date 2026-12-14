@@ -1,0 +1,63 @@
+{
+  "_id": "fy5UmT8ofnnXKmOO",
+  "name": "Underfoot Scuttle",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>GOBLIN</strong></p>\n<p><em>The larger the opponent, the more places they leave for you to slip through.</em></p>\n<p>When using Tumble to move through the space of a creature larger than you, you gain a +2 racial bonus to the Acrobatics check.</p>\n<p>Furthermore, if you achieve a Success, you treat the creature's space as normal terrain rather than difficult terrain while completing that Tumble.</p>\n<p>This does not allow you to end your movement in another creature's space.</p>\n<p><em>Offered as a tick box on Tumble: +2 racial bonus to Tumble through a larger creature's space.</em></p>\n<p><em>By hand: on a Success its space is normal terrain for that Tumble.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Goblin",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Underfoot Scuttle",
+          "scope": "Tumble through the space of a creature larger than you",
+          "auto": false,
+          "when": {
+            "actions": [
+              "tumble"
+            ]
+          },
+          "value": 2,
+          "type": "race"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!fy5UmT8ofnnXKmOO"
+}

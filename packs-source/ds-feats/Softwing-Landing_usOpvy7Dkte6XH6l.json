@@ -1,0 +1,87 @@
+{
+  "_id": "usOpvy7Dkte6XH6l",
+  "name": "Softwing Landing",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>CORVETH</strong></p>\n<p><em>You have learned to bleed speed from a descent until the ground arrives as an inconvenience rather than an impact.</em></p>\n<p>When using Winged Descent, treat the distance you fall as one-quarter of its actual distance, rather than half, when determining falling damage and other consequences of the fall.</p>\n<p>Provided you are conscious and capable of spreading your wings, you also land upon your feet unless the landing surface makes doing so impossible.</p>\n<p><em>Applied automatically by the falling roll: Winged Descent treats a fall as a quarter of its distance, not half (same conditions as Winged Descent).</em></p>\n<p><em>By hand: you land on your feet.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Corveth",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "DJwSfMwnaWRGZbdW",
+      "name": "Softwing Landing: quarter falls",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true,
+          "fallHalving": {
+            "label": "Softwing Landing",
+            "factor": 0.25,
+            "unless": [
+              "immobilised",
+              "unconscious",
+              "paralyzed",
+              "petrified"
+            ]
+          }
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Winged Descent: treat the distance fallen as one-quarter of its actual distance.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.42",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!usOpvy7Dkte6XH6l.DJwSfMwnaWRGZbdW"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!usOpvy7Dkte6XH6l"
+}

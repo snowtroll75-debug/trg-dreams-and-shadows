@@ -1,0 +1,76 @@
+{
+  "_id": "OCZn9EdHnzKAgKAe",
+  "name": "A Face for Every Place",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>HUMAN</strong></p>\n<p><em>Humans can be found almost everywhere, and you have learned how easily an ordinary face can become whatever those around it expect to see.</em></p>\n<p>You gain a +2 racial bonus to Establish Cover checks.</p>\n<p>Furthermore, while acting under an identity that you have successfully established using Establish Cover, you also gain a +2 racial bonus to Mingle checks made in a gathering where that identity could reasonably belong.</p>\n<p>This benefit does not help if your assumed identity is obviously inappropriate to the surroundings.</p>\n<p><em>Applied automatically: +2 racial bonus to Establish Cover.</em></p>\n<p><em>Offered as a tick box on Mingle: +2 racial bonus while acting under an identity you established where it belongs.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Human",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "A Face for Every Place",
+          "scope": "Establish Cover",
+          "auto": true,
+          "when": {
+            "actions": [
+              "dsEstablishCover"
+            ]
+          },
+          "value": 2,
+          "type": "race"
+        },
+        {
+          "kind": "modifier",
+          "label": "A Face for Every Place",
+          "scope": "Mingle under an established identity that belongs in this gathering",
+          "auto": false,
+          "when": {
+            "actions": [
+              "dsMingle"
+            ]
+          },
+          "value": 2,
+          "type": "race"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!OCZn9EdHnzKAgKAe"
+}

@@ -1,0 +1,81 @@
+{
+  "_id": "9yVMWeyIB3WLZPlx",
+  "name": "Sovereign of the Veil",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 15, Shadowbound Silence, Umbral Interposition",
+    "active": true,
+    "description": "<p><strong>KORNARGON SHADOW</strong></p>\n<p><em>Your connection to the Shadescape has become so instinctive that your own shadow responds to your intentions before your body begins to move.</em></p>\n<p><strong>Prerequisites</strong> Level 15, Shadowbound Silence, Umbral Interposition</p>\n<p>While benefiting from Shadow Stance, you instead gain the hidden condition instead of concealed.</p>\n<p>You must still make the normal Sneak (Stealth) check to maintain, and you must meet every other requirement of Shadow Stance.</p>\n<p>Furthermore, whenever you successfully use Umbral Interposition and the triggering attack misses, you may Step 5 feet as part of the same reaction. This movement must end in an unoccupied space.</p>\n<p><em>Applied automatically: Shadow Stance makes you Hidden rather than Concealed.</em></p>\n<p><em>Offered after a successful Umbral Interposition whose attack missed: a 5-foot Step.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Kornargon",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Shadow",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "gl4RONSgxmNhXL0J",
+      "name": "Sovereign of the Veil: Shadow Stance",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true,
+          "shadowStanceCondition": {
+            "key": "hidden",
+            "label": "Sovereign of the Veil"
+          }
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "While benefiting from Shadow Stance, you gain the hidden condition instead of concealed.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.42",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!9yVMWeyIB3WLZPlx.gl4RONSgxmNhXL0J"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!9yVMWeyIB3WLZPlx"
+}

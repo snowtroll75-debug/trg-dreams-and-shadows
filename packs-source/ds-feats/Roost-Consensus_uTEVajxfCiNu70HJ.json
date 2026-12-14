@@ -1,0 +1,45 @@
+{
+  "_id": "uTEVajxfCiNu70HJ",
+  "name": "Roost Consensus",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Fruga Heritage, Level 5",
+    "active": true,
+    "description": "<p><strong>CORVETH</strong></p>\n<p><em>A Fruga does not mistake asking for help for weakness. A poor answer shared by several minds is often better than a perfect answer reached too late.</em></p>\n<p><strong>Prerequisites</strong> Fruga Heritage, Level 5</p>\n<p>Once every 10 minutes, when another creature successfully uses Aid to assist one of your skill checks and your final result would be a Failure, you may treat that result as a Partial instead if the action being attempted has a Partial result.</p>\n<p>If the action has no Partial result, Roost Consensus has no effect.</p>\n<p>This feat does not alter a Fumble or Blunder.</p>\n<p><em>Offered automatically, once every 10 minutes: when another creature's successful Aid helped a check of yours that Failed, and the action has a Partial result, you may treat it as a Partial.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Corveth",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!uTEVajxfCiNu70HJ"
+}

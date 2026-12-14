@@ -1,0 +1,45 @@
+{
+  "_id": "VmnDv2KICrcVCZpn",
+  "name": "Weave Tremor",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>GNOME</strong></p>\n<p><em>Magic rarely sits quietly around a gnome. Where reality has been folded, torn or stitched badly together, you can feel the Weave pulling in the wrong direction.</em></p>\n<p>When you use Sense Magic in an area containing an active supernatural boundary, planar seam, Dreamscape intrusion or similar magical distortion, you may recognise the abnormal tension in the Weave even when the boundary would not otherwise qualify as an ordinary active spell effect. This is a specific exception granted by Weave Tremor and applies only to the presence of the distortion; it does not make Sense Magic a general detector for dormant Psychic Imprints, mundane anomalies or other non-magical phenomena.</p>\n<p>On a successful Sense Magic check, you recognise that the magical energies of the area are behaving abnormally. This does not reveal the boundary's exact location, state, destination or nature.</p>\n<p>If you subsequently use Find the Seam to investigate the disturbance, you may use Power Manipulation instead of Occultism for the check.</p>\n<p>You must still meet the normal requirements for Find the Seam.</p>\n<p><em>Applied automatically: Find the Seam may be rolled with Power Manipulation.</em></p>\n<p><em>By hand: what Sense Magic notices near a boundary.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Gnome",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!VmnDv2KICrcVCZpn"
+}

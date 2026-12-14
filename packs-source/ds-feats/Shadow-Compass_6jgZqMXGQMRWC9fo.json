@@ -1,0 +1,45 @@
+{
+  "_id": "6jgZqMXGQMRWC9fo",
+  "name": "Shadow Compass",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>KORNARGON</strong></p>\n<p><em>The Shadescape does not feel alien to you. Even where its presence is almost imperceptible, something in your shadow recognises the way home.</em></p>\n<p>When using Find the Seam to investigate a boundary involving the Shadescape, you may use Shadow Lore instead of Occultism.</p>\n<p>In addition, when you achieve a Partial result while using Shadow Lore in this way, you not only know that an active boundary lies nearby and its general direction but can also correctly determine that the disturbance is associated with the Shadescape.</p>\n<p>On a Success or better, you can determine which side of the boundary is presently under the stronger influence of the Shadescape.</p>\n<p><em>Applied automatically: Find the Seam may be rolled with Shadow Lore.</em></p>\n<p><em>By hand: what a Partial and a Success add at a Shadescape boundary.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Kornargon",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!6jgZqMXGQMRWC9fo"
+}

@@ -1,0 +1,63 @@
+{
+  "_id": "sTanbEmgokXEAEhi",
+  "name": "Unblinking Observer",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>KYRAXI</strong></p>\n<p><em>You do not become bored. You do not look away. You do not forget which window opened seventeen minutes ago.</em></p>\n<p>You gain a +2 racial bonus to Surveillance checks.</p>\n<p>Furthermore, if you observe a location continuously for at least 1 hour, a Success also reveals one subtle weakness, irregularity or anomaly that could reasonably have been detected through observation.</p>\n<p>This is in addition to the normal reduction in difficulty gained from conducting Surveillance for one hour.</p>\n<p>Examples might include a guard who repeatedly abandons their post, a door used only at particular times, a window that is never watched or activity inconsistent with the apparent purpose of the location.</p>\n<p><em>Applied automatically: +2 racial bonus to Surveillance.</em></p>\n<p><em>By hand: what an hour's continuous watch adds on a Success.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Kyraxi",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Unblinking Observer",
+          "scope": "Surveillance",
+          "auto": true,
+          "when": {
+            "actions": [
+              "dsSurveillance"
+            ]
+          },
+          "value": 2,
+          "type": "race"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!sTanbEmgokXEAEhi"
+}

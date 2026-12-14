@@ -44,7 +44,8 @@ const bookPlain = (s) => String(s).replace(/\*\*/g, "").replace(/(^|[^*])\*([^*]
 equal("A1 four races", races.map((r) => r.name).sort(), ["Corveth", "Felinaris", "Goblin", "Somnari"]);
 equal("A2 twenty heritages, each to its race", heritages.map((h) => `${h.system.sourceRace}:${h.name}`).sort(), Object.entries(book.heritages).map(([n, h]) => `${h.race}:${n}`).sort());
 equal("A3 nine backgrounds", backgrounds.map((b) => b.name).sort(), Object.keys(book.backgrounds).sort());
-equal("A4 the nine feats the backgrounds grant", feats.map((f) => f.name).sort(), [...new Set(Object.values(book.backgrounds).map((b) => b.feat))].sort());
+// RE-SCOPED AT 0.7.0: Block 6 adds Chapter 5's racial feats to the same pack; the General feats are the backgrounds'.
+equal("A4 the nine feats the backgrounds grant", feats.filter((f) => f.system?.category !== "Racial").map((f) => f.name).sort(), [...new Set(Object.values(book.backgrounds).map((b) => b.feat))].sort());
 for (const [name, b] of Object.entries(book.backgrounds)) {
   const bg = byName(backgrounds, name);
   equal(`A5 ${name}: feat, skills, specialist as printed`, [bg?.system.grantedFeats, bg?.system.skillBonuses, bg?.system.specialistSkill], [b.feat, b.skills, b.specialist]);
@@ -122,7 +123,9 @@ equal("D13 Winged Descent and Cat's Landing halve a fall (seam E1); wings not wh
 equal("D14 Cat's Landing opens Catfall untrained", byName(abilities, "Cat's Landing")?.flags["trg-prime"].untrainedActions, ["catfall"]);
 equal("D15 Nimble Escape is the core's adjacent reaction move", byName(abilities, "Nimble Escape")?.flags["trg-prime"].creatureAbility.reactionMove, { trigger: "adjacent", feet: 5, speedKey: "land", label: "Nimble Escape (Step)" });
 equal("D16 Emotional Sense and Ethereal Awareness are tertiary senses (Q3: the core's range)", ["Emotional Sense", "Ethereal Awareness"].map((n) => byName(abilities, n)?.flags["trg-prime"].creatureAbility.derives.sense.category), ["tertiary", "tertiary"]);
-equal("D17 Felinaris grants the claws: 1d6 slashing, FDC 5", [byName(races, "Felinaris")?.system.grantedWeapons, companions[0].name, companions[0].system.damage, companions[0].system.damageType, companions[0].system.fumbleDC, companions[0].system.natural], ["Claws (Felinaris)", "Claws (Felinaris)", "1d6", "slashing", 5, true]);
+// RE-SCOPED AT 0.7.0: Block 6's Bite and Talons join the pack; the claws are found by name.
+const claws = () => companions.find((c) => c.name === "Claws (Felinaris)") ?? {};
+equal("D17 Felinaris grants the claws: 1d6 slashing, FDC 5", [byName(races, "Felinaris")?.system.grantedWeapons, claws().name, claws().system.damage, claws().system.damageType, claws().system.fumbleDC, claws().system.natural], ["Claws (Felinaris)", "Claws (Felinaris)", "1d6", "slashing", 5, true]);
 equal("D18 Focus abilities arrive with their one use", ["Goblin Defiance", "Lucid Awakening"].map((n) => byName(abilities, n)?.system.usesValue), [1, 1]);
 equal("D19 Mimicry is a tick on the core's Bluff (+2), and the Corvi's +1 beside it", [cond(byName(abilities, "Mimicry")).map((c) => [c.value, c.auto, c.when.actions]), cond(byName(heritages, "Corvi")).filter((c) => c.when.actions?.includes("bluff")).map((c) => c.value)], [[[2, false, ["bluff"]]], [1]]);
 

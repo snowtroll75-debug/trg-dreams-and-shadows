@@ -1,0 +1,45 @@
+{
+  "_id": "QTpbNeXlGnbQ7ynj",
+  "name": "Umbral Interposition",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 5, Shadowbound Silence",
+    "active": true,
+    "description": "<p><strong>KORNARGON DEFENCE SHADOW</strong></p>\n<p><em>Your shadow reacts almost independently, briefly thickening between yourself and an incoming attack.</em></p>\n<p><strong>Prerequisites</strong> Level 5, Shadowbound Silence</p>\n<p><strong>Action</strong> R; <strong>Trigger</strong> You are targeted by a physical attack while concealed by Shadow Stance.</p>\n<p>Your shadow momentarily becomes dense enough to interfere with the attack. You gain a +2-circumstance bonus to DB against the triggering attack.</p>\n<p>After the attack is resolved, you lose the concealed condition granted by Shadow Stance until it is restored through the normal requirements of that ability.</p>\n<p>Be aware that you cannot use Umbral Interposition if you are not currently concealed by Shadow Stance.</p>\n<p><em>Offered automatically when you are attacked while concealed by Shadow Stance (reaction): +2 circumstance to DB against that attack, then the Concealed condition ends.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Kornargon",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Defence, Shadow",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!QTpbNeXlGnbQ7ynj"
+}

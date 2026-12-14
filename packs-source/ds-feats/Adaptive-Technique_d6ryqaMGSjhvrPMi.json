@@ -1,0 +1,45 @@
+{
+  "_id": "d6ryqaMGSjhvrPMi",
+  "name": "Adaptive Technique",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 5, three different skills with at least 3 ranks each",
+    "active": true,
+    "description": "<p><strong>HUMAN CONCENTRATE</strong></p>\n<p><em>Your willingness to abandon an unsuccessful approach often allows you to overcome obstacles that would defeat more rigidly trained individuals.</em></p>\n<p><strong>Prerequisites</strong> Level 5, three different skills with at least 3 ranks each</p>\n<p><strong>Action</strong> 1 AP</p>\n<p>Choose a skill in which you have at least 1 rank.</p>\n<p>Until the end of your next turn, you may use a different approach to a task involving that skill, provided the GM agrees that the alternative method is plausible.</p>\n<p>You gain a +2-circumstance bonus to your next check using the chosen skill, but only when attempting an action in a materially different way from your previous attempt.</p>\n<p>You cannot use this feat to repeat an identical failed check, bypass skill requirements or substitute one skill for another without an appropriate action or rule.</p>\n<p><em>Use button (1 AP): choose a skill; +2 circumstance on your next check with it before the end of your next turn, when you are trying it a materially different way (the GM agrees).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Human",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Concentrate",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!d6ryqaMGSjhvrPMi"
+}

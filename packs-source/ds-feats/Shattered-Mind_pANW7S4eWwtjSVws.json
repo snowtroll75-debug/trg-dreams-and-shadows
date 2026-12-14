@@ -1,0 +1,45 @@
+{
+  "_id": "pANW7S4eWwtjSVws",
+  "name": "Shattered Mind",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>RHEVANI</strong></p>\n<p><em>Your mind is a labyrinth of fading knowledge, but in moments of stress or stillness, pieces of your former brilliance surface. Though your memory is unstable, your instincts remain razor sharp… when they choose to answer.</em></p>\n<p>Once per day, you may declare that you \"remember\" a spell or ability from your past. Choose one of the following options:</p>\n<p>- Cast any spell from your tradition of a PP cost you can cast, even if it's not currently prepared.</p>\n<p>- Reroll a failed Recall Knowledge check and treat a 1 as a 2 for that roll. On chaos result, the recall is unusually vivid—you do not expend your use of the ability for the day, but you lose an amount of PP equal to half your caster level.</p>\n<p>- Immediately identify an undead creature within 60 feet, learning its name (if known), type and vulnerabilities.</p>\n<p><em>Use button (once a day): choose one of the three options. Casting opens the spell picker; the reroll asks for the check; the undead option is the GM's to answer.</em></p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "Rhevani",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!pANW7S4eWwtjSVws"
+}

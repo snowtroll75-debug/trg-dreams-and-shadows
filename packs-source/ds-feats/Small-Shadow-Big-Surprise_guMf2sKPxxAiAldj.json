@@ -1,0 +1,45 @@
+{
+  "_id": "guMf2sKPxxAiAldj",
+  "name": "Small Shadow, Big Surprise",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Stealth 5 ranks",
+    "active": true,
+    "description": "<p><strong>HALFLING ATTACK FLOURISH</strong></p>\n<p><em>Enemies who overlook your position often discover their mistake when your weapon finds a gap in their defences.</em></p>\n<p><strong>Prerequisites</strong> Stealth 5 ranks</p>\n<p><strong>Action</strong> 2 AP</p>\n<p><strong>Requirements</strong> You are hidden or undetected from your intended target, and the target is at least one size category larger than you.</p>\n<p>Make a melee Strike against the target. If the Strike hits while the target is unaware of your position, it inflicts an additional 1d6 precision damage.</p>\n<p>If the attack is a critical hit, the additional precision damage increases to 2d6. This additional damage applies only once per use and cannot be gained when the target is already aware of your exact location.</p>\n<p><em>Use button (2 AP): a melee Strike against a larger creature you are hidden or undetected from, with +1d6 precision damage when it hits.</em></p>\n<p><em>By hand: the second 1d6 on a critical hit.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Halfling",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Attack, Flourish",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!guMf2sKPxxAiAldj"
+}

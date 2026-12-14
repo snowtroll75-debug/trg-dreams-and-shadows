@@ -1,0 +1,45 @@
+{
+  "_id": "MieF3GPgQNn2RhXY",
+  "name": "Wall to Wing",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Moned Heritage",
+    "active": true,
+    "description": "<p><strong>CORVETH MOVEMENT</strong></p>\n<p><em>A wall is simply a road that has forgotten which way the ground lies.</em></p>\n<p><strong>Prerequisites</strong> Moned Heritage</p>\n<p>Once per round, after you complete a Climb action using your Climb Speed, you may deliberately release your grip and drop up to 10 feet as a 0 AP action.</p>\n<p>You immediately apply Winged Descent to this drop and may move horizontally as that ability allows. You must end this movement on a surface capable of supporting you; otherwise, you continue falling normally.</p>\n<p>This movement does not grant a Fly Speed and cannot be used to gain altitude.</p>\n<p><em>By hand: once a round after a Climb with your Climb Speed, drop up to 10 feet at 0 AP; roll the fall from the falling dialog and Winged Descent applies.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Corveth",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Movement",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!MieF3GPgQNn2RhXY"
+}

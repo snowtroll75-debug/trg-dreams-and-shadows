@@ -1,0 +1,45 @@
+{
+  "_id": "l3ubzhFm6L38EkBv",
+  "name": "Dreams of Other Lives",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>RHEVANI</strong></p>\n<p><em>Sometimes the stranger in your dream is not a stranger. Sometimes you simply have not been them for several centuries.</em></p>\n<p>When you begin an Interpret Dream action, you may expend Past-Life Echo and apply it to either Occultism or Dream Lore, provided that skill is otherwise eligible for Past-Life Echo.</p>\n<p>When used in this way, the benefit of Past-Life Echo remains active for the entire Interpret Dream action, regardless of its normal duration.</p>\n<p>Furthermore, on a Success or Critical result, you can identify whether a significant person, place, sensation or event appearing within the dream originates from a genuine memory of one of your former lives, where such a connection exists.</p>\n<p>You do not automatically remember the complete event or gain information that the former incarnation did not possess. You merely recognise the imagery as memory rather than dream symbolism or external invention.</p>\n<p><em>By hand: spend Past-Life Echo on Occultism or Dream Lore for a whole Interpret Dream. Needs Pillars of Faith (Past-Life Echo).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Rhevani",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!l3ubzhFm6L38EkBv"
+}

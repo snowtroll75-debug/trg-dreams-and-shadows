@@ -1,0 +1,45 @@
+{
+  "_id": "dmI9sRkwYIhaBdJE",
+  "name": "Hide Behind the Big Folk",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>GOBLIN</strong></p>\n<p><em>Other people call them companions. You occasionally call them portable scenery.</em></p>\n<p>When a creature at least one size larger than you provides lesser cover, you may use that creature's body as sufficient cover to attempt Hide.</p>\n<p>The creature still provides only lesser cover and therefore does not increase its normal cover bonus; this feat merely allows you to Hide where lesser cover would not normally be sufficient.</p>\n<p><em>By hand: a larger creature's lesser cover is enough to attempt Hide. Its cover bonus is unchanged.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Goblin",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!dmI9sRkwYIhaBdJE"
+}

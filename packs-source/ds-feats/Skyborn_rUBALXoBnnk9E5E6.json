@@ -1,0 +1,45 @@
+{
+  "_id": "rUBALXoBnnk9E5E6",
+  "name": "Skyborn",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 10, Wingborn Glide",
+    "active": true,
+    "description": "<p><strong>CORVETH</strong></p>\n<p><em>What began as controlled descent has become true mastery of the air. Your wings are now strong enough to lift you from the ground and carry you wherever the wind permits.</em></p>\n<p><strong>Prerequisites</strong> Level 10, Wingborn Glide</p>\n<p>You gain a Fly Speed equal to your normal Speed.</p>\n<p>You may therefore use the normal Fly action, including ascending, descending and hovering.</p>\n<p>You cannot use your Fly Speed while Encumbered, while your wings are restrained, or where there is insufficient room for you to spread them.</p>\n<p>Your Winged Descent and Wingborn Glide abilities remain available. You may still Glide rather than Fly when descending from height, allowing you to travel through the air without needing to maintain powered flight.</p>\n<p><em>Applied automatically: a Fly Speed equal to your Speed.</em></p>\n<p><em>By hand: not while Encumbered, with your wings restrained or without room to spread them.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Corveth",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!rUBALXoBnnk9E5E6"
+}

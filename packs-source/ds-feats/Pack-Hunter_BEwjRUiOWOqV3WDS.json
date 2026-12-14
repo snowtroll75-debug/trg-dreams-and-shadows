@@ -1,0 +1,95 @@
+{
+  "_id": "BEwjRUiOWOqV3WDS",
+  "name": "Pack Hunter",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Rukkar Heritage",
+    "active": true,
+    "description": "<p><strong>GOBLIN</strong></p>\n<p><em>You learned to hunt beside creatures that never needed anybody to explain what surround it meant.</em></p>\n<p><strong>Prerequisites</strong> Rukkar Heritage</p>\n<p>When you and a friendly wolf, dog, warg or similar canine creature both threaten the same enemy, you may treat that enemy as Flanked for your own attacks, even if your relative positions would not normally satisfy the requirements for flanking.</p>\n<p>This benefit applies only to you. It does not cause the canine creature or any other ally to treat the target as Flanked.</p>\n<p><em>Applied automatically: a target that a friendly wolf, dog, warg or similar canine also threatens counts as Flanked for your melee attacks (the flanking bonus, and Flanked for Sneak Attack and Shadow Attack), wherever you both stand. Not for the canine or anyone else.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Goblin",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "yIO4ukaDT9HM7qsh",
+      "name": "Pack Hunter: canine flanking",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true,
+          "flankWith": {
+            "label": "Pack Hunter",
+            "names": [
+              "wolf",
+              "wolves",
+              "dog",
+              "dogs",
+              "warg",
+              "wargs",
+              "hound",
+              "hounds",
+              "canine",
+              "jackal",
+              "coyote",
+              "worg",
+              "worgs"
+            ]
+          }
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Treat an enemy as Flanked for your own attacks when a friendly canine also threatens it.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.42",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!BEwjRUiOWOqV3WDS.yIO4ukaDT9HM7qsh"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!BEwjRUiOWOqV3WDS"
+}

@@ -1,0 +1,45 @@
+{
+  "_id": "4phEC81cCRjHgHwV",
+  "name": "Experience Beyond Training",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 10, Learned by Observation",
+    "active": true,
+    "description": "<p><strong>HUMAN</strong></p>\n<p><em>You have learned lessons from soldiers, scholars, travellers and craftsmen, gathering practical techniques that conventional instruction often overlooks.</em></p>\n<p><strong>Prerequisites</strong> Level 10, Learned by Observation</p>\n<p>Choose two skills in which you have at least 5 ranks.</p>\n<p>Whenever you successfully Aid an ally using either chosen skill, the ally also gains a +1-circumstance bonus to their next check using a different skill that is directly related to the same task.</p>\n<p>The GM determines whether the two checks are sufficiently connected.</p>\n<p>The additional bonus lasts until the end of the ally’s next turn and does not apply to attack rolls or saving throws.</p>\n<p><em>By hand: choose your two skills; after a successful Aid with one, the ally may add +1 circumstance to a directly related check with a different skill until the end of their next turn (not attacks or saves).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Human",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!4phEC81cCRjHgHwV"
+}

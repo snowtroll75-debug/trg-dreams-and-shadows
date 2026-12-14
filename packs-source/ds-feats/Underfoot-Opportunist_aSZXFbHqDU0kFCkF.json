@@ -1,0 +1,63 @@
+{
+  "_id": "aSZXFbHqDU0kFCkF",
+  "name": "Underfoot Opportunist",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>HALFLING MOVEMENT</strong></p>\n<p><em>Larger enemies tend to watch the space above your head, leaving you free to exploit the openings beneath their guard.</em></p>\n<p>When moving through a space threatened by a creature at least one size category larger than yourself, you gain a +1-circumstance bonus to Acrobatics checks made to Tumble through that creature’s threatened area.</p>\n<p>Furthermore, you do not suffer penalties to this check merely because the creature is two or more size categories larger than you, although other applicable penalties remain.</p>\n<p><em>Offered as a tick box on Tumble: +1 circumstance through a larger creature's threatened area.</em></p>\n<p><em>By hand: no penalty for its being two or more sizes larger.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Halfling",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Movement",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Underfoot Opportunist",
+          "scope": "Tumble through the threatened area of a creature at least one size larger than you",
+          "auto": false,
+          "when": {
+            "actions": [
+              "tumble"
+            ]
+          },
+          "value": 1,
+          "type": "circumstance"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!aSZXFbHqDU0kFCkF"
+}

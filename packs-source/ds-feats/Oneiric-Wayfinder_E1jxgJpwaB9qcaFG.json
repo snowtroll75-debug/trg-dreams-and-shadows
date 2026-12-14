@@ -1,0 +1,45 @@
+{
+  "_id": "E1jxgJpwaB9qcaFG",
+  "name": "Oneiric Wayfinder",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 5, Occultism 2 ranks",
+    "active": true,
+    "description": "<p><strong>SOMNARI</strong></p>\n<p><em>A Dreamscape rarely has roads, but it still has edges, pressure points and places where waking reality shows through.</em></p>\n<p><strong>Prerequisites</strong> Level 5, Occultism 2 ranks</p>\n<p>When you use Find the Seam to locate a boundary involving a supernatural Dreamscape, the action requires only 1 minute rather than 10 minutes.</p>\n<p>On a Success, you also learn whether the boundary is stable or unstable and whether passage through it is currently possible. A Critical result functions normally, including any bonus granted by Find the Seam.</p>\n<p>Oneiric Wayfinder does not open a sealed boundary, reveal what lies beyond it or allow you to travel through a Dreamscape without whatever means would normally be required.</p>\n<p><em>Read by Find the Seam: at a Dreamscape boundary it takes 1 minute, and a Success also says whether the boundary is stable and passable.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Somnari",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!E1jxgJpwaB9qcaFG"
+}

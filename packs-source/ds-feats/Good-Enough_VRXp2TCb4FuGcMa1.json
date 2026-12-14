@@ -1,0 +1,45 @@
+{
+  "_id": "VRXp2TCb4FuGcMa1",
+  "name": "Good Enough!",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Skavrik Heritage, Jury-Rig",
+    "active": true,
+    "description": "<p><strong>GOBLIN</strong></p>\n<p><em>There is a considerable difference between repaired and working. You have never understood why other people care so much about it.</em></p>\n<p><strong>Prerequisites</strong> Skavrik Heritage, Jury-Rig</p>\n<p>Your temporary repairs are remarkably persistent. When you use Jury-Rig, alter its results as follows:</p>\n<p><strong>Critical</strong> The item is repaired normally, as usual.</p>\n<p><strong>Success</strong> The item functions normally until your next daily preparations.</p>\n<p><strong>Partial</strong> The item functions normally for 1 hour.</p>\n<p><strong>Failure</strong> The item functions normally for 10 minutes.</p>\n<p><strong>Fumble</strong> You fail to repair the item, but do not cause any additional damage or consequence.</p>\n<p>An item temporarily repaired in this way still cannot benefit from Jury-Rig again until it has received a proper Repair.</p>\n<p><em>Read by Jury-Rig: a Critical repairs the item; a Success keeps it working until your next daily preparation; a Partial for 1 hour; a Failure for 10 minutes; a Fumble does no further harm.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Goblin",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!VRXp2TCb4FuGcMa1"
+}

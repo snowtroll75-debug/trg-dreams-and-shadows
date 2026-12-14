@@ -1,0 +1,85 @@
+{
+  "_id": "8BNGrDVIvi6lTx12",
+  "name": "Keeper of Confidences",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>CORVETH</strong></p>\n<p><em>A secret discovered is a prize. A secret entrusted is a debt.</em></p>\n<p>You gain a +2 racial bonus to Deception checks made specifically to conceal information that another creature deliberately entrusted to you in confidence.</p>\n<p>You also gain a +2 racial bonus to Will saving throws against Mental effects that would directly compel you to reveal such entrusted information.</p>\n<p>The GM determines whether information qualifies as a confidence. Information that you stole, overheard or discovered for yourself does not receive these benefits.</p>\n<p><em>Offered as tick boxes: +2 racial bonus to Deception to conceal a confidence, and to Will saves against Mental effects compelling you to reveal one. The GM decides what is a confidence.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Corveth",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Keeper of Confidences",
+          "scope": "Deception checks to conceal information entrusted to you in confidence",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "subjects": [
+              "deception"
+            ]
+          },
+          "value": 2,
+          "type": "race"
+        },
+        {
+          "kind": "modifier",
+          "label": "Keeper of Confidences",
+          "scope": "Will saves against Mental effects compelling you to reveal a confidence",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "save"
+            ],
+            "subjects": [
+              "will"
+            ],
+            "traits": [
+              "mental"
+            ]
+          },
+          "value": 2,
+          "type": "race"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!8BNGrDVIvi6lTx12"
+}

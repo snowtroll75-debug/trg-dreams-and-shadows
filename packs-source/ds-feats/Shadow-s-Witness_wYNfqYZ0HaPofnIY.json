@@ -1,0 +1,45 @@
+{
+  "_id": "wYNfqYZ0HaPofnIY",
+  "name": "Shadow's Witness",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Perception 8 ranks",
+    "active": true,
+    "description": "<p><strong>KORNARGON CONCENTRATE SHADOW</strong></p>\n<p><em>You can interpret the movement of shadows with remarkable accuracy, noticing their response to creatures and objects that remain hidden from ordinary sight.</em></p>\n<p><strong>Prerequisites</strong> Perception 8 ranks</p>\n<p><strong>Action</strong> 1 AP</p>\n<p><strong>Duration</strong> Until the beginning of your next turn</p>\n<p>You study the surrounding shadows, looking for unnatural movement or disruption.</p>\n<p>You gain a +2-circumstance bonus to Perception checks made to locate hidden creatures or objects within 30 feet that cast a physical shadow.</p>\n<p>This feat does not reveal invisible creatures automatically, see through solid barriers or detect creatures that cast no shadow.</p>\n<p><em>Use button (1 AP): +2 circumstance to Perception checks to locate hidden creatures or objects within 30 feet that cast a shadow, until the beginning of your next turn (tick it on the check).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Kornargon",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Concentrate, Shadow",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!wYNfqYZ0HaPofnIY"
+}

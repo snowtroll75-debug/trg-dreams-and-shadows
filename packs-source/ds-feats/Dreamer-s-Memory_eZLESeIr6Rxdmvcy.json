@@ -1,0 +1,63 @@
+{
+  "_id": "eZLESeIr6Rxdmvcy",
+  "name": "Dreamer's Memory",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>SOMNARI</strong></p>\n<p><em>Most dreams fade with waking. Yours remain clear enough to be examined like footprints left across the mind.</em></p>\n<p>Whenever you wake from an ordinary dream, Shared Dream or supernatural Dreamscape, you retain an unusually clear memory of what you personally experienced until your next daily preparations.</p>\n<p>You gain a +2 racial bonus to Interpret Dream when analysing a dream that you personally experienced. You may accurately recount its sequence of events, obvious imagery and words that you consciously heard, but this does not reveal hidden details, forgotten information or meanings that were not apparent to you at the time.</p>\n<p><em>Offered as a tick box on Interpret Dream: +2 racial bonus on a dream you experienced yourself.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Somnari",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Dreamer's Memory",
+          "scope": "Interpret Dream, analysing a dream you personally experienced",
+          "auto": false,
+          "when": {
+            "actions": [
+              "dsInterpretDream"
+            ]
+          },
+          "value": 2,
+          "type": "race"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!eZLESeIr6Rxdmvcy"
+}

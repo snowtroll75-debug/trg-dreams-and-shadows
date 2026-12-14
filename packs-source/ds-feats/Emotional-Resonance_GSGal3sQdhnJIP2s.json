@@ -1,0 +1,69 @@
+{
+  "_id": "GSGal3sQdhnJIP2s",
+  "name": "Emotional Resonance",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Sylari Heritage, Sense Motive 2 ranks",
+    "active": true,
+    "description": "<p><strong>SOMNARI</strong></p>\n<p><em>Knowing that someone is afraid is useful. Knowing how to speak to the fear is a skill of its own.</em></p>\n<p><strong>Prerequisites</strong> Sylari Heritage, Sense Motive 2 ranks</p>\n<p>After Emotional Sense successfully identifies a creature's dominant emotion, you gain a +2-circumstance bonus to the first Deception, Diplomacy, Intimidate or Perform check you make to influence that creature within the next minute, provided that your approach meaningfully responds to the emotion you sensed.</p>\n<p>After you use this benefit against a creature, you cannot use Emotional Resonance against that creature again for 10 minutes unless its dominant emotion substantially changes.</p>\n<p><em>Offered as a tick box on Deception, Diplomacy, Intimidate and Perform: +2 circumstance on the first check that answers the emotion Emotional Sense found (once a creature, then 10 minutes).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Somnari",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Emotional Resonance",
+          "scope": "The first Deception, Diplomacy, Intimidate or Perform check that answers the emotion you sensed (then not against that creature for 10 minutes)",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "subjects": [
+              "deception",
+              "diplomacy",
+              "intimidate",
+              "perform"
+            ]
+          },
+          "value": 2,
+          "type": "circumstance"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!GSGal3sQdhnJIP2s"
+}
