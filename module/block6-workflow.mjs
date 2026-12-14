@@ -216,6 +216,7 @@ export const UMBRAL_OFFER = Object.freeze({
     reaction: !globalThis.game?.combat?.started || Number(actor?.system?.resources?.reactions?.value ?? 0) > 0
   }),
   use: async (actor, item) => {
+    await setState(actor, { umbralPending: false });
     await replaceEffect(actor, "ds-umbral", effectB6("ds-umbral", {
       name: "Umbral Interposition (+2 vs one attack)", img: item?.img ?? "icons/svg/shield.svg",
       description: "Reaction: +2 circumstance to DB against this attack. After it, Shadow Stance's concealment is lost until restored.",
@@ -231,15 +232,22 @@ export const UMBRAL_OFFER = Object.freeze({
   }
 });
 
-/** After the attack: the concealment goes; with Sovereign of the Veil and a miss, a Step is said. */
-export async function onStrikeResolvedB6({ target, hits } = {}) {
-  if (!target || !actsForB6(target) || !state(target).umbralPending) return;
-  await setState(target, { umbralPending: false });
-  for (const c of ["concealed", "hidden"]) if (target.hasCondition?.(c)) await target.toggleStatusEffect(c, { active: false }).catch(() => null);
-  await replaceEffect(target, "ds-umbral", null);
+/**
+ * After the attack: the concealment goes. Read from the +2 effect being spent
+ * — the core spends a one-attack defence when the attack it answered is over,
+ * rolled or avoided by the Hidden flat check — rather than from the Strike's
+ * resolution, which an avoided attack never reaches (found in the live test,
+ * 14 Dec 2026). With Sovereign of the Veil, the Step on a miss is said.
+ */
+export async function onEffectDeletedB6(effect) {
+  const actor = effect?.parent;
+  if (!actor || actor.documentName !== "Actor" || effect.getFlag?.(MODULE_ID, SOURCE_FLAG) !== "ds-umbral") return;
+  if (!actsForB6(actor) || !state(actor).umbralPending) return;
+  await setState(actor, { umbralPending: false });
+  for (const c of ["concealed", "hidden"]) if (actor.hasCondition?.(c)) await actor.toggleStatusEffect(c, { active: false }).catch(() => null);
   const lines = [p("Umbral Interposition: the concealment from Shadow Stance is lost until it is restored.")];
-  if (!hits && featOf(target, "Sovereign of the Veil")) lines.push(p("<strong>Sovereign of the Veil:</strong> the attack missed — you may Step 5 feet as part of this reaction, into an unoccupied space."));
-  await card(target, "Umbral Interposition", lines);
+  if (featOf(actor, "Sovereign of the Veil")) lines.push(p("<strong>Sovereign of the Veil:</strong> if the attack missed you, you may Step 5 feet as part of this reaction, into an unoccupied space."));
+  await card(actor, "Umbral Interposition", lines);
 }
 
 /* ------------------------------------------------------------------ */

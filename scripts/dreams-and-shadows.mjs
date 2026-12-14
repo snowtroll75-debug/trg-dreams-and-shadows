@@ -18,7 +18,7 @@ import {
   onActionResolvedB5, onSpellSettledB5, onDailyPreparationB5, bindCardButtonsB5, onItemCreatedB5
 } from "../module/block5-workflow.mjs";
 import {
-  onInitiativeRolledB6, onCombatUpdatedB6, onTurnEndedB6, onItemChangedB6, onStrikeResolvedB6, onCheckResolvedB6, onDailyPreparationB6
+  onInitiativeRolledB6, onCombatUpdatedB6, onTurnEndedB6, onItemChangedB6, onEffectDeletedB6, onCheckResolvedB6, onDailyPreparationB6
 } from "../module/block6-workflow.mjs";
 
 const MODULE_ID = "trg-dreams-and-shadows";
@@ -101,6 +101,6 @@ Hooks.on("updateCombat", (combat, changes) => { onCombatUpdatedB6(combat, change
 Hooks.on("trgPrimeTurnEnded", (ctx) => { onTurnEndedB6(ctx).catch(b6("Nightmare Hunter's end")); });
 Hooks.on("createItem", (item, options, userId) => { onItemChangedB6(item, options, userId).catch(b6("a feat that changes an ability")); });
 Hooks.on("deleteItem", (item, options, userId) => { onItemChangedB6(item, options, userId).catch(b6("a feat that changes an ability")); });
-Hooks.on("trgPrimeStrikeResolved", (ctx) => { onStrikeResolvedB6(ctx).catch(b6("Umbral Interposition")); });
+Hooks.on("deleteActiveEffect", (effect) => { onEffectDeletedB6(effect).catch(b6("Umbral Interposition")); });
 Hooks.on("trgPrimeCheckResolved", (ctx) => { onCheckResolvedB6(ctx).catch(b6("Fortress of Self")); });
 Hooks.on("trgPrimeDailyPreparation", (ctx) => { onDailyPreparationB6(ctx).catch(b6("daily preparation")); });

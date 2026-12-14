@@ -209,3 +209,27 @@ Test world, GM "Testing Dude". The world was snapshotted first and restored exac
 - **Proficiency source label:** the Undying's martial weapons appear under "Mindweaver: Simple, Martial weapons" rather than under Undying Training.
 - **Surge row 18's card:** it says "2 PP spent" while 3 were paid. The surcharge line beside it shows the +1.
 - **Class bonus stacking:** a class skill declared by a feature onto a skill that is already a class skill stacks a second class bonus. Graham, 14 Dec: "Class bonuses stack from different sources so these should stack." The core is right and row 13 names every skill.
+
+## Block 6 — 14 December 2026: the racial feats (0.7.0 on core 3.721.53)
+
+Test world, GM "Testing Dude". Snapshotted first and restored exactly afterwards: 20 actors, 11 tokens and 3,276 messages as before; world time 122; paused. The two ZZ D6 test characters, their tokens and the combat were deleted.
+
+**Passed:**
+- The *Feats* compendium holds the 72 racial feats; *Companions* holds Bite (Goblin) and Talons (Corveth).
+- **Felinaris:** Claw Mastery raised the Claws' damage +2 and Versatile Claws gave a 15-foot climb; removing both put the Claws back to +0 and the climb to 0. Lucky Cat raised Conviction to 2 and gave the point. Hunter's Gaze granted Hold Animal innate at 2 AP, no components, with Concentrate and Visual; Feline Empathy granted Charm Animal unchanged.
+- **Cat Nap:** healed 3 HP (an hour's rest) and refused a second use within the hour.
+- **Nine Lives:** a Dying Check Success was offered; Yes spent a Conviction point, treated it as a Critical, ended Dying and restored the character to 1 HP. 8 lives left.
+- **Softwing Landing:** 60 feet treated as 15 (a quarter; 30 without the feat). With Free Faller, 100 feet became 25, then 5: no damage.
+- **Sovereign of the Veil:** Shadow Stance gave Hidden (Sovereign of the Veil) instead of Concealed.
+- **Umbral Interposition:** offered when attacked (and correctly not while Flat-Footed); DB 11 → 13 and the reaction spent.
+- **Blackwing Omen:** asked at Initiative; +2 to DB against the chosen creature only; ended when the bearer's turn began in round 2.
+- **Good Enough!:** Jury-Rig's Success lasts until daily preparation; the effect ended at daily preparation.
+- **Forgot I Had This:** the picker offered mundane items up to 10 gp × Level, added the item and held the day's pool; the pool reset at daily preparation.
+- **Fortress of Self:** Lucid Awakening's rerolled save carried +2 circumstance (12 + 2); on a Blunder the use was spent.
+
+**Found and fixed during the test:**
+1. **An attack avoided by the Hidden flat check left Umbral Interposition up** (core): the attack ended before the one-attack defence was spent, so the +2 and the concealment stayed. Core 3.721.53 now spends one-attack defences on that path too (C10; Nimble Dodge had the same gap), and the module drops the concealment when Umbral's effect is spent.
+2. **Forgot I Had This offered services** (lodging, stabling, a meal, a mug of ale) from the core gear list. They are no longer offered.
+
+**Noted, not changed:** Nine Lives' card says "still at 0 HP and Unconscious" before "Restored to 1 HP" (the core's line about leaving Dying is written before the floor is applied); the character does wake at 1 HP.
+

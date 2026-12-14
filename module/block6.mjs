@@ -76,6 +76,9 @@ const REFUSED_TYPES = new Set(["consumable", "alchemical", "rune", "wondrous", "
 const REFUSED_WORDS = /\b(coin|coins|currency|gem|gems|jewel|trade good|ingot|bar of|poison|venom|toxin|alchemical|potion|elixir|scroll|wand|staff of|rune|magic|magical|enchanted|adamantine|mithral|orichalcum|cold iron|silvered|special material)\b/i;
 
 /** The cap on one item and on the day's total: 10 gp × Level. */
+/** Services priced in the core gear list (they carry no category to tell them by). */
+export const SERVICE_WORDS = /\b(lodging|stabling|meal)\b|\(mug\)/i;
+
 export function forgotCap(level) {
   return FORGOT_GP_PER_LEVEL * Math.max(1, Math.floor(Number(level) || 1));
 }
@@ -91,6 +94,9 @@ export function forgotItemAllowed(item = {}, { level = 1, spent = 0 } = {}) {
   const sys = item.system ?? {};
   if (Number(sys.itemLevel ?? 0) > 0 || String(sys.material ?? "").trim() || sys.invested) return false;
   if (REFUSED_WORDS.test(String(item.name ?? "")) || REFUSED_WORDS.test(String(sys.category ?? ""))) return false;
+  // A SERVICE IS NOT AN ITEM (live test, 14 Dec 2026): the core gear list prices lodging, stabling, meals and a
+  // mug of ale, which nobody finds in a pack. Bottles, food and rations stay.
+  if (SERVICE_WORDS.test(String(item.name ?? ""))) return false;
   const price = Number(sys.price ?? 0);
   if (!(price > 0)) return false;
   return price <= forgotRemaining(level, spent);

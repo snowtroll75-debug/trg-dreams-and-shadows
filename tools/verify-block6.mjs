@@ -157,6 +157,7 @@ equal("P7 Forgot I Had This: 10 gp × Level, pooled; mundane only", [
   P.forgotItemAllowed({ name: "Silver Ingot", type: "gear", system: { price: 5 } }, { level: 5 }),
   P.forgotItemAllowed({ name: "Dagger +1", type: "weapon", system: { price: 5, itemLevel: 2 } }, { level: 5 }),
   P.forgotItemAllowed({ name: "Bedroll", type: "gear", system: { price: 0 } }, { level: 5 })], [30, 5, true, false, false, false, false, false]);
+equal("P7c services are not items: lodging, stabling, a meal, a mug of ale; a bottle of wine is", ["Lodging, Room", "Stabling", "Meal", "Ale (mug)", "Wine (bottle)", "Rations"].map((name) => P.forgotItemAllowed({ name, type: "gear", system: { price: 1 } }, { level: 1 })), [false, false, false, false, true, true]);
 ok("P7b the printed cap and exclusions", book.feats["Forgot I Had This"].lines.some((l) => l.includes("no more than 10 gp × your Level") && l.includes("currency, gems, trade goods, magical equipment, special materials, alchemical items, poisons")));
 equal("P8 Good Enough!: repaired, daily, 1 hour, 10 minutes, nothing", ["critical", "success", "partial", "failure", "fumble", "heroic", "blunder"].map(P.goodEnoughSeconds), [Infinity, "daily", 3600, 600, 0, Infinity, 0].map((v) => v));
 equal("P9 Spiteful Defiance: +2 AB (not +1) and a one-shot +2 damage on the first hit", [P.defianceBonus(true), P.defianceBonus(false), P.spitefulDamageRow("A.1").value, P.spitefulDamageRow("A.1").oneShot, P.spitefulDamageRow("A.1").when.checkTypes[0]], [2, 1, 2, true, "damage"]);
@@ -185,11 +186,11 @@ equal("W5 the abilities the feats change", Object.entries((await imp("module/blo
 equal("W6 the speeds: Versatile Claws half, Skyborn all", Object.entries((await imp("module/block6-workflow.mjs")).SPEEDS_B6).map(([f, s]) => [f, s.key, s.value(30)]), [["Versatile Claws", "system.combat.movement.climb.base", 15], ["Skyborn", "system.combat.movement.fly.base", 30]]);
 ok("W7 the tweaks remember what they changed and put it back", /\[`flags\.\$\{MODULE_ID\}\.b6Was\.\$\{slot\}`\]: old \?\? null/.test(W) && /\[t\.path\]: kept\[slot\]/.test(W));
 ok("W8 Nine Lives spends Conviction and counts its lives", /"system\.resources\.conviction\.value": now - 1/.test(W) && /setFlag\(MODULE_ID, "nineLivesUsed", used \+ 1\)/.test(W) && /hpFloor: 1/.test(W) && /degree: "critical"/.test(W));
-ok("W9 Umbral Interposition: +2 circumstance DB for one attack, then the concealment goes", /key: "system\.combat\.defence\.circumstance"[^}]*value: "2"/.test(W) && /sys: \{ oneAttack: true \}/.test(W) && /for \(const c of \["concealed", "hidden"\]\)/.test(W));
+ok("W9 Umbral Interposition: +2 circumstance DB for one attack, then the concealment goes when that effect is spent (rolled or avoided; live, 14 Dec)", /key: "system\.combat\.defence\.circumstance"[^}]*value: "2"/.test(W) && /sys: \{ oneAttack: true \}/.test(W) && /for \(const c of \["concealed", "hidden"\]\)/.test(W) && /effect\.getFlag\?\.\(MODULE_ID, SOURCE_FLAG\) !== "ds-umbral"/.test(W) && !/onStrikeResolvedB6/.test(read("scripts/dreams-and-shadows.mjs")));
 ok("W10 Shattered Mind casts a copy of the spell and removes it after", /h\(\)\.castSpell\(actor, copy\)/.test(W) && /deleteEmbeddedDocuments\("Item", \[copy\.id\]\)/.test(W));
 const S = read("scripts/dreams-and-shadows.mjs");
 ok("W11 the entry script requires core 3.721.53 and wires Block 6's hooks", /REQUIRED_SYSTEM = "3\.721\.53"/.test(S)
-  && ["trgPrimeInitiativeRolled", "updateCombat", "trgPrimeTurnEnded", "createItem", "deleteItem", "trgPrimeStrikeResolved", "trgPrimeCheckResolved", "trgPrimeDailyPreparation"].every((hk) => new RegExp(`Hooks\\.on\\("${hk}", \\([^)]*\\) => \\{ on[A-Za-z]*B6`).test(S)));
+  && ["trgPrimeInitiativeRolled", "updateCombat", "trgPrimeTurnEnded", "createItem", "deleteItem", "deleteActiveEffect", "trgPrimeCheckResolved", "trgPrimeDailyPreparation"].every((hk) => new RegExp(`Hooks\\.on\\("${hk}", \\([^)]*\\) => \\{ on[A-Za-z]*B6`).test(S)));
 
 /* G — registration against a recording API */
 {
