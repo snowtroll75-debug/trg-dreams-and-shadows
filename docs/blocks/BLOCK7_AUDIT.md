@@ -291,6 +291,15 @@ S1 and S4 are the largest. Every seam is opt-in, as before: nothing changes for 
   - Practised Amateur's +2 is a class bonus and stacks with other class bonuses (your 14 December ruling).
   - Specialist Curiosity's spell "counts towards the maximum from its tradition".
 
-## 7. Graham's rulings
+## 7. Graham's rulings — 15 December 2026
 
-(To be recorded.)
+"Your recommendations for all but please rename the Eaveswalker Ghost Entry ability, Silent Ingress."
+
+- **Q1:** Tongue of Parlay is built with this block, spelled "Tongue of Parlay".
+- **Q2 (changed):** the Eaveswalker's ability is named **Silent Ingress**. The general feat keeps "Ghost Entry". Silent Breach's reference to "Ghost Entry" means Silent Ingress.
+- **Q3:** the D&S Language Master supersedes the core's while the module is active. The core's version is hidden from the pickers, and owned copies are left alone (a small core seam).
+- **Q4:** Never Break Character is read as F3.
+- **Q5:** one audit, released in three parts: 7a, 7b and 7c, as in Q5.
+- **Q6–Q13:** as recommended.
+- **Q14:** the readings as listed.
+- **F5:** Nightmare Warden's Progression Requirement is built as printed (Stealth +10 ranks).
