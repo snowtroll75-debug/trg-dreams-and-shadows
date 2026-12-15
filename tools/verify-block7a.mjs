@@ -214,7 +214,7 @@ ok("W14 the entry script requires core 3.721.54 (0.8.1: 3.721.56) and wires Bloc
 /* M — manifest and records */
 {
   const m = JSON.parse(read("module.json"));
-  ok("M1 0.8.0 on core 3.721.54, 0.8.1 on 3.721.56 or 0.9.0 on 3.721.57, in both places", [["0.8.0", "3.721.54"], ["0.8.1", "3.721.56"], ["0.9.0", "3.721.57"], ["0.9.1", "3.721.57"], ["0.10.0", "3.721.58"]].some(([v, c]) => m.version === v && m.relationships.systems[0].compatibility.minimum === c && JSON.parse(read("package.json")).version === v));
+  ok("M1 0.8.0 on core 3.721.54, 0.8.1 on 3.721.56 or 0.9.0 on 3.721.57, in both places", [["0.8.0", "3.721.54"], ["0.8.1", "3.721.56"], ["0.9.0", "3.721.57"], ["0.9.1", "3.721.57"], ["0.10.0", "3.721.58"], ["0.11.0", "3.721.59"]].some(([v, c]) => m.version === v && m.relationships.systems[0].compatibility.minimum === c && JSON.parse(read("package.json")).version === v));
   ok("M3 0.8.1's notes and changelog (the Mental conditions)", /Mental/.test(read("docs/releases/0.8.1.md")) && /## 0\.8\.1/.test(read("CHANGELOG.md")));
   ok("M2 the release notes and the changelog", fs.existsSync(path.join(ROOT, "docs/releases/0.8.0.md")) && /archetype/i.test(read("docs/releases/0.8.0.md")) && /## 0\.8\.0/.test(read("CHANGELOG.md")));
   ok("M3 the rulings are on record", /Graham's rulings — 15 December 2026/.test(read("docs/blocks/BLOCK7_AUDIT.md")) && /Silent Ingress/.test(read("docs/blocks/BLOCK7_AUDIT.md")));

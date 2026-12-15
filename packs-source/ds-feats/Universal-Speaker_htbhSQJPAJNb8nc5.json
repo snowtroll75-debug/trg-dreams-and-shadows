@@ -1,0 +1,45 @@
+{
+  "_id": "htbhSQJPAJNb8nc5",
+  "name": "Universal Speaker",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Polyglot's Ear, Linguistics 12 ranks",
+    "active": true,
+    "description": "<p><strong>AUDITORY LANGUAGE-MASTER</strong></p>\n<p><em>You don’t merely know languages—you navigate meaning.</em></p>\n<p><strong>Prerequisites</strong> Polyglot’s Ear, Linguistics 12 ranks</p>\n<p>Once per day, for 10 minutes, you and up to 5 allies you can see understand and are understood by any creature with a language within 60 ft as if you shared a tongue. During this time, you and affected allies gain +2 to saves against effects with the Linguistic or Word trait.</p>\n<p><em>Use button (once a day, 10 minutes): target up to five allies you can see. You and they understand and are understood by any creature with a language within 60 feet (by hand), and gain +2 to saves against effects with the Linguistic or Word trait (applied).</em></p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Auditory, Language Master",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!htbhSQJPAJNb8nc5"
+}

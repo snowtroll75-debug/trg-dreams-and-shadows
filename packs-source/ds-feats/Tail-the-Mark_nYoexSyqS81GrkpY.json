@@ -1,0 +1,82 @@
+{
+  "_id": "nYoexSyqS81GrkpY",
+  "name": "Tail the Mark",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Perception 4 ranks, Stealth 4 ranks",
+    "active": true,
+    "description": "<p><em>Following someone is easy. Following them without allowing them to know they are being followed is the actual skill.</em></p>\n<p><strong>Prerequisites</strong> Perception 4 ranks, Stealth 4 ranks</p>\n<p>When covertly following a creature during exploration, you gain a +2-circumstance bonus to Stealth checks made specifically to avoid being noticed by that creature.</p>\n<p>You also gain a +2-circumstance bonus to Perception checks made to keep track of the creature when it attempts to lose you through crowds, corners, changes of pace or similar mundane counter-surveillance.</p>\n<p>Tail the Mark provides no bonus if you are already openly pursuing the target.</p>\n<p><em>Applied: two +2 circumstance tick-boxes, for covertly following a creature during exploration: Stealth to avoid its notice, and Perception to keep track of it when it tries to lose you. No bonus while you pursue it openly.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Tail the Mark",
+          "scope": "Stealth to avoid the notice of a creature you are covertly following",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "subjects": [
+              "stealth"
+            ]
+          },
+          "value": 2,
+          "type": "circumstance"
+        },
+        {
+          "kind": "modifier",
+          "label": "Tail the Mark",
+          "scope": "Perception to keep track of a creature you are covertly following that tries to lose you",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "subjects": [
+              "perception"
+            ]
+          },
+          "value": 2,
+          "type": "circumstance"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!nYoexSyqS81GrkpY"
+}

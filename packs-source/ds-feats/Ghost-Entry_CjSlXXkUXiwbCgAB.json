@@ -1,0 +1,45 @@
+{
+  "_id": "CjSlXXkUXiwbCgAB",
+  "name": "Ghost Entry",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Stealth 6 ranks",
+    "active": true,
+    "description": "<p><em>Doors are most useful when nobody notices they opened.</em></p>\n<p><strong>Prerequisites</strong> Stealth 6 ranks</p>\n<p>When Hidden, you may carefully open or close an unlocked door, window, hatch or similar ordinary barrier without automatically becoming Observed.</p>\n<p>Make a Stealth check against the Perception DC of creatures that could see or hear the manipulation.</p>\n<p>On a Success, you remain Hidden.</p>\n<p>This feat does not silence magical alarms, noisy mechanisms or a barrier whose movement is inherently conspicuous.</p>\n<p><em>Use button, while Hidden: open or close an unlocked door, window or hatch. Stealth against the Perception DC of each creature within 60 feet that could notice (the GM rules out those that could not); the card says whether you remain Hidden and from whom.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!CjSlXXkUXiwbCgAB"
+}

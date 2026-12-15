@@ -1,0 +1,52 @@
+{
+  "_id": "EFscYfEj0Lk2Ka4L",
+  "name": "Poisoner's Hand",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Crafting 2 ranks, Alchemical Crafting",
+    "active": true,
+    "description": "<p><em>You can prepare a poisoned blade in the time it takes another combatant to draw one.</em></p>\n<p><strong>Prerequisites</strong> Crafting 2 ranks, Alchemical Crafting</p>\n<p>When you Activate an Injury Poison for the purpose of applying it to a weapon or ammunition, reduce the activation cost by 1 AP, to a minimum of 1 AP.</p>\n<p>Furthermore, you may draw the poison from an accessible pouch, bandolier or similar container as part of the same action.</p>\n<p>Be aware that this feat does not reduce the activation time of Ingested, Inhaled or Contact poisons.</p>\n<p><em>Applied automatically: coating a weapon with an Injury poison costs 1 AP less (to a minimum of 1 AP); the coat card says so. Drawing the poison from an accessible pouch or bandolier is part of the same action. Other poisons cost what they always did.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "poisonCoatAPDown": {
+        "by": 1,
+        "label": "Poisoner's Hand"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!EFscYfEj0Lk2Ka4L"
+}

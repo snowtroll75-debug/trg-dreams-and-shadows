@@ -1,0 +1,45 @@
+{
+  "_id": "t39V6Q6n51PkhGny",
+  "name": "Persuasive Linguist",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Linguistics 2 ranks",
+    "active": true,
+    "description": "<p><strong>LANGUAGE-MASTER</strong></p>\n<p><em>You persuade with precision—grammar, register, and rhetoric do the heavy lifting.</em></p>\n<p><strong>Prerequisites</strong> Linguistics 2 ranks</p>\n<p>You can use your Linguistics skill instead of Diplomacy when you Make an Impression and Request, provided the target can understand the language you’re using (or you have otherwise established communication). These actions retain their normal traits and procedures.</p>\n<p>Be aware that this feat doesn’t change audience or attitude rules—it only swaps the skill used.</p>\n<p>Language barriers still apply normally to Linguistic effects; you must share a language or bridge it somehow.</p>\n<p><em>Applied automatically: Make an Impression and Request may be rolled with Linguistics instead of Diplomacy. The target must understand the language you use (the GM rules).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Language Master",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!t39V6Q6n51PkhGny"
+}

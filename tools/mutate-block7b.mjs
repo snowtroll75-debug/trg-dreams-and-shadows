@@ -80,7 +80,7 @@ const MUTATIONS = [
   [G, "no affliction modifier", "api.registerAfflictionModifier?.(\"ds-block7b\", (ctx) => afflictionModifierB7b(ctx), moduleId);", ""],
   [G, "no One with the Kill", "api.registerCriticalReaction?.(\"ds-one-with-the-kill\", { ...ONE_WITH_THE_KILL }, moduleId);", ""],
   [G, "no Knife Parry", "api.registerDefenceOffer?.(\"Knife Parry\", { ...KNIFE_PARRY_OFFER }, moduleId);", ""],
-  [S, "the old core accepted", "export const REQUIRED_SYSTEM = \"3.721.58\";", "export const REQUIRED_SYSTEM = \"3.721.56\";"],
+  [S, "the old core accepted", "export const REQUIRED_SYSTEM = \"3.721.59\";", "export const REQUIRED_SYSTEM = \"3.721.56\";"],
   [S, "the Strike hook unwired", "Hooks.on(\"trgPrimeStrikeResolved\", (ctx) => { onStrikeResolvedB7b(ctx)", "Hooks.on(\"trgPrimeStrikeResolvedX\", (ctx) => { onStrikeResolvedB7b(ctx)"],
   [S, "Sense Weakness's hook unwired", "Hooks.on(\"trgPrimeSenseWeakness\", (ctx) => { onSenseWeaknessB7b(ctx)", "Hooks.on(\"trgPrimeSenseWeaknessX\", (ctx) => { onSenseWeaknessB7b(ctx)"]
 ];

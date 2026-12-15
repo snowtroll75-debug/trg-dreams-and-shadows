@@ -1,0 +1,45 @@
+{
+  "_id": "VhSD7nEnLfb0gu6B",
+  "name": "Quiet Camp",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Survival 4 ranks",
+    "active": true,
+    "description": "<p><em>A good campsite protects you from the weather. A better one does not advertise that anybody slept there.</em></p>\n<p><strong>Prerequisites</strong> Survival 4 ranks</p>\n<p>Whenever a campsite you secure gains the Security benefit, creatures attempting to locate the camp through ordinary tracks, discarded material, light discipline or similar mundane signs treat the difficulty as one step higher, provided you and your companions avoid obviously conspicuous behaviour.</p>\n<p>When breaking camp, you may spend 10 minutes to conceal the campsite. This counts as using Cover Tracks for the signs left within the immediate campsite and does not require the group to travel at half Speed during that 10-minute activity.</p>\n<p><em>Said on Secure Campsite's card whenever the campsite gains Security: tracking the camp by mundane signs is one step harder (the GM's). Use button (10 minutes, when breaking camp): the campsite's signs are covered as Cover Tracks, without travelling at half Speed.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!VhSD7nEnLfb0gu6B"
+}

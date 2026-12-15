@@ -89,7 +89,7 @@ const MUTATIONS = [
   [G, "the spell gate not registered", '  api.registerSpellCheckGate?.("ds-block7c", (ctx) => spellGateB7c(ctx), moduleId);\n', ""],
   [G, "Scholar's Rebuttal for allies not registered", '  api.registerDefenceOffer?.("Scholar\'s Rebuttal (ally)", { ...REBUTTAL_ALLY_OFFER }, moduleId);\n', ""],
   [G, "Lay False Trail not registered", "  api.registerSkillActions([{ ...LAY_FALSE_TRAIL, skills: [...LAY_FALSE_TRAIL.skills], outcomes: { ...LAY_FALSE_TRAIL.outcomes } }], moduleId);\n", ""],
-  [S, "the old core accepted", "export const REQUIRED_SYSTEM = \"3.721.58\";", "export const REQUIRED_SYSTEM = \"3.721.57\";"],
+  [S, "the old core accepted", "export const REQUIRED_SYSTEM = \"3.721.59\";", "export const REQUIRED_SYSTEM = \"3.721.57\";"],
   [S, "the Initiative hook unwired", 'Hooks.on("trgPrimeInitiativeRolled", (ctx) => { onInitiativeRolledB7c(ctx).catch(b7c("Delay Conflict")); });\n', ""],
   [S, "the card buttons unbound", 'Hooks.on("renderChatMessageHTML", (message, html) => bindCardButtonsB7c(message, html));', ""]
 ];

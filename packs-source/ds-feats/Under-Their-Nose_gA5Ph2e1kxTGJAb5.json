@@ -1,0 +1,55 @@
+{
+  "_id": "gA5Ph2e1kxTGJAb5",
+  "name": "Under Their Nose",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Thievery 5 ranks",
+    "active": true,
+    "description": "<p><em>A guarded pocket is merely a pocket whose owner has supplied you with a more interesting challenge.</em></p>\n<p><strong>Prerequisites</strong> Thievery 5 ranks</p>\n<p>You may attempt Plant Object against a creature that is actively fighting or specifically on guard. Instead of automatically failing, increase the check difficulty by one step (+5).</p>\n<p>The GM may still rule that a particular placement is physically impossible. Under Their Nose does not allow you to plant an object inside sealed armour, closed containers you cannot access or other locations you cannot physically reach.</p>\n<p><em>Applied automatically: Plant Object against a creature in combat or on guard does not fail automatically; it is rolled with the DC raised by 5. The GM may still rule a placement impossible.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "guardedAttemptRaise": {
+        "actions": [
+          "dsPlantObject"
+        ],
+        "dc": 5,
+        "label": "Under Their Nose"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!gA5Ph2e1kxTGJAb5"
+}

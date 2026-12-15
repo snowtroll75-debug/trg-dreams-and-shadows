@@ -12,6 +12,7 @@ import os from "node:os";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
+import { KEYS_B8 as BLOCK8_GENERAL } from "./content/block8.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 let checks = 0;
@@ -46,7 +47,8 @@ equal("A2 twenty heritages, each to its race", heritages.map((h) => `${h.system.
 equal("A3 nine backgrounds", backgrounds.map((b) => b.name).sort(), Object.keys(book.backgrounds).sort());
 // RE-SCOPED AT 0.7.0: Block 6 adds Chapter 5's racial feats to the same pack; the General feats are the backgrounds'.
 // RE-SCOPED AT 0.8.0: Block 7a's archetype, class and general feats share the pack; the backgrounds' are the source-less General ones Block 1 made.
-equal("A4 the nine feats the backgrounds grant", feats.filter((f) => f.system?.category === "General" && f.name !== "Tongue of Parlay").map((f) => f.name).sort(), [...new Set(Object.values(book.backgrounds).map((b) => b.feat))].sort());
+// RE-SCOPED AT 0.11.0: Block 8's sixteen general feats share the pack too.
+equal("A4 the nine feats the backgrounds grant", feats.filter((f) => f.system?.category === "General" && f.name !== "Tongue of Parlay" && !BLOCK8_GENERAL.includes(f.name)).map((f) => f.name).sort(), [...new Set(Object.values(book.backgrounds).map((b) => b.feat))].sort());
 for (const [name, b] of Object.entries(book.backgrounds)) {
   const bg = byName(backgrounds, name);
   equal(`A5 ${name}: feat, skills, specialist as printed`, [bg?.system.grantedFeats, bg?.system.skillBonuses, bg?.system.specialistSkill], [b.feat, b.skills, b.specialist]);

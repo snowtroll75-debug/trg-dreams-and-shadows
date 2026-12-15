@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.11.0 — 15 December 2026: Block 8, the general feats (Chapter 5)
+
+Needs TRG Prime 3.721.59. Notes: `docs/releases/0.11.0.md`; audit and rulings: `docs/blocks/BLOCK8_AUDIT.md`.
+
+- Chapter 5's remaining 16 general feats. All 26 of the chapter's general feats are now in the compendium.
+- **Plant Object** now fails automatically against a creature in combat or on guard, as its text and Pick Pocket say (Graham's Q1). Under Their Nose turns that into DC +5.
+
 ## 0.10.0 — 15 December 2026: Block 7c
 
 Needs TRG Prime 3.721.58. Notes: `docs/releases/0.10.0.md`; rulings and readings: `docs/blocks/BLOCK7_AUDIT.md` §9.

@@ -56,6 +56,9 @@ export const PLANT_LADDER = Object.freeze({
   hint: "Where are you placing it? A closed pouch or a closely guarded pocket raises the DC by 5, applied as −5."
 });
 
+/** Plant Object's automatic failure, as the book prints it (Block 8, Q1). */
+export const PLANT_GUARDED_CITE = "Dreams & Shadows, Plant Object: as with Pick Pocket, attempting this against a creature actively fighting or specifically guarding itself automatically fails unless another ability states otherwise.";
+
 /** Secure Campsite: "Before making your check, choose Shelter or Security." The choice, carried to the result. */
 export const CAMPSITE_LADDER = Object.freeze({
   options: [rung("shelter", "Shelter", 0, "10 minutes"), rung("security", "Security", 0, "10 minutes")],
@@ -91,7 +94,11 @@ export const ACTIONS = Object.freeze([
   base("shadowTarget", { key: "dsShadowTarget", name: "Shadow Target", skills: ["stealth"], against: "skillDC:perception" }),
   base("secureCampsite", { key: "dsSecureCampsite", name: "Secure Campsite", skills: ["survival"], against: "none", timeLadder: CAMPSITE_LADDER }),
   base("chartRoute", { key: "dsChartRoute", name: "Chart Route", skills: ["survival"], against: "none" }),
-  base("plantObject", { key: "dsPlantObject", name: "Plant Object", skills: ["thievery"], against: "skillDC:perception", timeLadder: PLANT_LADDER })
+  // "As with Pick Pocket, attempting this against a creature actively fighting or specifically guarding itself
+  // automatically fails unless another ability states otherwise": the core's rule (3.721.59), on Graham's Q1 of
+  // Block 8. Under Their Nose is the other ability (guardedAttemptRaise on the feat).
+  base("plantObject", { key: "dsPlantObject", name: "Plant Object", skills: ["thievery"], against: "skillDC:perception", timeLadder: PLANT_LADDER,
+    guardedAutoFail: true, guardedAutoFailCite: PLANT_GUARDED_CITE })
 ]);
 
 /** The two granted actions: their rows are the book's own (the racial ability's or the feat's). */

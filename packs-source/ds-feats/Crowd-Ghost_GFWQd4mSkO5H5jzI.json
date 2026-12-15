@@ -1,0 +1,45 @@
+{
+  "_id": "GFWQd4mSkO5H5jzI",
+  "name": "Crowd Ghost",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Deception 4 ranks",
+    "active": true,
+    "description": "<p><em>You know how to move with a crowd rather than through it.</em></p>\n<p><strong>Prerequisites</strong> Deception 4 ranks</p>\n<p>Mingle costs 1 AP for you rather than 2 AP.</p>\n<p>On a Success, you also gain a +2-circumstance bonus to the next Hide, Sneak or Shadow Target check you make against the observer before you leave the crowd. A Critical result uses the normal Mingle benefits; do not add this bonus a second time.</p>\n<p><em>Applied automatically: Mingle costs 1 AP. On a Success, a +2 circumstance pending bonus to your next Hide, Sneak or Shadow Target against the observer, before you leave the crowd. A Critical uses Mingle's own benefits only.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!GFWQd4mSkO5H5jzI"
+}

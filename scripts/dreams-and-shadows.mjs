@@ -32,9 +32,13 @@ import {
   onActionResolvedB7c, onActionAttemptB7c, onStrikeResolvedB7c, onDailyPreparationB7c, onInitiativeRolledB7c, onSpellCastB7c,
   onEffectDeletedB7c, bindCardButtonsB7c
 } from "../module/block7c-workflow.mjs";
+import {
+  onInitiativeRolledB8, onActionAttemptB8, onActionResolvedB8, onStrikeResolvedB8, onTokenMovedB8, onTurnEndedB8,
+  onDailyPreparationB8, onEffectDeletedB8, bindCardButtonsB8
+} from "../module/block8-workflow.mjs";
 
 const MODULE_ID = "trg-dreams-and-shadows";
-export const REQUIRED_SYSTEM = "3.721.58";
+export const REQUIRED_SYSTEM = "3.721.59";
 
 Hooks.on("trgPrime.registerContent", (api) => registerContent(api, MODULE_ID));
 
@@ -150,6 +154,17 @@ Hooks.on("trgPrimeInitiativeRolled", (ctx) => { onInitiativeRolledB7c(ctx).catch
 Hooks.on("trgPrimeSpellCast", (ctx) => { onSpellCastB7c(ctx).catch(b7c("Eclectic Cadence")); });
 Hooks.on("deleteActiveEffect", (effect) => { onEffectDeletedB7c(effect).catch(b7c("Sudden Obsession's end")); });
 Hooks.on("renderChatMessageHTML", (message, html) => bindCardButtonsB7c(message, html));
+// Block 8 (0.11.0): the general feats.
+const b8 = (what) => (err) => console.warn(`Dreams & Shadows | Block 8 (${what}) failed:`, err);
+Hooks.on("trgPrimeInitiativeRolled", (ctx) => { onInitiativeRolledB8(ctx).catch(b8("Ambush Position")); });
+Hooks.on("trgPrimeActionAttempt", (attempt) => { try { onActionAttemptB8(attempt); } catch (err) { b8("Crowd Ghost's AP")(err); } });
+Hooks.on("trgPrimeActionResolved", (ctx) => { onActionResolvedB8(ctx).catch(b8("an action's result")); });
+Hooks.on("trgPrimeStrikeResolved", (ctx) => { onStrikeResolvedB8(ctx).catch(b8("after a Strike")); });
+Hooks.on("updateToken", (doc, changes, options, userId) => { onTokenMovedB8(doc, changes, options, userId).catch(b8("Unmoving Shadow's move")); });
+Hooks.on("trgPrimeTurnEnded", (ctx) => { onTurnEndedB8(ctx).catch(b8("Unmoving Shadow")); });
+Hooks.on("trgPrimeDailyPreparation", (ctx) => { onDailyPreparationB8(ctx).catch(b8("daily preparation")); });
+Hooks.on("deleteActiveEffect", (effect) => { onEffectDeletedB8(effect).catch(b8("Unmoving Shadow's end")); });
+Hooks.on("renderChatMessageHTML", (message, html) => bindCardButtonsB8(message, html));
 // A dreamer's entry: Dream Vigil's warning and Lucid Instinct's offer (the GM's client).
 const lastDreamScene = new Map();
 Hooks.on("updateActor", (actor, changes) => {

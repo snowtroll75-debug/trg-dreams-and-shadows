@@ -27,6 +27,7 @@ import {
   B7C_AUTOMATIONS, B7C_CHECK_REACTIONS, B7C_REACTION_STEPS, REBUTTAL_OFFER, REBUTTAL_ALLY_OFFER, SKILL_SUBSTITUTIONS_B7C, DEGREE_UPGRADES_B7C,
   LAY_FALSE_TRAIL, strikeRiderB7c, practisedAmateur, spellGateB7c, curiosityAccess, registerFlickTrapOp
 } from "./block7c-workflow.mjs";
+import { B8_AUTOMATIONS, SKILL_SUBSTITUTIONS_B8, strikeRiderB8 } from "./block8-workflow.mjs";
 
 /** Racial and heritage Power Points per level (Somnari "+1"; Morasha "+0 to +1"). */
 export const RACIAL_PP = Object.freeze({ Somnari: 1, Morasha: 1 });
@@ -159,4 +160,10 @@ export function registerContent(api, moduleId) {
   for (const [name, run] of Object.entries(B7C_REACTION_STEPS)) api.registerReactionStep(name, run, moduleId);
   for (const [name, entry] of Object.entries(B7C_AUTOMATIONS)) api.registerFeatAutomation(name, entry, moduleId);
   registerFlickTrapOp();
+  // BLOCK 8 (0.11.0): the general feats, on core 3.721.59 (Poisoner's Hand's coat, Plant Object's automatic failure
+  // and Under Their Nose). Eyes Behind You, Poisoner's Hand, Specialist Forgery, Tail the Mark and Under Their Nose are
+  // declarations on the feats themselves; Plant Object's rule is on Block 1's action.
+  api.registerStrikeRider?.("ds-block8", (ctx) => strikeRiderB8(ctx), moduleId);
+  for (const [name, entries] of Object.entries(SKILL_SUBSTITUTIONS_B8)) api.registerSkillSubstitution(name, entries.map((e) => ({ ...e })), moduleId);
+  for (const [name, entry] of Object.entries(B8_AUTOMATIONS)) api.registerFeatAutomation(name, entry, moduleId);
 }

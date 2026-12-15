@@ -1,0 +1,45 @@
+{
+  "_id": "pAIWCUnXgL9mf01o",
+  "name": "Silent Hands",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Stealth 6 ranks, Thievery 4 ranks",
+    "active": true,
+    "description": "<p><em>Being unseen is less useful if every lock, latch and stolen purse announces your presence.</em></p>\n<p><strong>Prerequisites</strong> Stealth 6 ranks, Thievery 4 ranks</p>\n<p>While Hidden, successfully performing a Thievery action against an object does not automatically cause you to become Observed.</p>\n<p>After resolving the Thievery action, make a Hide (Stealth) check against the Perception DC of creatures capable of noticing the manipulation.</p>\n<p>On a Success, you remain Hidden.</p>\n<p>On a Failure or Fumble, you become Observed normally.</p>\n<p>This can apply to actions such as picking a lock, disabling a mechanism, Plant Object or Pick Pocket where circumstances permit.</p>\n<p><em>Offered on the card after a successful Thievery action while you are Hidden: a Hide (Stealth) check against the Perception DC of each creature within 60 feet that could notice. A Success keeps you Hidden; a Failure or Fumble leaves you Observed. (After Pick Lock and Disable a Device, Silent Ingress's own check does this if you have it.)</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!pAIWCUnXgL9mf01o"
+}

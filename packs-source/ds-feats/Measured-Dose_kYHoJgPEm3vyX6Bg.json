@@ -1,0 +1,45 @@
+{
+  "_id": "kYHoJgPEm3vyX6Bg",
+  "name": "Measured Dose",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Crafting 4 ranks, Alchemical Crafting",
+    "active": true,
+    "description": "<p><em>You know exactly how much toxin is needed. Anything more is waste.</em></p>\n<p><strong>Prerequisites</strong> Crafting 4 ranks, Alchemical Crafting</p>\n<p>During Daily Preparations, you may dilute one dose of an Injury or Contact Poison into two measured doses.</p>\n<p>Each measured dose functions as the original poison, except its effective Level is 2 lower, to a minimum of Level 1, when determining its saving throw and any other level-based effects.</p>\n<p>The poison's listed stages, incubation and duration are otherwise unchanged.</p>\n<p>Both measured doses spoil at the same time the original dose would have spoiled and have no meaningful resale value.</p>\n<p><em>Offered at each daily preparation: choose one Injury or Contact poison you carry. One dose becomes two measured doses (a separate item), each 2 Levels lower (minimum 1) for its saving throw. Their stages, incubation and duration are unchanged; they have no resale value. Spoilage is the GM's.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!kYHoJgPEm3vyX6Bg"
+}

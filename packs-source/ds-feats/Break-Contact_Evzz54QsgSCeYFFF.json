@@ -1,0 +1,45 @@
+{
+  "_id": "Evzz54QsgSCeYFFF",
+  "name": "Break Contact",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Stealth 10 ranks",
+    "active": true,
+    "description": "<p><strong>FOCUS MOVEMENT</strong></p>\n<p><em>You do not disappear while someone is looking away. You arrange for them to look away.</em></p>\n<p><strong>Prerequisites</strong> Stealth 10 ranks</p>\n<p><strong>Action</strong> R; <strong>Trigger</strong> A creature from which you are Hidden moves so that you would lose the cover or concealment allowing you to remain Hidden.</p>\n<p>You immediately Step up to 5 feet.</p>\n<p>If this movement allows you to retain suitable cover or concealment, you remain Hidden without making an additional Hide check.</p>\n<p>If no such space is available, the reaction has no effect.</p>\n<p><em>Use button (reaction, when a creature you are Hidden from moves so that you would lose your cover or concealment): Step up to 5 feet. If the new space keeps suitable cover or concealment you remain Hidden with no Hide check; if none was available, the reaction has no effect (your call, and the GM's).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Focus, Movement",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Evzz54QsgSCeYFFF"
+}

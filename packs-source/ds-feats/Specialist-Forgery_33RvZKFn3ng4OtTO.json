@@ -1,0 +1,66 @@
+{
+  "_id": "33RvZKFn3ng4OtTO",
+  "name": "Specialist Forgery",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Linguistics 4 ranks",
+    "active": true,
+    "description": "<p><em>You do not simply imitate handwriting. You reproduce the habits of the office, printer, clerk or institution that created the original.</em></p>\n<p><strong>Prerequisites</strong> Linguistics 4 ranks</p>\n<p>You gain a +2-class bonus to Create Forgery checks.</p>\n<p>When you possess a genuine example of the same type of document, issued by the same organisation or individual, you may normally complete the forgery in 1 hour rather than the days or weeks ordinarily required. Exceptionally elaborate documents may still require longer at the GM's discretion.</p>\n<p>This feat does not grant a specialist skill and cannot reproduce seals, magical marks or security features for which you lack the necessary materials or abilities.</p>\n<p><em>Applied automatically: +2 class bonus to Create Forgery. Said on its card: with a genuine example from the same issuer, the forgery normally takes 1 hour (the GM may rule longer).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Specialist Forgery",
+          "scope": "Create Forgery",
+          "auto": true,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "actions": [
+              "createForgery"
+            ]
+          },
+          "value": 2,
+          "type": "class"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!33RvZKFn3ng4OtTO"
+}

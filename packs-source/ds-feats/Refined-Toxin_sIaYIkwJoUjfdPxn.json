@@ -1,0 +1,45 @@
+{
+  "_id": "sIaYIkwJoUjfdPxn",
+  "name": "Refined Toxin",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Crafting 6 ranks, Alchemical Crafting",
+    "active": true,
+    "description": "<p><em>The difference between poison and good poison is precision.</em></p>\n<p><strong>Prerequisites</strong> Crafting 6 ranks, Alchemical Crafting</p>\n<p>During Daily Preparations, choose one dose of poison in your possession that you personally prepared.</p>\n<p>Until your next Daily Preparations, that dose is treated as 1 Level higher when determining the Difficulty of its saving throws.</p>\n<p>This cannot increase the poison's effective Level above your character Level.</p>\n<p>The poison's damage, conditions, incubation, duration and other stage effects do not increase.</p>\n<p><em>Offered at each daily preparation: choose one poison you personally prepared (you confirm it). Until your next daily preparation that dose is 1 Level higher for its saving throw, never above your character Level; its stages are unchanged. It returns to its Level at the next preparation.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!sIaYIkwJoUjfdPxn"
+}

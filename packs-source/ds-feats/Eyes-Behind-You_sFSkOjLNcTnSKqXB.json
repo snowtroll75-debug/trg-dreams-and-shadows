@@ -1,0 +1,62 @@
+{
+  "_id": "sFSkOjLNcTnSKqXB",
+  "name": "Eyes Behind You",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Perception 4 ranks",
+    "active": true,
+    "description": "<p><em>The rhythm of pursuit changes when somebody is matching your pace.</em></p>\n<p><strong>Prerequisites</strong> Perception 4 ranks</p>\n<p>Increase your Perception DC by 2 against Shadow Target checks made to follow you.</p>\n<p>If a creature achieves only a Partial result when using Shadow Target against you, you become aware that you are being followed, although you do not automatically identify the pursuer. The pursuer otherwise gains the normal benefits and penalties of a Partial result.</p>\n<p><em>Applied automatically: +2 to your Perception DC against Shadow Target. When a creature's Shadow Target against you is a Partial, you are told (privately) that you are being followed, not by whom.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "defenceDC": [
+        {
+          "dc": "skillDC:perception",
+          "value": 2,
+          "type": "untyped",
+          "label": "Eyes Behind You",
+          "scope": "against Shadow Target",
+          "when": {
+            "actions": [
+              "dsShadowTarget"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!sFSkOjLNcTnSKqXB"
+}

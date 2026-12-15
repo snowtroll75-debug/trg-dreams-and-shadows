@@ -1,0 +1,212 @@
+{
+ "entries": {
+  "Ambush Position": {
+   "heading": "AMBUSH POSITION",
+   "section": "general",
+   "traitsLine": "",
+   "lines": [
+    "*The first blow is easiest when the enemy has not yet realised there is a fight.*",
+    "**Prerequisites** Stealth 8 ranks",
+    "If combat begins while you are Hidden from a creature, your first Strike against that creature before the end of your first turn gains a +2-circumstance bonus to the attack roll.",
+    "If the creature has not yet acted in the combat, the Strike also gains +2 base damage."
+   ]
+  },
+  "Break Contact": {
+   "heading": "BREAK CONTACT",
+   "section": "general",
+   "traitsLine": "FOCUS MOVEMENT",
+   "lines": [
+    "*You do not disappear while someone is looking away. You arrange for them to look away.*",
+    "**Prerequisites** Stealth 10 ranks",
+    "**Action** R; **Trigger** A creature from which you are Hidden moves so that you would lose the cover or concealment allowing you to remain Hidden.",
+    "You immediately Step up to 5 feet.",
+    "If this movement allows you to retain suitable cover or concealment, you remain Hidden without making an additional Hide check.",
+    "If no such space is available, the reaction has no effect."
+   ]
+  },
+  "Crowd Ghost": {
+   "heading": "CROWD GHOST",
+   "section": "general",
+   "traitsLine": "",
+   "lines": [
+    "*You know how to move with a crowd rather than through it.*",
+    "**Prerequisites** Deception 4 ranks",
+    "Mingle costs 1 AP for you rather than 2 AP.",
+    "On a Success, you also gain a +2-circumstance bonus to the next Hide, Sneak or Shadow Target check you make against the observer before you leave the crowd. A Critical result uses the normal Mingle benefits; do not add this bonus a second time."
+   ]
+  },
+  "Eyes Behind You": {
+   "heading": "EYES BEHIND YOU",
+   "section": "general",
+   "traitsLine": "",
+   "lines": [
+    "*The rhythm of pursuit changes when somebody is matching your pace.*",
+    "**Prerequisites** Perception 4 ranks",
+    "Increase your Perception DC by 2 against Shadow Target checks made to follow you.",
+    "If a creature achieves only a Partial result when using Shadow Target against you, you become aware that you are being followed, although you do not automatically identify the pursuer. The pursuer otherwise gains the normal benefits and penalties of a Partial result."
+   ]
+  },
+  "Ghost Entry": {
+   "heading": "GHOST ENTRY",
+   "section": "general",
+   "traitsLine": "",
+   "lines": [
+    "*Doors are most useful when nobody notices they opened.*",
+    "**Prerequisites** Stealth 6 ranks",
+    "When Hidden, you may carefully open or close an unlocked door, window, hatch or similar ordinary barrier without automatically becoming Observed.",
+    "Make a Stealth check against the Perception DC of creatures that could see or hear the manipulation.",
+    "On a Success, you remain Hidden.",
+    "This feat does not silence magical alarms, noisy mechanisms or a barrier whose movement is inherently conspicuous."
+   ]
+  },
+  "Measured Dose": {
+   "heading": "MEASURED DOSE",
+   "section": "general",
+   "traitsLine": "",
+   "lines": [
+    "*You know exactly how much toxin is needed. Anything more is waste.*",
+    "**Prerequisites** Crafting 4 ranks, Alchemical Crafting",
+    "During Daily Preparations, you may dilute one dose of an Injury or Contact Poison into two measured doses.",
+    "Each measured dose functions as the original poison, except its effective Level is 2 lower, to a minimum of Level 1, when determining its saving throw and any other level-based effects.",
+    "The poison's listed stages, incubation and duration are otherwise unchanged.",
+    "Both measured doses spoil at the same time the original dose would have spoiled and have no meaningful resale value."
+   ]
+  },
+  "Persuasive Linguist": {
+   "heading": "PERSUASIVE LINGUIST",
+   "section": "general",
+   "traitsLine": "LANGUAGE-MASTER",
+   "lines": [
+    "*You persuade with precision—grammar, register, and rhetoric do the heavy lifting.*",
+    "**Prerequisites** Linguistics 2 ranks",
+    "You can use your Linguistics skill instead of Diplomacy when you Make an Impression and Request, provided the target can understand the language you’re using (or you have otherwise established communication). These actions retain their normal traits and procedures.",
+    "Be aware that this feat doesn’t change audience or attitude rules—it only swaps the skill used.",
+    "Language barriers still apply normally to Linguistic effects; you must share a language or bridge it somehow."
+   ]
+  },
+  "Poisoner's Hand": {
+   "heading": "POISONER’S HAND",
+   "section": "general",
+   "traitsLine": "",
+   "lines": [
+    "*You can prepare a poisoned blade in the time it takes another combatant to draw one.*",
+    "**Prerequisites** Crafting 2 ranks, Alchemical Crafting",
+    "When you Activate an Injury Poison for the purpose of applying it to a weapon or ammunition, reduce the activation cost by 1 AP, to a minimum of 1 AP.",
+    "Furthermore, you may draw the poison from an accessible pouch, bandolier or similar container as part of the same action.",
+    "Be aware that this feat does not reduce the activation time of Ingested, Inhaled or Contact poisons."
+   ]
+  },
+  "Quiet Camp": {
+   "heading": "QUIET CAMP",
+   "section": "general",
+   "traitsLine": "",
+   "lines": [
+    "*A good campsite protects you from the weather. A better one does not advertise that anybody slept there.*",
+    "**Prerequisites** Survival 4 ranks",
+    "Whenever a campsite you secure gains the Security benefit, creatures attempting to locate the camp through ordinary tracks, discarded material, light discipline or similar mundane signs treat the difficulty as one step higher, provided you and your companions avoid obviously conspicuous behaviour.",
+    "When breaking camp, you may spend 10 minutes to conceal the campsite. This counts as using Cover Tracks for the signs left within the immediate campsite and does not require the group to travel at half Speed during that 10-minute activity."
+   ]
+  },
+  "Refined Toxin": {
+   "heading": "REFINED TOXIN",
+   "section": "general",
+   "traitsLine": "",
+   "lines": [
+    "*The difference between poison and good poison is precision.*",
+    "**Prerequisites** Crafting 6 ranks, Alchemical Crafting",
+    "During Daily Preparations, choose one dose of poison in your possession that you personally prepared.",
+    "Until your next Daily Preparations, that dose is treated as 1 Level higher when determining the Difficulty of its saving throws.",
+    "This cannot increase the poison's effective Level above your character Level.",
+    "The poison's damage, conditions, incubation, duration and other stage effects do not increase."
+   ]
+  },
+  "Silent Hands": {
+   "heading": "SILENT HANDS",
+   "section": "general",
+   "traitsLine": "",
+   "lines": [
+    "*Being unseen is less useful if every lock, latch and stolen purse announces your presence.*",
+    "**Prerequisites** Stealth 6 ranks, Thievery 4 ranks",
+    "While Hidden, successfully performing a Thievery action against an object does not automatically cause you to become Observed.",
+    "After resolving the Thievery action, make a Hide (Stealth) check against the Perception DC of creatures capable of noticing the manipulation.",
+    "On a Success, you remain Hidden.",
+    "On a Failure or Fumble, you become Observed normally.",
+    "This can apply to actions such as picking a lock, disabling a mechanism, Plant Object or Pick Pocket where circumstances permit."
+   ]
+  },
+  "Specialist Forgery": {
+   "heading": "SPECIALIST FORGERY",
+   "section": "general",
+   "traitsLine": "",
+   "lines": [
+    "*You do not simply imitate handwriting. You reproduce the habits of the office, printer, clerk or institution that created the original.*",
+    "**Prerequisites** Linguistics 4 ranks",
+    "You gain a +2-class bonus to Create Forgery checks.",
+    "When you possess a genuine example of the same type of document, issued by the same organisation or individual, you may normally complete the forgery in 1 hour rather than the days or weeks ordinarily required. Exceptionally elaborate documents may still require longer at the GM's discretion.",
+    "This feat does not grant a specialist skill and cannot reproduce seals, magical marks or security features for which you lack the necessary materials or abilities."
+   ]
+  },
+  "Tail the Mark": {
+   "heading": "TAIL THE MARK",
+   "section": "general",
+   "traitsLine": "",
+   "lines": [
+    "*Following someone is easy. Following them without allowing them to know they are being followed is the actual skill.*",
+    "**Prerequisites** Perception 4 ranks, Stealth 4 ranks",
+    "When covertly following a creature during exploration, you gain a +2-circumstance bonus to Stealth checks made specifically to avoid being noticed by that creature.",
+    "You also gain a +2-circumstance bonus to Perception checks made to keep track of the creature when it attempts to lose you through crowds, corners, changes of pace or similar mundane counter-surveillance.",
+    "Tail the Mark provides no bonus if you are already openly pursuing the target."
+   ]
+  },
+  "Under Their Nose": {
+   "heading": "UNDER THEIR NOSE",
+   "section": "general",
+   "traitsLine": "",
+   "lines": [
+    "*A guarded pocket is merely a pocket whose owner has supplied you with a more interesting challenge.*",
+    "**Prerequisites** Thievery 5 ranks",
+    "You may attempt Plant Object against a creature that is actively fighting or specifically on guard. Instead of automatically failing, increase the check difficulty by one step (+5).",
+    "The GM may still rule that a particular placement is physically impossible. Under Their Nose does not allow you to plant an object inside sealed armour, closed containers you cannot access or other locations you cannot physically reach."
+   ]
+  },
+  "Universal Speaker": {
+   "heading": "UNIVERSAL SPEAKER",
+   "section": "general",
+   "traitsLine": "AUDITORY LANGUAGE-MASTER",
+   "lines": [
+    "*You don’t merely know languages—you navigate meaning.*",
+    "**Prerequisites** Polyglot’s Ear, Linguistics 12 ranks",
+    "Once per day, for 10 minutes, you and up to 5 allies you can see understand and are understood by any creature with a language within 60 ft as if you shared a tongue. During this time, you and affected allies gain +2 to saves against effects with the Linguistic or Word trait."
+   ]
+  },
+  "Unmoving Shadow": {
+   "heading": "UNMOVING SHADOW",
+   "section": "general",
+   "traitsLine": "",
+   "lines": [
+    "*Movement catches the eye. You have trained yourself to deny it anything to notice.*",
+    "**Prerequisites** Stealth 4 ranks",
+    "If you are Hidden at the end of your turn and have not used an action with the Attack or Movement trait during that turn, increase your Stealth DC by 2 against attempts to locate you.",
+    "This benefit ends immediately when you move, attack or cease to be Hidden."
+   ]
+  }
+ },
+ "order": [
+  "Ambush Position",
+  "Break Contact",
+  "Crowd Ghost",
+  "Eyes Behind You",
+  "Ghost Entry",
+  "Measured Dose",
+  "Persuasive Linguist",
+  "Poisoner's Hand",
+  "Quiet Camp",
+  "Refined Toxin",
+  "Silent Hands",
+  "Specialist Forgery",
+  "Tail the Mark",
+  "Under Their Nose",
+  "Universal Speaker",
+  "Unmoving Shadow"
+ ]
+}

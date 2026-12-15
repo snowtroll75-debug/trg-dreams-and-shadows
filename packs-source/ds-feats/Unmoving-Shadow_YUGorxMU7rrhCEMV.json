@@ -1,0 +1,45 @@
+{
+  "_id": "YUGorxMU7rrhCEMV",
+  "name": "Unmoving Shadow",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Stealth 4 ranks",
+    "active": true,
+    "description": "<p><em>Movement catches the eye. You have trained yourself to deny it anything to notice.</em></p>\n<p><strong>Prerequisites</strong> Stealth 4 ranks</p>\n<p>If you are Hidden at the end of your turn and have not used an action with the Attack or Movement trait during that turn, increase your Stealth DC by 2 against attempts to locate you.</p>\n<p>This benefit ends immediately when you move, attack or cease to be Hidden.</p>\n<p><em>Applied automatically: at the end of your turn, if you are Hidden and made no Strike, no move and no Attack or Movement action that turn, your Stealth DC is +2 against attempts to locate you (an effect on you). It ends when you move, attack or stop being Hidden.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!YUGorxMU7rrhCEMV"
+}
