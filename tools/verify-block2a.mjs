@@ -146,7 +146,8 @@ const wf = strip(read("module/dreamscape-workflow.mjs"));
   ok("F20 Q3: an Open Exit Region expels a dream form", /leaveDreamscapeHere\(actor, \{ reason: `\$\{actor\.name\} leaves through/.test(wf));
   ok("F21 Q4: the change itself is the GM's", /The GM makes the change on the map\./.test(wf));
   ok("F22 tokens are made and removed on the GM's client", /export async function asGM\(op, data\) \{\s*if \(game\.user\.isGM\) return GM_OPS\[op\]\(data\);/.test(wf));
-  ok("F22b a cancelled dialog refunds its AP", /await refundActionCost\(actor, apCost\);/.test(wf) && (wf.match(/, actor, "[12]"\);/g) ?? []).length === 2);
+  // RE-SCOPED AT 0.8.0: Test the Dream's AP is "" for Block 7a's free test (Lucid Instinct, Lucid Guide), "1" otherwise.
+  ok("F22b a cancelled dialog refunds its AP", /await refundActionCost\(actor, apCost\);/.test(wf) && (wf.match(/, actor, "[12]"\);/g) ?? []).length === 1 && /actor, extra \? "" : "1"\);/.test(wf));
   ok("F23 a requirement refuses before AP is spent", /export function onActionAttempt\(attempt\)/.test(wf) && /Hooks\.on\("trgPrimeActionAttempt", \(attempt\) => onActionAttempt\(attempt\)\);/.test(read("scripts/dreams-and-shadows.mjs")));
   ok("F24 Dream Awareness: Lucid on entry, +1 on Discern and Follow", /Boolean\(own\(actor, "Dream Awareness"\)\)/.test(wf) && (wf.match(/label: "Dream Awareness", value: 1, type: "racial"/g) ?? []).length === 2);
   ok("F25 Lucid Awakening (Q8): any failed save in a Dreamscape", /if \(dreamscape\) return true;/.test(read("module/block1-automations.mjs")));
@@ -164,7 +165,8 @@ const wf = strip(read("module/dreamscape-workflow.mjs"));
   ok("G2 each with a shownWhen and the book's text", basics.every((a) => typeof a.shownWhen === "function" && a.description && a.requirements && a.checkType === "none"));
   equal("G3 AP as printed", basics.map((a) => a.apCost), ["1", "2", "1 minute", "1"]);
   ok("G4 out of a Dreamscape they are not shown", basics.every((a) => a.shownWhen({ getFlag: () => null }) === false));
-  equal("G5 the damage route and the item refusal", [called("registerDamageRoute").map((c) => c[1]), called("registerItemUseRefusal").map((c) => c[1])], [["ds-dream-form"], ["ds-dream-form"]]);
+  // RE-SCOPED AT 0.8.0: Block 7a adds the Detached Shadow's damage route; the dream form's is first.
+  equal("G5 the damage route and the item refusal", [called("registerDamageRoute").map((c) => c[1]).filter((k) => k !== "ds-detached-shadow"), called("registerItemUseRefusal").map((c) => c[1])], [["ds-dream-form"], ["ds-dream-form"]]);
   const route = called("registerDamageRoute")[0][2];
   ok("G6 the route answers all four", ["claims", "damage", "heal", "death"].every((k) => typeof route[k] === "function"));
   ok("G7 the route claims nothing outside a dream", route.claims({ getFlag: () => null }, { tokenUuid: "x" }) === false);

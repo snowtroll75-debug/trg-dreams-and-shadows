@@ -182,6 +182,9 @@ export async function onActionResolvedB1({ actor, action, degree: rawDegree, res
   switch (key) {
     case "dsEstablishCover": {
       if (has("Borrowed Identity")) say("<em>Borrowed Identity: impersonating a creature whose voice you can reproduce with Mimicry takes 10 minutes rather than 1 hour.</em>");
+      // BLOCK 7a (0.8.0): Falseface's 10 minutes and Supporting Papers' documents.
+      if (has("Falseface")) say("<em>Falseface: Establish Cover takes 10 minutes rather than 1 hour; you may Disguise in the same 10 minutes (each resolved separately).</em>");
+      if (has("Supporting Papers")) say("<em>Supporting Papers: with writing materials, you also create the identity's mundane supporting documents. A creature that actively investigates them must beat your Deception DC or the forgery DC.</em>");
       const n = coverBonus(d);
       if (n) {
         await replaceOwn(actor, key, effectData(key, {

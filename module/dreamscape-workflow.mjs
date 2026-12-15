@@ -295,6 +295,8 @@ async function nightmareBacklash(actor, profile, lines) {
   const dc = dreamscapeDC(profile);
   const modifiers = [...(actor.system?.combat?.saves?.will?.checkModifiers ?? [{ label: "Will save", value: Number(actor.system?.combat?.saves?.will?.total ?? 0), type: "untyped" }])];
   if (own(actor, "Wakeful Mind")) modifiers.push({ label: "Wakeful Mind", value: 2, type: "circumstance" });
+  // BLOCK 7a (0.8.0): Oneiric Resolve's +2 against Nightmare Backlash.
+  if (own(actor, "Oneiric Resolve")) modifiers.push({ label: "Oneiric Resolve", value: 2, type: "circumstance" });
   const save = await helpers().rollCheck({ actor, type: "save", subject: "will", label: "Nightmare Backlash — Will Save", dc, modifiers });
   const degree = bookDegree(save?.outcome?.degree);
   const plan = backlashPlan(degree, profile.level);
@@ -338,7 +340,14 @@ export const DREAM_ROUTE = {
       await card(actor, "No dream combat", [p(`${esc(profile.name)} does not use dream combat or Dream HP: the blow does nothing.`)]);
       return { newHP: state.hp, case: "dream-no-combat" };
     }
-    const out = dreamDamage(state, amount);
+    // BLOCK 7a (0.8.0): a Nightmare Warden may Stand Between (before) or hold the form with Dreamguard (at 0).
+    const B7 = await import("./block7a-workflow.mjs");
+    const left = await B7.beforeDreamDamage(actor, amount, state);
+    const out = dreamDamage(state, left);
+    if (out.defeated && await B7.dreamguardHolds(actor, state, profile)) {
+      await writeDreamHP(actor, state, { hp: 1, temp: out.temp });
+      return { newHP: 1, case: "dream-hit" };
+    }
     await writeDreamHP(actor, state, { hp: out.hp, temp: out.temp });
     if (out.defeated) await leaveDreamscape(actor, { defeat: true, reason: `${actor.name}'s dream form falls to 0 Dream HP.` });
     return { newHP: out.hp, case: out.defeated ? "dream-defeat" : "dream-hit" };
@@ -473,12 +482,13 @@ async function ask(title, content, actor = null, apCost = "") {
   return form;
 }
 
-async function testTheDream(actor, state, profile) {
-  const form = await ask("Test the Dream", `<p>Mental Focus against the Dreamscape DC (${dreamscapeDC(profile)}).</p>
-    <label style="display:block"><input type="checkbox" name="told"> A creature I trust told me I am dreaming, or I witnessed something that contradicts my memories (+2 circumstance)</label>`, actor, "1");
+async function testTheDream(actor, state, profile, extra = null) {
+  const form = await ask(extra ? `Test the Dream (${extra.label})` : "Test the Dream", `<p>Mental Focus against the Dreamscape DC (${dreamscapeDC(profile)}).${extra ? ` <strong>${esc(extra.label)}:</strong> 0 AP, +${extra.value}.` : ""}</p>
+    <label style="display:block"><input type="checkbox" name="told"> A creature I trust told me I am dreaming, or I witnessed something that contradicts my memories (+2 circumstance)</label>`, actor, extra ? "" : "1");
   if (!form) return;
   const modifiers = skillModifiers(actor, "mentalFocus");
   if (form.told) modifiers.push({ label: "Told or contradicted", value: 2, type: "circumstance" });
+  if (extra) modifiers.push({ label: extra.label, value: extra.value, type: "circumstance" });
   const check = await helpers().rollCheck({ actor, type: "skill", subject: "mentalFocus", label: "Test the Dream — Mental Focus", dc: dreamscapeDC(profile), modifiers });
   const degree = bookDegree(check?.outcome?.degree);
   const lines = [outcomeLine("testTheDream", degree)];
@@ -495,6 +505,19 @@ async function testTheDream(actor, state, profile) {
     lines.push(p(wakeful ? "<strong>Wakeful Mind:</strong> you may Test the Dream again after the end of your next turn." : "No Test the Dream for 1 minute, unless something dramatically changes."));
   }
   await card(actor, "Test the Dream", lines);
+}
+
+/**
+ * BLOCK 7a (0.8.0): a Test the Dream for 0 AP with a bonus — Lucid Instinct on
+ * entering, Lucid Guide (which also allows it after a Fumble's lockout).
+ */
+export async function freeTestTheDream(actor, { label = "", value = 2, ignoreLock = false } = {}) {
+  const state = stateOf(actor);
+  const profile = profileFor(actor);
+  if (!state || !profile) return ui.notifications.warn("Test the Dream: you are not in a Dreamscape.");
+  if (state.lucid) return ui.notifications.warn("Test the Dream: you are already Lucid.");
+  if (!ignoreLock && lockHolds(state.locks?.test)) return ui.notifications.warn("Test the Dream: you cannot Test the Dream again yet.");
+  return testTheDream(actor, state, profile, { label, value });
 }
 
 function skillModifiers(actor, key) {
@@ -527,7 +550,8 @@ async function shapeTheDream(actor, state, profile) {
       resistLines.push(`${esc(other.name)} resists (Mental Focus DC ${dc})`);
     }
   }
-  const dcs = shapeDC(profile, form.scale, resistDCs);
+  // BLOCK 7a (0.8.0): Dream Shaper reduces the scale's modifier by 2 (minimum 0).
+  const dcs = shapeDC(profile, form.scale, resistDCs, own(actor, "Dream Shaper") ? 2 : 0);
   const modifiers = skillModifiers(actor, "mentalFocus");
   if (authority) modifiers.push({ label: "Dream Authority", value: 2, type: "circumstance" });
   if (own(actor, "Aelun")) modifiers.push({ label: "Aelun", value: 1, type: "racial" });
@@ -572,6 +596,8 @@ async function wakeYourself(actor, state, profile) {
   }
   const modifiers = [...(actor.system?.combat?.saves?.will?.checkModifiers ?? [{ label: "Will save", value: Number(actor.system?.combat?.saves?.will?.total ?? 0), type: "untyped" }])];
   if (own(actor, "Wakeful Mind")) modifiers.push({ label: "Wakeful Mind", value: 2, type: "circumstance" });
+  // BLOCK 7a (0.8.0): Oneiric Resolve's +2 on Wake Yourself in a Binding Dreamscape.
+  if (own(actor, "Oneiric Resolve")) modifiers.push({ label: "Oneiric Resolve", value: 2, type: "circumstance" });
   const check = await helpers().rollCheck({ actor, type: "save", subject: "will", label: "Wake Yourself — Will Save (Binding)", dc: dreamscapeDC(profile), modifiers });
   const degree = bookDegree(check?.outcome?.degree);
   const out = wakeOutcome(profile, degree);

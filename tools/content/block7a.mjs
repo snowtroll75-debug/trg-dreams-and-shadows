@@ -16,7 +16,7 @@
  * 3.721.54 (superseded feats, held at 0 HP).
  */
 import fs from "node:fs";
-import { feat, ability, conditional, declaredEffect, stableId } from "./builders.mjs";
+import { feat, ability, conditional, classSkillEffect } from "./builders.mjs";
 import { md } from "./markdown.mjs";
 
 const BOOK = JSON.parse(fs.readFileSync(new URL("./book-text-block7.json", import.meta.url), "utf8"));
@@ -109,7 +109,7 @@ const ARCHETYPES = [
     { grantedSpells: "Prescience", flags: { convictionPool: 1, grantInnate: true } }],
   ["Falseface", ["Never Break Character"], ["Said on Establish Cover's card: it takes 10 minutes rather than 1 hour, and you may Disguise in the same 10 minutes (each resolved separately).", "Granted: Never Break Character."]],
   ["Knife Fighter", [], ["Applied automatically to Strikes with a weapon of the knife group: +1 class bonus to the attack and 2 precision damage on a hit.", "By hand: you count as armed while you carry a knife, and drawing a knife costs 0 AP (Graham's Q7: a note)."]],
-  ["Language Master", ["Bridge Tongue"], ["This revision replaces the Core Rulebook's Language Master while Dreams & Shadows is active (Graham, 11 December 2026): the core's copy is hidden from the feat pickers. A copy a character already owns stays; the GM may swap it.", "Applied automatically: +2 class bonus to Linguistics.", "By hand: the two additional languages (add them on the sheet); Decipher Writing time halved (minimum 1 round), and the GM's unfamiliar-language penalty reduced by 2.", "Granted: Bridge Tongue."]],
+  ["Language Master", ["Bridge Tongue"], ["This revision replaces the Core Rulebook's Language Master while Dreams & Shadows is active (Graham, 11 December 2026): the core's copy is hidden from the feat pickers. A copy a character already owns stays; the GM may swap it.", "Applied automatically: +2 class bonus to Linguistics.", "By hand: the two additional languages (add them on the sheet); Decipher Writing time halved (minimum 1 round), and the GM's unfamiliar-language penalty reduced by 2.", "Granted: Bridge Tongue."], { effects: [(id, n) => classSkillEffect(id, n, ["Linguistics"], 2)] }],
   ["Lay Healer", ["Sense Injury"], ["Granted: Transfer (specialist spell) and the Stabilise cantrip, and Sense Injury."], { grantedSpells: "Transfer, Stabilise" }],
   ["Mentalist", [], ["Applied automatically: you may take Mindweaver (Adept) class feats.", "Asked when taken: Meditation, Mental Focus, Occultism or Power Manipulation as a class skill.", "Asked at daily preparation: two cantrips from the ethereal spell list, granted innate until the next preparation and cast with your Spellcraft bonus."],
     { prerequisitesNote: "Non-Mindweaver" }],
@@ -155,7 +155,8 @@ function archetypeFeat([printed, abilities, extra, spec = {}]) {
     description: describe(printed, extra, progression ? [`**Progression Requirements** ${progression}`] : []),
     grantedAbilities: [...abilities.map((k) => RENAMES_B7[k] ?? k.replace(/\bThe\b/g, "the")), ...(spec.grantedAbilities ? [spec.grantedAbilities] : [])].join(", "),
     grantedSpells: spec.grantedSpells ?? "",
-    flags: { ...(spec.flags ?? {}), ...(spec.specialist ? { grantedSpecialistSkills: spec.specialist } : {}) }
+    flags: { ...(spec.flags ?? {}), ...(spec.specialist ? { grantedSpecialistSkills: spec.specialist } : {}) },
+    effects: spec.effects ?? []
   });
   doc.system.progressionRequirements = PROGRESSION_READING_B7[progression] ?? progression;
   return doc;

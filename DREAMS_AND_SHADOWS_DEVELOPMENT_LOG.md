@@ -120,3 +120,11 @@ Graham's rulings on `DREAMS_AND_SHADOWS_UNRESOLVED.md` U1–U8, then Block 1 (Ch
 - **Harness:** `tools/verify-block6.mjs` (72 checks), `tools/mutate-block6.mjs` (41 of 41 caught). verify-block1 (A4, D17) and verify-block5 (W10, M1) re-scoped; the mutants' core requirement re-anchored.
 - Not installed, not live tested, nothing pushed.
 
+
+## Block 7a — 15 December 2026: the archetypes and their class feats (Chapter 5)
+
+- **Rulings:** "Your recommendations for all but please rename the Eaveswalker Ghost Entry ability, Silent Ingress" (`docs/blocks/BLOCK7_AUDIT.md` §7). Block 7 is split: 7a here; 7b (Assassin, Rogue, Knife Fighter, Mastermind, Ranger feats) and 7c (Vexblade, Dilettante, Loremaster, Adventurer, Language Master feats) to follow.
+- **Core:** branch `fix/ds-block7a-seams` from `main` (3.721.53), version 3.721.54, R-0115: superseded core feats hidden from the pickers (Language Master); an unconscious offer may hold a creature at 0 HP (Entity Control). Battery 470 of 470. Not merged or published.
+- **Module 0.8.0:** 17 archetypes, Tongue of Parlay and 37 class feats in `ds-feats`; 14 granted abilities in `ds-abilities`. `module/block7a.mjs` (pure), `module/block7a-workflow.mjs`, `module/block7a-text.mjs` generated from the book; the Dreamscape, Block 1 (Establish Cover) and Block 3 (Expedition Expertise) read the feats that change them.
+- **Harness:** `tools/verify-block7a.mjs` (66 checks), `tools/mutate-block7a.mjs` (45 of 45 caught). verify-block1 (A4, A7), verify-block2a (F22b, G5), verify-block5 (M1) and verify-block6 (W11, M1) re-scoped; the mutants' core requirement re-anchored.
+- Not installed, not live tested, nothing pushed.

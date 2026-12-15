@@ -81,6 +81,15 @@ const expeditionSkillsOf = (item) => { const v = item?.getFlag?.(MODULE_ID, SKIL
 
 /** Expedition Expertise's Use: choose the skill, and the second at 10th level. */
 async function chooseExpeditionSkills(actor, item) {
+  // BLOCK 7a (0.8.0): a Pathfinder (not an Explorer) has Expedition Expertise with the one skill the archetype chose.
+  const pathSkill = actor.getFlag?.("trg-prime", "dsPathfinderSkill")?.skill;
+  const explorer = Array.from(actor.items ?? []).some((i) => i.type === "class" && i.name === "Explorer");
+  if (!explorer && own(actor, "Pathfinder")) {
+    if (!pathSkill || !(pathSkill in EXPEDITION_SKILLS)) return warn("Expedition Expertise (Pathfinder): choose the Pathfinder's class skill first (Use on Pathfinder).");
+    await item.setFlag(MODULE_ID, SKILLS_FLAG, [pathSkill]);
+    await card(actor, "Expedition Expertise", [p(`Pathfinder: <strong>${EXPEDITION_SKILLS[pathSkill]}</strong>. A Failure with it against a DC no greater than your Level DC (${levelOf(actor) + 10}) offers "treat as a Partial" on its card.`)]);
+    return true;
+  }
   const picks = expeditionPicks(levelOf(actor));
   const chosen = [];
   for (let i = 0; i < picks; i += 1) {

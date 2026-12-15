@@ -20,9 +20,13 @@ import {
 import {
   onInitiativeRolledB6, onCombatUpdatedB6, onTurnEndedB6, onItemChangedB6, onEffectDeletedB6, onCheckResolvedB6, onDailyPreparationB6
 } from "../module/block6-workflow.mjs";
+import {
+  onActionResolvedB7a, onCombatTurnB7a, onDailyPreparationB7a, onItemChangedB7a, onEffectDeletedB7a, onWorldTimeB7a,
+  onTokenMovedB7a, onDreamStateChanged, bindCardButtonsB7a
+} from "../module/block7a-workflow.mjs";
 
 const MODULE_ID = "trg-dreams-and-shadows";
-export const REQUIRED_SYSTEM = "3.721.53";
+export const REQUIRED_SYSTEM = "3.721.54";
 
 Hooks.on("trgPrime.registerContent", (api) => registerContent(api, MODULE_ID));
 
@@ -104,3 +108,24 @@ Hooks.on("deleteItem", (item, options, userId) => { onItemChangedB6(item, option
 Hooks.on("deleteActiveEffect", (effect) => { onEffectDeletedB6(effect).catch(b6("Umbral Interposition")); });
 Hooks.on("trgPrimeCheckResolved", (ctx) => { onCheckResolvedB6(ctx).catch(b6("Fortress of Self")); });
 Hooks.on("trgPrimeDailyPreparation", (ctx) => { onDailyPreparationB6(ctx).catch(b6("daily preparation")); });
+
+// BLOCK 7a (0.8.0): the archetypes and their class feats.
+const b7 = (what) => (err) => console.warn(`Dreams & Shadows | Block 7a (${what})`, err);
+Hooks.on("trgPrimeActionResolved", (ctx) => { onActionResolvedB7a(ctx).catch(b7("an action's result")); });
+Hooks.on("updateCombat", (combat, changes) => { onCombatTurnB7a(combat, changes).catch(b7("Shared Reins")); });
+Hooks.on("trgPrimeDailyPreparation", (ctx) => { onDailyPreparationB7a(ctx).catch(b7("daily preparation")); });
+Hooks.on("createItem", (item, options, userId) => { onItemChangedB7a(item, options, userId).catch(b7("Eaveswalker or Shadebound")); });
+Hooks.on("deleteItem", (item, options, userId) => { onItemChangedB7a(item, options, userId).catch(b7("Eaveswalker or Shadebound")); });
+Hooks.on("deleteActiveEffect", (effect) => { onEffectDeletedB7a(effect).catch(b7("Entity Control's temporary HP")); });
+Hooks.on("updateWorldTime", () => { onWorldTimeB7a().catch(b7("world time")); });
+Hooks.on("updateToken", (doc, changes) => { onTokenMovedB7a(doc, changes).catch(b7("the Detached Shadow")); });
+Hooks.on("renderChatMessageHTML", (message, html) => bindCardButtonsB7a(message, html));
+// A dreamer's entry: Dream Vigil's warning and Lucid Instinct's offer (the GM's client).
+const lastDreamScene = new Map();
+Hooks.on("updateActor", (actor, changes) => {
+  if (!game.user.isGM || !foundry.utils.hasProperty(changes, "flags.trg-dreams-and-shadows.dream")) return;
+  const now = actor.getFlag("trg-dreams-and-shadows", "dream");
+  const before = lastDreamScene.get(actor.id) ?? null;
+  lastDreamScene.set(actor.id, now?.sceneId ?? null);
+  if (now?.sceneId && now.sceneId !== before) onDreamStateChanged(actor, { sceneId: before }, now).catch(b7("a dreamer's entry"));
+});

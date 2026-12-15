@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.8.0 — 15 December 2026: Block 7a, the archetypes and their class feats (Chapter 5)
+
+Needs TRG Prime 3.721.54. Audit and Graham's rulings: `docs/blocks/BLOCK7_AUDIT.md`. Notes: `docs/releases/0.8.0.md`.
+
+- **17 archetypes, 14 granted abilities, 37 class feats and Tongue of Parlay.** Language Master replaces the core's (Q3). The Eaveswalker's ability is Silent Ingress (Q2). Never Break Character's results are set in order (Q4). Shadow Ethereal's name follows Graham's 11 December ruling.
+- **Automated:** archetype access and class skills, Knife Fighter, the Eaveswalker climb, Shadebound's sight, Entity Control (held at 0 HP) and Shared Reins, Never Break Character, Whispered Counsel, Share the Burden, Dream Vigil with Dreamguard / Stand Between / Dream Seal / Widened Vigil, Dreamwalk and Shared Passage, Lucid Instinct and Lucid Guide, Dream Shaper, Oneiric Resolve, the Seamwalker's sense / read / stitch / pass, the Detached Shadow, the Counterwatcher's actions, Silent Ingress and Silent Breach, Casework and the Sleuth's checks, Sense Injury and Draw Out Affliction, and the Pathfinder's Expedition Expertise.
+- **Earlier suites re-scoped:**
+  - verify-block1 A4 and A7 (the feats and abilities packs now hold 7a's).
+  - verify-block2a F22b (Test the Dream's free version) and G5 (the shadow's damage route).
+  - verify-block5 M1, and verify-block6 W11 and M1.
+  - The mutants' core requirement.
+
 ## 0.7.0 — 14 December 2026: Block 6, the racial feats (Chapter 5)
 
 Needs TRG Prime 3.721.53. Audit and Graham's rulings: `docs/blocks/BLOCK6_AUDIT.md`. Notes: `docs/releases/0.7.0.md`.

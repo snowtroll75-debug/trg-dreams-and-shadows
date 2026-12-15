@@ -95,10 +95,12 @@ export function holdsAuthority(profile, actor) {
  * modified Dreamscape DC or your Mental Focus DC … use only the highest").
  * Authority's "+2 circumstance bonus to Shape the Dream" is a check bonus, kept apart.
  */
-export function shapeDC(profile, scaleKey, resistDCs = []) {
+export function shapeDC(profile, scaleKey, resistDCs = [], scaleReduction = 0) {
   const scale = SCALES[scaleKey];
   if (!profile || !scale) return null;
-  const modified = dreamscapeDC(profile) + STABILITY[profile.stability] + scale.modifier;
+  // BLOCK 7a (0.8.0): Dream Shaper — "reduce the modifier applied for the scale of the alteration by 2, to a minimum of +0".
+  const scaleModifier = Math.max(0, scale.modifier - Math.max(0, Math.trunc(Number(scaleReduction) || 0)));
+  const modified = dreamscapeDC(profile) + STABILITY[profile.stability] + scaleModifier;
   const resist = resistDCs.map(Number).filter(Number.isFinite);
   const highest = resist.length ? Math.max(...resist) : -Infinity;
   return { modified, resisted: highest > modified ? highest : null, dc: Math.max(modified, highest) };

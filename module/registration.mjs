@@ -15,6 +15,10 @@ import {
 } from "./block5-workflow.mjs";
 import { B6_AUTOMATIONS, B6_CHECK_REACTIONS, B6_REACTION_STEPS, UMBRAL_OFFER, nineLivesOffer } from "./block6-workflow.mjs";
 import { SKILL_SUBSTITUTIONS_B6 } from "./block6-data.mjs";
+import {
+  ACTIONS_B7A, B7A_AUTOMATIONS, B7A_CHECK_REACTIONS, B7A_REACTION_STEPS, ENTITY_CONTROL_OFFER, SHADOW_ROUTE,
+  entityPossessedPicks, knifeFighterEnhancement, shareTheBurden
+} from "./block7a-workflow.mjs";
 
 /** Racial and heritage Power Points per level (Somnari "+1"; Morasha "+0 to +1"). */
 export const RACIAL_PP = Object.freeze({ Somnari: 1, Morasha: 1 });
@@ -30,6 +34,25 @@ export const SKILL_SUBSTITUTIONS = Object.freeze({
   "Fine Mechanisms": [{ action: "pickLock", skill: "crafting" }, { action: "disableADevice", skill: "crafting" }],
   "Rumour Network": [{ action: "gatherInformation", skill: "deception" }]
 });
+/** BLOCK 7a (0.8.0): the archetypes (`registerArchetype`): the class and tiers five of them open. */
+export const ARCHETYPES_B7A = Object.freeze({
+  "Counterwatcher": {}, "Dabbler": { classGrants: ["Dilettante"], tierGrants: ["Adept", "Expert"] }, "Dreamwalker": {}, "Eaveswalker": {},
+  "Entity Possessed": {}, "Falseface": {}, "Knife Fighter": {}, "Language Master": {}, "Lay Healer": {},
+  "Mentalist": { classGrants: ["Mindweaver"], tierGrants: ["Adept"] }, "Misdirector": { classGrants: ["Vexblade"], tierGrants: ["Expert"] },
+  "Nightmare Warden": {}, "Pathfinder": { classGrants: ["Explorer"], tierGrants: ["Expert", "Martial"] }, "Seamwalker": {}, "Shadebound": {},
+  "Shadow Ethereal": { classGrants: ["Nightblade"], tierGrants: ["Adept", "Expert"] }, "Sleuth": {}
+});
+/** Class-skill choices (`registerClassSkillGrant`): Dabbler's is chosen again at each daily preparation. */
+export const CORE_SKILL_KEYS = Object.freeze(["acrobatics", "arcana", "artistry", "athletics", "climbing", "crafting", "culture", "deception", "diplomacy", "handleAnimal",
+  "intimidate", "linguistics", "medicine", "meditation", "mentalFocus", "nature", "occultism", "perception", "perform", "planes", "powerManipulation", "religion",
+  "senseMotive", "stealth", "survival", "thievery"]);
+export const CLASS_SKILL_GRANTS_B7A = Object.freeze([
+  { name: "dabbler", flag: "dsDabblerSkill", label: "Dabbler", options: CORE_SKILL_KEYS },
+  { name: "mentalist", flag: "dsMentalistSkill", label: "Mentalist", options: ["meditation", "mentalFocus", "occultism", "powerManipulation"] },
+  { name: "misdirector", flag: "dsMisdirectorSkill", label: "Misdirector", options: ["acrobatics", "deception"] },
+  { name: "pathfinder", flag: "dsPathfinderSkill", label: "Pathfinder", options: ["culture", "linguistics", "perception", "survival", "thievery"] },
+  { name: "shadow ethereal", flag: "dsShadowEtherealSkill", label: "Shadow Ethereal", options: ["occultism", "stealth"] }
+]);
 /** The Dream trait (Chapter 1). */
 export const TRAITS = Object.freeze(["Dream"]);
 
@@ -85,4 +108,17 @@ export function registerContent(api, moduleId) {
   api.registerDefenceOffer?.("Umbral Interposition", { ...UMBRAL_OFFER }, moduleId);
   for (const [name, entries] of Object.entries(SKILL_SUBSTITUTIONS_B6)) api.registerSkillSubstitution(name, entries.map((e) => ({ ...e })), moduleId);
   for (const [name, entry] of Object.entries(B6_AUTOMATIONS)) api.registerFeatAutomation(name, entry, moduleId);
+  // BLOCK 7a (0.8.0): Chapter 5's archetypes and their class feats, on core 3.721.54 (superseded feats; held at 0 HP).
+  for (const [name, spec] of Object.entries(ARCHETYPES_B7A)) api.registerArchetype(name, { ...spec, classGrants: [...(spec.classGrants ?? [])], tierGrants: [...(spec.tierGrants ?? [])] }, moduleId);
+  for (const grant of CLASS_SKILL_GRANTS_B7A) api.registerClassSkillGrant?.({ ...grant, options: [...grant.options] }, moduleId);
+  api.registerSupersededFeats?.(["Language Master"], moduleId);
+  api.registerFeatPickBonus?.("ds-entity-possessed", (actor) => entityPossessedPicks(actor), moduleId);
+  api.registerSkillActions(ACTIONS_B7A.map((a) => ({ ...a, skills: [...a.skills], outcomes: { ...a.outcomes } })), moduleId);
+  api.registerWeaponEnhancement?.("ds-knife-fighter", (weapon, actor) => knifeFighterEnhancement(weapon, actor), moduleId);
+  api.registerUnconsciousOffer?.("ds-entity-control", { ...ENTITY_CONTROL_OFFER }, moduleId);
+  api.registerDamageShare?.("ds-share-the-burden", (actor, amount, ctx) => shareTheBurden(actor, amount, ctx), moduleId);
+  api.registerDamageRoute?.("ds-detached-shadow", { ...SHADOW_ROUTE }, moduleId);
+  for (const [key, spec] of Object.entries(B7A_CHECK_REACTIONS)) api.registerCheckReaction(key, { ...spec }, moduleId);
+  for (const [name, run] of Object.entries(B7A_REACTION_STEPS)) api.registerReactionStep(name, run, moduleId);
+  for (const [name, entry] of Object.entries(B7A_AUTOMATIONS)) api.registerFeatAutomation(name, entry, moduleId);
 }

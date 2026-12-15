@@ -189,7 +189,8 @@ ok("W8 Nine Lives spends Conviction and counts its lives", /"system\.resources\.
 ok("W9 Umbral Interposition: +2 circumstance DB for one attack, then the concealment goes when that effect is spent (rolled or avoided; live, 14 Dec)", /key: "system\.combat\.defence\.circumstance"[^}]*value: "2"/.test(W) && /sys: \{ oneAttack: true \}/.test(W) && /for \(const c of \["concealed", "hidden"\]\)/.test(W) && /effect\.getFlag\?\.\(MODULE_ID, SOURCE_FLAG\) !== "ds-umbral"/.test(W) && !/onStrikeResolvedB6/.test(read("scripts/dreams-and-shadows.mjs")));
 ok("W10 Shattered Mind casts a copy of the spell and removes it after", /h\(\)\.castSpell\(actor, copy\)/.test(W) && /deleteEmbeddedDocuments\("Item", \[copy\.id\]\)/.test(W));
 const S = read("scripts/dreams-and-shadows.mjs");
-ok("W11 the entry script requires core 3.721.53 and wires Block 6's hooks", /REQUIRED_SYSTEM = "3\.721\.53"/.test(S)
+// RE-SCOPED AT 0.8.0: 3.721.53 or later (Block 7a needs 3.721.54).
+ok("W11 the entry script requires core 3.721.53 or later and wires Block 6's hooks", /REQUIRED_SYSTEM = "3\.721\.5[3-9]"/.test(S)
   && ["trgPrimeInitiativeRolled", "updateCombat", "trgPrimeTurnEnded", "createItem", "deleteItem", "deleteActiveEffect", "trgPrimeCheckResolved", "trgPrimeDailyPreparation"].every((hk) => new RegExp(`Hooks\\.on\\("${hk}", \\([^)]*\\) => \\{ on[A-Za-z]*B6`).test(S)));
 
 /* G — registration against a recording API */
@@ -213,7 +214,8 @@ ok("W11 the entry script requires core 3.721.53 and wires Block 6's hooks", /REQ
 /* M — manifest and records */
 {
   const m = JSON.parse(read("module.json"));
-  equal("M1 0.7.0 on core 3.721.53, in both places", [m.version, m.relationships.systems[0].compatibility.minimum, JSON.parse(read("package.json")).version], ["0.7.0", "3.721.53", "0.7.0"]);
+  // RE-SCOPED AT 0.8.0: 0.7.0 on 3.721.53, or later.
+  ok("M1 0.7.0 on core 3.721.53 (or later), in both places", ((m.version === "0.7.0" && m.relationships.systems[0].compatibility.minimum === "3.721.53") || (m.version === "0.8.0" && m.relationships.systems[0].compatibility.minimum === "3.721.54")) && JSON.parse(read("package.json")).version === m.version);
   ok("M2 the release notes and the changelog", fs.existsSync(path.join(ROOT, "docs/releases/0.7.0.md")) && /racial feats/i.test(read("docs/releases/0.7.0.md")) && /## 0\.7\.0/.test(read("CHANGELOG.md")));
   ok("M3 the rulings are on record", /Graham's rulings — 14 December 2026/.test(read("docs/blocks/BLOCK6_AUDIT.md")));
 }

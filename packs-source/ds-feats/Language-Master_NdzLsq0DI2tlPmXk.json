@@ -25,7 +25,46 @@
     "grantedFeats": "",
     "progressionRequirements": "Linguistics +10 ranks"
   },
-  "effects": [],
+  "effects": [
+    {
+      "_id": "1N9JFwC9InqF0o5Z",
+      "name": "Language Master: skill bonuses",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.skills.linguistics.class",
+          "mode": 0,
+          "value": "2",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "+2 class bonus to Linguistics.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.42",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!NdzLsq0DI2tlPmXk.1N9JFwC9InqF0o5Z"
+    }
+  ],
   "folder": null,
   "sort": 0,
   "ownership": {
