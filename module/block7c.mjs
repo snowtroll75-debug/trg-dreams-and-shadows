@@ -73,9 +73,8 @@ export function veiledFeintReaches({ melee = false, thrown = false, distanceFeet
 
 /**
  * Slip-Blade Riposte: "A creature within your melee reach misses you with a
- * melee attack", while you wield a Light melee weapon. The core has no Light
- * category; a weapon with the Agile trait is read as Light (audit §9, R2:
- * Graham to confirm).
+ * melee attack", while you wield a Light melee weapon: an Agile weapon
+ * (Graham, 15 December 2026: "this should read agile not light"; audit §9, R2).
  */
 export function slipBladeOffered({ missed = false, melee = false, noReactions = false, distanceFeet = Infinity, reachFeet = 5, lightWeapon = false } = {}) {
   return Boolean(missed && melee && !noReactions && lightWeapon && Number(distanceFeet) <= Number(reachFeet));

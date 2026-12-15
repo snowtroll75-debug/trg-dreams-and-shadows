@@ -345,7 +345,7 @@ Graham: "lets do it", on the rulings of §7 ("Your recommendations for all").
 - **Venom in the Shadow and False Trail (with Lay False Trail) were in 7a's scope (§4h) and not built in 0.8.0.** They are built here.
 - **Veiled Strike's 0 AP Feint was offered after any Strike, at any distance** (Block 3). Feint is made "within melee range of the target", and Vexing Throw exists to extend it to thrown Strikes, so it now needs melee reach, or Vexing Throw's thrown Strike within its first range increment.
 
-### Readings (for Graham to confirm)
+### Readings — Graham confirmed all six (15 December 2026); R2: "this should read agile not light"
 
 - **R1 — Baited Guard and Distant Feint are notes.** The core's Feint leaves its target Flat-Footed to every attacker (the plain condition) and does not measure its range, so neither needs anything applied.
 - **R2 — "Light melee weapon"** (Slip-Blade Riposte) is read as a weapon with the Agile trait: the core has no Light category.
