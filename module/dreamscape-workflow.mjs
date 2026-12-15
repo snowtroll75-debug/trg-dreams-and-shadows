@@ -126,6 +126,11 @@ const GM_OPS = {
   }
 };
 
+/** Another block's operation for the GM's client (Block 7c's Flick-Trap Improviser). */
+export function registerGMOp(op, fn) {
+  if (typeof fn === "function" && !GM_OPS[op]) GM_OPS[op] = fn;
+}
+
 export async function asGM(op, data) {
   if (game.user.isGM) return GM_OPS[op](data);
   if (!game.users.activeGM) {

@@ -1,0 +1,45 @@
+{
+  "_id": "0hQ4fb2AySqpyMA4",
+  "name": "Distant Feint",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Deception 4 ranks",
+    "active": true,
+    "description": "<p><strong>MENTAL VEXBLADE VISUAL</strong></p>\n<p><em>The knife is in your hand. The threat is in their imagination.</em></p>\n<p><strong>Prerequisites</strong> Deception 4 ranks</p>\n<p>You may use Feint against a creature within 30 feet if it can clearly see you.</p>\n<p>When using Feint in this way, the Flat-Footed condition it creates applies to your thrown weapon Strikes rather than your melee Strikes.</p>\n<p>All other results and restrictions of Feint remain unchanged.</p>\n<p><em>By hand: the core does not measure Feint's range, so a Feint at 30 feet needs nothing more. The Flat-Footed it lays is the core's plain condition, against every attacker; the book's \"your thrown weapon Strikes rather than your melee Strikes\" is the GM's to hold you to.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Mental, Vexblade, Visual",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!0hQ4fb2AySqpyMA4"
+}

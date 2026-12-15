@@ -1,0 +1,66 @@
+{
+  "_id": "GuUiw2DSE6p0maoA",
+  "name": "False Retreat",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Combat Glide, BAB +4",
+    "active": true,
+    "description": "<p><strong>VEXBLADE</strong></p>\n<p><em>You have learned to make retreat look exactly like weakness.</em></p>\n<p><strong>Prerequisites</strong> Combat Glide, BAB +4</p>\n<p>When Combat Glide allows you to Step after a successful Strike, you may Step 10 feet instead of 5 feet, provided you end the movement farther from the creature you struck.</p>\n<p>If this movement brings you into cover, concealment, Dim Light, Darkness, smoke, a crowd or a similar visual obstruction, you gain a +2-circumstance bonus to the next Hide (Stealth) check you attempt before the end of your turn.</p>\n<p><em>Applied automatically: Combat Glide's Step is up to 10 feet (end it farther from the creature you struck). A +2 circumstance tick-box on your next Hide before the end of your turn, for when the Step ends in cover, concealment, Dim Light, Darkness, smoke or a crowd.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Vexblade",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "False Retreat",
+          "scope": "Your next Hide this turn, after a Combat Glide Step into cover, concealment, Dim Light, Darkness, smoke or a crowd",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "actions": [
+              "hide"
+            ]
+          },
+          "value": 2,
+          "type": "circumstance"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!GuUiw2DSE6p0maoA"
+}

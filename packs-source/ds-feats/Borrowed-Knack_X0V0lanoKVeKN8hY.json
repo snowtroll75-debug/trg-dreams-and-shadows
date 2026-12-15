@@ -1,0 +1,45 @@
+{
+  "_id": "X0V0lanoKVeKN8hY",
+  "name": "Borrowed Knack",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 10",
+    "active": true,
+    "description": "<p><strong>DILETTANTE</strong></p>\n<p><em>You do not need to master a technique permanently if you only need it today.</em></p>\n<p><strong>Prerequisites</strong> Level 10</p>\n<p>During Daily Preparation, select one General Feat for which you currently meet all prerequisites.</p>\n<p>You gain that feat until your next Daily Preparation.</p>\n<p>A feat gained through Borrowed Knack cannot be used as a prerequisite for another feat, archetype, class ability or permanent character option.</p>\n<p>You may choose a different General Feat during each Daily Preparation.</p>\n<p><em>Asked at each daily preparation: one General feat whose prerequisites you meet, added until the next preparation (the previous one is removed). It costs no feat pick and counts for nothing else: no prerequisite, archetype, class ability or other option sees it.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Dilettante",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!X0V0lanoKVeKN8hY"
+}

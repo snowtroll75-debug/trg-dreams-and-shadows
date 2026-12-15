@@ -37,8 +37,8 @@ const MUTATIONS = [
   [R, "every weapon reaches", "? 10 : 5;", "? 10 : 10;"],
   [R, "Step of the Shadow off turn", "Boolean(ownTurn && moved && focusReady)", "Boolean(moved && focusReady)"],
   [W, "a free action costs AP", "{ ...action, apCost: \"0\", variantNote: note }", "{ ...action, variantNote: note }"],
-  [W, "Combat Glide keeps its Focus", "  await spendFocus(item);\n  await h().armMove(actor,", "  await h().armMove(actor,"],
-  [W, "Combat Glide provokes", "maxFeet: 5, speedKey: \"\", provokes: false,", "maxFeet: 5, speedKey: \"\", provokes: true,"],
+  [W, "Combat Glide keeps its Focus", "  await spendFocus(item);\n  // FALSE RETREAT", "  // FALSE RETREAT"], // re-anchored at 0.10.0 (False Retreat's comment follows)
+  [W, "Combat Glide provokes", "maxFeet: feet, speedKey: \"\", provokes: false,", "maxFeet: feet, speedKey: \"\", provokes: true,"], // re-anchored at 0.10.0
   [W, "Veiled Strike's round never marked", "      if (round) await attacker.setFlag(MODULE_ID, \"veiledRound\", round);\n", ""],
   [W, "the Feint's movement not read", "movedFeet: await movedFeetThisTurn(attacker) }", "movedFeet: 10 }"],
   [W, "the Veiled Feint at no one", "\"Veiled Strike: a 0 AP Feint against the creature you struck.\", target)", "\"Veiled Strike: a 0 AP Feint against the creature you struck.\")"],
@@ -47,7 +47,7 @@ const MUTATIONS = [
   [W, "False Opening on a no", "  if (answer !== \"yes\") return null;\n", ""],
   [W, "Step of the Shadow offered on another client", "  if (userId !== globalThis.game?.user?.id) return;\n", ""],
   [W, "Step of the Shadow offered at every drag", "  await actor.setFlag(MODULE_ID, \"shadowOffered\", turn);\n", ""],
-  [W, "Step of the Shadow keeps its Focus", "  await spendFocus(item);\n  await freeAction(actor, \"hide\",", "  await freeAction(actor, \"hide\","],
+  [W, "Step of the Shadow keeps its Focus", "  await spendFocus(item);\n  // WHICH HIDE THIS IS", "  // WHICH HIDE THIS IS"], // re-anchored at 0.10.0
   [W, "Expedition Expertise for a non-owner", "if (!actor?.isOwner || !item) return null;", "if (!item) return null;"],
   [W, "Expedition Expertise twice on a card", "|| message.getFlag?.(MODULE_ID, \"expeditionUsed\")) return null;", ") return null;"],
   [W, "Expedition Expertise ignores Chaos", "chaos: Boolean(check.chaos), dc: check.dc,", "chaos: false, dc: check.dc,"],
@@ -62,7 +62,7 @@ const MUTATIONS = [
   [G, "no Identify Power", "  for (const [name, entries] of Object.entries(B3_SKILL_SUBSTITUTIONS)) api.registerSkillSubstitution(", "  for (const [name, entries] of Object.entries({})) api.registerSkillSubstitution("],
   [G, "no False Opening step", "  for (const [name, run] of Object.entries(B3_REACTION_STEPS)) api.registerReactionStep(name, run, moduleId);\n", ""],
   [S, "the Strike hook unbound", "Hooks.on(\"trgPrimeStrikeResolved\", (ctx) => { onStrikeResolvedB3(ctx)", "Hooks.on(\"trgPrimeStrikeResolvedX\", (ctx) => { onStrikeResolvedB3(ctx)"],
-  [S, "the old core accepted", "export const REQUIRED_SYSTEM = \"3.721.57\";", "export const REQUIRED_SYSTEM = \"3.721.47\";"],
+  [S, "the old core accepted", "export const REQUIRED_SYSTEM = \"3.721.58\";", "export const REQUIRED_SYSTEM = \"3.721.47\";"],
   [C, "the Explorer's list as the book's sentence", "classSkills: classSkillList(section(\"Explorer\", \"CLASS SKILLS\")),", "classSkills: section(\"Explorer\", \"CLASS SKILLS\"),"],
   [C, "Explorer HP 10", "    hitPoints: 8,\n    skillPoints: 8,", "    hitPoints: 10,\n    skillPoints: 8,"],
   [C, "Vexblade skill points 8", "    hitPoints: 8,\n    skillPoints: 6,", "    hitPoints: 8,\n    skillPoints: 8,"],

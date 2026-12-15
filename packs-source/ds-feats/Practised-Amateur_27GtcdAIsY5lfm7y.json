@@ -1,0 +1,45 @@
+{
+  "_id": "27GtcdAIsY5lfm7y",
+  "name": "Practised Amateur",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Current Obsession, Level 6",
+    "active": true,
+    "description": "<p><strong>DILETTANTE</strong></p>\n<p><em>There is an important difference between having no idea what you are doing and having watched somebody else do it several times.</em></p>\n<p><strong>Prerequisites</strong> Current Obsession, Level 6</p>\n<p>When using a skill selected as your Current Obsession, you gain an additional +2 class bonus to all checks made with that skill.</p>\n<p><em>Applied automatically: +2 class bonus on checks with a Current Obsession skill (Sudden Obsession's included). Class bonuses from different sources stack (Graham, 14 December 2026).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Dilettante",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!27GtcdAIsY5lfm7y"
+}

@@ -1,0 +1,45 @@
+{
+  "_id": "8IdvyfN7OSm7zwiL",
+  "name": "Master of Misdirection",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Deception 12 ranks",
+    "active": true,
+    "description": "<p><strong>VEXBLADE</strong></p>\n<p><em>By the time an opponent understands the feint, you are no longer standing where the answer matters.</em></p>\n<p><strong>Prerequisites</strong> Deception 12 ranks</p>\n<p>Once per round, after you achieve a Success or Critical result with Feint, you may immediately Step 5 feet as a 0 AP action.</p>\n<p>This Step does not trigger reactions.</p>\n<p>If the Feint was created by False Opening, you may make this Step after the triggering creature's attack has completely resolved.</p>\n<p><em>Offered once per round after your Feint's Success or Critical: \"Step 5 feet (0 AP), no reactions\". The Step triggers no reactions at all. After False Opening's Feint, the creature's attack has already resolved.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Vexblade",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!8IdvyfN7OSm7zwiL"
+}

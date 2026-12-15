@@ -1,0 +1,45 @@
+{
+  "_id": "79bfVHEuUdJbUXKt",
+  "name": "Scholar's Rebuttal",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Any Loremaster prerequisite skill 8 ranks",
+    "active": true,
+    "description": "<p><strong>CONCENTRATE LOREMASTER</strong></p>\n<p><em>The warning leaves your lips a heartbeat before theory becomes violence.</em></p>\n<p><strong>Prerequisites</strong> Any Loremaster prerequisite skill 8 ranks</p>\n<p><strong>Action</strong> Reaction; <strong>Trigger</strong> A creature or effect about which you have successfully Recalled Knowledge targets you or an ally within 30 feet with an attack, or forces that creature to attempt a saving throw.</p>\n<p>Attempt a Recall Knowledge check using the skill appropriate to the triggering creature or effect against its Level DC.</p>\n<p><strong>Critical</strong> The target of the triggering effect gains a +4-circumstance bonus to DB against the triggering attack, or to the triggering saving throw.</p>\n<p><strong>Success</strong> The target gains a +2-circumstance bonus to DB against the triggering attack, or to the triggering saving throw.</p>\n<p><strong>Failure</strong> Your warning arrives too late and has no effect.</p>\n<p><em>Offered as a reaction when a creature you have Recalled Knowledge about (a Success on its card, with it targeted) attacks you or an ally within 30 feet, or forces a save: Recall Knowledge against its Level DC with the skill you used. +4 (Critical) or +2 (Success) circumstance to that DB or that save.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Concentrate, Loremaster",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!79bfVHEuUdJbUXKt"
+}

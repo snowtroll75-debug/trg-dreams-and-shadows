@@ -1,0 +1,45 @@
+{
+  "_id": "o9AY0v4KIy5r3AFS",
+  "name": "Echoes of the Forgotten",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Culture 4 ranks, Arcana or Religion 4 ranks",
+    "active": true,
+    "description": "<p><strong>ADEPT ADVENTURER FOCUS</strong></p>\n<p><em>The walls whisper, the ruins remember—you’ve walked where time has tried to erase itself, and you know how to listen.</em></p>\n<p><strong>Prerequisites</strong> Culture 4 ranks, Arcana or Religion 4 ranks</p>\n<p>When you spend 10 minutes examining an ancient site, ruin, or relic, you may attempt a Culture, Arcana or Religion check (DC based upon site’s significance).</p>\n<p>On a success, you glean one of the following (GM’s choice or random roll):</p>\n<p>- The name of a past inhabitant or event associated with the location</p>\n<p>- A useful clue or weakness related to a current threat</p>\n<p>- A protective ward that grants you and allies +1 to saves in this area for 1 hour</p>\n<p>- A minor historical insight that grants you advantage on your next skill check here</p>\n<p>On a Critical: You also learn a hidden truth or rumour the GM must honestly present (it may still be cryptic).</p>\n<p>Such investigating is tiring however and if performed more than once in a 24-hour period, you must make a Hard (DC +2) Exhaustion check.</p>\n<p>Be aware that you may use this feat once per ancient site, ruin, or relic</p>\n<p><em>Use button (10 minutes): choose Culture, Arcana or Religion; the GM sets the DC. A Success lists the four results for the GM, with a random button; the ward makes an effect of +1 to saves on you and your allies for 1 hour. A Critical adds a hidden truth. A second use within 24 hours asks a Hard Exhaustion check. Once per site: the card reminds you.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Adept, Adventurer, Focus",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!o9AY0v4KIy5r3AFS"
+}

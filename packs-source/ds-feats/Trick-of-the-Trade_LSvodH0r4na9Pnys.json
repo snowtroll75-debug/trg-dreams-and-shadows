@@ -1,0 +1,61 @@
+{
+  "_id": "LSvodH0r4na9Pnys",
+  "name": "Trick of the Trade",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Thievery 4 ranks or Deception 4 ranks",
+    "active": true,
+    "description": "<p><strong>ADVENTURER EXPERT</strong></p>\n<p><em>You’ve picked up a few roguish tricks in your time—from tavern cons to ancient vault bypasses.</em></p>\n<p><strong>Prerequisites</strong> Thievery 4 ranks or Deception 4 ranks</p>\n<p>You gain advantage on all Aid actions made to assist the Deception or Thievery skills.</p>\n<p><em>Applied: an Advantage tick-box on Aid Another, for when the lead's check is Deception or Thievery.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Adventurer, Expert",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "advantage",
+          "label": "Trick of the Trade",
+          "scope": "Aid Another when the lead's check is Deception or Thievery",
+          "auto": false,
+          "when": {
+            "actions": [
+              "aidAnother"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!LSvodH0r4na9Pnys"
+}

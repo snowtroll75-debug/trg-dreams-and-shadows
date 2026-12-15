@@ -1,0 +1,45 @@
+{
+  "_id": "UYqJM1r2Q4NPDWbY",
+  "name": "Sudden Obsession",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Current Obsession",
+    "active": true,
+    "description": "<p><strong>DILETTANTE</strong></p>\n<p><em>Yesterday you knew almost nothing about it. Unfortunately for everyone else, you have become interested.</em></p>\n<p><strong>Prerequisites</strong> Current Obsession</p>\n<p><strong>Action</strong> 1 AP; <strong>Cost</strong> 1 Conviction Point</p>\n<p>Choose one skill. That skill becomes a Current Obsession for 10 minutes.</p>\n<p>If you are already maintaining the maximum number of Current Obsessions allowed by your class, choose one existing Current Obsession to suppress for the duration. When Sudden Obsession ends, the suppressed skill becomes your Current Obsession again.</p>\n<p>You cannot select the same skill with Sudden Obsession more than once before your next Daily Preparation.</p>\n<p><em>Use button (1 AP, 1 Conviction): choose a skill. For 10 minutes it is a Current Obsession (no Jack of All Trades −1; Practised Amateur's +2). At your maximum, choose one to suppress until it ends. Each skill once per daily preparation.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Dilettante",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!UYqJM1r2Q4NPDWbY"
+}

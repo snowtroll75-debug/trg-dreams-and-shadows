@@ -1,0 +1,45 @@
+{
+  "_id": "ZrHPV5nStGG47KDH",
+  "name": "Flick-Trap Improviser",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Crafting 4 ranks or Thievery 4 ranks",
+    "active": true,
+    "description": "<p><strong>DILETTANTE EXPLORER RANGER ROGUE</strong></p>\n<p><em>Three bits of cord, a bent spoon and something that rattles. Perfect.</em></p>\n<p><strong>Prerequisites</strong> Crafting 4 ranks or Thievery 4 ranks</p>\n<p><strong>Action</strong> 3 AP</p>\n<p><strong>Requirements</strong> You possess a few pieces of mundane junk, cord, wire or similarly trivial materials.</p>\n<p>You rapidly construct a crude trap in your space or an adjacent space. When creating the trap, use either your Crafting or Thievery modifier. Its Trap DC is equal to the DC of the skill that you use.</p>\n<p>A Flick-Trap occupies a single 5-foot space, doorway, narrow passage or similarly small area. It is concealed but can be noticed with a successful Search (Perception) check against its Trap DC and disabled with an appropriate Thievery check against the same DC.</p>\n<p>Choose one configuration when the trap is created.</p>\n<p>- <strong>Tripwire:</strong> The first creature crossing the trapped space must attempt a Reflex saving throw against the Trap DC. On a Failure it falls Prone and its movement ends.</p>\n<p>- <strong>Snap-Snare:</strong> The first creature crossing the space must attempt a Reflex save. On a Failure its movement immediately ends, and it becomes Immobilised by the snare. Escaping requires 1 AP to tear, cut or loosen the improvised restraint.</p>\n<p>- <strong>Noise-Trigger:</strong> Crossing or manipulating the trapped area causes a sharp clatter, snap or rattle clearly audible within 60 feet. No saving throw is permitted, although creatures capable of detecting the trap may avoid it.</p>\n<p>A Flick-Trap is deliberately crude. It cannot inflict damage, reproduce poisons, duplicate a crafted mechanical trap or create effects requiring materials you do not possess.</p>\n<p>You may maintain a number of Flick-Traps equal to your Class Bonus. Creating another beyond this limit causes the oldest to become too unstable to function.</p>\n<p><em>Use button (3 AP): choose Crafting or Thievery and the configuration (Graham's Q11). A hidden peril token is placed in your space (move it to the adjacent space if you mean that): its Trap DC is your skill's DC, Search finds it and Thievery disables it against that DC. The GM presses its Trigger when a creature crosses it: Tripwire and Snap-Snare roll the Reflex save and apply Prone or Immobilised. At most Class Bonus traps: a new one beyond that disables the oldest.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Dilettante, Explorer, Ranger, Rogue",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!ZrHPV5nStGG47KDH"
+}

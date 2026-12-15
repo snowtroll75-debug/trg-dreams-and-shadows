@@ -1,0 +1,45 @@
+{
+  "_id": "ZxKO38ibmxTiB2Zh",
+  "name": "Applied Scholarship",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Any one of Arcana, Culture, Linguistics, Nature, Occultism, Planes or Religion 4 ranks",
+    "active": true,
+    "description": "<p><strong>LOREMASTER</strong></p>\n<p><em>Knowledge is most valuable at the moment it becomes useful.</em></p>\n<p><strong>Prerequisites</strong> Any one of Arcana, Culture, Linguistics, Nature, Occultism, Planes or Religion 4 ranks</p>\n<p>Whenever you gain a Success or Critical result on a Recall Knowledge check, choose yourself or one ally within 30 feet who can hear you. The chosen creature gains a +1-circumstance bonus to its next skill check that directly applies the information you recalled, provided that check is made before the end of its next turn.</p>\n<p>On a Critical result, this bonus increases to +2. The GM determines whether the later check genuinely benefits from the information you uncovered.</p>\n<p><em>Offered on the card after a Success or Critical on Recall Knowledge: choose yourself or an ally within 30 feet. A +1 circumstance tick-box (+2 on a Critical) on its next skill check that applies the information, before the end of its next turn; the GM rules whether it applies.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Loremaster",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!ZxKO38ibmxTiB2Zh"
+}

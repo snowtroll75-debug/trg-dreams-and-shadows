@@ -35,7 +35,7 @@ const MUTATIONS = [
   [G, "no General picks", "  api.registerFeatPickBonus?.(\"ds-dilettante-general\", (actor) => dilettantePicks(actor), moduleId);\n", ""],
   [G, "no Block 4 classes", "  for (const [name, spec] of Object.entries(CLASS_REGISTRATIONS_B4))", "  for (const [name, spec] of Object.entries({}))"],
   [S, "no daily preparation hook", "Hooks.on(\"trgPrimeDailyPreparation\", (ctx) => { onDailyPreparationB4(", "Hooks.on(\"trgPrimeDailyPreparationX\", (ctx) => { onDailyPreparationB4("], // re-anchored at 0.6.0: Block 5 has its own
-  [S, "the old core accepted", "export const REQUIRED_SYSTEM = \"3.721.57\";", "export const REQUIRED_SYSTEM = \"3.721.48\";"],
+  [S, "the old core accepted", "export const REQUIRED_SYSTEM = \"3.721.58\";", "export const REQUIRED_SYSTEM = \"3.721.48\";"],
   [C, "Dilettante skill points 8", "    hitPoints: 8,\n    skillPoints: 6,", "    hitPoints: 8,\n    skillPoints: 8,"],
   [C, "the Dilettante's feats counted as class feats", "table: zeroBonusFeats(BOOK.Dilettante.table),", "table: BOOK.Dilettante.table,"],
   [C, "the Nightblade's wealth wrong", "wealth: wealthOf(CLASS_WEALTH, \"Nightblade\"),", "wealth: \"1\","],

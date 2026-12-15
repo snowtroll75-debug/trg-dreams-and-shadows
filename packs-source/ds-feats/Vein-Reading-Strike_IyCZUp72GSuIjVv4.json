@@ -1,0 +1,45 @@
+{
+  "_id": "IyCZUp72GSuIjVv4",
+  "name": "Vein-Reading Strike",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Perception 6 ranks, Sense Motive 6 ranks",
+    "active": true,
+    "description": "<p><strong>SLEUTH VEXBLADE</strong></p>\n<p><em>The shoulder tightens. The eye shifts. Weight moves towards the front foot. The attack has already begun.</em></p>\n<p><strong>Prerequisites</strong> Perception 6 ranks, Sense Motive 6 ranks</p>\n<p><strong>Action</strong> R; <strong>Trigger</strong> A creature you can clearly perceive begins its turn.</p>\n<p>Before the creature takes its next action, predict one specific action that you believe it will perform, such as Strike, Stride, Cast a Spell, Feint, Interact or Raise a Shield.</p>\n<p>The prediction must be recorded secretly and passed to the GM or another player who is not controlling the predicted creature. Whoever controls the creature must not see the prediction until after its next action has been declared.</p>\n<p>If the creature performs the predicted action, you successfully read its micro-tells.</p>\n<p>Until the end of your next turn, the first successful weapon Strike you make against that creature inflicts an additional 1d6 precision damage. This increases to 2d6 at 10th level and 3d6 at 18th level.</p>\n<p>Furthermore, if the correctly predicted action is directed against you, any d20 check the creature makes as part of that action against you is made at Disadvantage.</p>\n<p>If the action does not require a check against you, this part of the feat has no effect. If the creature performs a different action, nothing happens.</p>\n<p>This is observation and prediction rather than mind reading. Effects that conceal a creature's body language or make its actions genuinely unreadable may prevent use of the feat.</p>\n<p><em>Use button (reaction) when a creature you can clearly perceive begins its turn: choose it and the action you predict. The prediction is whispered to the GM only. The GM's card has \"The prediction came true\": your first successful weapon Strike against it before the end of your next turn deals +1d6 precision (2d6 at 10th level, 3d6 at 18th), and the card reminds the GM that its d20 checks against you in that action are at Disadvantage.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Sleuth, Vexblade",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!IyCZUp72GSuIjVv4"
+}

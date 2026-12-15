@@ -1,0 +1,45 @@
+{
+  "_id": "gv9nEmwZuTQmr97W",
+  "name": "Living Library",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Three Loremaster prerequisite skills 10 ranks",
+    "active": true,
+    "description": "<p><strong>LOREMASTER</strong></p>\n<p><em>Your mind has become an archive whose shelves never seem to end.</em></p>\n<p><strong>Prerequisites</strong> Three Loremaster prerequisite skills 10 ranks</p>\n<p>You gain three additional Lore specialist skills of your choice.</p>\n<p>During your daily preparation, choose one Lore specialist skill you possess. Until your next daily preparation, you gain advantage on Recall Knowledge and Research checks made using that Lore skill.</p>\n<p><em>Use button: add your three Lore specialist skills. Asked at each daily preparation: one of your Lore skills, with Advantage on Recall Knowledge and Research until the next.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Loremaster",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!gv9nEmwZuTQmr97W"
+}

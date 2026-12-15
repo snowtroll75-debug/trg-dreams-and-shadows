@@ -1,0 +1,45 @@
+{
+  "_id": "hU3HHaZDro9vCRXj",
+  "name": "Polyglot's Ear",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Linguistics 6 ranks",
+    "active": true,
+    "description": "<p><strong>LANGUAGE-MASTER</strong></p>\n<p><em>You hear patterns where others hear noise, catching grammar on the fly.</em></p>\n<p><strong>Prerequisites</strong> Linguistics 6 ranks</p>\n<p>After listening to a language you don’t know for 1 minute, attempt a Linguistics check (DC by GM for complexity) with the following results:</p>\n<p><strong>Critical</strong> You can hold a simple conversation (limited vocabulary) for the about 10 minutes (GM discretion).</p>\n<p><strong>Success</strong> You can exchange basic concepts with that speaker for about 10 minutes (GM discretion).</p>\n<p><strong>Failure</strong> No comprehension gained (you may attempt again after 10 minutes of exposure).</p>\n<p><em>Use button (1 minute): Linguistics against the DC the GM sets for the language; the card gives the result.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Language Master",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!hU3HHaZDro9vCRXj"
+}

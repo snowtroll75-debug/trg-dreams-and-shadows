@@ -1,0 +1,45 @@
+{
+  "_id": "ijkJimCqIaWwvAEA",
+  "name": "Decoy Line",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>CONCENTRATE FOCUS MENTAL VEXBLADE VISUAL</strong></p>\n<p><em>For one heartbeat, your opponent reacts to the movement you wanted them to see rather than the movement you actually made.</em></p>\n<p><strong>Action</strong> 1 AP</p>\n<p><strong>Target</strong> one creature within 30 feet that can see you</p>\n<p>Attempt a Deception check against the higher of the target's Level DC or Sense Motive DC.</p>\n<p><strong>Critical</strong> Until the beginning of your next turn, the target cannot use reactions triggered by your movement.</p>\n<p><strong>Success</strong> The first reaction the target would use in response to your movement before the beginning of your next turn is lost without effect.</p>\n<p><strong>Partial</strong> You gain a +2-circumstance bonus to DB against reactions triggered by your movement until the beginning of your next turn.</p>\n<p><strong>Failure</strong> The target is not deceived.</p>\n<p><strong>Fumble</strong> The target anticipates the trick. You take a -2-circumstance penalty to DB against that creature until the beginning of your next turn.</p>\n<p>Decoy Line creates a mundane false perception through movement and deception. It is not an illusion.</p>\n<p><em>Use button (1 AP): target one creature within 30 feet that can see you; Deception against the higher of its Level DC and Sense Motive DC.</em></p>\n<p><em>Critical: it cannot use reactions triggered by your movement until the beginning of your next turn (its Attack of Opportunity is not offered against your moves). Success: the first such reaction it takes is lost without effect (offered; taking it spends the reaction and does nothing). Partial: +2 circumstance to DB against it until the beginning of your next turn (the core cannot tell its reactions from its other attacks, so the row is against that creature). Fumble: −2 circumstance to DB against it until the beginning of your next turn.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Concentrate, Focus, Mental, Vexblade, Visual",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!ijkJimCqIaWwvAEA"
+}

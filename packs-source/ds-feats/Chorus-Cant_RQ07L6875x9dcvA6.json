@@ -1,0 +1,45 @@
+{
+  "_id": "RQ07L6875x9dcvA6",
+  "name": "Chorus Cant",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Battlefield Cant, Linguistics 6 ranks",
+    "active": true,
+    "description": "<p><strong>AUDITORY LANGUAGE-MASTER LINGUISTIC</strong></p>\n<p><em>Your clipped code and drilled hand-signals ripple through the line—everyone moves on the beat.</em></p>\n<p><strong>Prerequisites</strong> Battlefield Cant, Linguistics 6 ranks</p>\n<p>When using Battlefield Cant, you may affect all allies that can hear you within 30 feet.</p>\n<p><em>Applied automatically: Battlefield Cant reaches every ally within 30 feet.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Auditory, Language Master, Linguistic",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!RQ07L6875x9dcvA6"
+}

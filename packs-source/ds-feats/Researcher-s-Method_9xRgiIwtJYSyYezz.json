@@ -1,0 +1,45 @@
+{
+  "_id": "9xRgiIwtJYSyYezz",
+  "name": "Researcher's Method",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Any Loremaster prerequisite skill 6 ranks",
+    "active": true,
+    "description": "<p><strong>LOREMASTER</strong></p>\n<p><em>You know how to separate evidence from repetition, and scholarship from noise.</em></p>\n<p><strong>Prerequisites</strong> Any Loremaster prerequisite skill 6 ranks</p>\n<p>The time required for you to perform the Research action is reduced by half, to a minimum of 10 minutes.</p>\n<p>Furthermore, when you Fumble a Research check while you have access to at least one credible source, reference work, witness, specimen or other body of evidence, you realise that your conclusion is unreliable before acting upon it. Treat the Fumble as a Failure instead.</p>\n<p><em>Said on Research's card: the time is halved (at least 10 minutes). Applied automatically: a Fumble on Research is a Failure, for when you have a credible source (the GM rules otherwise).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Loremaster",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!9xRgiIwtJYSyYezz"
+}

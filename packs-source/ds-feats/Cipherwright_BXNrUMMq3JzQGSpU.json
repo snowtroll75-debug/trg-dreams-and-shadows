@@ -1,0 +1,45 @@
+{
+  "_id": "BXNrUMMq3JzQGSpU",
+  "name": "Cipherwright",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Linguistics 6 ranks",
+    "active": true,
+    "description": "<p><strong>LANGUAGE-MASTER</strong></p>\n<p><em>You live in footnotes and false headings—your documents lie beautifully.</em></p>\n<p><strong>Prerequisites</strong> Linguistics 6 ranks</p>\n<p>Create Forgery time is reduced by 50%, and casual scrutiny suffers a –2 penalty to detect your fakes; thorough examinations oppose your Linguistics DC as normal. Furthermore, you can embed a coded instruction into normal speech. Creatures must Discern Secret Message vs your Linguistics DC to notice any hidden meaning; allies you briefed beforehand gain advantage on any checks made to interpret it.</p>\n<p><em>Said on Create Forgery's card: its time is halved, and casual scrutiny takes −2 (the observer's check is the GM's to adjust). Coded speech: observers need Discern Secret Message against your Linguistics DC; briefed allies have Advantage (by hand).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Language Master",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!BXNrUMMq3JzQGSpU"
+}

@@ -1,0 +1,45 @@
+{
+  "_id": "bj0RBxLiWRu3Hbj4",
+  "name": "Unseen Angle",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Step of the Shadow, Stealth 8 ranks",
+    "active": true,
+    "description": "<p><strong>VEXBLADE</strong></p>\n<p><em>The important part of disappearing is choosing where to reappear.</em></p>\n<p><strong>Prerequisites</strong> Step of the Shadow, Stealth 8 ranks</p>\n<p>When Step of the Shadow successfully makes you Hidden from a creature, the first Veiled Strike you make against that creature before the end of your next turn gains a +2-circumstance bonus to its attack roll.</p>\n<p>Furthermore, the target cannot use reactions triggered by your movement immediately before that Strike.</p>\n<p><em>Offered on the card when Step of the Shadow's Hide succeeds: name the creature. Your first Veiled Strike against it before the end of your next turn has a +2 circumstance tick-box, and it cannot use reactions triggered by your movement until then.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Vexblade",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!bj0RBxLiWRu3Hbj4"
+}

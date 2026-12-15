@@ -1,0 +1,45 @@
+{
+  "_id": "tVps50F5voIDHMK7",
+  "name": "Hidden Connections",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Any Loremaster prerequisite skill 10 ranks",
+    "active": true,
+    "description": "<p><strong>LOREMASTER</strong></p>\n<p><em>The clue nobody else notices is usually the one that matters.</em></p>\n<p><strong>Prerequisites</strong> Any Loremaster prerequisite skill 10 ranks</p>\n<p>Whenever you gain a Critical result on Recall Knowledge or Research, you may ask the GM one additional question directly connected to the subject. Appropriate questions include a known weakness or resistance, a likely motive or behaviour, a connection to another person or event, or a practical method of bypassing a known obstacle.</p>\n<p>The GM answers truthfully using information that could reasonably be discovered from the knowledge or evidence available to you. This feat does not create information that does not exist.</p>\n<p><em>Said on the card after a Critical on Recall Knowledge or Research: ask the GM one more question connected to the subject.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Loremaster",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!tVps50F5voIDHMK7"
+}

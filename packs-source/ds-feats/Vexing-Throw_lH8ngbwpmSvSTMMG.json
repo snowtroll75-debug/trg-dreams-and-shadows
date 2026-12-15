@@ -1,0 +1,45 @@
+{
+  "_id": "lH8ngbwpmSvSTMMG",
+  "name": "Vexing Throw",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Deception 6 ranks",
+    "active": true,
+    "description": "<p><strong>VEXBLADE</strong></p>\n<p><em>Distance does not make your tricks more honest.</em></p>\n<p><strong>Prerequisites</strong> Deception 6 ranks</p>\n<p>When you successfully Strike a Flat-Footed creature with a thrown weapon within its first range increment, the Strike qualifies for Veiled Strike normally.</p>\n<p>Furthermore, if you moved at least 10 feet before making the Strike, you may use the 0 AP Feint granted by Veiled Strike against that creature even though you are not within melee range.</p>\n<p>The target must be able to see you.</p>\n<p><em>Applied automatically: Veiled Strike's 0 AP Feint is offered after a thrown Strike within its first range increment (the target must see you), as well as after a melee Strike within your reach. Veiled Strike's damage already applies to any Strike on a Flat-Footed creature.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Vexblade",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!lH8ngbwpmSvSTMMG"
+}

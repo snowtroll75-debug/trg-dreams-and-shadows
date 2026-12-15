@@ -1,0 +1,45 @@
+{
+  "_id": "PsxAe9FOKAps8Ne5",
+  "name": "Story for Every Scar",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Diplomacy or Perform 4 ranks",
+    "active": true,
+    "description": "<p><strong>ADVENTURER BARD DILETTANTE</strong></p>\n<p><em>You've woven your wounds into tales and your failures into legends. You always have a story that fits the moment.</em></p>\n<p><strong>Prerequisites</strong> Diplomacy or Perform 4 ranks</p>\n<p>You may use Perform or Diplomacy in place of another skill when making Aid checks.</p>\n<p><em>By hand: the core's Aid already lets you aid with the skill of your choice, so Perform and Diplomacy are always open to you.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Adventurer, Bard, Dilettante",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!PsxAe9FOKAps8Ne5"
+}

@@ -1,0 +1,45 @@
+{
+  "_id": "a2tHyYv9HQuLWk7C",
+  "name": "Silent Signs",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Stealth 4 ranks",
+    "active": true,
+    "description": "<p><strong>LANGUAGE-MASTER</strong></p>\n<p><em>Hands speak. Eyes answer. Enemies miss it all.</em></p>\n<p><strong>Prerequisites</strong> Stealth 4 ranks</p>\n<p>You can relay 10-word silent commands to briefed allies within 60 ft and line of sight. This communication is non-auditory but still Linguistic. Observers must succeed at Perception vs your Linguistics DC to notice there’s a message and then Sense Motive vs your Linguistics DC to infer content (GM may rule some messages impossible to infer). Allies who follow a Silent Signs command gain a +2-circumstance bonus to their next appropriate skill check taken immediately after receiving it.</p>\n<p><em>Use button: a card naming the briefed ally; observers' Perception and Sense Motive against your Linguistics DC are the GM's. The ally who follows the command gets a +2 circumstance tick-box on its next appropriate check.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Language Master",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!a2tHyYv9HQuLWk7C"
+}

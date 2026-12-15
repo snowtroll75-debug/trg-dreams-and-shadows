@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.10.0 — 15 December 2026: Block 7c
+
+Needs TRG Prime 3.721.58. Notes: `docs/releases/0.10.0.md`; rulings and readings: `docs/blocks/BLOCK7_AUDIT.md` §9.
+
+- Chapter 5's Vexblade, Dilettante, Loremaster, Adventurer and Language Master class feats (40), and Venom in the Shadow and False Trail (Block 7a's, not built there), with Lay False Trail.
+- Veiled Strike's 0 AP Feint now needs the Feint's range (melee reach, or a thrown Strike within its first increment with Vexing Throw).
+
 ## 0.9.1 — 15 December 2026
 
 Graham's rulings after the 0.9.0 live test. Notes: `docs/releases/0.9.1.md`.

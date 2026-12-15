@@ -1,0 +1,45 @@
+{
+  "_id": "49Pix0kP8ObCihfP",
+  "name": "Specialist Curiosity",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BSB +6",
+    "active": true,
+    "description": "<p><strong>DILETTANTE</strong></p>\n<p><em>You were specifically told that the technique required years of specialised training. Naturally, you took that as a challenge.</em></p>\n<p><strong>Prerequisites</strong> BSB +6</p>\n<p>Select one Specialist Spell from a class or magical tradition.</p>\n<p>The spell's PP cannot exceed your Caster Level. Add the spell to your Dilettante repertoire. It counts normally towards your maximum number of spells from that tradition.</p>\n<p>Whenever you cast this spell, increase its Casting DC by 2 because you lack the formal specialist training normally used to perform it.</p>\n<p>You cannot select a High Magic spell through this feat.</p>\n<p>You may select Specialist Curiosity a second time once your BSB reaches +9, choosing a different spell.</p>\n<p><em>Use button: choose a specialist spell, its PP no more than your Caster Level and not High Magic; it is opened to you and added to your repertoire. Every casting of it has its Casting DC raised by 2 (−2 on the casting check). A second spell from BSB +9.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Dilettante",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!49Pix0kP8ObCihfP"
+}

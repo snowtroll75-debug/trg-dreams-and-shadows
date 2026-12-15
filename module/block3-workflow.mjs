@@ -13,6 +13,7 @@ import {
   combatGlideOffered, veiledFeintOffered, sameRound, falseOpeningOffered, reachFeetOf, stepOfShadowOffered
 } from "./block3.mjs";
 import { focusReady } from "./block1-automations.mjs";
+import { glideStepFeet, veiledFeintReaches } from "./block7c.mjs";
 
 export const MODULE_ID = "trg-dreams-and-shadows";
 const SYSTEM_ID = "trg-prime";
@@ -151,7 +152,14 @@ export async function onStrikeResolvedB3(ctx = {}) {
     if (ctx.hits && ctx.targetFlatFooted && !usedThisRound) {
       // "Once per round": this is the hit Veiled Strike's damage went to.
       if (round) await attacker.setFlag(MODULE_ID, "veiledRound", round);
-      if (veiledFeintOffered({ hits: true, targetFlatFooted: true, movedFeet: await movedFeetThisTurn(attacker) })) {
+      // THE FEINT NEEDS ITS RANGE (Block 7c, 0.10.0): Feint is made "within melee range of the target";
+      // Vexing Throw adds a thrown Strike within its first range increment at a creature that can see you.
+      let distanceFeet = Infinity;
+      try { const a = tokenOf(attacker); const b = tokenOf(target); if (a && b) distanceFeet = Number(await h().distanceBetween(a, b)); } catch { /* no scene */ }
+      const reachFeet = reachFeetOf(Array.from(attacker.items ?? []).filter((i) => i.type === "weapon" && i.system?.equipped).map((i) => ({ traits: i.system?.traits })));
+      const reaches = veiledFeintReaches({ melee: Boolean(ctx.melee) && !ctx.thrown, thrown: Boolean(ctx.thrown), distanceFeet, reachFeet,
+        rangeBand: String(ctx.rangeBand ?? ""), vexingThrow: Boolean(own(attacker, "Vexing Throw")) });
+      if (reaches && veiledFeintOffered({ hits: true, targetFlatFooted: true, movedFeet: await movedFeetThisTurn(attacker) })) {
         offers.push({ kind: "feint", label: `Veiled Strike: Feint against ${target.name} (0 AP)` });
       }
     }
@@ -190,7 +198,13 @@ export async function falseOpeningStep(reactor, answer, { actorUuid, attackerUui
   if (!actor || !attacker || !item || !focusReady(item)) return null;
   if (!(await h().spendReaction(actor, "False Opening", { traits: "Focus" }))) return null;
   await spendFocus(item);
-  await freeAction(actor, "feint", "False Opening: a Feint against the creature whose Strike failed (reaction, Focus).", attacker);
+  // WHICH FEINT THIS IS (Block 7c): Confusing Defence and Master of Misdirection read it when the Feint resolves.
+  await actor.setFlag(MODULE_ID, "feintBy", { source: "False Opening", attackerUuid: attacker.uuid });
+  try {
+    await freeAction(actor, "feint", "False Opening: a Feint against the creature whose Strike failed (reaction, Focus).", attacker);
+  } finally {
+    if (actor.getFlag(MODULE_ID, "feintBy")) await actor.unsetFlag(MODULE_ID, "feintBy");
+  }
   return true;
 }
 
@@ -198,8 +212,11 @@ async function pressGlide(actor) {
   const item = own(actor, "Combat Glide");
   if (!item || !focusReady(item)) return warn("Combat Glide: its Focus use is spent. Refocus to restore it.");
   await spendFocus(item);
-  await h().armMove(actor, { maxFeet: 5, speedKey: "", provokes: false, note: "Combat Glide: a 5-foot Step after your hit." }, "Combat Glide");
-  await card(actor, "Combat Glide", [p("<strong>Step 5 feet</strong> now: your next move of up to 5 feet costs no AP. Focus spent.")]);
+  // FALSE RETREAT (Block 7c): 10 feet, ending farther from the creature struck.
+  const feet = glideStepFeet(Boolean(own(actor, "False Retreat")));
+  await h().armMove(actor, { maxFeet: feet, speedKey: "", provokes: false, note: feet > 5 ? "Combat Glide (False Retreat): a Step of up to 10 feet after your hit, ending farther from the creature you struck." : "Combat Glide: a 5-foot Step after your hit." }, "Combat Glide");
+  await card(actor, "Combat Glide", [p(`<strong>Step ${feet} feet</strong> now: your next move of up to ${feet} feet costs no AP. Focus spent.`),
+    ...(feet > 5 ? [p("<em>False Retreat: end it farther from the creature you struck. Into cover, concealment, Dim Light, Darkness, smoke or a crowd: tick False Retreat's +2 on your next Hide this turn.</em>")] : [])]);
   return true;
 }
 async function pressFeint(actor, targetUuid) {
@@ -212,7 +229,13 @@ async function pressShadow(actor) {
   const item = own(actor, "Step of the Shadow");
   if (!item || !focusReady(item)) return warn("Step of the Shadow: its Focus use is spent. Refocus to restore it.");
   await spendFocus(item);
-  await freeAction(actor, "hide", "Step of the Shadow: a 0 AP Hide, even if you were observed before the movement (Focus).");
+  // WHICH HIDE THIS IS (Block 7c): Unseen Angle reads it when the Hide resolves.
+  await actor.setFlag(MODULE_ID, "hideBy", "Step of the Shadow");
+  try {
+    await freeAction(actor, "hide", "Step of the Shadow: a 0 AP Hide, even if you were observed before the movement (Focus).");
+  } finally {
+    if (actor.getFlag(MODULE_ID, "hideBy")) await actor.unsetFlag(MODULE_ID, "hideBy");
+  }
   return true;
 }
 

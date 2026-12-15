@@ -1,0 +1,45 @@
+{
+  "_id": "UzLOdWb7gB2TfQ4S",
+  "name": "Cantrip Collector",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Caster Level 3",
+    "active": true,
+    "description": "<p><strong>DILETTANTE</strong></p>\n<p><em>Small pieces of magic have an unfortunate habit of following you home.</em></p>\n<p><strong>Prerequisites</strong> Caster Level 3</p>\n<p>Select two additional cantrips from two different magical traditions. They become Dilettante cantrips for you and use Charisma as their magical ability score.</p>\n<p>The two selected cantrips must belong to different traditions from one another, although they may belong to traditions represented among your existing cantrips.</p>\n<p>Whenever you gain a level, you may exchange one cantrip gained through this feat for another cantrip.</p>\n<p><em>Use button: choose two cantrips of two different traditions. They are added as Dilettante cantrips (Charisma). Use it again on gaining a level to exchange one.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Dilettante",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!UzLOdWb7gB2TfQ4S"
+}

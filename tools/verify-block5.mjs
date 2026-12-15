@@ -217,7 +217,8 @@ ok("W10 the entry script requires core 3.721.50 (3.721.53 from 0.7.0) and wires 
   ok("G1b as printed", DS.includes("**PROFICIENCIES**\nYou are proficient with light armour. You are proficient with all simple weapons.\n**CLASS SKILLS**\nCulture, Deception"));
   equal("G2 Undying Training's +2 HP a level", of("registerPPGrant").filter((c) => c[1] === "Undying Training").map((c) => [c[2].perLevel, c[2].stat]), [[2, "hp"]]);
   equal("G3 Focused Recovery's action: Mental Focus, 1 AP, own Level DC, owners only", of("registerSkillActions").map((c) => c[1]).flat().filter((a) => a.key === "dsFocusedRecovery").map((a) => [a.skills, a.apCost, a.against, a.requiresFeat]), [[["mentalFocus"], "1", "selfLevelDC", "Focused Recovery"]]);
-  equal("G4 the registers", ["registerSpecialistAccess", "registerResonanceSuppressor", "registerCastCostModifier", "registerCastRefusal"].map((n) => of(n).map((c) => c[1])),
+  // re-scoped at 0.10.0: Block 7c's Specialist Curiosity registers its own access beside Awakening's.
+  equal("G4 the registers", ["registerSpecialistAccess", "registerResonanceSuppressor", "registerCastCostModifier", "registerCastRefusal"].map((n) => of(n).map((c) => c[1]).filter((k) => k !== "ds-specialist-curiosity")),
     [["ds-awakening-spells"], ["ds-wild-psion"], ["ds-psychic-surge"], ["ds-aberrant-shape"]]);
   ok("G5 Chaotic Thoughts is a check reaction (after)", of("registerCheckReaction").some((c) => c[1] === "ds-chaotic-thoughts" && typeof c[2].after === "function"));
   ok("G6b the Nightblade's Specialist Spells declares its class (core D15; the Warmage has the same name; live, 14 Dec)", of("registerFeatAutomation").some((c) => c[1] === "specialist spells" && c[2].sourceClass === "Nightblade"));
@@ -229,7 +230,7 @@ ok("W10 the entry script requires core 3.721.50 (3.721.53 from 0.7.0) and wires 
   const m = JSON.parse(read("module.json"));
   // 0.6.1 (the compendium folder, 14 Dec 2026) needs nothing newer from the core.
   // 0.7.0 (Block 6) needs core 3.721.53.
-  { const v = m.version; const min = m.relationships.systems[0].compatibility.minimum; ok("M1 0.6.0 or 0.6.1 on core 3.721.50 (0.7.0: 3.721.53), in both places", ((["0.6.0", "0.6.1"].includes(v) && min === "3.721.50") || (v === "0.7.0" && min === "3.721.53") || (v === "0.8.0" && min === "3.721.54") || (v === "0.8.1" && min === "3.721.56") || (["0.9.0", "0.9.1"].includes(v) && min === "3.721.57")) && JSON.parse(read("package.json")).version === v); }
+  { const v = m.version; const min = m.relationships.systems[0].compatibility.minimum; ok("M1 0.6.0 or 0.6.1 on core 3.721.50 (0.7.0: 3.721.53), in both places", ((["0.6.0", "0.6.1"].includes(v) && min === "3.721.50") || (v === "0.7.0" && min === "3.721.53") || (v === "0.8.0" && min === "3.721.54") || (v === "0.8.1" && min === "3.721.56") || (["0.9.0", "0.9.1"].includes(v) && min === "3.721.57") || (v === "0.10.0" && min === "3.721.58")) && JSON.parse(read("package.json")).version === v); }
   equal("M2 the spells pack federates with the core's", m.packs.filter((p) => p.name === "ds-spells").map((p) => [p.type, p.flags["trg-prime"].extends]), [["Item", "spells"]]);
   ok("M3 the release notes and the changelog", fs.existsSync(path.join(ROOT, "docs/releases/0.6.0.md")) && /Mindweaver/.test(read("docs/releases/0.6.0.md")) && /## 0\.6\.0/.test(read("CHANGELOG.md")));
   ok("M4 the rulings are on record", /Graham's rulings — 13 December 2026/.test(read("docs/blocks/BLOCK5_AUDIT.md")));

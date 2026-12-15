@@ -1,0 +1,45 @@
+{
+  "_id": "jLoQpK8nPNWZSgUq",
+  "name": "Story for Every Battle",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Diplomacy or Perform 8 ranks, Story for Every Scar",
+    "active": true,
+    "description": "<p><strong>ADVENTURER BARD DILETTANTE</strong></p>\n<p><em>Your stories can even assist your companions in battle.</em></p>\n<p><strong>Prerequisites</strong> Diplomacy or Perform 8 ranks, Story for Every Scar</p>\n<p>You may use Perform or Diplomacy in place of your AB when making Aid Defensive and Aid Offensive checks.</p>\n<p><em>Applied automatically: on Aid Offensive and Aid Defensive, your Perform or Diplomacy (the better) replaces your attack bonus when it is higher; the check names it.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Adventurer, Bard, Dilettante",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!jLoQpK8nPNWZSgUq"
+}

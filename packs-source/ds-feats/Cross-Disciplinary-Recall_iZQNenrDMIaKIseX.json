@@ -1,0 +1,67 @@
+{
+  "_id": "iZQNenrDMIaKIseX",
+  "name": "Cross-Disciplinary Recall",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Two of Arcana, Culture, Linguistics, Nature, Occultism, Planes or Religion 4 ranks",
+    "active": true,
+    "description": "<p><strong>LOREMASTER</strong></p>\n<p><em>The boundaries between fields of learning are useful to librarians, not to you.</em></p>\n<p><strong>Prerequisites</strong> Two of Arcana, Culture, Linguistics, Nature, Occultism, Planes or Religion 4 ranks</p>\n<p>When you attempt Recall Knowledge or Research and the GM determines that another skill from the Loremaster prerequisite list would normally be required, you may instead use one of those skills in which you have at least 4 ranks. Increase the Difficulty by 2.</p>\n<p>You must be able to explain a reasonable connection between your chosen field and the subject. This feat cannot substitute one skill for another when performing actions other than Recall Knowledge or Research.</p>\n<p><em>By hand: Recall Knowledge and Research are rolled from the skill you choose; a −2 tick-box row marks the use of another Loremaster field in which you have 4 ranks (Difficulty +2). The connection is the GM's.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Loremaster",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Cross-Disciplinary Recall",
+          "scope": "Recall Knowledge or Research with another Loremaster field (Difficulty +2)",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "actions": [
+              "recallKnowledge",
+              "research"
+            ]
+          },
+          "value": -2,
+          "type": "untyped"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!iZQNenrDMIaKIseX"
+}

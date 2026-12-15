@@ -1,0 +1,45 @@
+{
+  "_id": "CXZoCyaE37pmywqm",
+  "name": "False Trail",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Survival 4 ranks",
+    "active": true,
+    "description": "<p><strong>EXPLORER NIGHTBLADE RANGER ROGUE</strong></p>\n<p><em>Anyone can hide a footprint. The real trick is making somebody confidently follow the wrong one.</em></p>\n<p><strong>Prerequisites</strong> Survival 4 ranks</p>\n<p>You gain the Lay False Trail action.</p>\n<p><em>Granted: Lay False Trail, a Survival action on your sheet with the book's results for the tracker. The Aid that raises your Tracking DC by +2 (+4 on a Critical) is the GM's.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Explorer, Nightblade, Ranger, Rogue",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!CXZoCyaE37pmywqm"
+}

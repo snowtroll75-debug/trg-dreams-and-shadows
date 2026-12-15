@@ -23,6 +23,10 @@ import {
   B7B_AUTOMATIONS, B7B_REACTION_STEPS, KNIFE_PARRY_OFFER, ONE_WITH_THE_KILL, PREDICTIVE_ALLY_OFFER, PREDICTIVE_OFFER,
   afflictionModifierB7b, strikeRiderB7b
 } from "./block7b-workflow.mjs";
+import {
+  B7C_AUTOMATIONS, B7C_CHECK_REACTIONS, B7C_REACTION_STEPS, REBUTTAL_OFFER, REBUTTAL_ALLY_OFFER, SKILL_SUBSTITUTIONS_B7C, DEGREE_UPGRADES_B7C,
+  LAY_FALSE_TRAIL, strikeRiderB7c, practisedAmateur, spellGateB7c, curiosityAccess, registerFlickTrapOp
+} from "./block7c-workflow.mjs";
 
 /** Racial and heritage Power Points per level (Somnari "+1"; Morasha "+0 to +1"). */
 export const RACIAL_PP = Object.freeze({ Somnari: 1, Morasha: 1 });
@@ -138,4 +142,21 @@ export function registerContent(api, moduleId) {
   api.registerDefenceOffer?.("Predictive Defence (ally)", { ...PREDICTIVE_ALLY_OFFER }, moduleId);
   for (const [name, run] of Object.entries(B7B_REACTION_STEPS)) api.registerReactionStep(name, run, moduleId);
   for (const [name, entry] of Object.entries(B7B_AUTOMATIONS)) api.registerFeatAutomation(name, entry, moduleId);
+  // BLOCK 7c (0.10.0): the Vexblade, Dilettante, Loremaster, Adventurer and Language Master class feats, and Venom in the
+  // Shadow and False Trail, on core 3.721.58 (movement reactions denied, a lent feat, extra rest, a poison dose held).
+  // Call of the Road, False Retreat, Cross-Disciplinary Recall, Encyclopaedic Mastery and Trick of the Trade are
+  // declarations on the feats themselves.
+  api.registerStrikeRider?.("ds-block7c", (ctx) => strikeRiderB7c(ctx), moduleId);
+  for (const [key, spec] of Object.entries(B7C_CHECK_REACTIONS)) api.registerCheckReaction(key, { ...spec }, moduleId);
+  api.registerCheckModifier?.("ds-practised-amateur", (ctx) => practisedAmateur(ctx), moduleId);
+  api.registerSpellCheckGate?.("ds-block7c", (ctx) => spellGateB7c(ctx), moduleId);
+  api.registerSpecialistAccess?.("ds-specialist-curiosity", (actor, spell) => curiosityAccess(actor, spell), moduleId);
+  api.registerDefenceOffer?.("Scholar's Rebuttal", { ...REBUTTAL_OFFER }, moduleId);
+  api.registerDefenceOffer?.("Scholar's Rebuttal (ally)", { ...REBUTTAL_ALLY_OFFER }, moduleId);
+  for (const [name, entries] of Object.entries(SKILL_SUBSTITUTIONS_B7C)) api.registerSkillSubstitution(name, entries.map((e) => ({ ...e })), moduleId);
+  for (const [name, entries] of Object.entries(DEGREE_UPGRADES_B7C)) api.registerDegreeUpgrades(name, entries.map((e) => ({ ...e })), moduleId);
+  api.registerSkillActions([{ ...LAY_FALSE_TRAIL, skills: [...LAY_FALSE_TRAIL.skills], outcomes: { ...LAY_FALSE_TRAIL.outcomes } }], moduleId);
+  for (const [name, run] of Object.entries(B7C_REACTION_STEPS)) api.registerReactionStep(name, run, moduleId);
+  for (const [name, entry] of Object.entries(B7C_AUTOMATIONS)) api.registerFeatAutomation(name, entry, moduleId);
+  registerFlickTrapOp();
 }

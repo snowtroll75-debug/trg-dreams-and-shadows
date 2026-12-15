@@ -1,0 +1,45 @@
+{
+  "_id": "zHoncOG9lQrJbqDl",
+  "name": "Eclectic Cadence",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BSB +3",
+    "active": true,
+    "description": "<p><strong>DILETTANTE</strong></p>\n<p><em>You rarely cast the same way twice, which makes predicting your technique extremely difficult.</em></p>\n<p><strong>Prerequisites</strong> BSB +3</p>\n<p>When you successfully cast a Dilettante spell, note its magical tradition.</p>\n<p>If the next spell you cast before the end of your next turn belongs to a different magical tradition, reduce its Casting DC by 1.</p>\n<p>After resolving that spell, the new tradition becomes the tradition used for Eclectic Cadence.</p>\n<p>Cantrips can begin or continue an Eclectic Cadence but cannot reduce the Casting DC below the normal minimum for the spell.</p>\n<p><em>Applied automatically: when you cast a Dilettante spell its tradition is noted; the next spell you cast before the end of your next turn of a different tradition has its Casting DC lowered by 1 (+1 on the casting check), and its tradition is then noted. Cantrips count.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Dilettante",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!zHoncOG9lQrJbqDl"
+}

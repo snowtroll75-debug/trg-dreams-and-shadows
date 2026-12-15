@@ -120,7 +120,7 @@ const pack = (n) => fs.readdirSync(path.join(ROOT, "packs-source", n)).map((f) =
   const { registerContent } = await import(pathToFileURL(path.join(ROOT, "module/registration.mjs")).href);
   registerContent(api, "trg-dreams-and-shadows");
   const called = (n) => calls.filter((c) => c[0] === n).map((c) => c[1]);
-  equal("G1 the check modifier (Q2, core E1)", called("registerCheckModifier"), ["ds-mental-interference"]);
+  equal("G1 the check modifier (Q2, core E1)", called("registerCheckModifier").filter((k) => k !== "ds-practised-amateur"), ["ds-mental-interference"]); // re-scoped at 0.10.0: Block 7c's Practised Amateur registers beside it
   equal("G2 the peril automation (Q3)", called("registerPerilAutomation"), ["ds-rising-hostility"]);
   const mod = calls.find((c) => c[0] === "registerCheckModifier")[2];
   equal("G3 with no scenes it adds nothing", mod({ actor: { id: "a" }, type: "skill", traits: "Mental" }), []);

@@ -1,0 +1,72 @@
+{
+  "_id": "QbEGb8Zh7tGDmL6U",
+  "name": "Call of the Road",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Culture 2 ranks, Survival 2 ranks",
+    "active": true,
+    "description": "<p><strong>ADVENTURER</strong></p>\n<p><em>You've walked roads from the Magian Coast to the Numari border, and your feet never forget the rhythm of the journey.</em></p>\n<p><strong>Prerequisites</strong> Culture 2 ranks, Survival 2 ranks</p>\n<p>You gain a +2-circumstance bonus to Sense Direction and Subsist.</p>\n<p>Additionally, your knowledge and abilities on the road allow your party to benefit from additional rest when you are camping with them. For every three full hours of rest that your party get, they gain an additional hour.</p>\n<p><em>Applied automatically: +2 circumstance to Sense Direction and Subsist; and when you rest with the party, every creature in the rest gains one more hour of rest benefit for every three full hours (the rest card says so).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Adventurer",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Call of the Road",
+          "scope": "Sense Direction and Subsist",
+          "auto": true,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "actions": [
+              "senseDirection",
+              "subsist"
+            ]
+          },
+          "value": 2,
+          "type": "circumstance"
+        }
+      ],
+      "restExtraHours": {
+        "per": 3,
+        "extra": 1,
+        "label": "Call of the Road"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!QbEGb8Zh7tGDmL6U"
+}

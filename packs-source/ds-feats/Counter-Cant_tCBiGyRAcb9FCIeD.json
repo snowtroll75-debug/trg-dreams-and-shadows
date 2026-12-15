@@ -1,0 +1,45 @@
+{
+  "_id": "tCBiGyRAcb9FCIeD",
+  "name": "Counter Cant",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Linguistics 8 ranks",
+    "active": true,
+    "description": "<p><strong>AUDITORY LANGUAGE-MASTER LINGUISTIC</strong></p>\n<p><em>You clip the syllable that carries the magic—or the morale—and the effect stumbles.</em></p>\n<p><strong>Prerequisites</strong> Linguistics 8 ranks</p>\n<p><strong>Action</strong> R; <strong>Trigger</strong> a creature within 30 ft uses an ability with the Linguistic or Auditory trait (e.g., a shouted tactic, composition, coded order) that you can hear.</p>\n<p>Attempt a Linguistics check vs the user’s skill DC (or Hard -2, Spell DC if clearly a verbal composition) with the following results:</p>\n<p><strong>Critical</strong> Negate the effect for one target in range (your choice).</p>\n<p><strong>Success</strong> Reduce the effect’s DC/attack by 2 or grant the primary target +2 to their save against it (GM chooses the sensible application).</p>\n<p><strong>Failure</strong> No effect.</p>\n<p><em>Use button (reaction) when a creature within 30 feet uses an Auditory or Linguistic ability you can hear: name its DC (its skill DC, or its Spell DC −2 for a verbal composition). Linguistics against it; the card says what the GM applies: Critical, negate it for one target; Success, −2 to its DC or attack, or +2 to the primary target's save.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Auditory, Language Master, Linguistic",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!tCBiGyRAcb9FCIeD"
+}

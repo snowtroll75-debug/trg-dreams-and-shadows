@@ -1,0 +1,65 @@
+{
+  "_id": "7FgqRDx6pPO6kI41",
+  "name": "Encyclopaedic Mastery",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Any Loremaster prerequisite skill 14 ranks, Hidden Connections, Living Library",
+    "active": true,
+    "description": "<p><strong>LOREMASTER CLASS</strong></p>\n<p><em>There is very little in the world you cannot place, compare, or contextualise.</em></p>\n<p><strong>Prerequisites</strong> Any Loremaster prerequisite skill 14 ranks, Hidden Connections, Living Library</p>\n<p>When you spend at least 2 AP attempting Recall Knowledge with Arcana, Culture, Linguistics, Nature, Occultism, Planes, Religion or one of your Lore specialist skills, you gain advantage on the check.</p>\n<p>Furthermore, a Fumble on such a Recall Knowledge check is treated as a Failure instead. This does not protect you from a Blunder or another result worse than a Fumble.</p>\n<p><em>Applied: an Advantage tick-box on Recall Knowledge, for when you spend 2 AP on it with Arcana, Culture, Linguistics, Nature, Occultism, Planes, Religion or a Lore specialist skill. Applied automatically: a Fumble on Recall Knowledge is a Failure (never a Blunder).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Loremaster, Class",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "advantage",
+          "label": "Encyclopaedic Mastery",
+          "scope": "Recall Knowledge for 2 AP or more with a Loremaster skill or a Lore",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill",
+              "specialist"
+            ],
+            "actions": [
+              "recallKnowledge"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!7FgqRDx6pPO6kI41"
+}

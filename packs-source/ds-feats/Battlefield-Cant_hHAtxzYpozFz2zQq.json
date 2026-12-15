@@ -1,0 +1,45 @@
+{
+  "_id": "hHAtxzYpozFz2zQq",
+  "name": "Battlefield Cant",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Cha 3+",
+    "active": true,
+    "description": "<p><strong>AUDITORY LANGUAGE-MASTER LINGUISTIC</strong></p>\n<p><em>Short words. Sharp turns. Everyone moves on the same beat.</em></p>\n<p><strong>Prerequisites</strong> Cha 3+</p>\n<p><strong>Action</strong> 1 AP</p>\n<p>You issue a coded command an ally understands (line of sight & hearing). Choose one benefit until the start of your next turn:</p>\n<p><strong>Advance</strong> The ally may Step 5 ft as a Free Action immediately.</p>\n<p><strong>Strike True</strong> The ally gains +1 circumstance bonus to their next attack check (made before the end of their next turn).</p>\n<p><strong>Hold Fast</strong> The ally gains +1 DB vs the next attack targeting them (before the end of their next turn).</p>\n<p><em>Use button (1 AP): choose an ally who can see and hear you (every ally within 30 feet who can hear you, with Chorus Cant) and a command. Advance: a 5-foot Step at once, at no AP. Strike True: +1 circumstance to its next attack, before the end of its next turn. Hold Fast: +1 DB against the next attack targeting it, before the end of its next turn.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Auditory, Language Master, Linguistic",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!hHAtxzYpozFz2zQq"
+}

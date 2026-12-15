@@ -1,0 +1,45 @@
+{
+  "_id": "Wg1Oj55wyIiawDL4",
+  "name": "Venom in the Shadow",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 6, Shadow Bond, Shadow Attack",
+    "active": true,
+    "description": "<p><strong>CONCENTRATE MANIPULATE NIGHTBLADE SHADOW</strong></p>\n<p><em>Your shadow carries more than darkness. It carries whatever you have taught it to deliver.</em></p>\n<p><strong>Prerequisites</strong> Level 6, Shadow Bond, Shadow Attack</p>\n<p><strong>Action</strong> 1 AP</p>\n<p><strong>Requirements</strong> You are carrying one dose of an Injury Poison and your bonded shadow is clearly visible, or you are standing in Dim Light or Darkness.</p>\n<p>You feed one dose of Injury Poison into your Shadow Bond. The poison disappears into your bonded shadow and remains stored there until discharged, you use this ability again, you complete your next Daily Preparations, or the poison would normally cease to function.</p>\n<p>You may have only one poison stored within your Shadow Bond at a time.</p>\n<p>The next time you successfully inflict Shadow Attack damage with a weapon Strike, you may discharge the stored poison through that Strike. The target is exposed to the poison exactly as though it had been delivered normally by the weapon.</p>\n<p>Once successfully delivered, the dose is consumed normally.</p>\n<p><em>Use button (1 AP): choose an injury poison you carry; one dose is fed into your Shadow Bond (one at a time; a new one replaces it). The next time a weapon Strike deals Shadow Attack damage, it is delivered exactly as a coated weapon delivers it. It fades at your next daily preparation.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Concentrate, Manipulate, Nightblade, Shadow",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Wg1Oj55wyIiawDL4"
+}

@@ -1,0 +1,45 @@
+{
+  "_id": "jZE7e7TAeHKEpeVs",
+  "name": "Delay Conflict",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Tongue of Parlay",
+    "active": true,
+    "description": "<p><strong>AUDITORY FOCUS LANGUAGE-MASTER LINGUISTIC</strong></p>\n<p><em>Your mastery of etiquette and nuance heads off violence a heartbeat longer.</em></p>\n<p><strong>Prerequisites</strong> Tongue of Parley</p>\n<p>As a situation turns violent and the GM asks you to roll initiative, you may make a Linguistics check in an attempt to diffuse the situation. The DC of this check is set by the GM based upon the situation.</p>\n<p><strong>Critical</strong> As success, but you or one of your allies may make the Social skill check. If it is you, the check gains advantage.</p>\n<p><strong>Success</strong> Hostility is delayed 1 round for participants who can converse with you; you may make one Social skill check during that delay.</p>\n<p><strong>Failure</strong> No effect.</p>\n<p><em>Offered when Initiative is rolled: a Linguistics check against the DC the GM sets. Success: hostility is delayed 1 round for those who can converse with you, and you may make one Social skill check (the GM runs the delay). Critical: you or an ally makes that check, at Advantage if you. Prerequisite: Tongue of Parlay (printed \"Tongue of Parley\").</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Auditory, Focus, Language Master, Linguistic",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!jZE7e7TAeHKEpeVs"
+}

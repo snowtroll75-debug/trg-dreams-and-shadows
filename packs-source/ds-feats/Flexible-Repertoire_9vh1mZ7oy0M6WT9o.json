@@ -1,0 +1,45 @@
+{
+  "_id": "9vh1mZ7oy0M6WT9o",
+  "name": "Flexible Repertoire",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BSB +4",
+    "active": true,
+    "description": "<p><strong>DILETTANTE</strong></p>\n<p><em>Your repertoire resembles a notebook full of crossed-out ideas rather than formal magical training.</em></p>\n<p><strong>Prerequisites</strong> BSB +4</p>\n<p>During each Daily Preparation, you may exchange one Dilettante spell in your repertoire for another spell that you are currently capable of casting.</p>\n<p>Your repertoire must continue to obey all restrictions of Eclectic Magic, including the maximum number of spells from a single tradition.</p>\n<p>This is in addition to any spell exchanges normally granted when gaining levels.</p>\n<p><em>Offered at each daily preparation: exchange one Dilettante spell for another you can cast. Eclectic Magic's limits are checked by the core's repertoire (four from one tradition at most).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Dilettante",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!9vh1mZ7oy0M6WT9o"
+}

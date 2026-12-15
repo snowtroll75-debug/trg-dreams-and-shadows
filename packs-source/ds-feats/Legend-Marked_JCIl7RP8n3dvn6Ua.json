@@ -1,0 +1,45 @@
+{
+  "_id": "JCIl7RP8n3dvn6Ua",
+  "name": "Legend Marked",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "level 14",
+    "active": true,
+    "description": "<p><strong>ADVENTURER</strong></p>\n<p><em>Your deeds have etched your name into the songs of bards, the gossip of thieves, and the prayers of those who owe you their lives—or curse your name. The world recognizes you, even when you wish it didn’t.</em></p>\n<p><strong>Prerequisites</strong> level 14</p>\n<p>You gain the Legend-Marked condition (unique to this feat). While Legend-Marked:</p>\n<p>- NPCs react strongly based on your past deeds (GM discretion: grant advantage or disadvantage on initial social checks depending on reputation).</p>\n<p>- You always count as having a contact in any major settlement. Once per week, you may declare a useful NPC who’s heard of you and is inclined to help (GM decides role and limitations).</p>\n<p>- Once per day, when you would be reduced to 0 HP or fail a major social check in a dramatic scene (GM’s call), you may invoke your legend. Narrate a brief flashback to a past deed and choose one:</p>\n<p>&emsp;<strong>Heroic Surge</strong>: Regain HP equal to half your maximum and stand up immediately.</p>\n<p>></p>\n<p>&emsp;<strong>Reputation Precedes You</strong>: Turn a failed Diplomacy, Deception, or Intimidation check into a success.</p>\n<p>Be aware that this feat may have unintended consequences—your enemies may know you, too.</p>\n<p><em>The Legend-Marked condition is this feat: the NPC reactions and the weekly contact are the GM's. Use button (once a day, when you would be reduced to 0 HP or fail a major social check in a dramatic scene: the GM's call): Invoke your Legend: Heroic Surge (regain half your maximum HP and stand up) or Reputation Precedes You (a card: that failed Diplomacy, Deception or Intimidation check becomes a Success).</em></p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Adventurer",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!JCIl7RP8n3dvn6Ua"
+}

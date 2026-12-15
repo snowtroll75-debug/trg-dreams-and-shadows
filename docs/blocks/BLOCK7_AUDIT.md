@@ -326,3 +326,30 @@ Readings taken without asking, as the audit's Q14 and the rulings above imply:
 - Silent Finish: the DC comes only from creatures that could see you. Conscious, not Blinded and in sight are ticked by the board; whoever answers confirms the list.
 - Blood Signature: not offered on a creature the hit has already reduced to 0 HP.
 - Goblin Defiance (Block 1) and Nightmare Hunter (Block 6): read the turn that ended, so a bonus gained on your own turn lasts until the end of your next turn.
+
+## 9. Block 7c — built 15 December 2026 (0.10.0, core 3.721.58)
+
+Graham: "lets do it", on the rulings of §7 ("Your recommendations for all").
+
+### Core seams
+
+- **S5** built: a creature can be denied reactions to one mover's movement, or lose the first; a move can trigger no reactions (Decoy Line, Unseen Angle, Master of Misdirection).
+- **S7** built: a lent feat (Borrowed Knack) is not counted for prerequisites, feat gates or exclusive groups. Its pick is free by the core's existing "granted by" rule.
+- **Q9** built: extra rest for the party (Call of the Road).
+- **S6 not needed:** the core does not measure Feint's reach, and its Flat-Footed is the plain condition. Distant Feint is a note; Vexing Throw is the module's.
+- **S8** was built for Whispered Counsel in 7a (3.721.54).
+- Added for Venom in the Shadow: a poison dose taken and delivered later; and the Strike's announcement names its declared precision dice (Shadow Attack) and range band (Vexing Throw).
+
+### Found while building
+
+- **Venom in the Shadow and False Trail (with Lay False Trail) were in 7a's scope (§4h) and not built in 0.8.0.** They are built here.
+- **Veiled Strike's 0 AP Feint was offered after any Strike, at any distance** (Block 3). Feint is made "within melee range of the target", and Vexing Throw exists to extend it to thrown Strikes, so it now needs melee reach, or Vexing Throw's thrown Strike within its first range increment.
+
+### Readings (for Graham to confirm)
+
+- **R1 — Baited Guard and Distant Feint are notes.** The core's Feint leaves its target Flat-Footed to every attacker (the plain condition) and does not measure its range, so neither needs anything applied.
+- **R2 — "Light melee weapon"** (Slip-Blade Riposte) is read as a weapon with the Agile trait: the core has no Light category.
+- **R3 — Decoy Line's Partial** (+2 DB "against reactions triggered by your movement") is a row against that creature: the core's DB cannot tell its reactions from its other attacks.
+- **R4 — Flick-Trap's trigger** is the GM's Trigger button on the peril (the core's perils do not trigger on movement); its save and condition are then rolled and applied.
+- **R5 — Story for Every Scar** is a note: the core's Aid Another already lets the helper choose the skill.
+- **R6 — Encyclopaedic Mastery's Advantage** is a tick-box (the core does not know how many AP a Recall Knowledge cost); its Fumble-to-Failure is automatic for Recall Knowledge.

@@ -1,0 +1,45 @@
+{
+  "_id": "CYgyBj8lEBKft95Q",
+  "name": "Annotated Memory",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Linguistics 6 ranks",
+    "active": true,
+    "description": "<p><strong>LOREMASTER</strong></p>\n<p><em>A fact written once becomes a weapon that can be handed to someone else.</em></p>\n<p><strong>Prerequisites</strong> Linguistics 6 ranks</p>\n<p>After you gain a Success or Critical result on Recall Knowledge or Research, you may spend 1 minute recording or organising the information. Until your next daily preparation, you gain a +2-circumstance bonus to further Recall Knowledge or Research checks concerning that exact subject.</p>\n<p>You may brief an ally for 1 minute, allowing that ally to gain the same bonus on their next applicable check made before their next daily preparation. A creature can benefit from only one set of your annotations on a particular subject at a time.</p>\n<p><em>Offered on the card after a Success or Critical on Recall Knowledge or Research: \"Record the subject\" (name it). Until your next daily preparation, a +2 circumstance tick-box row with that subject's name on your Recall Knowledge and Research. Use button: brief an ally for 1 minute on one recorded subject; the ally gets the same row, for one check, until its next preparation.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Loremaster",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!CYgyBj8lEBKft95Q"
+}

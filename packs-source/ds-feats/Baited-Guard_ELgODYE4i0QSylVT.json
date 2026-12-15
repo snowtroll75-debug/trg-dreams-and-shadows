@@ -1,0 +1,45 @@
+{
+  "_id": "ELgODYE4i0QSylVT",
+  "name": "Baited Guard",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Deception 6 ranks",
+    "active": true,
+    "description": "<p><strong>MENTAL VEXBLADE</strong></p>\n<p><em>Your opponent watches the opening you deliberately showed them and fails to see everybody else.</em></p>\n<p><strong>Prerequisites</strong> Deception 6 ranks</p>\n<p>When you achieve a Critical result with Feint, choose one ally that can reach the target.</p>\n<p>The target is also Flat-Footed against the first Strike made by that ally before the beginning of your next turn.</p>\n<p>Once that Strike has been resolved, this additional vulnerability ends.</p>\n<p><em>Said on the card when your Feint is a Critical: name the ally. The core's Feint already leaves the target Flat-Footed to every attacker until the end of your next turn (its plain condition), so the ally's first Strike sees it; nothing more is applied.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Mental, Vexblade",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!ELgODYE4i0QSylVT"
+}

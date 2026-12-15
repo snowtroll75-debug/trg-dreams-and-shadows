@@ -28,9 +28,13 @@ import {
   onStrikeResolvedB7b, onTurnEndedB7b, onEffectCreatedB7b, onTokenMovedB7b, onCombatTurnB7b, onActorUpdatedB7b,
   onDamageAppliedB7b, onSenseWeaknessB7b
 } from "../module/block7b-workflow.mjs";
+import {
+  onActionResolvedB7c, onActionAttemptB7c, onStrikeResolvedB7c, onDailyPreparationB7c, onInitiativeRolledB7c, onSpellCastB7c,
+  onEffectDeletedB7c, bindCardButtonsB7c
+} from "../module/block7c-workflow.mjs";
 
 const MODULE_ID = "trg-dreams-and-shadows";
-export const REQUIRED_SYSTEM = "3.721.57";
+export const REQUIRED_SYSTEM = "3.721.58";
 
 Hooks.on("trgPrime.registerContent", (api) => registerContent(api, MODULE_ID));
 
@@ -135,6 +139,17 @@ Hooks.on("updateCombat", (combat, changes) => { onCombatTurnB7b(combat, changes)
 Hooks.on("updateActor", (actor, changes) => { onActorUpdatedB7b(actor, changes).catch(b7b("Blood Signature's end")); });
 Hooks.on("trgPrimeDamageApplied", (ctx) => { onDamageAppliedB7b(ctx).catch(b7b("Silent Finish")); });
 Hooks.on("trgPrimeSenseWeakness", (ctx) => { onSenseWeaknessB7b(ctx).catch(b7b("Sense Weakness")); });
+
+// BLOCK 7c (0.10.0): the Vexblade, Dilettante, Loremaster, Adventurer and Language Master class feats.
+const b7c = (what) => (err) => console.warn(`Dreams & Shadows | Block 7c (${what})`, err);
+Hooks.on("trgPrimeActionResolved", (ctx) => { onActionResolvedB7c(ctx).catch(b7c("an action's result")); });
+Hooks.on("trgPrimeActionAttempt", (attempt) => { onActionAttemptB7c(attempt).catch(b7c("Recall Knowledge's skill")); });
+Hooks.on("trgPrimeStrikeResolved", (ctx) => { onStrikeResolvedB7c(ctx).catch(b7c("after a Strike")); });
+Hooks.on("trgPrimeDailyPreparation", (ctx) => { onDailyPreparationB7c(ctx).catch(b7c("daily preparation")); });
+Hooks.on("trgPrimeInitiativeRolled", (ctx) => { onInitiativeRolledB7c(ctx).catch(b7c("Delay Conflict")); });
+Hooks.on("trgPrimeSpellCast", (ctx) => { onSpellCastB7c(ctx).catch(b7c("Eclectic Cadence")); });
+Hooks.on("deleteActiveEffect", (effect) => { onEffectDeletedB7c(effect).catch(b7c("Sudden Obsession's end")); });
+Hooks.on("renderChatMessageHTML", (message, html) => bindCardButtonsB7c(message, html));
 // A dreamer's entry: Dream Vigil's warning and Lucid Instinct's offer (the GM's client).
 const lastDreamScene = new Map();
 Hooks.on("updateActor", (actor, changes) => {

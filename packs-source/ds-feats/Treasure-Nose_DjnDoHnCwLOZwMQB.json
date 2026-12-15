@@ -1,0 +1,45 @@
+{
+  "_id": "DjnDoHnCwLOZwMQB",
+  "name": "Treasure Nose",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Culture 2 ranks",
+    "active": true,
+    "description": "<p><strong>ADVENTURER</strong></p>\n<p><em>You’ve got a sixth sense for riches and rare things—you know the sound of a hollow wall and the gleam of ancient coin.</em></p>\n<p><strong>Prerequisites</strong> Culture 2 ranks</p>\n<p>You may use the Culture skill to make Evaluate checks instead of Crafting.</p>\n<p>In addition, once per day, you may ask the GM if an object or area within 30 feet is “valuable” in some way—the GM must answer truthfully (though cryptically).</p>\n<p><em>Applied automatically: Evaluate is offered from Culture. Use button (once a day): ask the GM whether an object or area within 30 feet is valuable (whispered).</em></p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Adventurer",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!DjnDoHnCwLOZwMQB"
+}

@@ -1,0 +1,45 @@
+{
+  "_id": "CFruHr10S9bDY8f7",
+  "name": "Confusing Defence",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "False Opening",
+    "active": true,
+    "description": "<p><strong>VEXBLADE</strong></p>\n<p><em>The opponent who misses you rarely understands why.</em></p>\n<p><strong>Prerequisites</strong> False Opening</p>\n<p>When the Feint granted by False Opening succeeds, the triggering creature takes a -2-circumstance penalty to attack rolls made against you until the end of its next turn.</p>\n<p>On a Critical Feint, the penalty increases to -3.</p>\n<p><em>Applied automatically: when the Feint from False Opening is a Success, the creature takes −2 circumstance to its attacks against you until the end of its next turn; −3 on a Critical.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Vexblade",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!CFruHr10S9bDY8f7"
+}
