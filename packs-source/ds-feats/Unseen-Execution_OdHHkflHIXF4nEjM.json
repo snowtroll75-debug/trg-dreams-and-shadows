@@ -1,0 +1,45 @@
+{
+  "_id": "OdHHkflHIXF4nEjM",
+  "name": "Unseen Execution",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 8, Sneak Attack or Death Mark",
+    "active": true,
+    "description": "<p><strong>ASSASSIN ROGUE</strong></p>\n<p><em>The body falling to the floor is often the first indication that anybody was present at all.</em></p>\n<p><strong>Prerequisites</strong> Level 8, Sneak Attack or Death Mark</p>\n<p>When a Strike causes a creature to be defeated, and that Strike either inflicted your Sneak Attack damage or targeted your Death Mark, you may use Unseen Execution if you were Hidden or Undetected immediately before making the Strike.</p>\n<p>For the purposes of this feat, a creature is defeated if the Strike causes any of the following:</p>\n<p>- the creature is reduced to 0 HP;</p>\n<p>- the creature is killed outright, including through a Critical Injury;</p>\n<p>- the creature is rendered Unconscious by a Critical Injury or another direct consequence of the Strike.</p>\n<p>Creatures other than the defeated target do not automatically detect you because of the Strike.</p>\n<p>Against those creatures, you retain the same detection state you possessed immediately before making the attack unless some other circumstance reveals you.</p>\n<p>Unseen Execution does not conceal the defeated creature, the wound, the sound of its body falling, obvious missile trajectories or other evidence of the attack. It prevents the attack itself from automatically revealing your position.</p>\n<p><em>Said on its card when a Strike that dealt Sneak Attack or struck your Death Mark defeats the target while you were Hidden or Undetected: other creatures do not detect you because of the Strike. The core never reveals you on attacking, so nothing is changed; the GM keeps your detection state (Graham, 15 December 2026).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Assassin, Rogue",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!OdHHkflHIXF4nEjM"
+}

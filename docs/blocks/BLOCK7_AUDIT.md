@@ -303,3 +303,20 @@ S1 and S4 are the largest. Every seam is opt-in, as before: nothing changes for 
 - **Q6–Q13:** as recommended.
 - **Q14:** the readings as listed.
 - **F5:** Nightmare Warden's Progression Requirement is built as printed (Stealth +10 ranks).
+
+## 8. Block 7b — Graham's rulings, 15 December 2026
+
+Asked before 7b was built ("Okay, 7b please"), all four as recommended:
+
+- **Sense Weakness is Flat-Footed against your attacks only**, as printed ("Per attacker"). His ruling of 24 September applied the plain condition, because the core then had no per-attacker Flat-Footed. Core 3.721.57 makes it an effect on the Mastermind naming the creature. Shared Weakness and Direct the Kill extend it to allies.
+- **Hidden is kept as card lines.** The core never ends Hidden or Undetected when you attack; the GM does. Unseen Execution and Measured Stalker's "you remain Hidden" say so on their cards and change nothing.
+- **One with the Kill:** on the target's Fumble ("a modified 100") and Blunder ("an UM 100") the injury reads the weapon table's single 100 row; the Blunder is said to be unmodified on the card.
+- **Perfect Killing Angle:** a Strike already Deadly by any source (the weapon's, or the Death Mark's) becomes Deadly 2 (5–12 Minor, 13–21 Serious, 22+ Deadly).
+
+Readings taken without asking, as the audit's Q14 and the rulings above imply:
+- "Precision damage dice +1 die" adds 1d6, whether or not the Strike has other precision dice (Measured Stalker, Perfect Killing Angle).
+- Marked for Poison raises the starting stage on the exposure save only, to the poison's highest stage at most.
+- Blood Signature's "1d6 persistent bleed" is the core's Bleeding at the rolled value; its "+1 additional precision damage" is flat precision (a creature immune to precision takes none).
+- Countermeasure's +2 to saves is a tick-box against that creature; its +2 to DB against one ability is the GM's to add, which the card says: the core's per-attack DB cannot tell a creature's attacks apart.
+- Inside the Guard's first sentence changes nothing: the core gives a Grabbed attacker no penalty to a knife attack. Its +1 is a tick-box, since "a larger melee weapon" is the table's judgement.
+- Ruthless Precision's Flourish trait is not counted (it is a choice on the injury card, not an action); Perfect Killing Angle's is.

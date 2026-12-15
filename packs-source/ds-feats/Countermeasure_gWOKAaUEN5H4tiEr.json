@@ -1,0 +1,45 @@
+{
+  "_id": "gWOKAaUEN5H4tiEr",
+  "name": "Countermeasure",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Any Mastermind prerequisite skill 8 ranks",
+    "active": true,
+    "description": "<p><strong>MASTERMIND</strong></p>\n<p><em>Once the mechanism is understood, danger becomes procedure.</em></p>\n<p><strong>Prerequisites</strong> Any Mastermind prerequisite skill 8 ranks</p>\n<p>Whenever you successfully use Sense Weakness, choose one special attack, spell, natural weapon, reaction or other discrete ability of the target that your Recall Knowledge result revealed.</p>\n<p>Until the Sense Weakness effect ends, you gain a +2-circumstance bonus to DB and saving throws against that specific ability. If the GM determines that the ability does not use DB or a saving throw, this feat grants no benefit against it.</p>\n<p><em>Asked after a successful Sense Weakness: name the ability your Recall Knowledge revealed. A +2 circumstance tick-box on your saves against that creature, for as long as the Sense Weakness lasts; the +2 to DB against that one ability is the GM's to add, which the card says (the core's per-attack DB cannot tell a creature's attacks apart).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Mastermind",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!gWOKAaUEN5H4tiEr"
+}

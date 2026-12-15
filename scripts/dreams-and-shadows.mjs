@@ -24,9 +24,13 @@ import {
   onActionResolvedB7a, onCombatTurnB7a, onDailyPreparationB7a, onItemChangedB7a, onEffectDeletedB7a, onWorldTimeB7a,
   onTokenMovedB7a, onDreamStateChanged, bindCardButtonsB7a
 } from "../module/block7a-workflow.mjs";
+import {
+  onStrikeResolvedB7b, onTurnEndedB7b, onEffectCreatedB7b, onTokenMovedB7b, onCombatTurnB7b, onActorUpdatedB7b,
+  onDamageAppliedB7b, onSenseWeaknessB7b
+} from "../module/block7b-workflow.mjs";
 
 const MODULE_ID = "trg-dreams-and-shadows";
-export const REQUIRED_SYSTEM = "3.721.56";
+export const REQUIRED_SYSTEM = "3.721.57";
 
 Hooks.on("trgPrime.registerContent", (api) => registerContent(api, MODULE_ID));
 
@@ -120,6 +124,17 @@ Hooks.on("deleteActiveEffect", (effect) => { onEffectDeletedB7a(effect).catch(b7
 Hooks.on("updateWorldTime", () => { onWorldTimeB7a().catch(b7("world time")); });
 Hooks.on("updateToken", (doc, changes) => { onTokenMovedB7a(doc, changes).catch(b7("the Detached Shadow")); });
 Hooks.on("renderChatMessageHTML", (message, html) => bindCardButtonsB7a(message, html));
+
+// BLOCK 7b (0.9.0): the Assassin, Rogue, Knife Fighter, Mastermind and Ranger class feats.
+const b7b = (what) => (err) => console.warn(`Dreams & Shadows | Block 7b (${what})`, err);
+Hooks.on("trgPrimeStrikeResolved", (ctx) => { onStrikeResolvedB7b(ctx).catch(b7b("after a Strike")); });
+Hooks.on("trgPrimeTurnEnded", (ctx) => { onTurnEndedB7b(ctx).catch(b7b("Killer's Patience or Measured Stalker")); });
+Hooks.on("createActiveEffect", (effect) => { onEffectCreatedB7b(effect).catch(b7b("Exploit the Moment or Blood Signature")); });
+Hooks.on("updateToken", (doc, changes) => { onTokenMovedB7b(doc, changes).catch(b7b("Blood Signature's bleed")); });
+Hooks.on("updateCombat", (combat, changes) => { onCombatTurnB7b(combat, changes).catch(b7b("Blood Signature's turn")); });
+Hooks.on("updateActor", (actor, changes) => { onActorUpdatedB7b(actor, changes).catch(b7b("Blood Signature's end")); });
+Hooks.on("trgPrimeDamageApplied", (ctx) => { onDamageAppliedB7b(ctx).catch(b7b("Silent Finish")); });
+Hooks.on("trgPrimeSenseWeakness", (ctx) => { onSenseWeaknessB7b(ctx).catch(b7b("Sense Weakness")); });
 // A dreamer's entry: Dream Vigil's warning and Lucid Instinct's offer (the GM's client).
 const lastDreamScene = new Map();
 Hooks.on("updateActor", (actor, changes) => {

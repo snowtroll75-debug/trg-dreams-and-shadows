@@ -1,0 +1,45 @@
+{
+  "_id": "9pH6UJxLXEWvdboT",
+  "name": "Armour Gap",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 6, Sneak Attack or Death Mark",
+    "active": true,
+    "description": "<p><strong>ASSASSIN ROGUE</strong></p>\n<p><em>Armour protects what it covers. You have made a profession of striking everything else.</em></p>\n<p><strong>Prerequisites</strong> Level 6, Sneak Attack or Death Mark</p>\n<p>Once per round, when a Strike either inflicts your Sneak Attack damage or hits your Death Mark, you may ignore an amount of the target's DR equal to your Class Bonus for that Strike.</p>\n<p>This cannot reduce the target's DR below 0.</p>\n<p>Armour Gap affects DR only. Resistance, Immunity and other forms of damage reduction or prevention function normally.</p>\n<p><em>Applied automatically: once per round, a Strike that deals Sneak Attack or hits your Death Mark ignores DR equal to your Class Bonus (never below 0; DR only). The card says how much.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Assassin, Rogue",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!9pH6UJxLXEWvdboT"
+}

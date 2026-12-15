@@ -1,0 +1,45 @@
+{
+  "_id": "NdZA2AHceCtZMABp",
+  "name": "Chained Analysis",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Any Mastermind prerequisite skill 8 ranks, Rapid Assessment",
+    "active": true,
+    "description": "<p><strong>MASTERMIND</strong></p>\n<p><em>One specimen teaches you how to read the next.</em></p>\n<p><strong>Prerequisites</strong> Any Mastermind prerequisite skill 8 ranks, Rapid Assessment</p>\n<p>Once per round, when you gain a Success or Critical result using Sense Weakness against a creature, you may immediately attempt Sense Weakness against one other visible creature of the same creature type within 30 feet as a Free Action.</p>\n<p>This additional check suffers a -2-circumstance penalty and counts as having spent 1 AP observing the second creature.</p>\n<p><em>Offered once per round after a Success or Critical with Sense Weakness: a free Sense Weakness at −2 against another visible creature of the same creature type within 30 feet, counted as 1 AP of observation.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Mastermind",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!NdZA2AHceCtZMABp"
+}

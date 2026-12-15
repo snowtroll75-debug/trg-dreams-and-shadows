@@ -1,0 +1,53 @@
+{
+  "_id": "Q1eXFDoYsnCAUyHH",
+  "name": "Rapid Assessment",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Any Mastermind prerequisite skill 4 ranks",
+    "active": true,
+    "description": "<p><strong>MASTERMIND</strong></p>\n<p><em>A glance at stance, armour and breathing is enough to tell you where the problem lies.</em></p>\n<p><strong>Prerequisites</strong> Any Mastermind prerequisite skill 4 ranks</p>\n<p>When using Sense Weakness, a 1 AP observation grants a +2-circumstance bonus to the Recall Knowledge check instead of +0. If you spend 2 AP observing the target, the bonus increases to +4 instead of +2.</p>\n<p><em>Applied automatically: Sense Weakness's observation gives +2 for 1 AP and +4 for 2 AP.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Mastermind",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "senseWeaknessObservation": {
+        "one": 2,
+        "two": 4,
+        "label": "Rapid Assessment"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Q1eXFDoYsnCAUyHH"
+}

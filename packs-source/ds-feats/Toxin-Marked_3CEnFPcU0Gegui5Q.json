@@ -1,0 +1,45 @@
+{
+  "_id": "3CEnFPcU0Gegui5Q",
+  "name": "Toxin Marked",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Crafting or Nature 6 ranks, Alchemical Crafting",
+    "active": true,
+    "description": "<p><strong>ALCHEMIST ASSASSIN</strong></p>\n<p><em>You’ve rigged your toxins to respond to your mark—targeted death by design.</em></p>\n<p><strong>Prerequisites</strong> Crafting or Nature 6 ranks, Alchemical Crafting</p>\n<p>Any poison applied to a weapon or injury-based delivery method deals an additional +1 damage per die.</p>\n<p>Additionally, the target suffers a –2 penalty to saves against poisons you deliver.</p>\n<p><em>Applied automatically: creatures take −2 to saves against poisons you deliver, and a poison on a weapon or with injury delivery deals +1 damage per die at each stage.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Alchemist, Assassin",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!3CEnFPcU0Gegui5Q"
+}

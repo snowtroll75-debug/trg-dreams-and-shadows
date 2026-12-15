@@ -1,0 +1,45 @@
+{
+  "_id": "ZXeIH2FGNS7fj3KN",
+  "name": "Blood Signature",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Stealth 6 ranks",
+    "active": true,
+    "description": "<p><strong>ASSASSIN</strong></p>\n<p><em>Your first strike is a warning. A whisper in blood that something deadlier is coming.</em></p>\n<p><strong>Prerequisites</strong> Stealth 6 ranks</p>\n<p>When you score a critical hit against your Death Mark, you may leave a Blood Signature on the target, lasting 1 minute or until they are reduced to 0 HP. While marked in this way:</p>\n<p>- The target takes +1 additional precision damage from your attacks for every 3 ranks you have in the Stealth skill.</p>\n<p>- The first time the target moves more than 10 feet on their turn, they take 1d6 persistent bleed damage.</p>\n<p>- Allies who strike the Blood Signature target gain +1 circumstance bonus to damage.</p>\n<p>You may only have one Blood Signature active at a time. If you change your Death Mark, the old signature fades.</p>\n<p><em>Offered when you score a critical hit against your Death Mark: an effect on the target for 1 minute or until it is reduced to 0 HP. Your Strikes against it add +1 precision damage per 3 Stealth ranks; the first time it moves more than 10 feet on its turn it takes 1d6 persistent Bleeding; your allies' Strikes against it add +1 to damage.</em></p>\n<p><em>Only one at a time: a new signature, or a new Death Mark, makes the old one fade.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Assassin",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!ZXeIH2FGNS7fj3KN"
+}

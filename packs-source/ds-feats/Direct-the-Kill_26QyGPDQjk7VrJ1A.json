@@ -1,0 +1,45 @@
+{
+  "_id": "26QyGPDQjk7VrJ1A",
+  "name": "Direct the Kill",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Any Mastermind prerequisite skill 10 ranks, Shared Weakness",
+    "active": true,
+    "description": "<p><strong>AUDITORY MASTERMIND</strong></p>\n<p><em>Your analysis becomes a battlefield instruction: there, now, strike.</em></p>\n<p><strong>Prerequisites</strong> Any Mastermind prerequisite skill 10 ranks, Shared Weakness</p>\n<p><strong>Action</strong> 1 AP</p>\n<p><strong>Requirements</strong> A creature you can see is currently Flat-Footed against your attacks because of Sense Weakness.</p>\n<p>Until the start of your next turn, that creature is Flat-Footed against the attacks of all allies within 30 feet who can hear or clearly see your directions. An ally that cannot perceive your instruction gains no benefit.</p>\n<p><em>Use button (1 AP): a creature Flat-Footed against your attacks through your Sense Weakness becomes Flat-Footed against the attacks of every ally within 30 feet until the start of your next turn. The GM removes it from an ally who cannot hear or see you.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Auditory, Mastermind",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!26QyGPDQjk7VrJ1A"
+}

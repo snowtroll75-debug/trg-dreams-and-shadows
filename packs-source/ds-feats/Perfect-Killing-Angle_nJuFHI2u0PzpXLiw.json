@@ -1,0 +1,45 @@
+{
+  "_id": "nJuFHI2u0PzpXLiw",
+  "name": "Perfect Killing Angle",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 12, Sneak Attack or Death Mark",
+    "active": true,
+    "description": "<p><strong>ASSASSIN FLOURISH ROGUE</strong></p>\n<p><em>You have learned that the difference between a dangerous attack and a fatal one is usually only a few inches.</em></p>\n<p><strong>Prerequisites</strong> Level 12, Sneak Attack or Death Mark</p>\n<p>When you make a Strike while Hidden or Undetected from the target, and that Strike either qualifies for Sneak Attack or targets your Death Mark, you may declare a Perfect Killing Angle before making the attack roll.</p>\n<p>The Strike gains the following benefits:</p>\n<p>- it inflicts +2 base damage;</p>\n<p>- any precision damage inflicted by the Strike increases by one damage die; and</p>\n<p>- if the Strike inflicts a Critical or better result, the attack is treated as possessing the Deadly trait.</p>\n<p>If the attack already possesses the Deadly trait, increase the Deadly value to 2 (so 5-12 for Minor, 13-21 for serious and 22 + for deadly).</p>\n<p><em>Asked before the attack roll when you Strike while Hidden or Undetected and the Strike deals Sneak Attack or targets your Death Mark (once a turn: Flourish): +2 base damage, one more precision die, and the Deadly trait (Deadly 2, 5–12 Minor, 13–21 Serious, 22+ Deadly, if the Strike already has Deadly from the weapon or the Death Mark: Graham, 15 December 2026).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Assassin, Flourish, Rogue",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!nJuFHI2u0PzpXLiw"
+}

@@ -1,0 +1,45 @@
+{
+  "_id": "EDVjttEGvrEvV7Km",
+  "name": "One with the Kill",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Stealth 14 ranks, Silent Finish",
+    "active": true,
+    "description": "<p><strong>ASSASSIN FOCUS</strong></p>\n<p><em>Your soul is a scalpel. When you strike, the world falls silent.</em></p>\n<p><strong>Prerequisites</strong> Stealth 14 ranks, Silent Finish</p>\n<p>When you land a critical hit against your Death Mark, you may activate this feat. The target must make a Fortitude save against your Stealth DC with the following results:</p>\n<p><strong>Critical</strong> the target is unaffected and your critical is rolled normally.</p>\n<p><strong>Success</strong> the severity of the critical is increased by one step.</p>\n<p><strong>Partial</strong> the severity of the critical is increased by two steps.</p>\n<p><strong>Failure</strong> as partial, but the target is also instantly reduced to 0 HP, bypassing resistances and triggering the dying condition.</p>\n<p><strong>Fumble</strong> the critical result is treated as a modified 100.</p>\n<p><strong>Blunder</strong> the critical result is treated as an UM 100.</p>\n<p>If the target is not flat-footed to your attack, they treat the result of their save as one step higher.</p>\n<p>Be aware that a target is immune to this feat for 1 hour after being targeted by it.</p>\n<p><em>Offered (Focus) when you score a critical hit against your Death Mark, before the injury is rolled: it rolls Fortitude against your Stealth DC, one step better if it is not Flat-Footed to you. Success raises the critical one severity, Partial two; Failure two and reduces it to 0 HP, bypassing resistances (Dying follows); a Fumble or a Blunder reads the injury at 100 (Graham, 15 December 2026: both are the table's 100 row, the Blunder said to be unmodified). It is then immune for 1 hour.</em></p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Assassin, Focus",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!EDVjttEGvrEvV7Km"
+}

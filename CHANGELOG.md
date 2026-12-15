@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.9.0 — 15 December 2026: Block 7b, the Assassin, Rogue, Knife Fighter, Mastermind and Ranger class feats (Chapter 5)
+
+Needs TRG Prime 3.721.57. Audit and Graham's rulings: `docs/blocks/BLOCK7_AUDIT.md` (§8). Notes: `docs/releases/0.9.0.md`.
+
+- **27 class feats**: 14 Assassin and Rogue, 3 Knife Fighter, 8 Mastermind, 2 Ranger. Silent Hunt keeps Graham's name (printed "Silent Pursuit").
+- **Sense Weakness is Flat-Footed against your attacks only**, as printed (Graham, 15 December 2026; core 3.721.57).
+- Built on core 3.721.57's strike riders, affliction modifiers, Sense Weakness helpers and Swift Pursuit's declared reach.
+
 ## 0.8.1 — 15 December 2026
 
 Draw Out Affliction offers only the Mental conditions (Confused, Controlled, Dazed, Fixated, Fleeing, Frightened, the core's trait, Graham's ruling) besides a poison, disease or curse. Needs TRG Prime 3.721.56.

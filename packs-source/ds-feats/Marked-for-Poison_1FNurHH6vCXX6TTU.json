@@ -1,0 +1,45 @@
+{
+  "_id": "1FNurHH6vCXX6TTU",
+  "name": "Marked for Poison",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 6, Death Mark",
+    "active": true,
+    "description": "<p><strong>ASSASSIN</strong></p>\n<p><em>Once you have selected a victim, the poison is no longer merely a toxin. It becomes part of the execution.</em></p>\n<p><strong>Prerequisites</strong> Level 6, Death Mark</p>\n<p>When a creature designated by your Death Mark is exposed to a poison administered by you, the poison becomes particularly effective against that creature.</p>\n<p>If your Death Mark Fails or Fumbles its initial saving throw against that poison, increase the starting stage of the affliction by 1, to a maximum of the poison's highest stage.</p>\n<p>Therefore:</p>\n<p>- a Failure normally beginning at Stage 1 instead begins at Stage 2;</p>\n<p>- a Fumble normally beginning at Stage 2 instead begins at Stage 3, where the poison possesses at least three stages.</p>\n<p>Marked for Poison affects only the initial exposure. Subsequent saving throws and stage movement follow the normal Affliction rules.</p>\n<p>A creature can benefit from Marked for Poison only once for each separate exposure to a poison.</p>\n<p><em>Applied automatically: when your Death Mark Fails or Fumbles its first save against a poison you gave it (applied, a coated weapon, or a strike's exposure), the poison's starting stage is raised by 1, to its highest stage at most. The card says so.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Assassin",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!1FNurHH6vCXX6TTU"
+}

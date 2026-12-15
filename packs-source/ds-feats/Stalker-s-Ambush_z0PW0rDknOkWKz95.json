@@ -1,0 +1,45 @@
+{
+  "_id": "z0PW0rDknOkWKz95",
+  "name": "Stalker's Ambush",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 4, Hunt Prey",
+    "active": true,
+    "description": "<p><strong>RANGER</strong></p>\n<p><em>Once you have chosen your prey, you wait for the single moment when it cannot defend itself.</em></p>\n<p><strong>Prerequisites</strong> Level 4, Hunt Prey</p>\n<p>While Stalker Hunter is your active Hunter's Method, the first Strike you make each round against your hunted prey while you are Hidden or Undetected from it gains the Keen trait and inflicts +2 base damage.</p>\n<p>Only the first Strike made against your hunted prey each round can benefit from Stalker's Ambush.</p>\n<p><em>Applied automatically: while Stalker Hunter is your Hunter's Method, the first Strike each round against your hunted prey made while you are Hidden or Undetected gains Keen and +2 base damage. Only the first Strike against the prey each round can benefit.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Ranger",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!z0PW0rDknOkWKz95"
+}

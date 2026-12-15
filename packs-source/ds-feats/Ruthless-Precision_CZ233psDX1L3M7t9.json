@@ -1,0 +1,45 @@
+{
+  "_id": "CZ233psDX1L3M7t9",
+  "name": "Ruthless Precision",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 10, Sneak Attack or Death Mark",
+    "active": true,
+    "description": "<p><strong>ASSASSIN FLOURISH ROGUE</strong></p>\n<p><em>You do not merely find a vulnerable point. You know exactly how much damage that vulnerability can sustain.</em></p>\n<p><strong>Prerequisites</strong> Level 10, Sneak Attack or Death Mark</p>\n<p>When you inflict a Critical or better result with a Strike that either inflicts Sneak Attack damage or targets your Death Mark, you may increase the resulting critical result by 5.</p>\n<p>This modifier stacks with Killer's Edge, Ambush, Sniping and other abilities that modify a critical result.</p>\n<p>Be aware that Ruthless Precision can only increase a critical result; it cannot be used to reduce one.</p>\n<p><em>Applied automatically: on a critical from a Strike that deals Sneak Attack or targets your Death Mark, the injury card offers raising the result by 5, beside (and stacking with) Killer's Edge's buttons. Never lower.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Assassin, Flourish, Rogue",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!CZ233psDX1L3M7t9"
+}

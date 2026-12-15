@@ -1,0 +1,66 @@
+{
+  "_id": "H8lDyy1U3z8YbLmt",
+  "name": "Inside the Guard",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +4",
+    "active": true,
+    "description": "<p><strong>ATTACK KNIFE-FIGHTER</strong></p>\n<p><strong>Prerequisites</strong> BAB +4</p>\n<p>Knives remain effective where larger weapons become awkward.</p>\n<p>You do not suffer penalties to knife attacks merely because you are Grabbed by the creature you are attacking.</p>\n<p>Furthermore, you gain a +1-circumstance bonus to all attacks against creatures that are using a larger melee weapon than you.</p>\n<p><em>By hand: the core gives no penalty to a knife attack for being Grabbed, so there is nothing to remove.</em></p>\n<p><em>Applied: a +1 circumstance tick-box row on knife attacks against a creature using a larger melee weapon than you.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Attack, Knife Fighter",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Inside the Guard",
+          "scope": "Knife attacks against a creature using a larger melee weapon than you",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "attack"
+            ],
+            "attackGroups": [
+              "knife"
+            ]
+          },
+          "value": 1,
+          "type": "circumstance"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!H8lDyy1U3z8YbLmt"
+}

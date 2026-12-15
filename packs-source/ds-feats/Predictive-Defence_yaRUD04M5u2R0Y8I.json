@@ -1,0 +1,45 @@
+{
+  "_id": "yaRUD04M5u2R0Y8I",
+  "name": "Predictive Defence",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Sense Motive 6 ranks",
+    "active": true,
+    "description": "<p><strong>DEFENCE MASTERMIND</strong></p>\n<p><em>Knowing how an enemy attacks is almost as useful as knowing where to strike them.</em></p>\n<p><strong>Prerequisites</strong> Sense Motive 6 ranks</p>\n<p><strong>Action</strong> R; <strong>Trigger</strong> A creature currently affected by your Sense Weakness makes an attack against you or an ally within 10 feet that you can see.</p>\n<p>The target of the triggering attack gains a +2-dodge bonus to DB against that attack. If the attack misses, the attacker remains Flat-Footed against your attacks until the end of your next turn.</p>\n<p><em>Offered as a reaction when a creature under your Sense Weakness attacks you, or an ally within 10 feet you can see: +2 dodge to DB against that attack. If it misses, the attacker is Flat-Footed against your attacks until the end of your next turn.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Defence, Mastermind",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!yaRUD04M5u2R0Y8I"
+}

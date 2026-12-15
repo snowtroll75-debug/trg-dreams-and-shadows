@@ -1,0 +1,45 @@
+{
+  "_id": "0YYo6roCaTFWxhCg",
+  "name": "Knife Parry",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Knife Fighter",
+    "active": true,
+    "description": "<p><strong>DEFENCE KNIFE-FIGHTER</strong></p>\n<p><em>There is very little blade required to make another blade miss.</em></p>\n<p><strong>Prerequisites</strong> Knife Fighter</p>\n<p><strong>Action</strong> R; <strong>Trigger</strong> A creature makes a melee attack against you.</p>\n<p><strong>Requirements</strong> You are wielding a knife.</p>\n<p>You gain a +2-circumstance bonus to DB against the triggering attack.</p>\n<p>You must be aware of the attack and capable of moving your weapon.</p>\n<p><em>Offered as a reaction when a creature makes a melee attack against you while you wield a knife: +2 circumstance to DB against that attack.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Defence, Knife Fighter",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!0YYo6roCaTFWxhCg"
+}

@@ -95,8 +95,8 @@ equal("C10 the grants", ["Counterwatcher", "Dreamwalker", "Eaveswalker", "Entity
   ["Shadow Ethereal", "Shadow Bond", "", ""], ["Sleuth", "Casework", "", "Investigation Lore"]]);
 equal("C11 Entity Possessed: Prescience innate, +1 Conviction", [F("Entity Possessed").flags["trg-prime"].grantInnate, F("Entity Possessed").flags["trg-prime"].convictionPool, F("Premonitory Instinct").flags["trg-prime"].grantInnate], [true, 1, true]);
 ok("C12 every granted ability exists (here, Block 3's or Block 4's)", archetypes.every((d) => String(d.system.grantedAbilities).split(",").map((s) => s.trim()).filter(Boolean).every((n) => A(n))));
-equal("C13 the archetype names a trait reads (hyphens, run-together words)", [F("Bleeding Precision") ? "built later" : "7b", F("Stand Between").system.traits, F("Dream Seal").system.traits, F("Draw Out Affliction").system.traits, F("Manifested Aspect").system.traits],
-  ["7b", "Dream, Focus, Mental, Nightmare Warden", "Dream, Ethereal, Nightmare Warden, Warding", "Ethereal, Focus, Healing, Lay Healer", "Entity Possessed, Focus"]);
+equal("C13 the archetype names a trait reads (hyphens, run-together words)", [/* RE-SCOPED AT 0.9.0: Block 7b builds it, with the hyphenated trait read */ F("Bleeding Precision")?.system.traits ?? "7b", F("Stand Between").system.traits, F("Dream Seal").system.traits, F("Draw Out Affliction").system.traits, F("Manifested Aspect").system.traits],
+  ["Knife Fighter", "Dream, Focus, Mental, Nightmare Warden", "Dream, Ethereal, Nightmare Warden, Warding", "Ethereal, Focus, Healing, Lay Healer", "Entity Possessed, Focus"]);
 equal("C14 tiers on the archetypes", ["Counterwatcher", "Dreamwalker", "Pathfinder", "Dabbler"].map((n) => F(n).system.traits), ["Expert", "Adept, Expert", "Expert, Martial", ""]);
 ok("C15 Focus abilities and feats carry one use", ["Never Break Character", "Dreamguard", "Pass the Seam", "Shadow Projection"].every((n) => A(n).system.usesPerDay === "1") && ["Stand Between", "Walk the Shadow", "Manifested Aspect", "Whispered Counsel", "Draw Out Affliction", "Share the Burden", "Mind Palace", "Psychometric Reading", "Fallback Identity", "Memory-Slip Touch"].every((n) => F(n).system.usesPerDay === "1"));
 ok("C16 the conditionals are ones the core reads", await (async () => {
@@ -214,7 +214,7 @@ ok("W14 the entry script requires core 3.721.54 (0.8.1: 3.721.56) and wires Bloc
 /* M — manifest and records */
 {
   const m = JSON.parse(read("module.json"));
-  ok("M1 0.8.0 on core 3.721.54, or 0.8.1 on 3.721.56, in both places", [["0.8.0", "3.721.54"], ["0.8.1", "3.721.56"]].some(([v, c]) => m.version === v && m.relationships.systems[0].compatibility.minimum === c && JSON.parse(read("package.json")).version === v));
+  ok("M1 0.8.0 on core 3.721.54, 0.8.1 on 3.721.56 or 0.9.0 on 3.721.57, in both places", [["0.8.0", "3.721.54"], ["0.8.1", "3.721.56"], ["0.9.0", "3.721.57"]].some(([v, c]) => m.version === v && m.relationships.systems[0].compatibility.minimum === c && JSON.parse(read("package.json")).version === v));
   ok("M3 0.8.1's notes and changelog (the Mental conditions)", /Mental/.test(read("docs/releases/0.8.1.md")) && /## 0\.8\.1/.test(read("CHANGELOG.md")));
   ok("M2 the release notes and the changelog", fs.existsSync(path.join(ROOT, "docs/releases/0.8.0.md")) && /archetype/i.test(read("docs/releases/0.8.0.md")) && /## 0\.8\.0/.test(read("CHANGELOG.md")));
   ok("M3 the rulings are on record", /Graham's rulings — 15 December 2026/.test(read("docs/blocks/BLOCK7_AUDIT.md")) && /Silent Ingress/.test(read("docs/blocks/BLOCK7_AUDIT.md")));

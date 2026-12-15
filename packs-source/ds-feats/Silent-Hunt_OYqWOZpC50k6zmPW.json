@@ -1,0 +1,54 @@
+{
+  "_id": "OYqWOZpC50k6zmPW",
+  "name": "Silent Hunt",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 8",
+    "active": true,
+    "description": "<p><strong>MOVEMENT RANGER</strong></p>\n<p><em>Your quarry rarely realises that you have followed until you are already within striking distance.</em></p>\n<p><strong>Prerequisites</strong> Level 8</p>\n<p>When you use Swift Pursuit while Hidden from your hunted prey, the movement does not automatically cause you to become Observed by that prey, provided you finish the movement in a position where you could normally remain Hidden.</p>\n<p>At 8th level, you may Stride up to half your Speed when using Swift Pursuit rather than merely Step 5 feet.</p>\n<p>At 13th level, when Swift Pursuit would normally allow you to Stride up to half your Speed, you may instead Stride up to your full Speed.</p>\n<p><em>Named Silent Hunt (Graham, 11 December 2026; printed \"Silent Pursuit\").</em></p>\n<p><em>Applied automatically: Swift Pursuit lets you Stride half your Speed from 8th level and your full Speed from 13th, and its card says the movement does not make you Observed by your prey while you stay where you could remain Hidden.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Movement, Ranger",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "swiftPursuitReach": {
+        "halfAt": 8,
+        "fullAt": 13,
+        "label": "Silent Hunt",
+        "note": "Silent Hunt: while you are Hidden from your hunted prey, this movement does not automatically make you Observed by it, if you finish where you could normally remain Hidden."
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!OYqWOZpC50k6zmPW"
+}

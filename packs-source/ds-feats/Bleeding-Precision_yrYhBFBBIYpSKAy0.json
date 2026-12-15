@@ -1,0 +1,45 @@
+{
+  "_id": "yrYhBFBBIYpSKAy0",
+  "name": "Bleeding Precision",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +8",
+    "active": true,
+    "description": "<p><strong>KNIFE-FIGHTER</strong></p>\n<p><strong>Prerequisites</strong> BAB +8</p>\n<p>Once per turn, when a knife Strike against a Flat-Footed creature successfully inflicts the precision damage granted by Knife Fighter, you may turn the blow into a deliberately opened wound.</p>\n<p>The target also suffers Bleed damage equal to your Class Bonus, minimum 1.</p>\n<p><em>Applied automatically: once per turn, when a knife Strike hits a Flat-Footed creature, it gains Bleeding equal to your Class Bonus (minimum 1). A creature immune to precision damage takes none of Knife Fighter's precision, so none of this: remove it by hand.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Knife Fighter",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!yrYhBFBBIYpSKAy0"
+}

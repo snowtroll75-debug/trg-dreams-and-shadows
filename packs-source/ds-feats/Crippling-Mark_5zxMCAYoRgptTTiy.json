@@ -1,0 +1,45 @@
+{
+  "_id": "5zxMCAYoRgptTTiy",
+  "name": "Crippling Mark",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>ASSASSIN</strong></p>\n<p><em>You no longer aim to just kill—you aim to disable. Swift cuts sever movement, breath, and escape alike.</em></p>\n<p>When you deal Sneak Attack damage to your Death Mark, they must succeed on a Fortitude save against your Stealth DC or become Slowed 1 until the end of their next turn.</p>\n<p>On a fumble, they are also Flat-Footed against you until the end of your next turn.</p>\n<p><em>Applied automatically: when you deal Sneak Attack damage to your Death Mark, it rolls Fortitude against your Stealth DC. A Failure gives Slowed 1 until the end of its next turn; a Fumble also makes it Flat-Footed against you until the end of your next turn.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Assassin",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!5zxMCAYoRgptTTiy"
+}

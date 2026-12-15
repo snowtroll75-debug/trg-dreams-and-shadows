@@ -1,0 +1,49 @@
+{
+  "_id": "Zu5t0k4xUi4QjMcq",
+  "name": "Perfect Read",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Any Mastermind prerequisite skill 14 ranks, Rapid Assessment, Countermeasure",
+    "active": true,
+    "description": "<p><strong>MASTERMIND</strong></p>\n<p><em>By the time your enemy realises you understand them, the fight is already decided.</em></p>\n<p><strong>Prerequisites</strong> Any Mastermind prerequisite skill 14 ranks, Rapid Assessment, Countermeasure</p>\n<p>On a Success with Sense Weakness, the target remains Flat-Footed against your attacks until the end of your next turn instead of the start of your next turn. On a Critical result, the target remains Flat-Footed against your attacks for 1 minute as normal.</p>\n<p>When you gain a Critical result, you may also ask the GM to reveal one of the target’s lowest saving throw, one resistance, one weakness, or one immunity, provided that information could be learned through the skill used for Sense Weakness.</p>\n<p><em>Applied automatically: a Success with Sense Weakness lasts until the end of your next turn. On a Critical, a card reminds you to ask the GM for one of the target's lowest save, one resistance, one weakness or one immunity.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Mastermind",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "senseWeaknessSuccessUntil": "turnEnd"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Zu5t0k4xUi4QjMcq"
+}

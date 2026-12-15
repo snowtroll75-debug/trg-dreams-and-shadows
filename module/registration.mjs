@@ -19,6 +19,10 @@ import {
   ACTIONS_B7A, B7A_AUTOMATIONS, B7A_CHECK_REACTIONS, B7A_REACTION_STEPS, ENTITY_CONTROL_OFFER, SHADOW_ROUTE, isShadowToken,
   entityPossessedPicks, knifeFighterEnhancement, shareTheBurden
 } from "./block7a-workflow.mjs";
+import {
+  B7B_AUTOMATIONS, B7B_REACTION_STEPS, KNIFE_PARRY_OFFER, ONE_WITH_THE_KILL, PREDICTIVE_ALLY_OFFER, PREDICTIVE_OFFER,
+  afflictionModifierB7b, strikeRiderB7b
+} from "./block7b-workflow.mjs";
 
 /** Racial and heritage Power Points per level (Somnari "+1"; Morasha "+0 to +1"). */
 export const RACIAL_PP = Object.freeze({ Somnari: 1, Morasha: 1 });
@@ -123,4 +127,15 @@ export function registerContent(api, moduleId) {
   for (const [key, spec] of Object.entries(B7A_CHECK_REACTIONS)) api.registerCheckReaction(key, { ...spec }, moduleId);
   for (const [name, run] of Object.entries(B7A_REACTION_STEPS)) api.registerReactionStep(name, run, moduleId);
   for (const [name, entry] of Object.entries(B7A_AUTOMATIONS)) api.registerFeatAutomation(name, entry, moduleId);
+  // BLOCK 7b (0.9.0): the Assassin, Rogue, Knife Fighter, Mastermind and Ranger class feats, on core 3.721.57's strike
+  // riders (S1), affliction modifiers (S3), Sense Weakness (S4) and Swift Pursuit's reach (S9). Rapid Assessment, Perfect
+  // Read and Silent Hunt are declarations on the feats themselves.
+  api.registerStrikeRider?.("ds-block7b", (ctx) => strikeRiderB7b(ctx), moduleId);
+  api.registerAfflictionModifier?.("ds-block7b", (ctx) => afflictionModifierB7b(ctx), moduleId);
+  api.registerCriticalReaction?.("ds-one-with-the-kill", { ...ONE_WITH_THE_KILL }, moduleId);
+  api.registerDefenceOffer?.("Knife Parry", { ...KNIFE_PARRY_OFFER }, moduleId);
+  api.registerDefenceOffer?.("Predictive Defence", { ...PREDICTIVE_OFFER }, moduleId);
+  api.registerDefenceOffer?.("Predictive Defence (ally)", { ...PREDICTIVE_ALLY_OFFER }, moduleId);
+  for (const [name, run] of Object.entries(B7B_REACTION_STEPS)) api.registerReactionStep(name, run, moduleId);
+  for (const [name, entry] of Object.entries(B7B_AUTOMATIONS)) api.registerFeatAutomation(name, entry, moduleId);
 }

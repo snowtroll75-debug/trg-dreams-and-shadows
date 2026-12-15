@@ -1,0 +1,45 @@
+{
+  "_id": "sVImR91PfYMJsHEH",
+  "name": "Killer's Patience",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 6, Sneak Attack or Death Mark",
+    "active": true,
+    "description": "<p><strong>ASSASSIN ROGUE</strong></p>\n<p><em>The amateur attacks when an opportunity appears. The professional waits for a better one.</em></p>\n<p><strong>Prerequisites</strong> Level 6, Sneak Attack or Death Mark</p>\n<p>At the end of your turn, you may designate one creature from which you are Hidden or Undetected, provided that creature either qualifies as a target for your Sneak Attack or is your Death Mark.</p>\n<p>You must not have made a Strike against that creature during the current turn.</p>\n<p>The first qualifying Strike you make against that creature before the end of your next turn gains Advantage on its attack roll and inflicts an additional 2d6 precision damage if it hits.</p>\n<p>Whether the Strike hits or misses, the benefit then ends.</p>\n<p>You may have only one creature designated by Killer's Patience at a time.</p>\n<p><em>Offered at the end of your turn while you are Hidden or Undetected: designate a creature you did not Strike this turn. Your first Strike against it before the end of your next turn that deals Sneak Attack or strikes your Death Mark has Advantage and +2d6 precision; hit or miss, the designation is spent. One at a time.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Assassin, Rogue",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!sVImR91PfYMJsHEH"
+}

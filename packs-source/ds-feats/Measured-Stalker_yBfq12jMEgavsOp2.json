@@ -1,0 +1,45 @@
+{
+  "_id": "yBfq12jMEgavsOp2",
+  "name": "Measured Stalker",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Stealth 8 ranks",
+    "active": true,
+    "description": "<p><strong>ASSASSIN</strong></p>\n<p><em>You don't strike at first sight. You strike when it's too late to stop you.</em></p>\n<p><strong>Prerequisites</strong> Stealth 8 ranks</p>\n<p>If you observe your Death Mark undetected for at least 2 full rounds, your first attack against them (which must be made on the following round) gains the following bonus:</p>\n<p>- The attack gains advantage.</p>\n<p>- Your precision damage dice for that attack increase by +1 die.</p>\n<p>- If you fail the attack roll, you remain Hidden to the target.</p>\n<p><em>Counted at the end of each of your turns: while you are Undetected and did not attack your Death Mark, a full round observed. After 2, your first attack against your Death Mark the next round has Advantage and one more precision die; the card says you remain Hidden if it misses (the core never reveals you; the GM keeps your detection state).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Assassin",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!yBfq12jMEgavsOp2"
+}

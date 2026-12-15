@@ -1,0 +1,45 @@
+{
+  "_id": "Io6SxlqFCNldXzhH",
+  "name": "Shared Weakness",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Any Mastermind prerequisite skill 4 ranks",
+    "active": true,
+    "description": "<p><strong>AUDITORY MASTERMIND</strong></p>\n<p><em>Once you see the opening, a single word is enough to show it to someone else.</em></p>\n<p><strong>Prerequisites</strong> Any Mastermind prerequisite skill 4 ranks</p>\n<p><strong>Action</strong> 1 AP</p>\n<p><strong>Requirements</strong> A creature you can see is currently Flat-Footed against your attacks because of Sense Weakness.</p>\n<p>Choose one ally within 30 feet who can hear or clearly see your instruction. The target of your Sense Weakness is also Flat-Footed against that ally until the start of your next turn.</p>\n<p><em>Use button (1 AP): a creature Flat-Footed against your attacks through your Sense Weakness becomes Flat-Footed against one ally within 30 feet who can hear or see you, until the start of your next turn.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Auditory, Mastermind",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Io6SxlqFCNldXzhH"
+}
