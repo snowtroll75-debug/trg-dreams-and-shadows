@@ -1,0 +1,45 @@
+{
+  "_id": "jq1mKVhHqlphHkGT",
+  "name": "Dream Seal",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Nightmare Warden, Occultism 10 ranks",
+    "active": true,
+    "description": "<p><strong>DREAMETHEREAL NIGHTMARE-WARDEN WARDING</strong></p>\n<p><strong>Prerequisites</strong> Nightmare Warden, Occultism 10 ranks</p>\n<p>Your Dream Vigil actively opposes supernatural intrusion.</p>\n<p>A creature protected by your Dream Vigil gains a +2-circumstance bonus to saving throws against effects that would forcibly create an Intrusive Dreamscape, invade its dreams or trap its consciousness within a Dreamscape.</p>\n<p>If such an effect does not normally permit a saving throw, you may attempt a Mental Focus check against the effect's Level DC when the intrusion occurs.</p>\n<p><strong>Critical</strong> The intrusion is prevented.</p>\n<p><strong>Success</strong> The protected creature is unaffected, but your Dream Vigil ends.</p>\n<p><strong>Partial</strong> The effect proceeds normally, but you immediately become aware of it and may follow the creature using Dream Vigil regardless of distance.</p>\n<p><strong>Failure</strong> The effect proceeds normally.</p>\n<p>Dream Seal does not protect against ordinary dreams or willingly entered Dreamscapes.</p>\n<p><em>Applied automatically: +2 circumstance to the warded creature's saves against effects that force an Intrusive Dreamscape, invade its dreams or trap its consciousness (tick-box rows on its sheet while warded).</em></p>\n<p><em>Where such an effect allows no save, the GM's Dreamscape panel offers you a Mental Focus check against its Level DC, with the book's results.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Dream, Ethereal, Nightmare Warden, Warding",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!jq1mKVhHqlphHkGT"
+}

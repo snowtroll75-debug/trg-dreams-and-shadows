@@ -1,0 +1,39 @@
+{
+  "_id": "GtoBlqH8B0w0s5oC",
+  "name": "Shadow Projection",
+  "img": "icons/svg/aura.svg",
+  "type": "ability",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>CONCENTRATE ETHEREAL FOCUS SHADOW</strong></p>\n<p><strong>Action</strong> 2 AP</p>\n<p><strong>Requirements</strong> you cast a discernible shadow upon a surface.</p>\n<p>Your shadow detaches from you and becomes a Detached Shadow for up to 1 minute.</p>\n<p>When first activated, and once during each of your turns thereafter by spending 1 AP with the Concentrate trait, you may move the shadow up to your Speed across connected surfaces. It may move around corners, beneath doors or through narrow gaps through which a shadow could reasonably pass.</p>\n<p>While the shadow is detached, you may perceive visually from either your own position or the shadow's position. Changing between the two perspectives is a 0 AP Concentrate action.</p>\n<p>Your Detached Shadow is not a creature. It has no HP, cannot make attacks, provide flanking, manipulate physical objects, trigger physical traps or provide line of effect for your attacks or spells. It immediately returns to you if it moves more than 60 feet away, if there is no surface upon which it can exist, or when the effect ends.</p>\n<p><em>Use button (2 AP, Focus): your Detached Shadow appears as a token at your feet, owned by you, with your vision and no HP. It is not a creature and is not added to combat. Move it up to your Speed now; afterwards a \"Move your shadow\" button spends 1 AP (Concentrate) a turn. Look through it by selecting its token.</em></p>\n<p><em>It returns (the token is removed) after 1 minute, when it is more than 60 feet away (120 with Long Shadow), or when you end it.</em></p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "",
+    "sourceClass": "",
+    "traits": "Concentrate, Ethereal, Focus, Shadow"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!GtoBlqH8B0w0s5oC"
+}

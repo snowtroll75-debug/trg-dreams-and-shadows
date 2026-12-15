@@ -1,0 +1,45 @@
+{
+  "_id": "tpeaQ3CNBpLmz5it",
+  "name": "Psychometric Reading",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>ETHEREAL FOCUS MENTAL SLEUTH</strong></p>\n<p><em>Objects remember less than people, but they also lie considerably less.</em></p>\n<p><strong>Action</strong> 1 minute</p>\n<p><strong>Target</strong> one unattended object you are touching</p>\n<p>You quiet your thoughts and search for residual psychic impressions left by significant events.</p>\n<p>Attempt an Investigation Lore or Occultism check against the object's Level DC, the Level DC of the creature responsible for the strongest impression, or a DC determined by the GM.</p>\n<p><strong>Critical</strong> You perceive the strongest significant psychic impression attached to the object and one additional detail: a dominant emotion, a sensory fragment, the approximate identity or nature of a significant previous possessor, or the broad circumstances of an important event involving it.</p>\n<p><strong>Success</strong> You perceive the strongest significant impression and its dominant emotion or broad character.</p>\n<p><strong>Partial</strong> You sense that a significant psychic impression exists and whether it is broadly associated with fear, violence, affection, grief, urgency or another strong emotional state.</p>\n<p><strong>Failure</strong> You detect nothing useful.</p>\n<p><strong>Fumble</strong> The psychic residue becomes confused with your expectations; the GM may provide a misleading emotional impression.</p>\n<p>Psychometric Reading does not replay events perfectly, read stored memories or automatically reveal names and secrets. Objects without a significant psychic history may reveal nothing.</p>\n<p><em>Use button (1 minute, Focus) on an unattended object you touch: Investigation Lore or Occultism against the DC the GM sets. The card tells the GM what the impression may reveal.</em></p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Ethereal, Focus, Mental, Sleuth",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!tpeaQ3CNBpLmz5it"
+}

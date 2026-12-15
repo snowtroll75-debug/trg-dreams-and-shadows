@@ -1,0 +1,50 @@
+{
+  "_id": "qGS0bDUekYQSpRhy",
+  "name": "Sleuth",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Intelligence +2, Perception 2 ranks, Sense Motive 2 ranks",
+    "active": true,
+    "description": "<p><strong>EXPERT</strong></p>\n<p><em>Clues do not solve mysteries. People solve mysteries. Clues simply complain when somebody knows how to listen.</em></p>\n<p><strong>Prerequisites</strong> Intelligence +2, Perception 2 ranks, Sense Motive 2 ranks</p>\n<p>You are an investigator of unusual precision, trained to reconstruct events from fragments others overlook.</p>\n<p>You gain Investigation Lore as a specialist skill and the Casework ability.</p>\n<p><strong>Progression Requirements</strong> Perception +10 ranks</p>\n<p><em>Granted: Investigation Lore (specialist skill) and Casework.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Expert",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "Casework",
+    "grantedFeats": "",
+    "progressionRequirements": "Perception +10 ranks"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "grantedSpecialistSkills": "Investigation Lore"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!qGS0bDUekYQSpRhy"
+}

@@ -1,0 +1,45 @@
+{
+  "_id": "9k0dhMfgbpnAFdnG",
+  "name": "Whispered Counsel",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Entity Possessed, Planes 4 ranks",
+    "active": true,
+    "description": "<p><strong>CONCENTRATE ENTITY-POSSESSED FOCUS</strong></p>\n<p><em>There is another opinion inside your head. Occasionally it is even useful.</em></p>\n<p><strong>Prerequisites</strong> Entity Possessed, Planes 4 ranks</p>\n<p><strong>Action</strong> R; <strong>Trigger</strong> you produce a Failure on a Recall Knowledge, Perception or Sense Motive check.</p>\n<p>Your entity intrudes with a fragment of insight.</p>\n<p>Add a +2-circumstance bonus to the triggering check and recalculate the result.</p>\n<p>The GM may describe the information through the entity's own personality, memories or worldview.</p>\n<p><em>Offered as a reaction (Focus) when your Recall Knowledge, Perception or Sense Motive check is a Failure: +2 circumstance, and the result is read again against the same DC.</em></p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Concentrate, Entity Possessed, Focus",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!9k0dhMfgbpnAFdnG"
+}

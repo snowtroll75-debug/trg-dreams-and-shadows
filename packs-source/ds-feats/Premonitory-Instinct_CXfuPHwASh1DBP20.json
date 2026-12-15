@@ -1,0 +1,49 @@
+{
+  "_id": "CXfuPHwASh1DBP20",
+  "name": "Premonitory Instinct",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Mental Focus 8 ranks",
+    "active": true,
+    "description": "<p><strong>ETHEREAL FOCUS SLEUTH</strong></p>\n<p><em>Sometimes deduction reaches the answer a moment before events provide the evidence.</em></p>\n<p><strong>Prerequisites</strong> Mental Focus 8 ranks</p>\n<p>You gain Prescience as an innate Ethereal spell with the Focus trait.</p>\n<p>If you already possess Prescience as an innate spell, you instead gain a +1-circumstance bonus to the Spellcraft check used to cast it and to any check specifically made to interpret the information it provides.</p>\n<p><em>Granted: Prescience as an innate Ethereal spell with the Focus trait. If you already have Prescience innate, a +1 circumstance row on its Spellcraft check instead.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Ethereal, Focus, Sleuth",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "Prescience",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "grantInnate": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!CXfuPHwASh1DBP20"
+}

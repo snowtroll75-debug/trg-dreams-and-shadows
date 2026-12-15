@@ -1,0 +1,39 @@
+{
+  "_id": "PoObACddXhic1XVd",
+  "name": "Bridge Tongue",
+  "img": "icons/svg/aura.svg",
+  "type": "ability",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>AUDITORY CONCENTRATE LINGUISTIC</strong></p>\n<p><strong>Action</strong> 1 AP</p>\n<p><strong>Requirements</strong> You can see and hear one creature within 30 feet. The creature has a language; you do not share a common language (or a heavy dialect/jargon barrier exists).</p>\n<p>You rapidly establish a shared pidgin, code, or gesture set to communicate across a language gap. Attempt a Linguistics check. The DC is set by the GM based on the distance between the languages or dialects and the complexity of the exchange (simple to complex), mirroring how the game handles unknown or obscure language difficulty.</p>\n<p><strong>Critical</strong> You and the target can hold a simple conversation (questions and answers, directions, basic intentions) for 10 minutes. For this duration, both of you ignore up to -2 worth of GM-assessed penalties due to language barriers on Diplomacy actions between you. One ally you actively interpret for also gains this benefit while you focus on them.</p>\n<p><strong>Success</strong> You establish basic concept exchange (yes/no, numbers, pointing, stop/come/help/peace) for 1 minute. You and the target each ignore -1 in language-barrier penalties on Diplomacy against each other for the duration.</p>\n<p><strong>Partial</strong> You communicate one short instruction or concept (about five words), then the attempt ends.</p>\n<p><strong>Failure</strong> Miscommunication - no understanding. Further Bridge Tongue attempts against this creature take a -2-circumstance penalty for 10 minutes.</p>\n<p><strong>Fumble</strong> You convey the wrong intent; the GM may immediately apply a -1-step shift to the creature's attitude toward you or impose -2 to your next social check against it.</p>\n<p>This action is non-magical and does not work on creatures without a language.</p>\n<p>If you choose to rely on hand signs instead of speech, replace Auditory with Visual; it remains Linguistic.</p>\n<p>A given creature is affected by Bridge Tongue at most once per 10 minutes, regardless of result.</p>\n<p>This archetype feat was originally presented in the core rulebook but has been revised in this sourcebook.</p>\n<p><em>Use it from your sheet's actions (Linguistics, the DC the GM sets). A Critical or Success creates the shared-language effect on you and the target (10 minutes or 1 minute); a Failure, −2 to further attempts on that creature for 10 minutes. A creature is affected at most once per 10 minutes.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "traits": "Auditory, Concentrate, Linguistic"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!PoObACddXhic1XVd"
+}

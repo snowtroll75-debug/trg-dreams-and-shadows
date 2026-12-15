@@ -1,0 +1,45 @@
+{
+  "_id": "2ihDphIleHSnakvA",
+  "name": "Vanishing Ascent",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Stealth 8 ranks",
+    "active": true,
+    "description": "<p><strong>EAVESWALKER MOVEMENT</strong></p>\n<p><strong>Prerequisites</strong> Stealth 8 ranks</p>\n<p><strong>Action</strong> R; <strong>Trigger</strong> a creature's movement or change of position would cause you to lose the cover or concealment allowing you to remain Hidden.</p>\n<p><strong>Requirements</strong> You are adjacent to a surface you can Climb.</p>\n<p>You immediately move up to 5 feet using your Climb Speed.</p>\n<p>If this movement carries you into suitable cover, concealment or another position from which the creature cannot clearly observe you, you remain Hidden without making another Hide check.</p>\n<p>Otherwise, you become Observed normally.</p>\n<p><em>Use button (reaction): next to a climbable surface, move up to 5 feet with your Climb Speed (you move the token). Whether you stay Hidden is the GM's: the card says the rule.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Eaveswalker, Movement",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!2ihDphIleHSnakvA"
+}

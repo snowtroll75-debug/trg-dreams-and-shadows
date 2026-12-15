@@ -1,0 +1,45 @@
+{
+  "_id": "pAONGEuhMyAWsqV4",
+  "name": "Walk the Shadow",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Occultism 8 ranks, Stealth 10 ranks",
+    "active": true,
+    "description": "<p><strong>ETHEREAL FOCUS MOVEMENT SHADEBOUND TELEPORTATION</strong></p>\n<p><strong>Prerequisites</strong> Occultism 8 ranks, Stealth 10 ranks</p>\n<p><strong>Action</strong> 2 AP</p>\n<p><strong>Requirements</strong> Your Detached Shadow is within 60 feet and occupies a surface adjacent to an unoccupied space capable of holding you.</p>\n<p>You collapse into your own shadow and emerge from the location occupied by your Detached Shadow.</p>\n<p>Teleport to the chosen adjacent space.</p>\n<p>Shadow Projection immediately ends after the teleportation.</p>\n<p>This movement does not provoke reactions caused by movement through the intervening spaces.</p>\n<p><em>Use button (2 AP, Focus): with your Detached Shadow within 60 feet, you teleport to a space next to it (you move your token; no movement reactions), and Shadow Projection ends.</em></p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Ethereal, Focus, Movement, Shadebound, Teleportation",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!pAONGEuhMyAWsqV4"
+}

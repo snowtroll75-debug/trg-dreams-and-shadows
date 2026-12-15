@@ -1,0 +1,46 @@
+{
+  "_id": "LyxEfgk6hpx62QKZ",
+  "name": "Pathfinder",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Culture 2 ranks, Survival 2 ranks, Non-Explorer",
+    "active": true,
+    "description": "<p><strong>EXPERT MARTIAL</strong></p>\n<p><em>You have learned to read dangerous places as other people read a familiar street.</em></p>\n<p><strong>Prerequisites</strong> Culture 2 ranks, Survival 2 ranks, Non-Explorer</p>\n<p>Select one of the following skills: Culture, Linguistics, Perception, Survival or Thievery. The selected skill becomes a class skill for you.</p>\n<p>You gain Expedition Expertise with the selected skill. When you use that skill to navigate, investigate, decipher, bypass or survive a dangerous location, and your check produces a Failure against a DC no greater than your Level DC, treat the result as a Partial instead. This ability cannot improve a Fumble, Blunder or Chaos result.</p>\n<p>Finally, you may also learn feats which are available only to the Explorer (Expert/Martial) class.</p>\n<p><strong>Progression Requirements</strong> chosen skill +10 ranks</p>\n<p><em>Asked when taken: Culture, Linguistics, Perception, Survival or Thievery as a class skill.</em></p>\n<p><em>Granted: Expedition Expertise (the Explorer's ability) with that skill alone: a Failure against a DC no greater than your Level DC offers \"treat as a Partial\" on its card.</em></p>\n<p><em>Applied automatically: you may take Explorer (Expert/Martial) class feats.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Expert, Martial",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "Expedition Expertise",
+    "grantedFeats": "",
+    "progressionRequirements": "Gained class skill +10 ranks"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!LyxEfgk6hpx62QKZ"
+}

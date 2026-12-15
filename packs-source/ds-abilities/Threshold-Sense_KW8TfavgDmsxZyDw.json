@@ -1,0 +1,39 @@
+{
+  "_id": "KW8TfavgDmsxZyDw",
+  "name": "Threshold Sense",
+  "img": "icons/svg/aura.svg",
+  "type": "ability",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>Threshold Sense is a tertiary sense. You can detect the presence and general direction of an active supernatural boundary connecting the Material Plane to a Dreamscape or the Shadescape.</p>\n<p>Threshold Sense does not tell you the exact location of the boundary, what exists beyond it, whether it is safe, or whether it is Latent, Thin, Open or Breached. Those details require Find the Seam or another appropriate ability.</p>\n<p><em>Applied automatically: a whispered card names the direction of each active Boundary the GM has marked on the scene (Latent ones excepted) when you enter the scene or a Boundary changes. Its state and details need Find the Seam or Read the Seam.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "traits": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!KW8TfavgDmsxZyDw"
+}

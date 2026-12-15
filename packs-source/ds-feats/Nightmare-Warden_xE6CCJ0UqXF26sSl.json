@@ -1,0 +1,50 @@
+{
+  "_id": "xE6CCJ0UqXF26sSl",
+  "name": "Nightmare Warden",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Mental Focus 2 ranks, Occultism 2 ranks",
+    "active": true,
+    "description": "<p><strong>ADEPT</strong></p>\n<p><em>Some people guard the body while others sleep. You guard the part that leaves it.</em></p>\n<p><strong>Prerequisites</strong> Mental Focus 2 ranks, Occultism 2 ranks</p>\n<p>You have learned to recognise supernatural intrusion into sleeping minds and follow endangered dreamers into hostile Dreamscapes.</p>\n<p>You gain Dream Lore as a specialist skill. You also gain the Dream Vigil and Dreamguard abilities.</p>\n<p><strong>Progression Requirements</strong> Stealth +10 ranks</p>\n<p><em>Granted: Dream Lore (specialist skill), Dream Vigil and Dreamguard.</em></p>\n<p><em>Its Progression Requirement is printed \"Stealth +10 ranks\" and built as printed (Graham, 15 December 2026).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Adept",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "Dream Vigil, Dreamguard",
+    "grantedFeats": "",
+    "progressionRequirements": "Stealth +10 ranks"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "grantedSpecialistSkills": "Dream Lore"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!xE6CCJ0UqXF26sSl"
+}

@@ -1,0 +1,45 @@
+{
+  "_id": "0kpRSYfbzLnRKXRk",
+  "name": "Supporting Papers",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Linguistics 4 ranks",
+    "active": true,
+    "description": "<p><strong>FALSEFACE</strong></p>\n<p><em>The right seal opens more doors than the right face.</em></p>\n<p><strong>Prerequisites</strong> Linguistics 4 ranks</p>\n<p>When you use Establish Cover, you may simultaneously create mundane supporting materials appropriate to the identity, provided you possess reasonable writing materials.</p>\n<p>These can include letters, permits, employment papers, introductions, travel documents, receipts and similar records.</p>\n<p>A creature merely inspecting these documents does not gain any additional opportunity to penetrate your cover. A creature that actively investigates them must overcome your Deception DC or the relevant forgery DC.</p>\n<p>Supporting Papers cannot reproduce magical seals, unknown official information or records that would require access to systems you have never encountered.</p>\n<p><em>Said on Establish Cover's card: you create the identity's supporting documents at the same time.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Falseface",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!0kpRSYfbzLnRKXRk"
+}

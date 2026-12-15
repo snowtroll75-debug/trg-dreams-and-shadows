@@ -1,0 +1,46 @@
+{
+  "_id": "35Kwy2KRWpZz1uqk",
+  "name": "Shadebound",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Occultism 2 ranks, Stealth 2 ranks",
+    "active": true,
+    "description": "<p><strong>ADEPT EXPERT</strong></p>\n<p><em>Your shadow stopped behaving properly some time ago. You have learned not to discourage it.</em></p>\n<p><strong>Prerequisites</strong> Occultism 2 ranks, Stealth 2 ranks</p>\n<p>Your connection to supernatural shadow has changed the relationship between you and the darkness you cast.</p>\n<p>You gain Darkvision. If you already possess Darkvision, you instead gain a Perfect Darkvision.</p>\n<p>You also gain Shadow Projection.</p>\n<p><strong>Progression Requirements</strong> Stealth +10 ranks</p>\n<p><em>Applied automatically: Darkvision; if you already have Darkvision, Perfect Darkvision.</em></p>\n<p><em>Granted: Shadow Projection.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Adept, Expert",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "Shadow Projection",
+    "grantedFeats": "",
+    "progressionRequirements": "Stealth +10 ranks"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!35Kwy2KRWpZz1uqk"
+}

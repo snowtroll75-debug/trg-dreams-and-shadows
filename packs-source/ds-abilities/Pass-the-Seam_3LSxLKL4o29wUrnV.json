@@ -1,0 +1,39 @@
+{
+  "_id": "3LSxLKL4o29wUrnV",
+  "name": "Pass the Seam",
+  "img": "icons/svg/aura.svg",
+  "type": "ability",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>CONCENTRATE FOCUS MOVEMENT</strong></p>\n<p><strong>Action</strong> 2 AP</p>\n<p><strong>Requirements</strong> you are adjacent to the exact location of a Thin Boundary that you have identified.</p>\n<p>You pass through the boundary with your worn and carried equipment.</p>\n<p>For this movement only, the Thin Boundary is treated as though it were Open for you. The boundary itself does not become Open and other creatures cannot follow unless they possess their own means of crossing it.</p>\n<p>When crossing into a Dreamscape in this manner, you use Physical Entry. Consequently, your body and equipment are genuinely present and all damage, expenditure and other consequences are real.</p>\n<p>When crossing a Shadescape Boundary, you physically enter the corresponding Shadescape location.</p>\n<p>Pass the Seam cannot cross a Latent Boundary, does not automatically overcome restrictions placed upon a Conditional Boundary and does not protect you from hazards or instability on the other side.</p>\n<p><em>Use button (2 AP, Focus): adjacent to a Thin Boundary you have identified, you cross it as though it were Open, for you alone (the Boundary's own Teleport, or the GM moves your token). Into a Dreamscape, by Physical Entry. Refused at a Latent Boundary.</em></p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "",
+    "sourceClass": "",
+    "traits": "Concentrate, Focus, Movement"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!3LSxLKL4o29wUrnV"
+}

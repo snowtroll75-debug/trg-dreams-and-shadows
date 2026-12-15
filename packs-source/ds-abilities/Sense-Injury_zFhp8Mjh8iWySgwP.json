@@ -1,0 +1,39 @@
+{
+  "_id": "zFhp8Mjh8iWySgwP",
+  "name": "Sense Injury",
+  "img": "icons/svg/aura.svg",
+  "type": "ability",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>CONCENTRATE MENTAL</strong></p>\n<p><strong>Action</strong> 1 AP</p>\n<p>You focus upon any one studied target within 60 feet. You can determine their current HP value and any conditions that they are currently suffering from.</p>\n<p>Be aware that some conditions such as curses may require a counteract check for you to be able to determine them (GM discretion)</p>\n<p><em>Use button: choose a studied target within 60 feet. Its current HP and conditions are whispered to you (with Deep Diagnosis, the severities). Curses and the like are left to the GM.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "traits": "Concentrate, Mental"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!zFhp8Mjh8iWySgwP"
+}

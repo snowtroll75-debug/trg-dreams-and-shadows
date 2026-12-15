@@ -1,0 +1,45 @@
+{
+  "_id": "dlkd3SIUOt8d72Gp",
+  "name": "Silent Breach",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Thievery 6 ranks",
+    "active": true,
+    "description": "<p><strong>EAVESWALKER MANIPULATE</strong></p>\n<p><em>The best lockpick leaves the owner wondering whether the door was ever locked at all.</em></p>\n<p><strong>Prerequisites</strong> Thievery 6 ranks</p>\n<p>When using Pick a Lock or Disable Device while Hidden, reduce the AP cost of the action by 1, to a minimum of 1 AP.</p>\n<p>Furthermore, when your Silent Ingress Stealth check produces a Success, you leave no immediately obvious evidence of your manipulation, as though you had achieved a Critical result for that portion of Silent Ingress.</p>\n<p>A creature specifically examining the lock or device can still discover evidence of tampering with an appropriate check.</p>\n<p><em>Applied automatically: Pick a Lock and Disable Device cost 1 AP less (minimum 1) while you are Hidden.</em></p>\n<p><em>Silent Ingress's Success counts as its Critical for leaving no evidence.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Eaveswalker, Manipulate",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!dlkd3SIUOt8d72Gp"
+}

@@ -1,0 +1,45 @@
+{
+  "_id": "GxCz4JlJiqZDPsLp",
+  "name": "Stitch the Seam",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Seamwalker, Threshold Lore 10 ranks",
+    "active": true,
+    "description": "<p><strong>CONCENTRATE ETHEREAL SEAMWALKER</strong></p>\n<p><strong>Prerequisites</strong> Seamwalker, Threshold Lore 10 ranks</p>\n<p><strong>Action</strong> 1 minute</p>\n<p><strong>Requirements</strong> You are adjacent to an identified supernatural boundary.</p>\n<p>Attempt a Threshold Lore check against the boundary's DC.</p>\n<p>Choose to reinforce or loosen the boundary before rolling.</p>\n<p><strong>Critical</strong> Shift the boundary one state in the chosen direction for 1 hour.</p>\n<p><strong>Success</strong> Shift the boundary one state in the chosen direction for 10 minutes.</p>\n<p><strong>Partial</strong> The boundary does not change state but becomes Stable if reinforcing it or Unstable if loosening it for 1 minute.</p>\n<p><strong>Failure</strong> Nothing changes.</p>\n<p><strong>Fumble</strong> The boundary reacts unpredictably; the GM may make it Unstable or produce a brief planar disturbance.</p>\n<p>Reinforcing moves Breached -\\> Open -\\> Thin -\\> Latent.</p>\n<p>Loosening moves Latent -\\> Thin -\\> Open -\\> Breached.</p>\n<p>You cannot use Stitch the Seam upon a boundary whose underlying effect explicitly says its state cannot be altered, and changing a Breached boundary does not automatically repair physical destruction surrounding it.</p>\n<p><em>Use button (1 minute) adjacent to a marked Boundary: choose reinforce or loosen, then Threshold Lore against its DC. The Boundary's marked state moves one step for 1 hour (Critical) or 10 minutes (Success), or its stability changes for 1 minute (Partial); it reverts when the time is up. A Fumble is the GM's.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Concentrate, Ethereal, Seamwalker",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!GxCz4JlJiqZDPsLp"
+}

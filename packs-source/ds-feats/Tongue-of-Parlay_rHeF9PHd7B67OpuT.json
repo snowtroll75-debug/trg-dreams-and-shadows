@@ -1,0 +1,66 @@
+{
+  "_id": "rHeF9PHd7B67OpuT",
+  "name": "Tongue of Parlay",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Diplomacy 4 ranks",
+    "active": true,
+    "description": "<p><strong>LANGUAGE-MASTER</strong></p>\n<p><em>Speak to people in the shape of their own words, and doors open.</em></p>\n<p><strong>Prerequisites</strong> Diplomacy 4 ranks</p>\n<p>When conversing in a creature’s native language/dialect, gain +2 to Diplomacy checks to Make an Impression or Request (GM adjudicates dialect availability).</p>\n<p>Environmental penalties to social checks from noise, distance, or a crowd are reduced by 2 while you are actively interpreting or code-switching for the group.</p>\n<p><em>Applied automatically: +2 tick-box rows to Diplomacy to Make an Impression or Request when you converse in the creature's native language or dialect. Environmental social penalties reduced by 2 while you interpret: by hand.</em></p>\n<p><em>Built with Block 7 for Delay Conflict (Graham's Q1); the book prints its prerequisite as \"Tongue of Parley\".</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Language Master",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Tongue of Parlay",
+          "scope": "Diplomacy to Make an Impression or Request, in the creature's native language or dialect",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "subjects": [
+              "diplomacy"
+            ]
+          },
+          "value": 2,
+          "type": "circumstance"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!rHeF9PHd7B67OpuT"
+}

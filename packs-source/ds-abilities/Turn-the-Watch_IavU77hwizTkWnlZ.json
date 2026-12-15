@@ -1,0 +1,39 @@
+{
+  "_id": "IavU77hwizTkWnlZ",
+  "name": "Turn the Watch",
+  "img": "icons/svg/aura.svg",
+  "type": "ability",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>CONCENTRATE SECRET</strong></p>\n<p><strong>Action</strong> 2 AP</p>\n<p><strong>Requirements</strong> you have identified a creature following or covertly observing you.</p>\n<p>Make a Deception check against the observer's Perception DC. You use changes of pace, false destinations, staged conversations, deliberate hesitation and misleading behaviour to make the watcher draw the wrong conclusion.</p>\n<p><strong>Critical</strong> You may either lose the observer entirely where circumstances make this physically possible or feed them a convincing false conclusion about where you are going or what you are doing.</p>\n<p><strong>Success</strong> The observer temporarily loses your genuine intentions. You gain a +2-circumstance bonus to Stealth and Deception checks against that observer for 10 minutes.</p>\n<p><strong>Partial</strong> The observer becomes uncertain. You gain a +2-circumstance bonus to your next Stealth or Deception check against them.</p>\n<p><strong>Failure</strong> Your behaviour does not mislead them.</p>\n<p><strong>Fumble</strong> The observer realises you have detected their surveillance.</p>\n<p><em>Use it from your sheet's actions (Deception against the observer's Perception DC). A Success creates +2 circumstance to Stealth and Deception against that observer for 10 minutes; a Partial, +2 on your next such check.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "traits": "Concentrate, Secret"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!IavU77hwizTkWnlZ"
+}

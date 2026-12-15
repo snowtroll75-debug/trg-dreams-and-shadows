@@ -1,0 +1,39 @@
+{
+  "_id": "nbXNZlHTylPOwvsM",
+  "name": "Dreamguard",
+  "img": "icons/svg/aura.svg",
+  "type": "ability",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>DREAM FOCUS MENTAL</strong></p>\n<p><strong>Action</strong> R; <strong>Trigger</strong> a creature affected by your Dream Vigil and within the same Dreamscape would be reduced to 0 Dream HP and suffer Dream Defeat.</p>\n<p>You seize the collapsing dream form and hold its consciousness within the Dreamscape.</p>\n<p>The triggering creature remains at 1 Dream HP instead of suffering Dream Defeat.</p>\n<p>You immediately take mental damage equal to the Dreamscape's Level. If you are present through Mental or Projected Entry, this damage is applied to your Dream HP.</p>\n<p>Dreamguard cannot prevent an effect that explicitly kills the waking creature through its dream.</p>\n<p><em>Offered as a reaction (Focus) when a creature under your Dream Vigil, in the same Dreamscape, would reach 0 Dream HP: it stays at 1 Dream HP, and you take mental damage equal to the Dreamscape's Level (to your Dream HP if you are there by Mental or Projected Entry).</em></p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "",
+    "sourceClass": "",
+    "traits": "Dream, Focus, Mental"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!nbXNZlHTylPOwvsM"
+}

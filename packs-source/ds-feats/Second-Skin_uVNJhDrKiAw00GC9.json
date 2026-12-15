@@ -1,0 +1,66 @@
+{
+  "_id": "uVNJhDrKiAw00GC9",
+  "name": "Second Skin",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Deception 6 ranks",
+    "active": true,
+    "description": "<p><strong>FALSEFACE</strong></p>\n<p><strong>Prerequisites</strong> Deception 6 ranks</p>\n<p>Once you have successfully created an identity with Establish Cover, you become exceptionally practised at assuming it.</p>\n<p>You can create the ordinary physical Disguise associated with that identity in 1 minute rather than the normal time.</p>\n<p>Furthermore, you gain a +2-circumstance bonus to Deception checks made to reproduce that identity's established voice, mannerisms, posture and habitual behaviour.</p>\n<p>Second Skin does not allow you to imitate another specific creature unless your disguise rules would normally permit it.</p>\n<p><em>Said on Disguise's card for an identity you established: it takes 1 minute.</em></p>\n<p><em>Applied: a +2 circumstance tick-box row on Deception to reproduce that identity's voice, mannerisms and habits.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Falseface",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Second Skin",
+          "scope": "Deception to reproduce an identity you established with Establish Cover",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "subjects": [
+              "deception"
+            ]
+          },
+          "value": 2,
+          "type": "circumstance"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!uVNJhDrKiAw00GC9"
+}

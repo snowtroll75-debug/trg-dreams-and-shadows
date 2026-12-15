@@ -1,0 +1,45 @@
+{
+  "_id": "RswzjWMZvCgQ1ybs",
+  "name": "Reverse Surveillance",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Counterwatcher, Stealth 8 ranks",
+    "active": true,
+    "description": "<p><strong>COUNTERWATCHER</strong></p>\n<p><em>The easiest person to follow is the one who thinks they are following you.</em></p>\n<p><strong>Prerequisites</strong> Counterwatcher, Stealth 8 ranks</p>\n<p>After successfully identifying an observer using Check the Tail, you may deliberately allow their surveillance to continue while covertly studying them.</p>\n<p>You gain a +2-circumstance bonus to Perception, Sense Motive and Stealth checks made specifically to follow, observe or identify that creature without revealing that you have detected them.</p>\n<p>If you successfully follow the observer back to a meeting, handler, safehouse or similar destination, you gain a +2-circumstance bonus to your first Recall Knowledge, Search or Sense Motive check concerning what you discover there.</p>\n<p>The benefit ends if the observer becomes aware that you have identified them.</p>\n<p><em>Use button after Check the Tail identifies an observer: +2 circumstance tick-box rows on Perception, Sense Motive and Stealth to follow or observe it unnoticed, and +2 on your first check at its destination. You end it when it notices you.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Counterwatcher",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!RswzjWMZvCgQ1ybs"
+}

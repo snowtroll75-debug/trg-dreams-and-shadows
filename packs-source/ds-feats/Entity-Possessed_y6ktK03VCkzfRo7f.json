@@ -1,0 +1,51 @@
+{
+  "_id": "y6ktK03VCkzfRo7f",
+  "name": "Entity Possessed",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Planes 2 ranks",
+    "active": true,
+    "description": "<p><em>You have become a vessel for a powerful entity.</em></p>\n<p><strong>Prerequisites</strong> Planes 2 ranks,</p>\n<p>You are bound to an entity of significant power, which grants you access to abilities beyond the ken of normal beings. You gain Prescience as an innate ethereal spell with the focus trait. Furthermore, your conviction points and conviction point maximum are increased by +1. Finally, you gain the Entity Control ability.</p>\n<p><strong>Progression Requirements</strong> None, you may freely take another Archetype feat.</p>\n<p><em>Granted: Prescience as an innate Ethereal spell with the Focus trait, and Entity Control.</em></p>\n<p><em>Applied automatically: +1 Conviction maximum and a point when taken.</em></p>\n<p><em>This archetype does not use an archetype feat pick (\"you may freely take another Archetype feat\"): the sheet counts one extra archetype pick while you own it.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "Prescience",
+    "grantedAbilities": "Entity Control",
+    "grantedFeats": "",
+    "progressionRequirements": "None, you may freely take another Archetype feat."
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "convictionPool": 1,
+      "grantInnate": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!y6ktK03VCkzfRo7f"
+}

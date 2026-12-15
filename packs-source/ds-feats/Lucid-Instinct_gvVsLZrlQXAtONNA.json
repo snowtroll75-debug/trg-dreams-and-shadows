@@ -1,0 +1,45 @@
+{
+  "_id": "gvVsLZrlQXAtONNA",
+  "name": "Lucid Instinct",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Mental Focus 2 ranks",
+    "active": true,
+    "description": "<p><strong>ADEPT DREAM EXPERT</strong></p>\n<p><em>Something is wrong with the world around you, and you have learned to notice before the dream explains it away.</em></p>\n<p><strong>Prerequisites</strong> Mental Focus 2 ranks</p>\n<p>The first time you enter a supernatural Dreamscape and are not already Lucid, you may immediately attempt Test the Dream as a 0 AP action.</p>\n<p>You gain a +2-circumstance bonus to this initial check.</p>\n<p>You can benefit from Lucid Instinct only once each time you enter a Dreamscape.</p>\n<p><em>Applied automatically: when you first enter a Dreamscape and are not Lucid, Test the Dream is offered at once for 0 AP with +2. Once per entry.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Adept, Dream, Expert",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!gvVsLZrlQXAtONNA"
+}

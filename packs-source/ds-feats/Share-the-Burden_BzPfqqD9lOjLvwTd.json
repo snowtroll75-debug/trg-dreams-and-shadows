@@ -1,0 +1,45 @@
+{
+  "_id": "BzPfqqD9lOjLvwTd",
+  "name": "Share the Burden",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BSB +4",
+    "active": true,
+    "description": "<p><strong>ETHEREAL FOCUS HEALING LAY-HEALER</strong></p>\n<p><em>Their pain becomes yours before either body understands what happened.</em></p>\n<p><strong>Prerequisites</strong> BSB +4</p>\n<p><strong>Action</strong> R; <strong>Trigger</strong> a willing creature within 30 feet takes damage.</p>\n<p>After all DR, Resistance and other reductions have been applied, choose an amount of the remaining damage up to your level.</p>\n<p>The triggering creature suffers that much less damage, and you suffer the transferred amount instead.</p>\n<p>Transferred damage retains its original damage type but cannot itself be reduced, redirected or transferred again.</p>\n<p><em>Offered as a reaction (Focus) when a willing creature within 30 feet takes damage, after its reductions: choose how much, up to your level, you take instead, of the same type and not reducible.</em></p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Ethereal, Focus, Healing, Lay Healer",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!BzPfqqD9lOjLvwTd"
+}

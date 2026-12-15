@@ -1,0 +1,46 @@
+{
+  "_id": "fEJ4I5TfiRdIhrmp",
+  "name": "Knife Fighter",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Stealth 2 ranks, proficient with knives",
+    "active": true,
+    "description": "<p><strong>EXPERT</strong></p>\n<p><em>In the back alleys of the city, your shadowy figure emerges from the darkness, wielding a gleaming knife with graceful ease.</em></p>\n<p><strong>Prerequisites</strong> Stealth 2 ranks, proficient with knives</p>\n<p>You gain a +1-class bonus to all attack rolls using any kind of weapon from the knife group. Furthermore, you are always considered armed if you have a knife upon your person and can draw a knife as a 0 AP action. Finally, you inflict 2 points of precision damage on a successful strike with a knife.</p>\n<p><strong>Progression Requirements</strong> Stealth +10 ranks</p>\n<p><em>Applied automatically to Strikes with a weapon of the knife group: +1 class bonus to the attack and 2 precision damage on a hit.</em></p>\n<p><em>By hand: you count as armed while you carry a knife, and drawing a knife costs 0 AP (Graham's Q7: a note).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Expert",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": "",
+    "progressionRequirements": "Stealth +10 ranks"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!fEJ4I5TfiRdIhrmp"
+}

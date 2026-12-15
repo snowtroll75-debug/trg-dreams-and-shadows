@@ -1,0 +1,45 @@
+{
+  "_id": "PxHGaYAx1Igwr9r6",
+  "name": "Fallback Identity",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Deception 10 ranks",
+    "active": true,
+    "description": "<p><strong>FALSEFACE FOCUS</strong></p>\n<p><em>When the mask falls away, there should always be another beneath it.</em></p>\n<p><strong>Prerequisites</strong> Deception 10 ranks</p>\n<p><strong>Action</strong> R; <strong>Trigger</strong> a creature definitively discovers that your current cover identity is false.</p>\n<p>During Daily Preparation, choose one established cover identity as your fallback identity. Rather than reveal your true identity, you immediately present evidence, mannerisms or an explanation consistent with your fallback identity.</p>\n<p>The triggering creature learns that the first identity was false but does not automatically learn your true identity or recognise the fallback identity as another deception.</p>\n<p>Any attempt to expose the fallback identity must be resolved normally.</p>\n<p>Fallback Identity becomes expended when used and is restored through Refocus.</p>\n<p><em>Asked at daily preparation: name your fallback identity. Use button (reaction, Focus) when a creature uncovers your cover: the card says what it learns and what it does not.</em></p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Falseface, Focus",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!PxHGaYAx1Igwr9r6"
+}

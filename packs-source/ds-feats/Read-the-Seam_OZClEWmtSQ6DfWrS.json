@@ -1,0 +1,45 @@
+{
+  "_id": "OZClEWmtSQ6DfWrS",
+  "name": "Read the Seam",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Seamwalker, Threshold Lore 4 ranks",
+    "active": true,
+    "description": "<p><strong>SEAMWALKER</strong></p>\n<p><strong>Prerequisites</strong> Seamwalker, Threshold Lore 4 ranks</p>\n<p>Your Threshold Sense becomes more precise.</p>\n<p>By concentrating for 1 AP upon a boundary detected by Threshold Sense, you learn:</p>\n<p>- its exact location;</p>\n<p>- whether it is Latent, Thin, Open or Breached;</p>\n<p>- whether it is Stable or Unstable;</p>\n<p>- whether passage appears one-way, two-way or conditional.</p>\n<p>Read the Seam does not reveal the precise nature of an unknown condition required to cross a Conditional Boundary, although it tells you that such a condition exists.</p>\n<p><em>Use button (1 AP) on a Boundary your Threshold Sense found: its exact location, state (Latent, Thin, Open or Breached), stability and direction are whispered to you from the GM's marking. A Conditional Boundary's condition is named as existing, not described.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Seamwalker",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!OZClEWmtSQ6DfWrS"
+}

@@ -1,0 +1,46 @@
+{
+  "_id": "n9LJ9A6s6jNcDmK0",
+  "name": "Counterwatcher",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Perception 2 ranks, Sense Motive 2 ranks, Stealth 2 ranks",
+    "active": true,
+    "description": "<p><strong>EXPERT</strong></p>\n<p><em>Most people watch the person they are following. You watch everyone who is watching you.</em></p>\n<p><strong>Prerequisites</strong> Perception 2 ranks, Sense Motive 2 ranks, Stealth 2 ranks</p>\n<p>You are trained in counter-surveillance, false routes and the small behavioural errors that betray covert observation.</p>\n<p>You gain the Check the Tail and Turn the Watch abilities.</p>\n<p><strong>Progression Requirements</strong> Stealth +10 ranks</p>\n<p><em>Granted: Check the Tail and Turn the Watch, as actions on your sheet with the book's five results.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Expert",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "Check the Tail, Turn the Watch",
+    "grantedFeats": "",
+    "progressionRequirements": "Stealth +10 ranks"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!n9LJ9A6s6jNcDmK0"
+}

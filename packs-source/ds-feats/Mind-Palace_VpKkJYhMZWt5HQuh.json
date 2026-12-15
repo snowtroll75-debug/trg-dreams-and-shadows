@@ -1,0 +1,45 @@
+{
+  "_id": "VpKkJYhMZWt5HQuh",
+  "name": "Mind Palace",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>CONCENTRATE FOCUS MENTAL SLEUTH</strong></p>\n<p><em>You do not merely remember evidence. You reconstruct it.</em></p>\n<p><strong>Action</strong> 1 minute</p>\n<p><strong>Requirements</strong> you are considering your Active Case.</p>\n<p>You withdraw into an ordered psychic reconstruction of evidence you have personally observed.</p>\n<p>Make an Investigation Lore check against the Level DC of the principal creature, location or effect involved in the investigation, or another DC determined by the GM.</p>\n<p><strong>Critical</strong> You may ask the GM two factual questions concerning evidence you have already encountered.</p>\n<p><strong>Success</strong> You may ask one such question.</p>\n<p><strong>Partial</strong> The GM identifies one meaningful connection, contradiction or overlooked detail among the evidence you have gathered.</p>\n<p><strong>Failure</strong> Your reconstruction produces nothing new.</p>\n<p><strong>Fumble</strong> You overemphasise an irrelevant connection. The GM may provide a plausible but incorrect interpretation.</p>\n<p>Answers from Mind Palace must be logically derivable from evidence your character has actually encountered. It cannot reveal an unseen murderer, invent a missing clue or provide knowledge your character could not reasonably reconstruct.</p>\n<p><em>Use button (1 minute, Focus) while you have an Active Case: Investigation Lore against the DC the GM sets. The card tells the GM what to answer (two questions, one, a connection, nothing, or a misleading one).</em></p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Concentrate, Focus, Mental, Sleuth",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!VpKkJYhMZWt5HQuh"
+}

@@ -1,0 +1,45 @@
+{
+  "_id": "UdLMA3pLHiQDpGjQ",
+  "name": "Shared Reins",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Entity Possessed, Mental Focus 8 ranks",
+    "active": true,
+    "description": "<p><strong>ENTITY-POSSESSED FOCUS MENTAL</strong></p>\n<p><em>Possession is considerably easier once both occupants agree where the body is going.</em></p>\n<p><strong>Prerequisites</strong> Entity Possessed, Mental Focus 8 ranks</p>\n<p>While Entity Control is active, you remain conscious of the entity's actions.</p>\n<p>At the beginning of your turn while the entity controls you, you may attempt a Will saving throw against your Level DC.</p>\n<p><strong>Critical</strong> You control your actions normally for that turn.</p>\n<p><strong>Success</strong> You determine how 1 AP is spent during that turn; the entity determines the remainder.</p>\n<p><strong>Partial</strong> You may communicate one clear preference to the entity. It is not compelled to obey.</p>\n<p><strong>Failure</strong> The entity retains complete control.</p>\n<p><strong>Fumble</strong> The entity suppresses your interference; you cannot attempt Shared Reins again until the beginning of your following turn.</p>\n<p>This does not shorten Entity Control or remove the entity's own motivations.</p>\n<p><em>Offered at the start of each of your turns while Entity Control lasts: a Will save against your Level DC, with the book's results on the card.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Entity Possessed, Focus, Mental",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!UdLMA3pLHiQDpGjQ"
+}

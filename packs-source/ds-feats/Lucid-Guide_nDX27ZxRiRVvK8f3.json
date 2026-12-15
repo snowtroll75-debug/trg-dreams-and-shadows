@@ -1,0 +1,45 @@
+{
+  "_id": "nDX27ZxRiRVvK8f3",
+  "name": "Lucid Guide",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Dreamwalker, Mental Focus 4 ranks",
+    "active": true,
+    "description": "<p><strong>DREAM DREAMWALKER MENTAL</strong></p>\n<p><em>Once you recognise the dream, you can teach another mind where to look.</em></p>\n<p><strong>Prerequisites</strong> Dreamwalker, Mental Focus 4 ranks</p>\n<p><strong>Action</strong> 1 AP</p>\n<p><strong>Target</strong> One willing creature within the same Dreamscape</p>\n<p>The target may immediately attempt Test the Dream as a 0 AP action.</p>\n<p>It gains a +2-circumstance bonus to this check.</p>\n<p>If the target has already attempted Test the Dream and would normally be unable to attempt it again because of a Fumble, Lucid Guide allows this one additional attempt.</p>\n<p>You cannot use Lucid Guide on the same creature again during the same Dreamscape unless it first ceases to be Lucid.</p>\n<p><em>Use button (1 AP): choose a willing creature in your Dreamscape that is not Lucid. It attempts Test the Dream at once for 0 AP with +2, even after a Fumble. Once per Dreamscape for each creature, until it stops being Lucid.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Dream, Dreamwalker, Mental",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!nDX27ZxRiRVvK8f3"
+}

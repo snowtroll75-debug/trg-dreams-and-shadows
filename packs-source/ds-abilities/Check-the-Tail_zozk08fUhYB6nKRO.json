@@ -1,0 +1,39 @@
+{
+  "_id": "zozk08fUhYB6nKRO",
+  "name": "Check the Tail",
+  "img": "icons/svg/aura.svg",
+  "type": "ability",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>CONCENTRATE SECRET</strong></p>\n<p><strong>Action</strong> 1 minute</p>\n<p><strong>Requirements</strong> you are moving through or observing an area in which a pursuer could plausibly conceal themselves.</p>\n<p>Make a Perception or Sense Motive check against the Stealth DC of any creature deliberately following or covertly observing you.</p>\n<p><strong>Critical</strong> You identify that you are being watched, identify the observer or pursuer, and determine whether they appear to be acting alone.</p>\n<p><strong>Success</strong> You determine that you are being watched and identify the general position or method of the observer.</p>\n<p><strong>Partial</strong> You recognise signs of surveillance but cannot identify its source.</p>\n<p><strong>Failure</strong> You notice nothing reliable.</p>\n<p><strong>Fumble</strong> You identify an innocent creature or harmless coincidence as suspicious.</p>\n<p><em>Use it from your sheet's actions (Perception or Sense Motive, Secret: the GM rolls), against the Stealth DC of a creature following or watching you; the card gives the book's result.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "traits": "Concentrate, Secret"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!zozk08fUhYB6nKRO"
+}

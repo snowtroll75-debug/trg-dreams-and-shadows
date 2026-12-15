@@ -1,0 +1,45 @@
+{
+  "_id": "wuypPs5Fs2f5uUMz",
+  "name": "Rooftop Runner",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Climbing 4 ranks",
+    "active": true,
+    "description": "<p><strong>EAVESWALKER MOVEMENT</strong></p>\n<p><strong>Prerequisites</strong> Climbing 4 ranks</p>\n<p>Your Climb Speed increases from half your land Speed to your full land Speed.</p>\n<p>Furthermore, ordinary roofs, gutters, ledges, drainpipes and similar urban climbing surfaces do not count as difficult terrain for you when using your Climb Speed.</p>\n<p>This does not allow movement across surfaces incapable of supporting you.</p>\n<p><em>Applied automatically: your Climb Speed equals your land Speed. Ordinary urban climbing surfaces are not difficult terrain for you (a note: you move the token).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Eaveswalker, Movement",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!wuypPs5Fs2f5uUMz"
+}

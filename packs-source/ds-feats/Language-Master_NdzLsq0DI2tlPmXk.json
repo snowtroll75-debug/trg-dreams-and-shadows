@@ -1,0 +1,46 @@
+{
+  "_id": "NdzLsq0DI2tlPmXk",
+  "name": "Language Master",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Linguistics 2 ranks, Int +3",
+    "active": true,
+    "description": "<p><em>You’re a lexicographer, codebreaker, and conversational chameleon—words are your tools and your weapons.</em></p>\n<p><strong>Prerequisites</strong> Linguistics 2 ranks, Int 3+</p>\n<p>You gain a +2-class bonus to Linguistics and learn two additional languages. Furthermore, your Decipher Writing time is halved (minimum 1 round for short inscriptions). If the text is in an unfamiliar language, reduce any GM-applied penalty to the DC by 2. Finally, you may use the Bridge Tongue (Linguistics) action (see below).</p>\n<p><strong>Progression Requirements</strong> Linguistics +10 ranks</p>\n<p><em>This revision replaces the Core Rulebook's Language Master while Dreams & Shadows is active (Graham, 11 December 2026): the core's copy is hidden from the feat pickers. A copy a character already owns stays; the GM may swap it.</em></p>\n<p><em>Applied automatically: +2 class bonus to Linguistics.</em></p>\n<p><em>By hand: the two additional languages (add them on the sheet); Decipher Writing time halved (minimum 1 round), and the GM's unfamiliar-language penalty reduced by 2.</em></p>\n<p><em>Granted: Bridge Tongue.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "Bridge Tongue",
+    "grantedFeats": "",
+    "progressionRequirements": "Linguistics +10 ranks"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!NdzLsq0DI2tlPmXk"
+}

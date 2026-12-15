@@ -1,0 +1,39 @@
+{
+  "_id": "SB4wXMKfSAtBd5ks",
+  "name": "Dreamwalk",
+  "img": "icons/svg/aura.svg",
+  "type": "ability",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>CONCENTRATE DREAM ETHEREAL MENTAL</strong></p>\n<p><strong>Action</strong> 10 minutes</p>\n<p><strong>Requirements</strong> you are touching a willing sleeping creature.</p>\n<p>You enter the creature's current dream using Projected Entry. Your physical body remains behind and is subject to the normal rules for Projected Entry and interruption.</p>\n<p>If the creature is already within a supernatural Dreamscape, you enter that Dreamscape. If it is experiencing an ordinary dream, your intrusion makes the dream supernatural for the duration and creates a Personal Dreamscape anchored to the sleeping creature.</p>\n<p>You become Lucid immediately upon entering through Dreamwalk. The sleeping creature does not automatically become Lucid.</p>\n<p>Dreamwalk does not grant you Dream Authority over another creature's dream and does not allow you to read memories, thoughts or information that the Dreamscape does not actually manifest.</p>\n<p>The connection ends immediately if the sleeping creature wakes, you successfully Wake Yourself, your projection is interrupted or you voluntarily end Dreamwalk.</p>\n<p><em>Use button: choose the touched, willing, sleeping creature. If it is in a Dreamscape you enter it by Projected Entry, Lucid; otherwise the GM is asked to open a Personal Dreamscape anchored to it (the Dreamscape panel), and you enter it when it opens. No Dream Authority is given. The connection's ending is the Dreamscape's own (the sleeper waking, Wake Yourself, interruption).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "traits": "Concentrate, Dream, Ethereal, Mental"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!SB4wXMKfSAtBd5ks"
+}

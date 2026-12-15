@@ -1,0 +1,39 @@
+{
+  "_id": "obbwg4qSf8JZXuvp",
+  "name": "Dream Vigil",
+  "img": "icons/svg/aura.svg",
+  "type": "ability",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>CONCENTRATE DREAM ETHEREAL</strong></p>\n<p><strong>Action</strong> 10 minutes</p>\n<p><strong>Target</strong> one touched, willing creature</p>\n<p>You establish a psychic ward around the target. The ward lasts until your next Daily Preparation or until you use Dream Vigil upon another creature.</p>\n<p>If the warded creature enters or is drawn into a supernatural Dreamscape while sleeping within 60 feet of you, you immediately become aware that its dream has become supernatural.</p>\n<p>You may choose to follow it.</p>\n<p>If you are asleep, you enter the same Dreamscape through Mental Entry. If you are awake, you enter through Projected Entry. You become Lucid upon entering in this manner.</p>\n<p>Dream Vigil does not reveal why the Dreamscape formed, grant Dream Authority or allow access to memories that are not actually manifested within the Dreamscape.</p>\n<p><em>Use button (10 minutes): ward one touched, willing creature (Widened Vigil: up to your Class Bonus, minimum two) until your next daily preparation or a new Vigil.</em></p>\n<p><em>When a warded creature enters a Dreamscape within 60 feet (120 with Widened Vigil), you get a card with a Follow button: Mental Entry if you are asleep, Projected if awake, Lucid either way.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "traits": "Concentrate, Dream, Ethereal"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!obbwg4qSf8JZXuvp"
+}

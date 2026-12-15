@@ -1,0 +1,45 @@
+{
+  "_id": "CovOniq3l8BFjkCp",
+  "name": "Memory-Slip Touch",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BSB +6, Deception or Stealth 4 ranks",
+    "active": true,
+    "description": "<p><strong>ETHEREAL FOCUS MENTAL MINDWEAVER NIGHTBLADE</strong></p>\n<p><em>For a moment their eyes lose focus. When they return, you are no longer part of the story they remember.</em></p>\n<p><strong>Prerequisites</strong> BSB +6, Deception or Stealth 4 ranks</p>\n<p><strong>Action</strong> 1 AP</p>\n<p><strong>Requirements</strong> The target has not taken damage from you during the previous minute.</p>\n<p><strong>Target</strong> One creature within reach</p>\n<p>You briefly touch a creature and blur its immediate memory of your presence.</p>\n<p>If the target is unwilling, you must first successfully touch it with an unarmed attack against its DB. This attack deals no damage.</p>\n<p>The target then attempts a Will saving throw against your Spell Save DC.</p>\n<p><strong>Critical</strong> The target is unaffected and recognises that you attempted to influence its mind.</p>\n<p><strong>Success</strong> The target is unaffected.</p>\n<p><strong>Partial</strong> Its memory becomes uncertain. It takes a -2-circumstance penalty to Perception and Sense Motive checks made specifically to locate, recognise or remember your actions until the end of its next turn.</p>\n<p><strong>Failure</strong> The creature forgets seeing, hearing or directly interacting with you from the beginning of your previous turn until the moment of the touch.</p>\n<p><strong>Fumble</strong> As Failure, but the forgotten period extends to approximately 1 minute.</p>\n<p>Memory-Slip Touch changes only the creature's memory of your presence. It does not undo actions, restore stolen items, heal damage, erase another person's presence or make the target forget information unrelated to you.</p>\n<p>The creature can still notice evidence that something occurred. A guard might discover an open door or missing key, for example, without remembering seeing you open or take it.</p>\n<p><em>Use button (1 AP, Focus) on a creature in reach that you have not damaged in the last minute: if unwilling, an unarmed touch against its DB (no damage); then a Will save against your Spell DC. A Partial gives it −2 circumstance to Perception and Sense Motive to locate or remember you until the end of its next turn; a Failure or Fumble, the card says what it forgets.</em></p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Ethereal, Focus, Mental, Mindweaver, Nightblade",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!CovOniq3l8BFjkCp"
+}

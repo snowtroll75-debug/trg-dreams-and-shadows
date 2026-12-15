@@ -1,0 +1,46 @@
+{
+  "_id": "K2uZWsdxCEyGDPtH",
+  "name": "Shadow Ethereal",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Ethereal Caster, Stealth 2 ranks, Occultism 2 ranks, Cha +2, Non-Nightblade",
+    "active": true,
+    "description": "<p><strong>EXPERT</strong></p>\n<p><em>You have learned to place a fragment of your Ethereal power into your own shadow and draw upon it when the light grows thin.</em></p>\n<p><strong>Prerequisites</strong> Ethereal Caster, Stealth 2 ranks, Occultism 2 ranks, Cha +2, Non-Nightblade</p>\n<p>You gain Shadow Bond. During your daily preparation, you bind a fragment of Ethereal power into your shadow. Your bonded shadow functions as a +1 Spell Adder that can be used only to cast Ethereal spells.</p>\n<p>When your shadow is clearly visible on a surface, or when you are standing in Dim Light or Darkness, you gain a +1-circumstance bonus to Spellcraft checks made to cast Ethereal spells.</p>\n<p>You may select either Occultism or Stealth as a class skill. Finally, you may also learn feats which are available only to the Nightblade (Adept/Expert) class.</p>\n<p><strong>Progression Requirements</strong> Stealth +10 ranks</p>\n<p><em>Named Shadow Ethereal (Graham, 11 December 2026; printed \"Shadow Initiate\").</em></p>\n<p><em>Granted: Shadow Bond (the Nightblade's ability): the +1 Spell Adder for Ethereal spells and the +1 circumstance to Spellcraft in Dim Light or Darkness, or with your shadow visible.</em></p>\n<p><em>Asked when taken: Occultism or Stealth as a class skill.</em></p>\n<p><em>Applied automatically: you may take Nightblade (Adept/Expert) class feats.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Expert",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "Shadow Bond",
+    "grantedFeats": "",
+    "progressionRequirements": "Stealth +10 ranks"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!K2uZWsdxCEyGDPtH"
+}

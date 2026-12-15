@@ -1,0 +1,45 @@
+{
+  "_id": "DWemGmJrWTFgfrfb",
+  "name": "Deep Diagnosis",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Mental Focus 4 ranks",
+    "active": true,
+    "description": "<p><strong>LAY-HEALER MENTAL</strong></p>\n<p><strong>Prerequisites</strong> Mental Focus 4 ranks</p>\n<p>When you use Sense Injury, you additionally determine the severity of each condition you detect.</p>\n<p>By concentrating upon the same creature for 1 minute, you may determine the exact severity and value of each condition.</p>\n<p><em>Sense Injury also gives each condition's severity; its card offers \"Concentrate for 1 minute\" for the exact values.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Lay Healer, Mental",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!DWemGmJrWTFgfrfb"
+}

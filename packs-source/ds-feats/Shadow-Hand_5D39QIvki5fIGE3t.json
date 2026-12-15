@@ -1,0 +1,45 @@
+{
+  "_id": "5D39QIvki5fIGE3t",
+  "name": "Shadow Hand",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Shadebound, Occultism 6 ranks",
+    "active": true,
+    "description": "<p><strong>ETHEREAL SHADEBOUND SHADOW</strong></p>\n<p><em>Your shadow has learned that some objects cast shadows because they expect to be touched.</em></p>\n<p><strong>Prerequisites</strong> Shadebound, Occultism 6 ranks</p>\n<p>While using Shadow Projection, your Detached Shadow can manipulate unattended objects weighing no more than 1 Bulk.</p>\n<p>You spend your own AP to perform the relevant Interact actions through the shadow.</p>\n<p>The shadow may open an unlocked door, turn a handle, move a small object, extinguish a candle, pull a simple lever or perform comparable manipulation.</p>\n<p>It still cannot:</p>\n<p>- attack or directly damage a creature;</p>\n<p>- Pick a Lock or Disable Device;</p>\n<p>- manipulate an attended object;</p>\n<p>- activate a magical item;</p>\n<p>- provide line of effect for your spells or attacks.</p>\n<p>A Shadow Hand can trigger a physical trap if its manipulation would logically do so.</p>\n<p><em>Said on the Detached Shadow's card: it may Interact with unattended objects of 1 Bulk or less, with your AP; never attack, Pick a Lock or Disable Device, touch an attended or magical item, or give line of effect.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Ethereal, Shadebound, Shadow",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!5D39QIvki5fIGE3t"
+}

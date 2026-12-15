@@ -1,0 +1,46 @@
+{
+  "_id": "JkKofRup7WBHNdn0",
+  "name": "Falseface",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Deception 2 ranks, Culture 2 ranks",
+    "active": true,
+    "description": "<p><strong>EXPERT</strong></p>\n<p><em>The first lie is the name. Everything after that is biography.</em></p>\n<p><strong>Prerequisites</strong> Deception 2 ranks, Culture 2 ranks</p>\n<p>You do not merely disguise yourself. You construct people who appear to have existed before you arrived.</p>\n<p>When you use Establish Cover, the action requires 10 minutes rather than 1 hour.</p>\n<p>You may also perform any ordinary Disguise required by that identity during the same 10-minute period. Resolve Establish Cover and Disguise separately; success at one does not guarantee success at the other.</p>\n<p>You also gain Never Break Character.</p>\n<p><strong>Progression Requirements</strong> Linguistics +10 ranks</p>\n<p><em>Said on Establish Cover's card: it takes 10 minutes rather than 1 hour, and you may Disguise in the same 10 minutes (each resolved separately).</em></p>\n<p><em>Granted: Never Break Character.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Expert",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "Never Break Character",
+    "grantedFeats": "",
+    "progressionRequirements": "Linguistics +10 ranks"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!JkKofRup7WBHNdn0"
+}

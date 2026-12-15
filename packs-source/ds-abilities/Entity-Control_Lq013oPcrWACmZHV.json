@@ -1,0 +1,39 @@
+{
+  "_id": "Lq013oPcrWACmZHV",
+  "name": "Entity Control",
+  "img": "icons/svg/aura.svg",
+  "type": "ability",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>Your entity assumes control of you when you are at your most vulnerable.</p>\n<p><strong>Action</strong> Free; <strong>Trigger</strong> you gain the dying condition but are not killed outright.</p>\n<p>Your entity immediately grants you temporary HP equal to your level x5 and prevents you from gaining the dying condition. Whilst being controlled by the entity you gain advantage on all Will saving throws and may add your class bonus to DB and AB.</p>\n<p>The entity it will act according to its own motivations but will usually do its best to keep you alive, having access to all of your skills, spells and abilities.</p>\n<p>The entity can maintain control for 1 minute before it becomes dormant again, relinquishing control back to you (although any temporary HP remain until expended or 1-hour passes).</p>\n<p>Your GM may allow your entity to use some its own abilities under certain circumstances.</p>\n<p>The exact nature of your entity is determined by your GM and the circumstances of how you came to be possessed.</p>\n<p><em>Offered when you would fall unconscious and gain Dying from a blow that does not kill you outright: temporary HP equal to your level × 5 (for 1 hour or until spent), and you do not gain Dying. For 1 minute (the \"Entity Control\" effect): Advantage on Will saves, and your Class Bonus added to DB and AB.</em></p>\n<p><em>Who acts: nobody's permissions change (Graham's Q6). The card tells the table the entity is in control; the player plays it as the GM directs. With Shared Reins, a Will save is offered at the start of each of your turns.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "traits": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Lq013oPcrWACmZHV"
+}

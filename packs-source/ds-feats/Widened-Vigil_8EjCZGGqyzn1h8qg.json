@@ -1,0 +1,45 @@
+{
+  "_id": "8EjCZGGqyzn1h8qg",
+  "name": "Widened Vigil",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Occultism 4 ranks",
+    "active": true,
+    "description": "<p><strong>DREAM NIGHTMARE-WARDEN</strong></p>\n<p><strong>Prerequisites</strong> Occultism 4 ranks</p>\n<p>Your Dream Vigil may protect a number of creatures equal to your Class Bonus, minimum two.</p>\n<p>Each target must be touched and willing when the vigil is established, but all may be included within the same 10-minute preparation.</p>\n<p>You become aware when any protected creature enters a supernatural Dreamscape while within 120 feet of you.</p>\n<p>If several vigils trigger simultaneously, you may enter only one Dreamscape unless another ability allows otherwise.</p>\n<p><em>Applied automatically: Dream Vigil wards up to your Class Bonus creatures (minimum two) in one 10-minute preparation, and you are aware of any of them entering a Dreamscape within 120 feet. Only one Dreamscape may be followed at a time.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Dream, Nightmare Warden",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!8EjCZGGqyzn1h8qg"
+}

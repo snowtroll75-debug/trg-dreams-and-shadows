@@ -1,0 +1,45 @@
+{
+  "_id": "SQG3cff3jmHDT8gw",
+  "name": "Rapid Appraisal",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Counterwatcher, Perception 4 ranks",
+    "active": true,
+    "description": "<p><strong>COUNTERWATCHER</strong></p>\n<p><em>You have learned to recognise surveillance without visibly stopping to search for it.</em></p>\n<p><strong>Prerequisites</strong> Counterwatcher, Perception 4 ranks</p>\n<p>You may use Check the Tail as a 3 AP action rather than requiring 1 minute.</p>\n<p>When used in this way, you can detect only creatures currently observing, following or monitoring you; you cannot reconstruct earlier surveillance from old evidence.</p>\n<p>If you achieve a Critical result, you also gain a +2-circumstance bonus to Initiative against the identified observer for 10 minutes.</p>\n<p><em>Check the Tail may be used for 3 AP (current observers only). On a Critical, +2 circumstance to Initiative against that observer for 10 minutes (a tick-box effect).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Counterwatcher",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!SQG3cff3jmHDT8gw"
+}

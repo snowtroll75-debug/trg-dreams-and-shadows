@@ -1,0 +1,45 @@
+{
+  "_id": "EL0AWxgoiYFVe6LW",
+  "name": "Stand Between",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Nightmare Warden, Dream Lore 6 ranks",
+    "active": true,
+    "description": "<p><strong>DREAMFOCUS MENTAL NIGHTMARE-WARDEN</strong></p>\n<p><em>Some nightmares must go through you first.</em></p>\n<p><strong>Prerequisites</strong> Nightmare Warden, Dream Lore 6 ranks</p>\n<p><strong>Action</strong> R; <strong>Trigger</strong> A creature protected by your Dream Vigil and within the same Dreamscape takes damage to its Dream HP.</p>\n<p>You interpose your own dream form.</p>\n<p>Reduce the triggering damage by an amount up to twice your level. You suffer the amount prevented as mental damage to your own Dream HP.</p>\n<p>This transferred damage cannot itself be reduced or redirected.</p>\n<p>If this reduces you to 0 Dream HP, you suffer Dream Defeat normally.</p>\n<p><em>Offered as a reaction (Focus) when a creature under your Dream Vigil, in the same Dreamscape, takes Dream HP damage: prevent up to twice your level of it, taken as mental damage to your own Dream HP (not reducible). Dream Defeat follows normally.</em></p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Dream, Focus, Mental, Nightmare Warden",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!EL0AWxgoiYFVe6LW"
+}

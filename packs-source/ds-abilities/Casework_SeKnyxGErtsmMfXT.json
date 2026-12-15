@@ -1,0 +1,39 @@
+{
+  "_id": "SeKnyxGErtsmMfXT",
+  "name": "Casework",
+  "img": "icons/svg/aura.svg",
+  "type": "ability",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>CONCENTRATE</strong></p>\n<p><strong>Action</strong> 10 minutes</p>\n<p>You examine a meaningful clue, location, witness account, document, creature or other piece of evidence and define a specific investigation you are pursuing. This becomes your Active Case.</p>\n<p>Examples include identifying a murderer, locating a missing person, determining how a vault was entered, discovering who created a supernatural disturbance or establishing what happened at a ruined campsite.</p>\n<p>While directly investigating your Active Case, you gain a +2-circumstance bonus to:</p>\n<p>- Search and other appropriate Perception checks;</p>\n<p>- Sense Motive checks;</p>\n<p>- Track checks;</p>\n<p>- Recall Knowledge checks;</p>\n<p>- Investigation Lore checks made to connect evidence or reconstruct events.</p>\n<p>The bonus applies only where the action could genuinely advance the stated investigation.</p>\n<p>You may maintain only one Active Case. Establishing another ends the previous one.</p>\n<p>Casework never supplies information that is not present in the evidence, does not automatically detect lies and cannot substitute deduction for evidence that does not exist.</p>\n<p><em>Use button (10 minutes): name the Active Case. While it lasts, +2 circumstance tick-box rows on Search and other Perception checks, Sense Motive, Track, Recall Knowledge and Investigation Lore, to tick when the check could genuinely advance the case. One case at a time.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "traits": "Concentrate"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!SeKnyxGErtsmMfXT"
+}

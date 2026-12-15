@@ -1,0 +1,45 @@
+{
+  "_id": "5RDoMEkJypL4KiPm",
+  "name": "Draw Out Affliction",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Lay Healer, BSB +6",
+    "active": true,
+    "description": "<p><strong>ETHEREAL FOCUS HEALING LAY-HEALER</strong></p>\n<p><strong>Prerequisites</strong> Lay Healer, BSB +6</p>\n<p><strong>Action</strong> 2 AP</p>\n<p><strong>Target</strong> One willing creature you touch</p>\n<p>Choose one poison, disease, curse or Mental condition currently affecting the target and attempt a Spellcraft check against its Level DC.</p>\n<p><strong>Critical</strong> The effect ends on the target and does not transfer to you.</p>\n<p><strong>Success</strong> The effect ends on the target and transfers to you at its current stage, severity and remaining duration.</p>\n<p><strong>Partial</strong> The target gains a +2-circumstance bonus to its next saving throw against the effect.</p>\n<p><strong>Failure</strong> Nothing happens.</p>\n<p><strong>Fumble</strong> You expose yourself to the effect without removing it from the target.</p>\n<p>Be aware that an effect that explicitly cannot be transferred or removed in this manner is unaffected.</p>\n<p><em>Use button (2 AP, Focus): choose a poison, disease, curse or Mental condition on a willing creature you touch, then Spellcraft against its Level DC. A Critical ends it; a Success moves it to you at its stage and remaining duration; a Partial gives the target +2 on its next save against it (one-shot); a Fumble exposes you too.</em></p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Ethereal, Focus, Healing, Lay Healer",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!5RDoMEkJypL4KiPm"
+}

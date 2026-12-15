@@ -1,0 +1,46 @@
+{
+  "_id": "sgblj5D46k7mmhp2",
+  "name": "Eaveswalker",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Climbing 2 ranks, Stealth 2 ranks, Thievery 2 ranks, Dex +3",
+    "active": true,
+    "description": "<p><strong>EXPERT</strong></p>\n<p><em>Doors are for people who want to be seen entering. You prefer windows, rooftops, balconies, drainpipes and whatever architectural oversight happens to be closest.</em></p>\n<p><strong>Prerequisites</strong> Climbing 2 ranks, Stealth 2 ranks, Thievery 2 ranks, Dex +3</p>\n<p>You gain a Climb Speed equal to half your land Speed.</p>\n<p>Furthermore, you gain the Silent Ingress ability.</p>\n<p><strong>Progression Requirements</strong> Linguistics +10 ranks</p>\n<p><em>Applied automatically: a Climb Speed of half your land Speed (Rooftop Runner: your full land Speed).</em></p>\n<p><em>Granted: Silent Ingress (Graham's name, 15 December 2026, for the ability printed \"Ghost Entry\").</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Expert",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "Silent Ingress",
+    "grantedFeats": "",
+    "progressionRequirements": "Linguistics +10 ranks"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!sgblj5D46k7mmhp2"
+}

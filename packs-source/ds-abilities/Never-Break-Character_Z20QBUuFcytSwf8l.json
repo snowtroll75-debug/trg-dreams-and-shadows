@@ -1,0 +1,39 @@
+{
+  "_id": "Z20QBUuFcytSwf8l",
+  "name": "Never Break Character",
+  "img": "icons/svg/aura.svg",
+  "type": "ability",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>CONCENTRATE FOCUS</strong></p>\n<p><strong>Action</strong> R; <strong>Trigger</strong> a Bluff, Deception or Disguise check made specifically to maintain an identity you established with Establish Cover produces a Failure or Fumble.</p>\n<p>You instantly improvise a supporting detail, reinterpret the mistake or incorporate the contradiction into the identity.</p>\n<p>Make a Deception check against the Perception DC or Sense Motive DC of the creature whose scrutiny threatens your cover, whichever is applicable.</p>\n<p><strong>Critical</strong> Treat the triggering result as a Success.</p>\n<p><strong>Success</strong> Treat the triggering result as a Partial instead of its original result.</p>\n<p><strong>Partial</strong> The original result remains, but the creature cannot immediately determine your true identity solely from that mistake.</p>\n<p><strong>Failure</strong> The triggering result applies normally.</p>\n<p><strong>Fumble</strong> Your attempt to repair the lie introduces another contradiction. The triggering result applies normally, and you take a -2-circumstance penalty to your next check made to maintain the same cover against that creature.</p>\n<p><em>Offered as a reaction (Focus) when a Bluff, Deception or Disguise check you made to keep an established cover is a Failure or Fumble: a Deception check against the scrutinising creature's Perception or Sense Motive DC. A Critical turns the triggering result into a Success, a Success into a Partial; a Fumble adds a −2 circumstance one-shot to your next check to keep that cover.</em></p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "",
+    "sourceClass": "",
+    "traits": "Concentrate, Focus"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Z20QBUuFcytSwf8l"
+}

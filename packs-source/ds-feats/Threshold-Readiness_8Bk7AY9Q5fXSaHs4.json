@@ -1,0 +1,45 @@
+{
+  "_id": "8Bk7AY9Q5fXSaHs4",
+  "name": "Threshold Readiness",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Perception 6 ranks",
+    "active": true,
+    "description": "<p><strong>EXPLORER NIGHTBLADE VEXBLADE</strong></p>\n<p><em>You have learned never to assume that the other side of a supernatural doorway is empty.</em></p>\n<p><strong>Prerequisites</strong> Perception 6 ranks</p>\n<p>When you knowingly cross an Open or Breached Shadescape Boundary, physically enter a Dreamscape or emerge from such a supernatural threshold, you gain a +10-circumstance bonus to Initiative checks made within the next minute.</p>\n<p>If combat begins immediately as part of crossing the threshold, you also gain a +2-circumstance bonus to DB until the beginning of your first turn.</p>\n<p>This feat grants no ability to cross a boundary that you could not normally traverse.</p>\n<p><em>Applied automatically after you cross an Open or Breached Shadescape Boundary or enter a Dreamscape physically: +10 circumstance to Initiative for 1 minute (an effect), and +2 DB until your first turn if combat starts at once (a tick-box row).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Explorer, Nightblade, Vexblade",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!8Bk7AY9Q5fXSaHs4"
+}

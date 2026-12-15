@@ -1,0 +1,46 @@
+{
+  "_id": "TvGfk1Dpa5AACJ3e",
+  "name": "Mentalist",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Mental Focus 2 ranks, Cha +3, Non-Mindweaver",
+    "active": true,
+    "description": "<p><em>Your mind has opened to the possibility of psionic power.</em></p>\n<p><strong>Prerequisites</strong> Mental Focus 2 ranks, Cha +3, Non-Mindweaver</p>\n<p>Each day during your daily preparation you may prepare and cast any two cantrips from the ethereal spell list. You cast these spells using your Spellcraft bonus.</p>\n<p>Furthermore, you may select either Meditation, Mental Focus Occultism or Power Manipulation as a Class skill.</p>\n<p>Finally, you may also learn feats which are available only to the Mindweaver (Adept) class.</p>\n<p><strong>Progression Requirements</strong> Mental Focus skill 10 ranks</p>\n<p><em>Applied automatically: you may take Mindweaver (Adept) class feats.</em></p>\n<p><em>Asked when taken: Meditation, Mental Focus, Occultism or Power Manipulation as a class skill.</em></p>\n<p><em>Asked at daily preparation: two cantrips from the ethereal spell list, granted innate until the next preparation and cast with your Spellcraft bonus.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": "",
+    "progressionRequirements": "Mental Focus +10 ranks"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!TvGfk1Dpa5AACJ3e"
+}

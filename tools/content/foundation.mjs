@@ -6,12 +6,14 @@ import { CLASSES_B4, CLASS_ABILITIES_B4 } from "./block4.mjs";
 import { CLASSES_B5, ABILITIES_B5 } from "./block5.mjs";
 import { SPELLS_B5 } from "./block5-spells.mjs";
 import { FEATS_B6, NATURAL_ATTACKS_B6 } from "./block6.mjs";
+import { ARCHETYPES_B7, ABILITIES_B7A, FEATS_B7A } from "./block7a.mjs";
 
 /** `ds-abilities` holds the racial abilities (Block 1) and every class's abilities (Block 3 on). */
-const CLASS_ABILITIES = [...CLASS_ABILITIES_B3, ...CLASS_ABILITIES_B4, ...ABILITIES_B5];
+const CLASS_ABILITIES = [...CLASS_ABILITIES_B3, ...CLASS_ABILITIES_B4, ...ABILITIES_B5, ...ABILITIES_B7A];
 const withClassAbilities = (pack) => (pack.name === "ds-abilities" ? { ...pack, docs: [...pack.docs, ...CLASS_ABILITIES] } : pack);
 /** BLOCK 6 (0.7.0): Chapter 5's racial feats join the feats pack; their two natural attacks join the companions pack. */
-const withBlock6 = (pack) => (pack.name === "ds-feats" ? { ...pack, docs: [...pack.docs, ...FEATS_B6] }
+/** BLOCK 7a (0.8.0): the archetypes, their class feats and Tongue of Parlay join the feats pack; the abilities they grant, ds-abilities. */
+const withBlock6 = (pack) => (pack.name === "ds-feats" ? { ...pack, docs: [...pack.docs, ...FEATS_B6, ...ARCHETYPES_B7, ...FEATS_B7A] }
   : pack.name === "ds-companions" ? { ...pack, docs: [...pack.docs, ...NATURAL_ATTACKS_B6] } : pack);
 export const PACKS = [
   ...PACKS_BLOCK1.map(withClassAbilities).map(withBlock6),

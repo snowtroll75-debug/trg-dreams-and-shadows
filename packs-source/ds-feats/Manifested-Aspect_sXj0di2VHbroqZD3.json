@@ -1,0 +1,45 @@
+{
+  "_id": "sXj0di2VHbroqZD3",
+  "name": "Manifested Aspect",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Entity Possessed, Planes 6 ranks",
+    "active": true,
+    "description": "<p><strong>ENTITY-POSSESSED FOCUS</strong></p>\n<p><strong>Prerequisites</strong> Entity Possessed, Planes 6 ranks</p>\n<p><strong>Action</strong> 2 AP</p>\n<p>When you select this feat, choose one manifestation appropriate to the entity possessing you. The choice should reflect its nature and must be approved by the GM.</p>\n<p>For 1 minute, the entity partially manifests through your body. Choose the manifestation selected when you gained this feat:</p>\n<p>- <strong>Eyes Beyond:</strong> Gain Darkvision. If you already possess Darkvision, gain Perfect Darkvision.</p>\n<p>- <strong>Alien Flesh:</strong> Gain Resistance against one damage type appropriate to the entity.</p>\n<p>- <strong>Predatory Form:</strong> Gain a 1d6 natural attack appropriate to the entity with the Magical trait.</p>\n<p>- <strong>Impossible Motion:</strong> Increase your land Speed by 10 feet.</p>\n<p>You may select this feat more than once, choosing a different manifestation each time.</p>\n<p><em>Asked when taken: your manifestation (Eyes Beyond, Alien Flesh, Impossible Motion or Predatory Form). Use button (2 AP, Focus): it applies for 1 minute — Darkvision or Perfect Darkvision; resistance to the damage type you name; +10 feet land Speed; or a 1d6 Magical natural attack of the type you name. Take the feat again for another manifestation.</em></p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Entity Possessed, Focus",
+    "repeatable": true,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!sXj0di2VHbroqZD3"
+}

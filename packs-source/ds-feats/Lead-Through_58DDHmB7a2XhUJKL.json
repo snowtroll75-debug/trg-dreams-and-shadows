@@ -1,0 +1,45 @@
+{
+  "_id": "58DDHmB7a2XhUJKL",
+  "name": "Lead Through",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Planes 6 ranks",
+    "active": true,
+    "description": "<p><strong>FOCUS MOVEMENT SEAMWALKER</strong></p>\n<p><strong>Prerequisites</strong> Planes 6 ranks</p>\n<p>When you use Pass the Seam, you may take one willing creature adjacent to you through the boundary.</p>\n<p>The creature must be no larger than one Size category larger than you and must be capable of travelling with you.</p>\n<p>It uses the same form of entry that you use. Therefore, when entering a Dreamscape in this way, the accompanying creature also uses Physical Entry.</p>\n<p>At Planes skill 10 ranks, you may instead bring a number of adjacent willing creatures equal to your Class Bonus.</p>\n<p><em>Pass the Seam asks which adjacent, willing creatures cross with you: one no more than one size larger, or up to your Class Bonus at Planes 10 ranks. They use the same entry.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Focus, Movement, Seamwalker",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!58DDHmB7a2XhUJKL"
+}

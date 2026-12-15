@@ -45,7 +45,8 @@ equal("A1 four races", races.map((r) => r.name).sort(), ["Corveth", "Felinaris",
 equal("A2 twenty heritages, each to its race", heritages.map((h) => `${h.system.sourceRace}:${h.name}`).sort(), Object.entries(book.heritages).map(([n, h]) => `${h.race}:${n}`).sort());
 equal("A3 nine backgrounds", backgrounds.map((b) => b.name).sort(), Object.keys(book.backgrounds).sort());
 // RE-SCOPED AT 0.7.0: Block 6 adds Chapter 5's racial feats to the same pack; the General feats are the backgrounds'.
-equal("A4 the nine feats the backgrounds grant", feats.filter((f) => f.system?.category !== "Racial").map((f) => f.name).sort(), [...new Set(Object.values(book.backgrounds).map((b) => b.feat))].sort());
+// RE-SCOPED AT 0.8.0: Block 7a's archetype, class and general feats share the pack; the backgrounds' are the source-less General ones Block 1 made.
+equal("A4 the nine feats the backgrounds grant", feats.filter((f) => f.system?.category === "General" && f.name !== "Tongue of Parlay").map((f) => f.name).sort(), [...new Set(Object.values(book.backgrounds).map((b) => b.feat))].sort());
 for (const [name, b] of Object.entries(book.backgrounds)) {
   const bg = byName(backgrounds, name);
   equal(`A5 ${name}: feat, skills, specialist as printed`, [bg?.system.grantedFeats, bg?.system.skillBonuses, bg?.system.specialistSkill], [b.feat, b.skills, b.specialist]);
@@ -58,7 +59,8 @@ for (const doc of [...races, ...heritages]) {
     ok(`A6 ${doc.name}'s "${n}" is a module ability or a core one`, Boolean(byName(abilities, n)) || coreAbilities.has(n));
   }
 }
-equal("A7 every racial ability is granted by a race or heritage (a class's are verify-block3's)", abilities.filter((a) => !a.system.sourceClass).map((a) => a.name).filter((n) => ![...races, ...heritages].some((d) => String(d.system.racialAbilities).split(",").map((s) => s.trim()).includes(n))), []);
+// RE-SCOPED AT 0.8.0: Block 7a's archetype abilities (category Archetype) are verify-block7a's.
+equal("A7 every racial ability is granted by a race or heritage (a class's are verify-block3's)", abilities.filter((a) => !a.system.sourceClass && a.system.category !== "Archetype").map((a) => a.name).filter((n) => ![...races, ...heritages].some((d) => String(d.system.racialAbilities).split(",").map((s) => s.trim()).includes(n))), []);
 
 /* B — the book's words */
 for (const [name, r] of Object.entries(book.races)) {

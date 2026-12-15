@@ -1,0 +1,45 @@
+{
+  "_id": "NRHGV1aG6GPCJE5q",
+  "name": "Dreamscape Cartographer",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Linguistics 4 ranks, Perception 4 ranks",
+    "active": true,
+    "description": "<p><strong>EXPLORER DILETTANTE DREAM</strong></p>\n<p><em>Impossible geography is still geography once somebody has written it down properly.</em></p>\n<p><strong>Prerequisites</strong> Linguistics 4 ranks, Perception 4 ranks</p>\n<p>You can construct a meaningful map of a Dreamscape even when its geometry would be impossible in the waking world.</p>\n<p>After spending at least 10 minutes mapping a Dreamscape, you and creatures using your map gain a +2-circumstance bonus to checks made to:</p>\n<p>- retrace a route through that Dreamscape;</p>\n<p>- recognise that previously visited geography has changed;</p>\n<p>- locate a known Exit;</p>\n<p>- navigate towards a known Anchor or landmark.</p>\n<p>A Dream Law or Fundamental alteration can still make the map inaccurate.</p>\n<p><em>Use button (10 minutes) in a Dreamscape: records your map of it. While you hold it, +2 circumstance tick-box rows for retracing a route, recognising changed geography, locating a known Exit and navigating to a known Anchor or landmark there.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Explorer, Dilettante, Dream",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!NRHGV1aG6GPCJE5q"
+}

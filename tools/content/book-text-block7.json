@@ -1,0 +1,1961 @@
+{
+ "entries": {
+  "Counterwatcher": {
+   "heading": "COUNTERWATCHER",
+   "section": "archetype",
+   "traitsLine": "EXPERT",
+   "lines": [
+    "*Most people watch the person they are following. You watch everyone who is watching you.*",
+    "**Prerequisites** Perception 2 ranks, Sense Motive 2 ranks, Stealth 2 ranks",
+    "You are trained in counter-surveillance, false routes and the small behavioural errors that betray covert observation.",
+    "You gain the Check the Tail and Turn the Watch abilities."
+   ]
+  },
+  "Check The Tail": {
+   "heading": "CHECK THE TAIL",
+   "section": "archetype",
+   "traitsLine": "CONCENTRATE SECRET",
+   "lines": [
+    "**Action** 1 minute",
+    "**Requirements** you are moving through or observing an area in which a pursuer could plausibly conceal themselves.",
+    "Make a Perception or Sense Motive check against the Stealth DC of any creature deliberately following or covertly observing you.",
+    "**Critical** You identify that you are being watched, identify the observer or pursuer, and determine whether they appear to be acting alone.",
+    "**Success** You determine that you are being watched and identify the general position or method of the observer.",
+    "**Partial** You recognise signs of surveillance but cannot identify its source.",
+    "**Failure** You notice nothing reliable.",
+    "**Fumble** You identify an innocent creature or harmless coincidence as suspicious."
+   ]
+  },
+  "Turn The Watch": {
+   "heading": "TURN THE WATCH",
+   "section": "archetype",
+   "traitsLine": "CONCENTRATE SECRET",
+   "lines": [
+    "**Action** 2 AP",
+    "**Requirements** you have identified a creature following or covertly observing you.",
+    "Make a Deception check against the observer's Perception DC. You use changes of pace, false destinations, staged conversations, deliberate hesitation and misleading behaviour to make the watcher draw the wrong conclusion.",
+    "**Critical** You may either lose the observer entirely where circumstances make this physically possible or feed them a convincing false conclusion about where you are going or what you are doing.",
+    "**Success** The observer temporarily loses your genuine intentions. You gain a +2-circumstance bonus to Stealth and Deception checks against that observer for 10 minutes.",
+    "**Partial** The observer becomes uncertain. You gain a +2-circumstance bonus to your next Stealth or Deception check against them.",
+    "**Failure** Your behaviour does not mislead them.",
+    "**Fumble** The observer realises you have detected their surveillance.",
+    "**Progression Requirements** Stealth +10 ranks"
+   ]
+  },
+  "Dabbler": {
+   "heading": "DABBLER",
+   "section": "archetype",
+   "traitsLine": "",
+   "lines": [
+    "*You have never been able to leave a new subject alone for very long.*",
+    "**Prerequisites** Int +2, Cha +2, Non-Dilettante",
+    "During your daily preparation, select one cantrip from any magical tradition. Until your next daily preparation, you may cast that cantrip using your Spellcraft bonus. The spell retains its normal magical tradition and traits.",
+    "During the same daily preparation, select one skill. That skill is treated as a class skill for you until your next daily preparation.",
+    "Finally, you may also learn feats which are available only to the Dilettante (Adept/Expert) class.",
+    "**Progression Requirements** Linguistics +10 ranks"
+   ]
+  },
+  "Dreamwalker": {
+   "heading": "DREAMWALKER",
+   "section": "archetype",
+   "traitsLine": "ADEPT EXPERT",
+   "lines": [
+    "*Sleep is not a barrier to you. It is a door.*",
+    "**Prerequisites** Mental Focus 2 ranks, Occultism 2 ranks",
+    "You have learned to deliberately project your consciousness into the dreams of others. You gain Dream Lore as a specialist skill and gain the Dreamwalk ability."
+   ]
+  },
+  "Dreamwalk": {
+   "heading": "DREAMWALK",
+   "section": "archetype",
+   "traitsLine": "CONCENTRATE DREAM ETHEREAL MENTAL",
+   "lines": [
+    "**Action** 10 minutes",
+    "**Requirements** you are touching a willing sleeping creature.",
+    "You enter the creature's current dream using Projected Entry. Your physical body remains behind and is subject to the normal rules for Projected Entry and interruption.",
+    "If the creature is already within a supernatural Dreamscape, you enter that Dreamscape. If it is experiencing an ordinary dream, your intrusion makes the dream supernatural for the duration and creates a Personal Dreamscape anchored to the sleeping creature.",
+    "You become Lucid immediately upon entering through Dreamwalk. The sleeping creature does not automatically become Lucid.",
+    "Dreamwalk does not grant you Dream Authority over another creature's dream and does not allow you to read memories, thoughts or information that the Dreamscape does not actually manifest.",
+    "The connection ends immediately if the sleeping creature wakes, you successfully Wake Yourself, your projection is interrupted or you voluntarily end Dreamwalk.",
+    "**Progression Requirements** Occultism +10 ranks"
+   ]
+  },
+  "Eaveswalker": {
+   "heading": "EAVESWALKER",
+   "section": "archetype",
+   "traitsLine": "EXPERT",
+   "lines": [
+    "*Doors are for people who want to be seen entering. You prefer windows, rooftops, balconies, drainpipes and whatever architectural oversight happens to be closest.*",
+    "**Prerequisites** Climbing 2 ranks, Stealth 2 ranks, Thievery 2 ranks, Dex +3",
+    "You gain a Climb Speed equal to half your land Speed.",
+    "Furthermore, you gain the Ghost Entry ability."
+   ]
+  },
+  "Ghost Entry (ability)": {
+   "heading": "GHOST ENTRY",
+   "section": "archetype",
+   "traitsLine": "MANIPULATE",
+   "lines": [
+    "Whenever you use Pick a Lock or Disable Device while Hidden, your interaction does not automatically reveal you.",
+    "After completing the action, make a Stealth check against the Perception DC of each creature capable of noticing what you are doing.",
+    "**Critical** You remain Hidden and leave no obvious evidence that the lock or device has been tampered with.",
+    "**Success** You remain Hidden.",
+    "**Failure** You become observed by any creature whose Perception DC you failed to overcome.",
+    "**Fumble** As Failure, and the manipulation produces an obvious sound or disturbance.",
+    "Finally, when you successfully Sneak while climbing, hanging from a ledge or moving across a rooftop or similarly elevated structure, you may move using your Climb Speed rather than the normal Sneak movement allowance.",
+    "**Progression Requirements** Linguistics +10 ranks"
+   ]
+  },
+  "Entity Possessed": {
+   "heading": "ENTITY POSSESSED",
+   "section": "archetype",
+   "traitsLine": "",
+   "lines": [
+    "*You have become a vessel for a powerful entity.*",
+    "**Prerequisites** Planes 2 ranks,",
+    "You are bound to an entity of significant power, which grants you access to abilities beyond the ken of normal beings. You gain Prescience as an innate ethereal spell with the focus trait. Furthermore, your conviction points and conviction point maximum are increased by +1. Finally, you gain the Entity Control ability."
+   ]
+  },
+  "Entity Control": {
+   "heading": "ENTITY CONTROL",
+   "section": "archetype",
+   "traitsLine": "",
+   "lines": [
+    "Your entity assumes control of you when you are at your most vulnerable.",
+    "**Action** Free; **Trigger** you gain the dying condition but are not killed outright.",
+    "Your entity immediately grants you temporary HP equal to your level x5 and prevents you from gaining the dying condition. Whilst being controlled by the entity you gain advantage on all Will saving throws and may add your class bonus to DB and AB.",
+    "The entity it will act according to its own motivations but will usually do its best to keep you alive, having access to all of your skills, spells and abilities.",
+    "The entity can maintain control for 1 minute before it becomes dormant again, relinquishing control back to you (although any temporary HP remain until expended or 1-hour passes).",
+    "Your GM may allow your entity to use some its own abilities under certain circumstances.",
+    "The exact nature of your entity is determined by your GM and the circumstances of how you came to be possessed.",
+    "**Progression Requirements** None, you may freely take another Archetype feat."
+   ]
+  },
+  "Falseface": {
+   "heading": "FALSEFACE",
+   "section": "archetype",
+   "traitsLine": "EXPERT",
+   "lines": [
+    "*The first lie is the name. Everything after that is biography.*",
+    "**Prerequisites** Deception 2 ranks, Culture 2 ranks",
+    "You do not merely disguise yourself. You construct people who appear to have existed before you arrived.",
+    "When you use Establish Cover, the action requires 10 minutes rather than 1 hour.",
+    "You may also perform any ordinary Disguise required by that identity during the same 10-minute period. Resolve Establish Cover and Disguise separately; success at one does not guarantee success at the other.",
+    "You also gain Never Break Character."
+   ]
+  },
+  "Never Break Character": {
+   "heading": "NEVER BREAK CHARACTER",
+   "section": "archetype",
+   "traitsLine": "CONCENTRATE FOCUS",
+   "lines": [
+    "**Action** R; **Trigger** a Bluff, Deception or Disguise check made specifically to maintain an identity you established with Establish Cover produces a Failure or Fumble.",
+    "You instantly improvise a supporting detail, reinterpret the mistake or incorporate the contradiction into the identity.",
+    "Make a Deception check against the Perception DC or Sense Motive DC of the creature whose scrutiny threatens your cover, whichever is applicable.",
+    "**Success** Treat the triggering result as a Partial instead of its original **Partial** The original result remains, but the creature cannot **Critical** Treat the triggering result as a Success.",
+    "result.",
+    "immediately determine your true identity solely from that mistake.",
+    "**Failure** The triggering result applies normally.",
+    "**Fumble** Your attempt to repair the lie introduces another contradiction. The triggering result applies normally, and you take a -2-circumstance penalty to your next check made to maintain the same cover against that creature.",
+    "**Progression Requirements** Linguistics +10 ranks"
+   ]
+  },
+  "Knife Fighter": {
+   "heading": "KNIFE FIGHTER",
+   "section": "archetype",
+   "traitsLine": "EXPERT",
+   "lines": [
+    "*In the back alleys of the city, your shadowy figure emerges from the darkness, wielding a gleaming knife with graceful ease.*",
+    "**Prerequisites** Stealth 2 ranks, proficient with knives",
+    "You gain a +1-class bonus to all attack rolls using any kind of weapon from the knife group. Furthermore, you are always considered armed if you have a knife upon your person and can draw a knife as a 0 AP action. Finally, you inflict 2 points of precision damage on a successful strike with a knife.",
+    "**Progression Requirements** Stealth +10 ranks"
+   ]
+  },
+  "Language Master": {
+   "heading": "LANGUAGE MASTER",
+   "section": "archetype",
+   "traitsLine": "",
+   "lines": [
+    "*You’re a lexicographer, codebreaker, and conversational chameleon—words are your tools and your weapons.*",
+    "**Prerequisites** Linguistics 2 ranks, Int 3+",
+    "You gain a +2-class bonus to Linguistics and learn two additional languages. Furthermore, your Decipher Writing time is halved (minimum 1 round for short inscriptions). If the text is in an unfamiliar language, reduce any GM-applied penalty to the DC by 2. Finally, you may use the Bridge Tongue (Linguistics) action (see below)."
+   ]
+  },
+  "Bridge Tongue": {
+   "heading": "BRIDGE TONGUE",
+   "section": "archetype",
+   "traitsLine": "AUDITORY CONCENTRATE LINGUISTIC",
+   "lines": [
+    "**Action** 1 AP",
+    "**Requirements** You can see and hear one creature within 30 feet. The creature has a language; you do not share a common language (or a heavy dialect/jargon barrier exists).",
+    "You rapidly establish a shared pidgin, code, or gesture set to communicate across a language gap. Attempt a Linguistics check. The DC is set by the GM based on the distance between the languages or dialects and the complexity of the exchange (simple to complex), mirroring how the game handles unknown or obscure language difficulty.",
+    "**Critical** You and the target can hold a simple conversation (questions and answers, directions, basic intentions) for 10 minutes. For this duration, both of you ignore up to -2 worth of GM-assessed penalties due to language barriers on Diplomacy actions between you. One ally you actively interpret for also gains this benefit while you focus on them.",
+    "**Success** You establish basic concept exchange (yes/no, numbers, pointing, stop/come/help/peace) for 1 minute. You and the target each ignore -1 in language-barrier penalties on Diplomacy against each other for the duration.",
+    "**Partial** You communicate one short instruction or concept (about five words), then the attempt ends.",
+    "**Failure** Miscommunication - no understanding. Further Bridge Tongue attempts against this creature take a -2-circumstance penalty for 10 minutes.",
+    "**Fumble** You convey the wrong intent; the GM may immediately apply a -1-step shift to the creature's attitude toward you or impose -2 to your next social check against it.",
+    "This action is non-magical and does not work on creatures without a language.",
+    "If you choose to rely on hand signs instead of speech, replace Auditory with Visual; it remains Linguistic.",
+    "A given creature is affected by Bridge Tongue at most once per 10 minutes, regardless of result.",
+    "**Progression Requirements** Linguistics +10 ranks",
+    "This archetype feat was originally presented in the core rulebook but has been revised in this sourcebook."
+   ]
+  },
+  "Lay Healer": {
+   "heading": "LAY HEALER",
+   "section": "archetype",
+   "traitsLine": "ADEPT",
+   "lines": [
+    "*You are aware of the pain of other and can draw injuries upon yourself with a touch.*",
+    "**Prerequisites** Ethereal Caster, BSB +2",
+    "You gain the Transfer specialist spell and also add the Stabilise cantrip to your spell repertoire.",
+    "Furthermore, you gain the Sense Injury action."
+   ]
+  },
+  "Sense Injury": {
+   "heading": "SENSE INJURY",
+   "section": "archetype",
+   "traitsLine": "CONCENTRATE MENTAL",
+   "lines": [
+    "**Action** 1 AP",
+    "You focus upon any one studied target within 60 feet. You can determine their current HP value and any conditions that they are currently suffering from.",
+    "Be aware that some conditions such as curses may require a counteract check for you to be able to determine them (GM discretion)",
+    "**Progression Requirements** Mental Focus +10 ranks"
+   ]
+  },
+  "Mentalist": {
+   "heading": "MENTALIST",
+   "section": "archetype",
+   "traitsLine": "",
+   "lines": [
+    "*Your mind has opened to the possibility of psionic power.*",
+    "**Prerequisites** Mental Focus 2 ranks, Cha +3, Non-Mindweaver",
+    "Each day during your daily preparation you may prepare and cast any two cantrips from the ethereal spell list. You cast these spells using your Spellcraft bonus.",
+    "Furthermore, you may select either Meditation, Mental Focus Occultism or Power Manipulation as a Class skill.",
+    "Finally, you may also learn feats which are available only to the Mindweaver (Adept) class.",
+    "**Progression Requirements** Mental Focus skill 10 ranks"
+   ]
+  },
+  "Misdirector": {
+   "heading": "MISDIRECTOR",
+   "section": "archetype",
+   "traitsLine": "",
+   "lines": [
+    "*You have learned that the easiest opening to exploit is often the one your opponent thinks you have given them.*",
+    "**Prerequisites** Dex +2, Acrobatics 2 ranks, Deception 2 ranks, Non-Vexblade",
+    "You gain the Combat Glide ability. After you successfully make a melee or thrown Strike, you may Step 5 feet as a 0 AP action. Combat Glide has the Focus trait and is expended when used; it is restored normally through Refocus.",
+    "You may select either Acrobatics or Deception as a class skill.",
+    "Finally, you may also learn feats which are available only to the Vexblade (Expert) class.",
+    "**Progression Requirements** Deception +10 ranks"
+   ]
+  },
+  "Nightmare Warden": {
+   "heading": "NIGHTMARE WARDEN",
+   "section": "archetype",
+   "traitsLine": "ADEPT",
+   "lines": [
+    "*Some people guard the body while others sleep. You guard the part that leaves it.*",
+    "**Prerequisites** Mental Focus 2 ranks, Occultism 2 ranks",
+    "You have learned to recognise supernatural intrusion into sleeping minds and follow endangered dreamers into hostile Dreamscapes.",
+    "You gain Dream Lore as a specialist skill. You also gain the Dream Vigil and Dreamguard abilities."
+   ]
+  },
+  "Dream Vigil": {
+   "heading": "DREAM VIGIL",
+   "section": "archetype",
+   "traitsLine": "CONCENTRATE DREAM ETHEREAL",
+   "lines": [
+    "**Action** 10 minutes",
+    "**Target** one touched, willing creature",
+    "You establish a psychic ward around the target. The ward lasts until your next Daily Preparation or until you use Dream Vigil upon another creature.",
+    "If the warded creature enters or is drawn into a supernatural Dreamscape while sleeping within 60 feet of you, you immediately become aware that its dream has become supernatural.",
+    "You may choose to follow it.",
+    "If you are asleep, you enter the same Dreamscape through Mental Entry. If you are awake, you enter through Projected Entry. You become Lucid upon entering in this manner.",
+    "Dream Vigil does not reveal why the Dreamscape formed, grant Dream Authority or allow access to memories that are not actually manifested within the Dreamscape."
+   ]
+  },
+  "Dreamguard": {
+   "heading": "DREAMGUARD",
+   "section": "archetype",
+   "traitsLine": "DREAM FOCUS MENTAL",
+   "lines": [
+    "**Action** R; **Trigger** a creature affected by your Dream Vigil and within the same Dreamscape would be reduced to 0 Dream HP and suffer Dream Defeat.",
+    "You seize the collapsing dream form and hold its consciousness within the Dreamscape.",
+    "The triggering creature remains at 1 Dream HP instead of suffering Dream Defeat.",
+    "You immediately take mental damage equal to the Dreamscape's Level. If you are present through Mental or Projected Entry, this damage is applied to your Dream HP.",
+    "Dreamguard cannot prevent an effect that explicitly kills the waking creature through its dream.",
+    "**Progression Requirements** Stealth +10 ranks"
+   ]
+  },
+  "Pathfinder": {
+   "heading": "PATHFINDER",
+   "section": "archetype",
+   "traitsLine": "EXPERT MARTIAL",
+   "lines": [
+    "*You have learned to read dangerous places as other people read a familiar street.*",
+    "**Prerequisites** Culture 2 ranks, Survival 2 ranks, Non-Explorer",
+    "Select one of the following skills: Culture, Linguistics, Perception, Survival or Thievery. The selected skill becomes a class skill for you.",
+    "You gain Expedition Expertise with the selected skill. When you use that skill to navigate, investigate, decipher, bypass or survive a dangerous location, and your check produces a Failure against a DC no greater than your Level DC, treat the result as a Partial instead. This ability cannot improve a Fumble, Blunder or Chaos result.",
+    "Finally, you may also learn feats which are available only to the Explorer (Expert/Martial) class.",
+    "**Progression Requirements** chosen skill +10 ranks"
+   ]
+  },
+  "Seamwalker": {
+   "heading": "SEAMWALKER",
+   "section": "archetype",
+   "traitsLine": "ADEPT",
+   "lines": [
+    "*You know that the world is stitched together. More importantly, you know which stitches are loose.*",
+    "**Prerequisites** Occultism 2 ranks, Perception 2 ranks",
+    "You have learned to recognise supernatural intrusion into sleeping minds and follow endangered dreamers into hostile Dreamscapes.",
+    "You gain Threshold Lore as a specialist skill. You also gain the Threshold Sense and Pass the Seam abilities."
+   ]
+  },
+  "Threshold Sense": {
+   "heading": "THRESHOLD SENSE",
+   "section": "archetype",
+   "traitsLine": "",
+   "lines": [
+    "Threshold Sense is a tertiary sense. You can detect the presence and general direction of an active supernatural boundary connecting the Material Plane to a Dreamscape or the Shadescape.",
+    "Threshold Sense does not tell you the exact location of the boundary, what exists beyond it, whether it is safe, or whether it is Latent, Thin, Open or Breached. Those details require Find the Seam or another appropriate ability."
+   ]
+  },
+  "Pass The Seam": {
+   "heading": "PASS THE SEAM",
+   "section": "archetype",
+   "traitsLine": "CONCENTRATE FOCUS MOVEMENT",
+   "lines": [
+    "**Action** 2 AP",
+    "**Requirements** you are adjacent to the exact location of a Thin Boundary that you have identified.",
+    "You pass through the boundary with your worn and carried equipment.",
+    "For this movement only, the Thin Boundary is treated as though it were Open for you. The boundary itself does not become Open and other creatures cannot follow unless they possess their own means of crossing it.",
+    "When crossing into a Dreamscape in this manner, you use Physical Entry. Consequently, your body and equipment are genuinely present and all damage, expenditure and other consequences are real.",
+    "When crossing a Shadescape Boundary, you physically enter the corresponding Shadescape location.",
+    "Pass the Seam cannot cross a Latent Boundary, does not automatically overcome restrictions placed upon a Conditional Boundary and does not protect you from hazards or instability on the other side.",
+    "**Progression Requirements** Occultism +10 ranks"
+   ]
+  },
+  "Shadebound": {
+   "heading": "SHADEBOUND",
+   "section": "archetype",
+   "traitsLine": "ADEPT EXPERT",
+   "lines": [
+    "*Your shadow stopped behaving properly some time ago. You have learned not to discourage it.*",
+    "**Prerequisites** Occultism 2 ranks, Stealth 2 ranks",
+    "Your connection to supernatural shadow has changed the relationship between you and the darkness you cast.",
+    "You gain Darkvision. If you already possess Darkvision, you instead gain a Perfect Darkvision.",
+    "You also gain Shadow Projection."
+   ]
+  },
+  "Shadow Projection": {
+   "heading": "SHADOW PROJECTION",
+   "section": "archetype",
+   "traitsLine": "CONCENTRATE ETHEREAL FOCUS SHADOW",
+   "lines": [
+    "**Action** 2 AP",
+    "**Requirements** you cast a discernible shadow upon a surface.",
+    "Your shadow detaches from you and becomes a Detached Shadow for up to 1 minute.",
+    "When first activated, and once during each of your turns thereafter by spending 1 AP with the Concentrate trait, you may move the shadow up to your Speed across connected surfaces. It may move around corners, beneath doors or through narrow gaps through which a shadow could reasonably pass.",
+    "While the shadow is detached, you may perceive visually from either your own position or the shadow's position. Changing between the two perspectives is a 0 AP Concentrate action.",
+    "Your Detached Shadow is not a creature. It has no HP, cannot make attacks, provide flanking, manipulate physical objects, trigger physical traps or provide line of effect for your attacks or spells. It immediately returns to you if it moves more than 60 feet away, if there is no surface upon which it can exist, or when the effect ends.",
+    "**Progression Requirements** Stealth +10 ranks"
+   ]
+  },
+  "Shadow Ethereal": {
+   "heading": "SHADOW INITIATE",
+   "section": "archetype",
+   "traitsLine": "EXPERT",
+   "lines": [
+    "*You have learned to place a fragment of your Ethereal power into your own shadow and draw upon it when the light grows thin.*",
+    "**Prerequisites** Ethereal Caster, Stealth 2 ranks, Occultism 2 ranks, Cha +2, Non-Nightblade",
+    "You gain Shadow Bond. During your daily preparation, you bind a fragment of Ethereal power into your shadow. Your bonded shadow functions as a +1 Spell Adder that can be used only to cast Ethereal spells.",
+    "When your shadow is clearly visible on a surface, or when you are standing in Dim Light or Darkness, you gain a +1-circumstance bonus to Spellcraft checks made to cast Ethereal spells.",
+    "You may select either Occultism or Stealth as a class skill. Finally, you may also learn feats which are available only to the Nightblade (Adept/Expert) class.",
+    "**Progression Requirements** Stealth +10 ranks"
+   ]
+  },
+  "Sleuth": {
+   "heading": "SLEUTH",
+   "section": "archetype",
+   "traitsLine": "EXPERT",
+   "lines": [
+    "*Clues do not solve mysteries. People solve mysteries. Clues simply complain when somebody knows how to listen.*",
+    "**Prerequisites** Intelligence +2, Perception 2 ranks, Sense Motive 2 ranks",
+    "You are an investigator of unusual precision, trained to reconstruct events from fragments others overlook.",
+    "You gain Investigation Lore as a specialist skill and the Casework ability."
+   ]
+  },
+  "Casework": {
+   "heading": "CASEWORK",
+   "section": "archetype",
+   "traitsLine": "CONCENTRATE",
+   "lines": [
+    "**Action** 10 minutes",
+    "You examine a meaningful clue, location, witness account, document, creature or other piece of evidence and define a specific investigation you are pursuing. This becomes your Active Case.",
+    "Examples include identifying a murderer, locating a missing person, determining how a vault was entered, discovering who created a supernatural disturbance or establishing what happened at a ruined campsite.",
+    "While directly investigating your Active Case, you gain a +2-circumstance bonus to:",
+    "- Search and other appropriate Perception checks;",
+    "- Sense Motive checks;",
+    "- Track checks;",
+    "- Recall Knowledge checks;",
+    "- Investigation Lore checks made to connect evidence or reconstruct events.",
+    "The bonus applies only where the action could genuinely advance the stated investigation.",
+    "You may maintain only one Active Case. Establishing another ends the previous one.",
+    "Casework never supplies information that is not present in the evidence, does not automatically detect lies and cannot substitute deduction for evidence that does not exist.",
+    "**Progression Requirements** Perception +10 ranks"
+   ]
+  },
+  "Annotated Memory": {
+   "heading": "ANNOTATED MEMORY",
+   "section": "class",
+   "traitsLine": "LOREMASTER",
+   "lines": [
+    "*A fact written once becomes a weapon that can be handed to someone else.*",
+    "**Prerequisites** Linguistics 6 ranks",
+    "After you gain a Success or Critical result on Recall Knowledge or Research, you may spend 1 minute recording or organising the information. Until your next daily preparation, you gain a +2-circumstance bonus to further Recall Knowledge or Research checks concerning that exact subject.",
+    "You may brief an ally for 1 minute, allowing that ally to gain the same bonus on their next applicable check made before their next daily preparation. A creature can benefit from only one set of your annotations on a particular subject at a time."
+   ]
+  },
+  "Applied Scholarship": {
+   "heading": "APPLIED SCHOLARSHIP",
+   "section": "class",
+   "traitsLine": "LOREMASTER",
+   "lines": [
+    "*Knowledge is most valuable at the moment it becomes useful.*",
+    "**Prerequisites** Any one of Arcana, Culture, Linguistics, Nature, Occultism, Planes or Religion 4 ranks",
+    "Whenever you gain a Success or Critical result on a Recall Knowledge check, choose yourself or one ally within 30 feet who can hear you. The chosen creature gains a +1-circumstance bonus to its next skill check that directly applies the information you recalled, provided that check is made before the end of its next turn.",
+    "On a Critical result, this bonus increases to +2. The GM determines whether the later check genuinely benefits from the information you uncovered."
+   ]
+  },
+  "Armour Gap": {
+   "heading": "ARMOUR GAP",
+   "section": "class",
+   "traitsLine": "ASSASSIN ROGUE",
+   "lines": [
+    "*Armour protects what it covers. You have made a profession of striking everything else.*",
+    "**Prerequisites** Level 6, Sneak Attack or Death Mark",
+    "Once per round, when a Strike either inflicts your Sneak Attack damage or hits your Death Mark, you may ignore an amount of the target's DR equal to your Class Bonus for that Strike.",
+    "This cannot reduce the target's DR below 0.",
+    "Armour Gap affects DR only. Resistance, Immunity and other forms of damage reduction or prevention function normally."
+   ]
+  },
+  "Baited Guard": {
+   "heading": "BAITED GUARD",
+   "section": "class",
+   "traitsLine": "MENTAL VEXBLADE",
+   "lines": [
+    "*Your opponent watches the opening you deliberately showed them and fails to see everybody else.*",
+    "**Prerequisites** Deception 6 ranks",
+    "When you achieve a Critical result with Feint, choose one ally that can reach the target.",
+    "The target is also Flat-Footed against the first Strike made by that ally before the beginning of your next turn.",
+    "Once that Strike has been resolved, this additional vulnerability ends."
+   ]
+  },
+  "Battlefield Cant": {
+   "heading": "BATTLEFIELD CANT",
+   "section": "class",
+   "traitsLine": "AUDITORY LANGUAGE-MASTER LINGUISTIC",
+   "lines": [
+    "*Short words. Sharp turns. Everyone moves on the same beat.*",
+    "**Prerequisites** Cha 3+",
+    "**Action** 1 AP",
+    "You issue a coded command an ally understands (line of sight & hearing). Choose one benefit until the start of your next turn:",
+    "**Advance** The ally may Step 5 ft as a Free Action immediately.",
+    "**Strike True** The ally gains +1 circumstance bonus to their next attack check (made before the end of their next turn).",
+    "**Hold Fast** The ally gains +1 DB vs the next attack targeting them (before the end of their next turn)."
+   ]
+  },
+  "Bleeding Precision": {
+   "heading": "BLEEDING PRECISION",
+   "section": "class",
+   "traitsLine": "KNIFE-FIGHTER",
+   "lines": [
+    "**Prerequisites** BAB +8",
+    "Once per turn, when a knife Strike against a Flat-Footed creature successfully inflicts the precision damage granted by Knife Fighter, you may turn the blow into a deliberately opened wound.",
+    "The target also suffers Bleed damage equal to your Class Bonus, minimum 1."
+   ]
+  },
+  "Blood Signature": {
+   "heading": "BLOOD SIGNATURE",
+   "section": "class",
+   "traitsLine": "ASSASSIN",
+   "lines": [
+    "*Your first strike is a warning. A whisper in blood that something deadlier is coming.*",
+    "**Prerequisites** Stealth 6 ranks",
+    "When you score a critical hit against your Death Mark, you may leave a Blood Signature on the target, lasting 1 minute or until they are reduced to 0 HP. While marked in this way:",
+    "- The target takes +1 additional precision damage from your attacks for every 3 ranks you have in the Stealth skill.",
+    "- The first time the target moves more than 10 feet on their turn, they take 1d6 persistent bleed damage.",
+    "- Allies who strike the Blood Signature target gain +1 circumstance bonus to damage.",
+    "You may only have one Blood Signature active at a time. If you change your Death Mark, the old signature fades."
+   ]
+  },
+  "Borrowed Authority": {
+   "heading": "BORROWED AUTHORITY",
+   "section": "class",
+   "traitsLine": "DREAM DREAMWALKER MENTAL",
+   "lines": [
+    "*Some dreams open only when their owner chooses to hand you the key.*",
+    "**Prerequisites** Dreamwalker, Dream Lore 10 ranks",
+    "While within a Personal Dreamscape, its conscious Anchor may deliberately grant you Dream Authority.",
+    "Granting this permission requires 1 AP from the Anchor, and it must be capable of communicating its consent.",
+    "You gain Dream Authority over that Personal Dreamscape until one of the following occurs: the Anchor revokes permission, the Anchor leaves the Dreamscape, you leave the Dreamscape or the Dreamscape collapses.",
+    "Borrowed Authority does not transfer ownership of the Dreamscape and does not permit you to access memories or information that are not actually manifested there."
+   ]
+  },
+  "Borrowed Knack": {
+   "heading": "BORROWED KNACK",
+   "section": "class",
+   "traitsLine": "DILETTANTE",
+   "lines": [
+    "*You do not need to master a technique permanently if you only need it today.*",
+    "**Prerequisites** Level 10",
+    "During Daily Preparation, select one General Feat for which you currently meet all prerequisites.",
+    "You gain that feat until your next Daily Preparation.",
+    "A feat gained through Borrowed Knack cannot be used as a prerequisite for another feat, archetype, class ability or permanent character option.",
+    "You may choose a different General Feat during each Daily Preparation."
+   ]
+  },
+  "Call Of The Road": {
+   "heading": "CALL OF THE ROAD",
+   "section": "class",
+   "traitsLine": "ADVENTURER",
+   "lines": [
+    "*You've walked roads from the Magian Coast to the Numari border, and your feet never forget the rhythm of the journey.*",
+    "**Prerequisites** Culture 2 ranks, Survival 2 ranks",
+    "You gain a +2-circumstance bonus to Sense Direction and Subsist.",
+    "Additionally, your knowledge and abilities on the road allow your party to benefit from additional rest when you are camping with them. For every three full hours of rest that your party get, they gain an additional hour."
+   ]
+  },
+  "Cantrip Collector": {
+   "heading": "CANTRIP COLLECTOR",
+   "section": "class",
+   "traitsLine": "DILETTANTE",
+   "lines": [
+    "*Small pieces of magic have an unfortunate habit of following you home.*",
+    "**Prerequisites** Caster Level 3",
+    "Select two additional cantrips from two different magical traditions. They become Dilettante cantrips for you and use Charisma as their magical ability score.",
+    "The two selected cantrips must belong to different traditions from one another, although they may belong to traditions represented among your existing cantrips.",
+    "Whenever you gain a level, you may exchange one cantrip gained through this feat for another cantrip."
+   ]
+  },
+  "Chained Analysis": {
+   "heading": "CHAINED ANALYSIS",
+   "section": "class",
+   "traitsLine": "MASTERMIND",
+   "lines": [
+    "*One specimen teaches you how to read the next.*",
+    "**Prerequisites** Any Mastermind prerequisite skill 8 ranks, Rapid Assessment",
+    "Once per round, when you gain a Success or Critical result using Sense Weakness against a creature, you may immediately attempt Sense Weakness against one other visible creature of the same creature type within 30 feet as a Free Action.",
+    "This additional check suffers a -2-circumstance penalty and counts as having spent 1 AP observing the second creature."
+   ]
+  },
+  "Chorus Cant": {
+   "heading": "CHORUS CANT",
+   "section": "class",
+   "traitsLine": "AUDITORY LANGUAGE-MASTER LINGUISTIC",
+   "lines": [
+    "*Your clipped code and drilled hand-signals ripple through the line—everyone moves on the beat.*",
+    "**Prerequisites** Battlefield Cant, Linguistics 6 ranks",
+    "When using Battlefield Cant, you may affect all allies that can hear you within 30 feet."
+   ]
+  },
+  "Cipherwright": {
+   "heading": "CIPHERWRIGHT",
+   "section": "class",
+   "traitsLine": "LANGUAGE-MASTER",
+   "lines": [
+    "*You live in footnotes and false headings—your documents lie beautifully.*",
+    "**Prerequisites** Linguistics 6 ranks",
+    "Create Forgery time is reduced by 50%, and casual scrutiny suffers a –2 penalty to detect your fakes; thorough examinations oppose your Linguistics DC as normal. Furthermore, you can embed a coded instruction into normal speech. Creatures must Discern Secret Message vs your Linguistics DC to notice any hidden meaning; allies you briefed beforehand gain advantage on any checks made to interpret it."
+   ]
+  },
+  "Confusing Defence": {
+   "heading": "CONFUSING DEFENCE",
+   "section": "class",
+   "traitsLine": "VEXBLADE",
+   "lines": [
+    "*The opponent who misses you rarely understands why.*",
+    "**Prerequisites** False Opening",
+    "When the Feint granted by False Opening succeeds, the triggering creature takes a -2-circumstance penalty to attack rolls made against you until the end of its next turn.",
+    "On a Critical Feint, the penalty increases to -3."
+   ]
+  },
+  "Counter Cant": {
+   "heading": "COUNTER CANT",
+   "section": "class",
+   "traitsLine": "AUDITORY LANGUAGE-MASTER LINGUISTIC",
+   "lines": [
+    "*You clip the syllable that carries the magic—or the morale—and the effect stumbles.*",
+    "**Prerequisites** Linguistics 8 ranks",
+    "**Action** R; **Trigger** a creature within 30 ft uses an ability with the Linguistic or Auditory trait (e.g., a shouted tactic, composition, coded order) that you can hear.",
+    "Attempt a Linguistics check vs the user’s skill DC (or Hard -2, Spell DC if clearly a verbal composition) with the following results:",
+    "**Critical** Negate the effect for one target in range (your choice).",
+    "**Success** Reduce the effect’s DC/attack by 2 or grant the primary target +2 to their save against it (GM chooses the sensible application).",
+    "**Failure** No effect."
+   ]
+  },
+  "Countermeasure": {
+   "heading": "COUNTERMEASURE",
+   "section": "class",
+   "traitsLine": "MASTERMIND",
+   "lines": [
+    "*Once the mechanism is understood, danger becomes procedure.*",
+    "**Prerequisites** Any Mastermind prerequisite skill 8 ranks",
+    "Whenever you successfully use Sense Weakness, choose one special attack, spell, natural weapon, reaction or other discrete ability of the target that your Recall Knowledge result revealed.",
+    "Until the Sense Weakness effect ends, you gain a +2-circumstance bonus to DB and saving throws against that specific ability. If the GM determines that the ability does not use DB or a saving throw, this feat grants no benefit against it."
+   ]
+  },
+  "Crippling Mark": {
+   "heading": "CRIPPLING MARK",
+   "section": "class",
+   "traitsLine": "ASSASSIN",
+   "lines": [
+    "*You no longer aim to just kill—you aim to disable. Swift cuts sever movement, breath, and escape alike.*",
+    "When you deal Sneak Attack damage to your Death Mark, they must succeed on a Fortitude save against your Stealth DC or become Slowed 1 until the end of their next turn.",
+    "On a fumble, they are also Flat-Footed against you until the end of your next turn."
+   ]
+  },
+  "Cross-Disciplinary Recall": {
+   "heading": "CROSS-DISCIPLINARY RECALL",
+   "section": "class",
+   "traitsLine": "LOREMASTER",
+   "lines": [
+    "*The boundaries between fields of learning are useful to librarians, not to you.*",
+    "**Prerequisites** Two of Arcana, Culture, Linguistics, Nature, Occultism, Planes or Religion 4 ranks",
+    "When you attempt Recall Knowledge or Research and the GM determines that another skill from the Loremaster prerequisite list would normally be required, you may instead use one of those skills in which you have at least 4 ranks. Increase the Difficulty by 2.",
+    "You must be able to explain a reasonable connection between your chosen field and the subject. This feat cannot substitute one skill for another when performing actions other than Recall Knowledge or Research."
+   ]
+  },
+  "Decoy Line": {
+   "heading": "DECOY LINE",
+   "section": "class",
+   "traitsLine": "CONCENTRATE FOCUS MENTAL VEXBLADE VISUAL",
+   "lines": [
+    "*For one heartbeat, your opponent reacts to the movement you wanted them to see rather than the movement you actually made.*",
+    "**Action** 1 AP",
+    "**Target** one creature within 30 feet that can see you",
+    "Attempt a Deception check against the higher of the target's Level DC or Sense Motive DC.",
+    "**Critical** Until the beginning of your next turn, the target cannot use reactions triggered by your movement.",
+    "**Success** The first reaction the target would use in response to your movement before the beginning of your next turn is lost without effect.",
+    "**Partial** You gain a +2-circumstance bonus to DB against reactions triggered by your movement until the beginning of your next turn.",
+    "**Failure** The target is not deceived.",
+    "**Fumble** The target anticipates the trick. You take a -2-circumstance penalty to DB against that creature until the beginning of your next turn.",
+    "Decoy Line creates a mundane false perception through movement and deception. It is not an illusion."
+   ]
+  },
+  "Deep Diagnosis": {
+   "heading": "DEEP DIAGNOSIS",
+   "section": "class",
+   "traitsLine": "LAY-HEALER MENTAL",
+   "lines": [
+    "**Prerequisites** Mental Focus 4 ranks",
+    "When you use Sense Injury, you additionally determine the severity of each condition you detect.",
+    "By concentrating upon the same creature for 1 minute, you may determine the exact severity and value of each condition."
+   ]
+  },
+  "Delay Conflict": {
+   "heading": "DELAY CONFLICT",
+   "section": "class",
+   "traitsLine": "AUDITORY FOCUS LANGUAGE-MASTER LINGUISTIC",
+   "lines": [
+    "*Your mastery of etiquette and nuance heads off violence a heartbeat longer.*",
+    "**Prerequisites** Tongue of Parley",
+    "As a situation turns violent and the GM asks you to roll initiative, you may make a Linguistics check in an attempt to diffuse the situation. The DC of this check is set by the GM based upon the situation.",
+    "**Critical** As success, but you or one of your allies may make the Social skill check. If it is you, the check gains advantage.",
+    "**Success** Hostility is delayed 1 round for participants who can converse with you; you may make one Social skill check during that delay.",
+    "**Failure** No effect."
+   ]
+  },
+  "Direct The Kill": {
+   "heading": "DIRECT THE KILL",
+   "section": "class",
+   "traitsLine": "AUDITORY MASTERMIND",
+   "lines": [
+    "*Your analysis becomes a battlefield instruction: there, now, strike.*",
+    "**Prerequisites** Any Mastermind prerequisite skill 10 ranks, Shared Weakness",
+    "**Action** 1 AP",
+    "**Requirements** A creature you can see is currently Flat-Footed against your attacks because of Sense Weakness.",
+    "Until the start of your next turn, that creature is Flat-Footed against the attacks of all allies within 30 feet who can hear or clearly see your directions. An ally that cannot perceive your instruction gains no benefit."
+   ]
+  },
+  "Distant Feint": {
+   "heading": "DISTANT FEINT",
+   "section": "class",
+   "traitsLine": "MENTAL VEXBLADE VISUAL",
+   "lines": [
+    "*The knife is in your hand. The threat is in their imagination.*",
+    "**Prerequisites** Deception 4 ranks",
+    "You may use Feint against a creature within 30 feet if it can clearly see you.",
+    "When using Feint in this way, the Flat-Footed condition it creates applies to your thrown weapon Strikes rather than your melee Strikes.",
+    "All other results and restrictions of Feint remain unchanged."
+   ]
+  },
+  "Draw Out Affliction": {
+   "heading": "DRAW OUT AFFLICTION",
+   "section": "class",
+   "traitsLine": "ETHEREAL FOCUS HEALING LAY-HEALER",
+   "lines": [
+    "**Prerequisites** Lay Healer, BSB +6",
+    "**Action** 2 AP",
+    "**Target** One willing creature you touch",
+    "Choose one poison, disease, curse or Mental condition currently affecting the target and attempt a Spellcraft check against its Level DC.",
+    "**Critical** The effect ends on the target and does not transfer to you.",
+    "**Success** The effect ends on the target and transfers to you at its current stage, severity and remaining duration.",
+    "**Partial** The target gains a +2-circumstance bonus to its next saving throw against the effect.",
+    "**Failure** Nothing happens.",
+    "**Fumble** You expose yourself to the effect without removing it from the target.",
+    "Be aware that an effect that explicitly cannot be transferred or removed in this manner is unaffected."
+   ]
+  },
+  "Dreamscape Cartographer": {
+   "heading": "DREAMSCAPE CARTOGRAPHER",
+   "section": "class",
+   "traitsLine": "EXPLORER DILETTANTE DREAM",
+   "lines": [
+    "*Impossible geography is still geography once somebody has written it down properly.*",
+    "**Prerequisites** Linguistics 4 ranks, Perception 4 ranks",
+    "You can construct a meaningful map of a Dreamscape even when its geometry would be impossible in the waking world.",
+    "After spending at least 10 minutes mapping a Dreamscape, you and creatures using your map gain a +2-circumstance bonus to checks made to:",
+    "- retrace a route through that Dreamscape;",
+    "- recognise that previously visited geography has changed;",
+    "- locate a known Exit;",
+    "- navigate towards a known Anchor or landmark.",
+    "A Dream Law or Fundamental alteration can still make the map inaccurate."
+   ]
+  },
+  "Dream Seal": {
+   "heading": "DREAM SEAL",
+   "section": "class",
+   "traitsLine": "DREAMETHEREAL NIGHTMARE-WARDEN WARDING",
+   "lines": [
+    "**Prerequisites** Nightmare Warden, Occultism 10 ranks",
+    "Your Dream Vigil actively opposes supernatural intrusion.",
+    "A creature protected by your Dream Vigil gains a +2-circumstance bonus to saving throws against effects that would forcibly create an Intrusive Dreamscape, invade its dreams or trap its consciousness within a Dreamscape.",
+    "If such an effect does not normally permit a saving throw, you may attempt a Mental Focus check against the effect's Level DC when the intrusion occurs.",
+    "**Critical** The intrusion is prevented.",
+    "**Success** The protected creature is unaffected, but your Dream Vigil ends.",
+    "**Partial** The effect proceeds normally, but you immediately become aware of it and may follow the creature using Dream Vigil regardless of distance.",
+    "**Failure** The effect proceeds normally.",
+    "Dream Seal does not protect against ordinary dreams or willingly entered Dreamscapes."
+   ]
+  },
+  "Dream Shaper": {
+   "heading": "DREAM SHAPER",
+   "section": "class",
+   "traitsLine": "ADEPT DREAM",
+   "lines": [
+    "*Once you recognise that the wall is only a rule, changing the wall becomes considerably easier.*",
+    "**Prerequisites** Mental Focus 6 ranks",
+    "When you use Shape the Dream, reduce the modifier applied for the scale of the alteration by 2, to a minimum of +0.",
+    "This changes the modifiers as follows:",
+    "- **Subtle** remains +0.",
+    "- **Practical** becomes +0.",
+    "- **Major** becomes +3.",
+    "- **Fundamental** becomes +8.",
+    "You must still possess Dream Authority to attempt Fundamental alterations."
+   ]
+  },
+  "Echoes Of The Forgotten": {
+   "heading": "ECHOES OF THE FORGOTTEN",
+   "section": "class",
+   "traitsLine": "ADEPT ADVENTURER FOCUS",
+   "lines": [
+    "*The walls whisper, the ruins remember—you’ve walked where time has tried to erase itself, and you know how to listen.*",
+    "**Prerequisites** Culture 4 ranks, Arcana or Religion 4 ranks",
+    "When you spend 10 minutes examining an ancient site, ruin, or relic, you may attempt a Culture, Arcana or Religion check (DC based upon site’s significance).",
+    "On a success, you glean one of the following (GM’s choice or random roll):",
+    "- The name of a past inhabitant or event associated with the location",
+    "- A useful clue or weakness related to a current threat",
+    "- A protective ward that grants you and allies +1 to saves in this area for 1 hour",
+    "- A minor historical insight that grants you advantage on your next skill check here",
+    "On a Critical: You also learn a hidden truth or rumour the GM must honestly present (it may still be cryptic).",
+    "Such investigating is tiring however and if performed more than once in a 24-hour period, you must make a Hard (DC +2) Exhaustion check.",
+    "Be aware that you may use this feat once per ancient site, ruin, or relic"
+   ]
+  },
+  "Eclectic Cadence": {
+   "heading": "ECLECTIC CADENCE",
+   "section": "class",
+   "traitsLine": "DILETTANTE",
+   "lines": [
+    "*You rarely cast the same way twice, which makes predicting your technique extremely difficult.*",
+    "**Prerequisites** BSB +3",
+    "When you successfully cast a Dilettante spell, note its magical tradition.",
+    "If the next spell you cast before the end of your next turn belongs to a different magical tradition, reduce its Casting DC by 1.",
+    "After resolving that spell, the new tradition becomes the tradition used for Eclectic Cadence.",
+    "Cantrips can begin or continue an Eclectic Cadence but cannot reduce the Casting DC below the normal minimum for the spell."
+   ]
+  },
+  "Encyclopaedic Mastery": {
+   "heading": "ENCYCLOPAEDIC MASTERY",
+   "section": "class",
+   "traitsLine": "LOREMASTER CLASS",
+   "lines": [
+    "*There is very little in the world you cannot place, compare, or contextualise.*",
+    "**Prerequisites** Any Loremaster prerequisite skill 14 ranks, Hidden Connections, Living Library",
+    "When you spend at least 2 AP attempting Recall Knowledge with Arcana, Culture, Linguistics, Nature, Occultism, Planes, Religion or one of your Lore specialist skills, you gain advantage on the check.",
+    "Furthermore, a Fumble on such a Recall Knowledge check is treated as a Failure instead. This does not protect you from a Blunder or another result worse than a Fumble."
+   ]
+  },
+  "Exploit Opening": {
+   "heading": "EXPLOIT OPENING",
+   "section": "class",
+   "traitsLine": "ATTACK MASTERMIND",
+   "lines": [
+    "*You do not merely recognise a weakness—you put steel through it.*",
+    "**Prerequisites** BAB +4",
+    "Once per turn, the first time you hit a creature that is Flat-Footed to you because of Sense Weakness with a weapon or unarmed attack, you deal an additional 1d6 precision damage.",
+    "At BAB +12, the additional precision damage increases to 2d6."
+   ]
+  },
+  "Exploit The Moment": {
+   "heading": "EXPLOIT THE MOMENT",
+   "section": "class",
+   "traitsLine": "ASSASSIN ATTACK FLOURISH ROGUE",
+   "lines": [
+    "*The instant an opponent's attention moves elsewhere; your weapon is already moving.*",
+    "**Prerequisites** Level 8, Sneak Attack or Death Mark",
+    "**Action** R; **Trigger** A creature within your melee reach becomes Flat-Footed to you as the result of another creature's action or ability.",
+    "You may immediately make a melee Strike against the triggering creature with an Agile or Finesse weapon.",
+    "The Strike uses your current Multiple Attack Penalty and increases your Multiple Attack Penalty normally.",
+    "If the Strike qualifies for Sneak Attack, apply Sneak Attack normally."
+   ]
+  },
+  "Fallback Identity": {
+   "heading": "FALLBACK IDENTITY",
+   "section": "class",
+   "traitsLine": "FALSEFACE FOCUS",
+   "lines": [
+    "*When the mask falls away, there should always be another beneath it.*",
+    "**Prerequisites** Deception 10 ranks",
+    "**Action** R; **Trigger** a creature definitively discovers that your current cover identity is false.",
+    "During Daily Preparation, choose one established cover identity as your fallback identity. Rather than reveal your true identity, you immediately present evidence, mannerisms or an explanation consistent with your fallback identity.",
+    "The triggering creature learns that the first identity was false but does not automatically learn your true identity or recognise the fallback identity as another deception.",
+    "Any attempt to expose the fallback identity must be resolved normally.",
+    "Fallback Identity becomes expended when used and is restored through Refocus."
+   ]
+  },
+  "False Retreat": {
+   "heading": "FALSE RETREAT",
+   "section": "class",
+   "traitsLine": "VEXBLADE",
+   "lines": [
+    "*You have learned to make retreat look exactly like weakness.*",
+    "**Prerequisites** Combat Glide, BAB +4",
+    "When Combat Glide allows you to Step after a successful Strike, you may Step 10 feet instead of 5 feet, provided you end the movement farther from the creature you struck.",
+    "If this movement brings you into cover, concealment, Dim Light, Darkness, smoke, a crowd or a similar visual obstruction, you gain a +2-circumstance bonus to the next Hide (Stealth) check you attempt before the end of your turn."
+   ]
+  },
+  "False Trail": {
+   "heading": "FALSE TRAIL",
+   "section": "class",
+   "traitsLine": "EXPLORER NIGHTBLADE RANGER ROGUE",
+   "lines": [
+    "*Anyone can hide a footprint. The real trick is making somebody confidently follow the wrong one.*",
+    "**Prerequisites** Survival 4 ranks",
+    "You gain the Lay False Trail action."
+   ]
+  },
+  "Lay False Trail": {
+   "heading": "LAY FALSE TRAIL",
+   "section": "class",
+   "traitsLine": "CONCENTRATE MOVEMENT SECRET",
+   "lines": [
+    "**Action** 10 minutes",
+    "**Requirements** You are using Cover Tracks or have recently travelled through the area.",
+    "You deliberately manufacture convincing signs of passage leading away from your true route. You might double back, bend vegetation, disturb soil, leave fragments of cloth, reverse footprints or create other misleading spoor.",
+    "Choose a point along your route and a plausible false direction. A creature Tracking you that reaches this point must resolve its Track check against your Tracking DC.",
+    "**Critical** The tracker recognises both the false trail and the direction in which your genuine trail continues.",
+    "**Success** The tracker recognises that the false trail is manufactured and does not follow it but must still locate your genuine trail normally.",
+    "**Partial** The tracker cannot immediately determine which trail is genuine. It loses 10 minutes examining the area before it may attempt to continue tracking.",
+    "**Failure** The tracker believes the false trail and follows it for up to 1 hour before recognising the deception.",
+    "**Fumble** The tracker becomes convinced that the false trail is genuine. It follows it until the manufactured spoor ends, potentially wasting up to 4 hours before realising the mistake.",
+    "You may also assist another creature laying or covering a trail. When you successfully Aid a creature using Cover Tracks or Lay False Trail, increase their Tracking DC by +2 against creatures following that trail; a Critical Aid increases it by +4 instead."
+   ]
+  },
+  "Feed The Tail": {
+   "heading": "FEED THE TAIL",
+   "section": "class",
+   "traitsLine": "COUNTERWATCHER",
+   "lines": [
+    "*Once you know somebody is watching, they become another audience.*",
+    "**Prerequisites** Counterwatcher, Deception 6 ranks",
+    "When you achieve a Success or Critical result with Turn the Watch, you may deliberately feed the observer a specific false conclusion.",
+    "Examples include a false destination, fictitious meeting, incorrect accomplice, apparent objective or misleading timetable.",
+    "On a Success, the observer accepts the conclusion until they encounter clear evidence contradicting it.",
+    "On a Critical, the deception is sufficiently convincing that the observer initially rationalises minor contradictory evidence rather than immediately abandoning the false conclusion."
+   ]
+  },
+  "Flexible Repertoire": {
+   "heading": "FLEXIBLE REPERTOIRE",
+   "section": "class",
+   "traitsLine": "DILETTANTE",
+   "lines": [
+    "*Your repertoire resembles a notebook full of crossed-out ideas rather than formal magical training.*",
+    "**Prerequisites** BSB +4",
+    "During each Daily Preparation, you may exchange one Dilettante spell in your repertoire for another spell that you are currently capable of casting.",
+    "Your repertoire must continue to obey all restrictions of Eclectic Magic, including the maximum number of spells from a single tradition.",
+    "This is in addition to any spell exchanges normally granted when gaining levels."
+   ]
+  },
+  "Flick-Trap Improviser": {
+   "heading": "FLICK-TRAP IMPROVISER",
+   "section": "class",
+   "traitsLine": "DILETTANTE EXPLORER RANGER ROGUE",
+   "lines": [
+    "*Three bits of cord, a bent spoon and something that rattles. Perfect.*",
+    "**Prerequisites** Crafting 4 ranks or Thievery 4 ranks",
+    "**Action** 3 AP",
+    "**Requirements** You possess a few pieces of mundane junk, cord, wire or similarly trivial materials.",
+    "You rapidly construct a crude trap in your space or an adjacent space. When creating the trap, use either your Crafting or Thievery modifier. Its Trap DC is equal to the DC of the skill that you use.",
+    "A Flick-Trap occupies a single 5-foot space, doorway, narrow passage or similarly small area. It is concealed but can be noticed with a successful Search (Perception) check against its Trap DC and disabled with an appropriate Thievery check against the same DC.",
+    "Choose one configuration when the trap is created.",
+    "- **Tripwire:** The first creature crossing the trapped space must attempt a Reflex saving throw against the Trap DC. On a Failure it falls Prone and its movement ends.",
+    "- **Snap-Snare:** The first creature crossing the space must attempt a Reflex save. On a Failure its movement immediately ends, and it becomes Immobilised by the snare. Escaping requires 1 AP to tear, cut or loosen the improvised restraint.",
+    "- **Noise-Trigger:** Crossing or manipulating the trapped area causes a sharp clatter, snap or rattle clearly audible within 60 feet. No saving throw is permitted, although creatures capable of detecting the trap may avoid it.",
+    "A Flick-Trap is deliberately crude. It cannot inflict damage, reproduce poisons, duplicate a crafted mechanical trap or create effects requiring materials you do not possess.",
+    "You may maintain a number of Flick-Traps equal to your Class Bonus. Creating another beyond this limit causes the oldest to become too unstable to function."
+   ]
+  },
+  "Hidden Connections": {
+   "heading": "HIDDEN CONNECTIONS",
+   "section": "class",
+   "traitsLine": "LOREMASTER",
+   "lines": [
+    "*The clue nobody else notices is usually the one that matters.*",
+    "**Prerequisites** Any Loremaster prerequisite skill 10 ranks",
+    "Whenever you gain a Critical result on Recall Knowledge or Research, you may ask the GM one additional question directly connected to the subject. Appropriate questions include a known weakness or resistance, a likely motive or behaviour, a connection to another person or event, or a practical method of bypassing a known obstacle.",
+    "The GM answers truthfully using information that could reasonably be discovered from the knowledge or evidence available to you. This feat does not create information that does not exist."
+   ]
+  },
+  "Inside The Guard": {
+   "heading": "INSIDE THE GUARD",
+   "section": "class",
+   "traitsLine": "ATTACK KNIFE-FIGHTER",
+   "lines": [
+    "**Prerequisites** BAB +4",
+    "Knives remain effective where larger weapons become awkward.",
+    "You do not suffer penalties to knife attacks merely because you are Grabbed by the creature you are attacking.",
+    "Furthermore, you gain a +1-circumstance bonus to all attacks against creatures that are using a larger melee weapon than you."
+   ]
+  },
+  "Killer’s Patience": {
+   "heading": "KILLER’S PATIENCE",
+   "section": "class",
+   "traitsLine": "ASSASSIN ROGUE",
+   "lines": [
+    "*The amateur attacks when an opportunity appears. The professional waits for a better one.*",
+    "**Prerequisites** Level 6, Sneak Attack or Death Mark",
+    "At the end of your turn, you may designate one creature from which you are Hidden or Undetected, provided that creature either qualifies as a target for your Sneak Attack or is your Death Mark.",
+    "You must not have made a Strike against that creature during the current turn.",
+    "The first qualifying Strike you make against that creature before the end of your next turn gains Advantage on its attack roll and inflicts an additional 2d6 precision damage if it hits.",
+    "Whether the Strike hits or misses, the benefit then ends.",
+    "You may have only one creature designated by Killer's Patience at a time."
+   ]
+  },
+  "Knife Parry": {
+   "heading": "KNIFE PARRY",
+   "section": "class",
+   "traitsLine": "DEFENCE KNIFE-FIGHTER",
+   "lines": [
+    "*There is very little blade required to make another blade miss.*",
+    "**Prerequisites** Knife Fighter",
+    "**Action** R; **Trigger** A creature makes a melee attack against you.",
+    "**Requirements** You are wielding a knife.",
+    "You gain a +2-circumstance bonus to DB against the triggering attack.",
+    "You must be aware of the attack and capable of moving your weapon."
+   ]
+  },
+  "Lead Through": {
+   "heading": "LEAD THROUGH",
+   "section": "class",
+   "traitsLine": "FOCUS MOVEMENT SEAMWALKER",
+   "lines": [
+    "**Prerequisites** Planes 6 ranks",
+    "When you use Pass the Seam, you may take one willing creature adjacent to you through the boundary.",
+    "The creature must be no larger than one Size category larger than you and must be capable of travelling with you.",
+    "It uses the same form of entry that you use. Therefore, when entering a Dreamscape in this way, the accompanying creature also uses Physical Entry.",
+    "At Planes skill 10 ranks, you may instead bring a number of adjacent willing creatures equal to your Class Bonus."
+   ]
+  },
+  "Legend Marked": {
+   "heading": "LEGEND MARKED",
+   "section": "class",
+   "traitsLine": "ADVENTURER",
+   "lines": [
+    "*Your deeds have etched your name into the songs of bards, the gossip of thieves, and the prayers of those who owe you their lives—or curse your name. The world recognizes you, even when you wish it didn’t.*",
+    "**Prerequisites** level 14",
+    "You gain the Legend-Marked condition (unique to this feat). While Legend-Marked:",
+    "- NPCs react strongly based on your past deeds (GM discretion: grant advantage or disadvantage on initial social checks depending on reputation).",
+    "- You always count as having a contact in any major settlement. Once per week, you may declare a useful NPC who’s heard of you and is inclined to help (GM decides role and limitations).",
+    "- Once per day, when you would be reduced to 0 HP or fail a major social check in a dramatic scene (GM’s call), you may invoke your legend. Narrate a brief flashback to a past deed and choose one:",
+    "> **Heroic Surge**: Regain HP equal to half your maximum and stand up immediately.",
+    ">",
+    "> **Reputation Precedes You**: Turn a failed Diplomacy, Deception, or Intimidation check into a success.",
+    "Be aware that this feat may have unintended consequences—your enemies may know you, too."
+   ]
+  },
+  "Living Library": {
+   "heading": "LIVING LIBRARY",
+   "section": "class",
+   "traitsLine": "LOREMASTER",
+   "lines": [
+    "*Your mind has become an archive whose shelves never seem to end.*",
+    "**Prerequisites** Three Loremaster prerequisite skills 10 ranks",
+    "You gain three additional Lore specialist skills of your choice.",
+    "During your daily preparation, choose one Lore specialist skill you possess. Until your next daily preparation, you gain advantage on Recall Knowledge and Research checks made using that Lore skill."
+   ]
+  },
+  "Long Shadow": {
+   "heading": "LONG SHADOW",
+   "section": "class",
+   "traitsLine": "SHADEBOUND SHADOW",
+   "lines": [
+    "**Prerequisites** Stealth 4 ranks",
+    "The maximum distance between you and your Detached Shadow increases from 60 feet to 120 feet.",
+    "Furthermore, when you spend 1 AP to move your Detached Shadow, it may move up to twice your Speed.",
+    "It must still travel across connected surfaces normally."
+   ]
+  },
+  "Lucid Guide": {
+   "heading": "LUCID GUIDE",
+   "section": "class",
+   "traitsLine": "DREAM DREAMWALKER MENTAL",
+   "lines": [
+    "*Once you recognise the dream, you can teach another mind where to look.*",
+    "**Prerequisites** Dreamwalker, Mental Focus 4 ranks",
+    "**Action** 1 AP",
+    "**Target** One willing creature within the same Dreamscape",
+    "The target may immediately attempt Test the Dream as a 0 AP action.",
+    "It gains a +2-circumstance bonus to this check.",
+    "If the target has already attempted Test the Dream and would normally be unable to attempt it again because of a Fumble, Lucid Guide allows this one additional attempt.",
+    "You cannot use Lucid Guide on the same creature again during the same Dreamscape unless it first ceases to be Lucid."
+   ]
+  },
+  "Lucid Instinct": {
+   "heading": "LUCID INSTINCT",
+   "section": "class",
+   "traitsLine": "ADEPT DREAM EXPERT",
+   "lines": [
+    "*Something is wrong with the world around you, and you have learned to notice before the dream explains it away.*",
+    "**Prerequisites** Mental Focus 2 ranks",
+    "The first time you enter a supernatural Dreamscape and are not already Lucid, you may immediately attempt Test the Dream as a 0 AP action.",
+    "You gain a +2-circumstance bonus to this initial check.",
+    "You can benefit from Lucid Instinct only once each time you enter a Dreamscape."
+   ]
+  },
+  "Manifested Aspect": {
+   "heading": "MANIFESTED ASPECT",
+   "section": "class",
+   "traitsLine": "ENTITY-POSSESSED FOCUS",
+   "lines": [
+    "**Prerequisites** Entity Possessed, Planes 6 ranks",
+    "**Action** 2 AP",
+    "When you select this feat, choose one manifestation appropriate to the entity possessing you. The choice should reflect its nature and must be approved by the GM.",
+    "For 1 minute, the entity partially manifests through your body. Choose the manifestation selected when you gained this feat:",
+    "- **Eyes Beyond:** Gain Darkvision. If you already possess Darkvision, gain Perfect Darkvision.",
+    "- **Alien Flesh:** Gain Resistance against one damage type appropriate to the entity.",
+    "- **Predatory Form:** Gain a 1d6 natural attack appropriate to the entity with the Magical trait.",
+    "- **Impossible Motion:** Increase your land Speed by 10 feet.",
+    "You may select this feat more than once, choosing a different manifestation each time."
+   ]
+  },
+  "Marked For Poison": {
+   "heading": "MARKED FOR POISON",
+   "section": "class",
+   "traitsLine": "ASSASSIN",
+   "lines": [
+    "*Once you have selected a victim, the poison is no longer merely a toxin. It becomes part of the execution.*",
+    "**Prerequisites** Level 6, Death Mark",
+    "When a creature designated by your Death Mark is exposed to a poison administered by you, the poison becomes particularly effective against that creature.",
+    "If your Death Mark Fails or Fumbles its initial saving throw against that poison, increase the starting stage of the affliction by 1, to a maximum of the poison's highest stage.",
+    "Therefore:",
+    "- a Failure normally beginning at Stage 1 instead begins at Stage 2;",
+    "- a Fumble normally beginning at Stage 2 instead begins at Stage 3, where the poison possesses at least three stages.",
+    "Marked for Poison affects only the initial exposure. Subsequent saving throws and stage movement follow the normal Affliction rules.",
+    "A creature can benefit from Marked for Poison only once for each separate exposure to a poison."
+   ]
+  },
+  "Master Of Misdirection": {
+   "heading": "MASTER OF MISDIRECTION",
+   "section": "class",
+   "traitsLine": "VEXBLADE",
+   "lines": [
+    "*By the time an opponent understands the feint, you are no longer standing where the answer matters.*",
+    "**Prerequisites** Deception 12 ranks",
+    "Once per round, after you achieve a Success or Critical result with Feint, you may immediately Step 5 feet as a 0 AP action.",
+    "This Step does not trigger reactions.",
+    "If the Feint was created by False Opening, you may make this Step after the triggering creature's attack has completely resolved."
+   ]
+  },
+  "Measured Stalker": {
+   "heading": "MEASURED STALKER",
+   "section": "class",
+   "traitsLine": "ASSASSIN",
+   "lines": [
+    "*You don't strike at first sight. You strike when it's too late to stop you.*",
+    "**Prerequisites** Stealth 8 ranks",
+    "If you observe your Death Mark undetected for at least 2 full rounds, your first attack against them (which must be made on the following round) gains the following bonus:",
+    "- The attack gains advantage.",
+    "- Your precision damage dice for that attack increase by +1 die.",
+    "- If you fail the attack roll, you remain Hidden to the target."
+   ]
+  },
+  "Memory-Slip Touch": {
+   "heading": "MEMORY-SLIP TOUCH",
+   "section": "class",
+   "traitsLine": "ETHEREAL FOCUS MENTAL MINDWEAVER NIGHTBLADE",
+   "lines": [
+    "*For a moment their eyes lose focus. When they return, you are no longer part of the story they remember.*",
+    "**Prerequisites** BSB +6, Deception or Stealth 4 ranks",
+    "**Action** 1 AP",
+    "**Requirements** The target has not taken damage from you during the previous minute.",
+    "**Target** One creature within reach",
+    "You briefly touch a creature and blur its immediate memory of your presence.",
+    "If the target is unwilling, you must first successfully touch it with an unarmed attack against its DB. This attack deals no damage.",
+    "The target then attempts a Will saving throw against your Spell Save DC.",
+    "**Critical** The target is unaffected and recognises that you attempted to influence its mind.",
+    "**Success** The target is unaffected.",
+    "**Partial** Its memory becomes uncertain. It takes a -2-circumstance penalty to Perception and Sense Motive checks made specifically to locate, recognise or remember your actions until the end of its next turn.",
+    "**Failure** The creature forgets seeing, hearing or directly interacting with you from the beginning of your previous turn until the moment of the touch.",
+    "**Fumble** As Failure, but the forgotten period extends to approximately 1 minute.",
+    "Memory-Slip Touch changes only the creature's memory of your presence. It does not undo actions, restore stolen items, heal damage, erase another person's presence or make the target forget information unrelated to you.",
+    "The creature can still notice evidence that something occurred. A guard might discover an open door or missing key, for example, without remembering seeing you open or take it."
+   ]
+  },
+  "Mind Palace": {
+   "heading": "MIND PALACE",
+   "section": "class",
+   "traitsLine": "CONCENTRATE FOCUS MENTAL SLEUTH",
+   "lines": [
+    "*You do not merely remember evidence. You reconstruct it.*",
+    "**Action** 1 minute",
+    "**Requirements** you are considering your Active Case.",
+    "You withdraw into an ordered psychic reconstruction of evidence you have personally observed.",
+    "Make an Investigation Lore check against the Level DC of the principal creature, location or effect involved in the investigation, or another DC determined by the GM.",
+    "**Critical** You may ask the GM two factual questions concerning evidence you have already encountered.",
+    "**Success** You may ask one such question.",
+    "**Partial** The GM identifies one meaningful connection, contradiction or overlooked detail among the evidence you have gathered.",
+    "**Failure** Your reconstruction produces nothing new.",
+    "**Fumble** You overemphasise an irrelevant connection. The GM may provide a plausible but incorrect interpretation.",
+    "Answers from Mind Palace must be logically derivable from evidence your character has actually encountered. It cannot reveal an unseen murderer, invent a missing clue or provide knowledge your character could not reasonably reconstruct."
+   ]
+  },
+  "One With The Kill": {
+   "heading": "ONE WITH THE KILL",
+   "section": "class",
+   "traitsLine": "ASSASSIN FOCUS",
+   "lines": [
+    "*Your soul is a scalpel. When you strike, the world falls silent.*",
+    "**Prerequisites** Stealth 14 ranks, Silent Finish",
+    "When you land a critical hit against your Death Mark, you may activate this feat. The target must make a Fortitude save against your Stealth DC with the following results:",
+    "**Critical** the target is unaffected and your critical is rolled normally.",
+    "**Success** the severity of the critical is increased by one step.",
+    "**Partial** the severity of the critical is increased by two steps.",
+    "**Failure** as partial, but the target is also instantly reduced to 0 HP, bypassing resistances and triggering the dying condition.",
+    "**Fumble** the critical result is treated as a modified 100.",
+    "**Blunder** the critical result is treated as an UM 100.",
+    "If the target is not flat-footed to your attack, they treat the result of their save as one step higher.",
+    "Be aware that a target is immune to this feat for 1 hour after being targeted by it."
+   ]
+  },
+  "Oneiric Resolve": {
+   "heading": "ONEIRIC RESOLVE",
+   "section": "class",
+   "traitsLine": "ADEPT DREAM EXPERT",
+   "lines": [
+    "*You have learned that waking is an act of will rather than panic.*",
+    "**Prerequisites** Mental Focus 6 ranks",
+    "You gain a +2-circumstance bonus to:",
+    "- Will saves made as part of Wake Yourself in a Binding Dreamscape.",
+    "- Will saves made against Nightmare Backlash.",
+    "- Saving throws against a Waking Consequence that possesses the Dream or Mental trait."
+   ]
+  },
+  "Perfect Killing Angle": {
+   "heading": "PERFECT KILLING ANGLE",
+   "section": "class",
+   "traitsLine": "ASSASSIN FLOURISH ROGUE",
+   "lines": [
+    "*You have learned that the difference between a dangerous attack and a fatal one is usually only a few inches.*",
+    "**Prerequisites** Level 12, Sneak Attack or Death Mark",
+    "When you make a Strike while Hidden or Undetected from the target, and that Strike either qualifies for Sneak Attack or targets your Death Mark, you may declare a Perfect Killing Angle before making the attack roll.",
+    "The Strike gains the following benefits:",
+    "- it inflicts +2 base damage;",
+    "- any precision damage inflicted by the Strike increases by one damage die; and",
+    "- if the Strike inflicts a Critical or better result, the attack is treated as possessing the Deadly trait.",
+    "If the attack already possesses the Deadly trait, increase the Deadly value to 2 (so 5-12 for Minor, 13-21 for serious and 22 + for deadly)."
+   ]
+  },
+  "Perfect Read": {
+   "heading": "PERFECT READ",
+   "section": "class",
+   "traitsLine": "MASTERMIND",
+   "lines": [
+    "*By the time your enemy realises you understand them, the fight is already decided.*",
+    "**Prerequisites** Any Mastermind prerequisite skill 14 ranks, Rapid Assessment, Countermeasure",
+    "On a Success with Sense Weakness, the target remains Flat-Footed against your attacks until the end of your next turn instead of the start of your next turn. On a Critical result, the target remains Flat-Footed against your attacks for 1 minute as normal.",
+    "When you gain a Critical result, you may also ask the GM to reveal one of the target’s lowest saving throw, one resistance, one weakness, or one immunity, provided that information could be learned through the skill used for Sense Weakness."
+   ]
+  },
+  "Polyglot’s Ear": {
+   "heading": "POLYGLOT’S EAR",
+   "section": "class",
+   "traitsLine": "LANGUAGE-MASTER",
+   "lines": [
+    "*You hear patterns where others hear noise, catching grammar on the fly.*",
+    "**Prerequisites** Linguistics 6 ranks",
+    "After listening to a language you don’t know for 1 minute, attempt a Linguistics check (DC by GM for complexity) with the following results:",
+    "**Critical** You can hold a simple conversation (limited vocabulary) for the about 10 minutes (GM discretion).",
+    "**Success** You can exchange basic concepts with that speaker for about 10 minutes (GM discretion).",
+    "**Failure** No comprehension gained (you may attempt again after 10 minutes of exposure)."
+   ]
+  },
+  "Practised Amateur": {
+   "heading": "PRACTISED AMATEUR",
+   "section": "class",
+   "traitsLine": "DILETTANTE",
+   "lines": [
+    "*There is an important difference between having no idea what you are doing and having watched somebody else do it several times.*",
+    "**Prerequisites** Current Obsession, Level 6",
+    "When using a skill selected as your Current Obsession, you gain an additional +2 class bonus to all checks made with that skill."
+   ]
+  },
+  "Predatory Opening": {
+   "heading": "PREDATORY OPENING",
+   "section": "class",
+   "traitsLine": "ASSASSIN ROGUE",
+   "lines": [
+    "*One opening is sufficient. Once the blade is in, you make certain the wound never closes.*",
+    "**Prerequisites** Level 4, Sneak Attack or Death Mark",
+    "Once per round, when you successfully Strike a creature and either:",
+    "- the Strike inflicts your Sneak Attack damage; or",
+    "- the creature is your Death Mark,",
+    "the creature becomes Flat-Footed against you until the end of your current turn."
+   ]
+  },
+  "Predictive Defence": {
+   "heading": "PREDICTIVE DEFENCE",
+   "section": "class",
+   "traitsLine": "DEFENCE MASTERMIND",
+   "lines": [
+    "*Knowing how an enemy attacks is almost as useful as knowing where to strike them.*",
+    "**Prerequisites** Sense Motive 6 ranks",
+    "**Action** R; **Trigger** A creature currently affected by your Sense Weakness makes an attack against you or an ally within 10 feet that you can see.",
+    "The target of the triggering attack gains a +2-dodge bonus to DB against that attack. If the attack misses, the attacker remains Flat-Footed against your attacks until the end of your next turn."
+   ]
+  },
+  "Premonitory Instinct": {
+   "heading": "PREMONITORY INSTINCT",
+   "section": "class",
+   "traitsLine": "ETHEREAL FOCUS SLEUTH",
+   "lines": [
+    "*Sometimes deduction reaches the answer a moment before events provide the evidence.*",
+    "**Prerequisites** Mental Focus 8 ranks",
+    "You gain Prescience as an innate Ethereal spell with the Focus trait.",
+    "If you already possess Prescience as an innate spell, you instead gain a +1-circumstance bonus to the Spellcraft check used to cast it and to any check specifically made to interpret the information it provides."
+   ]
+  },
+  "Psychometric Reading": {
+   "heading": "PSYCHOMETRIC READING",
+   "section": "class",
+   "traitsLine": "ETHEREAL FOCUS MENTAL SLEUTH",
+   "lines": [
+    "*Objects remember less than people, but they also lie considerably less.*",
+    "**Action** 1 minute",
+    "**Target** one unattended object you are touching",
+    "You quiet your thoughts and search for residual psychic impressions left by significant events.",
+    "Attempt an Investigation Lore or Occultism check against the object's Level DC, the Level DC of the creature responsible for the strongest impression, or a DC determined by the GM.",
+    "**Critical** You perceive the strongest significant psychic impression attached to the object and one additional detail: a dominant emotion, a sensory fragment, the approximate identity or nature of a significant previous possessor, or the broad circumstances of an important event involving it.",
+    "**Success** You perceive the strongest significant impression and its dominant emotion or broad character.",
+    "**Partial** You sense that a significant psychic impression exists and whether it is broadly associated with fear, violence, affection, grief, urgency or another strong emotional state.",
+    "**Failure** You detect nothing useful.",
+    "**Fumble** The psychic residue becomes confused with your expectations; the GM may provide a misleading emotional impression.",
+    "Psychometric Reading does not replay events perfectly, read stored memories or automatically reveal names and secrets. Objects without a significant psychic history may reveal nothing."
+   ]
+  },
+  "Rapid Appraisal": {
+   "heading": "RAPID APPRAISAL",
+   "section": "class",
+   "traitsLine": "COUNTERWATCHER",
+   "lines": [
+    "*You have learned to recognise surveillance without visibly stopping to search for it.*",
+    "**Prerequisites** Counterwatcher, Perception 4 ranks",
+    "You may use Check the Tail as a 3 AP action rather than requiring 1 minute.",
+    "When used in this way, you can detect only creatures currently observing, following or monitoring you; you cannot reconstruct earlier surveillance from old evidence.",
+    "If you achieve a Critical result, you also gain a +2-circumstance bonus to Initiative against the identified observer for 10 minutes."
+   ]
+  },
+  "Rapid Assessment": {
+   "heading": "RAPID ASSESSMENT",
+   "section": "class",
+   "traitsLine": "MASTERMIND",
+   "lines": [
+    "*A glance at stance, armour and breathing is enough to tell you where the problem lies.*",
+    "**Prerequisites** Any Mastermind prerequisite skill 4 ranks",
+    "When using Sense Weakness, a 1 AP observation grants a +2-circumstance bonus to the Recall Knowledge check instead of +0. If you spend 2 AP observing the target, the bonus increases to +4 instead of +2."
+   ]
+  },
+  "Read The Anchor": {
+   "heading": "READ THE ANCHOR",
+   "section": "class",
+   "traitsLine": "ADEPT DREAM EXPERT",
+   "lines": [
+    "*Every constructed reality depends upon something. You have become skilled at recognising what the dream refuses to lose.*",
+    "**Prerequisites** Dream Lore or Occultism 6 ranks",
+    "After spending at least 1 minute observing something you believe may be a Dreamscape Anchor, make a Dream Lore or Occultism check against the Dreamscape DC.",
+    "**Critical** You determine whether the subject is an Anchor and whether it appears to be the only Anchor presently sustaining the Dreamscape.",
+    "**Success** You determine whether the subject is an Anchor.",
+    "**Partial** You determine whether the subject appears unusually important to the Dreamscape but cannot confirm why.",
+    "**Failure** You learn nothing reliable.",
+    "**Fumble** You mistake symbolism or repetition for structural significance; the GM may provide a plausible false conclusion.",
+    "This ability does not reveal how to destroy, remove or manipulate an Anchor."
+   ]
+  },
+  "Read The Seam": {
+   "heading": "READ THE SEAM",
+   "section": "class",
+   "traitsLine": "SEAMWALKER",
+   "lines": [
+    "**Prerequisites** Seamwalker, Threshold Lore 4 ranks",
+    "Your Threshold Sense becomes more precise.",
+    "By concentrating for 1 AP upon a boundary detected by Threshold Sense, you learn:",
+    "- its exact location;",
+    "- whether it is Latent, Thin, Open or Breached;",
+    "- whether it is Stable or Unstable;",
+    "- whether passage appears one-way, two-way or conditional.",
+    "Read the Seam does not reveal the precise nature of an unknown condition required to cross a Conditional Boundary, although it tells you that such a condition exists."
+   ]
+  },
+  "Researcher’s Method": {
+   "heading": "RESEARCHER’S METHOD",
+   "section": "class",
+   "traitsLine": "LOREMASTER",
+   "lines": [
+    "*You know how to separate evidence from repetition, and scholarship from noise.*",
+    "**Prerequisites** Any Loremaster prerequisite skill 6 ranks",
+    "The time required for you to perform the Research action is reduced by half, to a minimum of 10 minutes.",
+    "Furthermore, when you Fumble a Research check while you have access to at least one credible source, reference work, witness, specimen or other body of evidence, you realise that your conclusion is unreliable before acting upon it. Treat the Fumble as a Failure instead."
+   ]
+  },
+  "Reverse Surveillance": {
+   "heading": "REVERSE SURVEILLANCE",
+   "section": "class",
+   "traitsLine": "COUNTERWATCHER",
+   "lines": [
+    "*The easiest person to follow is the one who thinks they are following you.*",
+    "**Prerequisites** Counterwatcher, Stealth 8 ranks",
+    "After successfully identifying an observer using Check the Tail, you may deliberately allow their surveillance to continue while covertly studying them.",
+    "You gain a +2-circumstance bonus to Perception, Sense Motive and Stealth checks made specifically to follow, observe or identify that creature without revealing that you have detected them.",
+    "If you successfully follow the observer back to a meeting, handler, safehouse or similar destination, you gain a +2-circumstance bonus to your first Recall Knowledge, Search or Sense Motive check concerning what you discover there.",
+    "The benefit ends if the observer becomes aware that you have identified them."
+   ]
+  },
+  "Rooftop Runner": {
+   "heading": "ROOFTOP RUNNER",
+   "section": "class",
+   "traitsLine": "EAVESWALKER MOVEMENT",
+   "lines": [
+    "**Prerequisites** Climbing 4 ranks",
+    "Your Climb Speed increases from half your land Speed to your full land Speed.",
+    "Furthermore, ordinary roofs, gutters, ledges, drainpipes and similar urban climbing surfaces do not count as difficult terrain for you when using your Climb Speed.",
+    "This does not allow movement across surfaces incapable of supporting you."
+   ]
+  },
+  "Ruthless Precision": {
+   "heading": "RUTHLESS PRECISION",
+   "section": "class",
+   "traitsLine": "ASSASSIN FLOURISH ROGUE",
+   "lines": [
+    "*You do not merely find a vulnerable point. You know exactly how much damage that vulnerability can sustain.*",
+    "**Prerequisites** Level 10, Sneak Attack or Death Mark",
+    "When you inflict a Critical or better result with a Strike that either inflicts Sneak Attack damage or targets your Death Mark, you may increase the resulting critical result by 5.",
+    "This modifier stacks with Killer's Edge, Ambush, Sniping and other abilities that modify a critical result.",
+    "Be aware that Ruthless Precision can only increase a critical result; it cannot be used to reduce one."
+   ]
+  },
+  "Second Skin": {
+   "heading": "SECOND SKIN",
+   "section": "class",
+   "traitsLine": "FALSEFACE",
+   "lines": [
+    "**Prerequisites** Deception 6 ranks",
+    "Once you have successfully created an identity with Establish Cover, you become exceptionally practised at assuming it.",
+    "You can create the ordinary physical Disguise associated with that identity in 1 minute rather than the normal time.",
+    "Furthermore, you gain a +2-circumstance bonus to Deception checks made to reproduce that identity's established voice, mannerisms, posture and habitual behaviour.",
+    "Second Skin does not allow you to imitate another specific creature unless your disguise rules would normally permit it."
+   ]
+  },
+  "Scholar’s Rebuttal": {
+   "heading": "SCHOLAR’S REBUTTAL",
+   "section": "class",
+   "traitsLine": "CONCENTRATE LOREMASTER",
+   "lines": [
+    "*The warning leaves your lips a heartbeat before theory becomes violence.*",
+    "**Prerequisites** Any Loremaster prerequisite skill 8 ranks",
+    "**Action** Reaction; **Trigger** A creature or effect about which you have successfully Recalled Knowledge targets you or an ally within 30 feet with an attack, or forces that creature to attempt a saving throw.",
+    "Attempt a Recall Knowledge check using the skill appropriate to the triggering creature or effect against its Level DC.",
+    "**Critical** The target of the triggering effect gains a +4-circumstance bonus to DB against the triggering attack, or to the triggering saving throw.",
+    "**Success** The target gains a +2-circumstance bonus to DB against the triggering attack, or to the triggering saving throw.",
+    "**Failure** Your warning arrives too late and has no effect."
+   ]
+  },
+  "Shadow Hand": {
+   "heading": "SHADOW HAND",
+   "section": "class",
+   "traitsLine": "ETHEREAL SHADEBOUND SHADOW",
+   "lines": [
+    "*Your shadow has learned that some objects cast shadows because they expect to be touched.*",
+    "**Prerequisites** Shadebound, Occultism 6 ranks",
+    "While using Shadow Projection, your Detached Shadow can manipulate unattended objects weighing no more than 1 Bulk.",
+    "You spend your own AP to perform the relevant Interact actions through the shadow.",
+    "The shadow may open an unlocked door, turn a handle, move a small object, extinguish a candle, pull a simple lever or perform comparable manipulation.",
+    "It still cannot:",
+    "- attack or directly damage a creature;",
+    "- Pick a Lock or Disable Device;",
+    "- manipulate an attended object;",
+    "- activate a magical item;",
+    "- provide line of effect for your spells or attacks.",
+    "A Shadow Hand can trigger a physical trap if its manipulation would logically do so."
+   ]
+  },
+  "Share The Burden": {
+   "heading": "SHARE THE BURDEN",
+   "section": "class",
+   "traitsLine": "ETHEREAL FOCUS HEALING LAY-HEALER",
+   "lines": [
+    "*Their pain becomes yours before either body understands what happened.*",
+    "**Prerequisites** BSB +4",
+    "**Action** R; **Trigger** a willing creature within 30 feet takes damage.",
+    "After all DR, Resistance and other reductions have been applied, choose an amount of the remaining damage up to your level.",
+    "The triggering creature suffers that much less damage, and you suffer the transferred amount instead.",
+    "Transferred damage retains its original damage type but cannot itself be reduced, redirected or transferred again."
+   ]
+  },
+  "Shared Passage": {
+   "heading": "SHARED PASSAGE",
+   "section": "class",
+   "traitsLine": "DREAM DREAMWALKER ETHEREAL",
+   "lines": [
+    "**Prerequisites** Dreamwalker, Dream Lore 6 ranks",
+    "When you use Dreamwalk, one additional willing sleeping creature touching you may accompany your projection.",
+    "The accompanying creature enters the same Dreamscape through Projected Entry. Its physical body remains behind normally.",
+    "The additional dreamer does not automatically gain Lucidity or Dream Authority.",
+    "If your Dreamwalk ends, Shared Passage also ends for the accompanying creature unless it possesses another means of remaining within the Dreamscape."
+   ]
+  },
+  "Shared Reins": {
+   "heading": "SHARED REINS",
+   "section": "class",
+   "traitsLine": "ENTITY-POSSESSED FOCUS MENTAL",
+   "lines": [
+    "*Possession is considerably easier once both occupants agree where the body is going.*",
+    "**Prerequisites** Entity Possessed, Mental Focus 8 ranks",
+    "While Entity Control is active, you remain conscious of the entity's actions.",
+    "At the beginning of your turn while the entity controls you, you may attempt a Will saving throw against your Level DC.",
+    "**Critical** You control your actions normally for that turn.",
+    "**Success** You determine how 1 AP is spent during that turn; the entity determines the remainder.",
+    "**Partial** You may communicate one clear preference to the entity. It is not compelled to obey.",
+    "**Failure** The entity retains complete control.",
+    "**Fumble** The entity suppresses your interference; you cannot attempt Shared Reins again until the beginning of your following turn.",
+    "This does not shorten Entity Control or remove the entity's own motivations."
+   ]
+  },
+  "Shared Weakness": {
+   "heading": "SHARED WEAKNESS",
+   "section": "class",
+   "traitsLine": "AUDITORY MASTERMIND",
+   "lines": [
+    "*Once you see the opening, a single word is enough to show it to someone else.*",
+    "**Prerequisites** Any Mastermind prerequisite skill 4 ranks",
+    "**Action** 1 AP",
+    "**Requirements** A creature you can see is currently Flat-Footed against your attacks because of Sense Weakness.",
+    "Choose one ally within 30 feet who can hear or clearly see your instruction. The target of your Sense Weakness is also Flat-Footed against that ally until the start of your next turn."
+   ]
+  },
+  "Silent Breach": {
+   "heading": "SILENT BREACH",
+   "section": "class",
+   "traitsLine": "EAVESWALKER MANIPULATE",
+   "lines": [
+    "*The best lockpick leaves the owner wondering whether the door was ever locked at all.*",
+    "**Prerequisites** Thievery 6 ranks",
+    "When using Pick a Lock or Disable Device while Hidden, reduce the AP cost of the action by 1, to a minimum of 1 AP.",
+    "Furthermore, when your Ghost Entry Stealth check produces a Success, you leave no immediately obvious evidence of your manipulation, as though you had achieved a Critical result for that portion of Ghost Entry.",
+    "A creature specifically examining the lock or device can still discover evidence of tampering with an appropriate check."
+   ]
+  },
+  "Silent Finish": {
+   "heading": "SILENT FINISH",
+   "section": "class",
+   "traitsLine": "ASSASSIN",
+   "lines": [
+    "*You’ve mastered the art of the killing blow—clean, precise, and gone before the blood cools.*",
+    "**Prerequisites** Stealth 10 ranks",
+    "When you reduce your Death Mark to 0 HP, you may make a Stealth check as a free action to immediately hide, even if you're in plain sight.",
+    "If you use this feat in while invisible or in an illumination of Shadowy Darkness or less, treat the result of your check as one step higher."
+   ]
+  },
+  "Silent Hunt": {
+   "heading": "SILENT PURSUIT",
+   "section": "class",
+   "traitsLine": "MOVEMENT RANGER",
+   "lines": [
+    "*Your quarry rarely realises that you have followed until you are already within striking distance.*",
+    "**Prerequisites** Level 8",
+    "When you use Swift Pursuit while Hidden from your hunted prey, the movement does not automatically cause you to become Observed by that prey, provided you finish the movement in a position where you could normally remain Hidden.",
+    "At 8th level, you may Stride up to half your Speed when using Swift Pursuit rather than merely Step 5 feet.",
+    "At 13th level, when Swift Pursuit would normally allow you to Stride up to half your Speed, you may instead Stride up to your full Speed."
+   ]
+  },
+  "Silent Signs": {
+   "heading": "SILENT SIGNS",
+   "section": "class",
+   "traitsLine": "LANGUAGE-MASTER",
+   "lines": [
+    "*Hands speak. Eyes answer. Enemies miss it all.*",
+    "**Prerequisites** Stealth 4 ranks",
+    "You can relay 10-word silent commands to briefed allies within 60 ft and line of sight. This communication is non-auditory but still Linguistic. Observers must succeed at Perception vs your Linguistics DC to notice there’s a message and then Sense Motive vs your Linguistics DC to infer content (GM may rule some messages impossible to infer). Allies who follow a Silent Signs command gain a +2-circumstance bonus to their next appropriate skill check taken immediately after receiving it."
+   ]
+  },
+  "Slip-Blade Riposte": {
+   "heading": "SLIP-BLADE RIPOSTE",
+   "section": "class",
+   "traitsLine": "ATTACK ROGUE VEXBLADE",
+   "lines": [
+    "*Their blade passes you. Yours does not return the courtesy.*",
+    "**Prerequisites** BAB +6, Weapon Finesse",
+    "**Action** R; **Trigger** A creature within your melee reach misses you with a melee attack.",
+    "**Requirements** You are wielding a Light melee weapon.",
+    "Make a melee Strike against the triggering creature with a Light weapon.",
+    "If the Strike hits, you may immediately Step 5 feet as part of the reaction.",
+    "Be aware that you cannot use Slip-Blade Riposte if the triggering attack left you unable to act."
+   ]
+  },
+  "Specialist Curiosity": {
+   "heading": "SPECIALIST CURIOSITY",
+   "section": "class",
+   "traitsLine": "DILETTANTE",
+   "lines": [
+    "*You were specifically told that the technique required years of specialised training. Naturally, you took that as a challenge.*",
+    "**Prerequisites** BSB +6",
+    "Select one Specialist Spell from a class or magical tradition.",
+    "The spell's PP cannot exceed your Caster Level. Add the spell to your Dilettante repertoire. It counts normally towards your maximum number of spells from that tradition.",
+    "Whenever you cast this spell, increase its Casting DC by 2 because you lack the formal specialist training normally used to perform it.",
+    "You cannot select a High Magic spell through this feat.",
+    "You may select Specialist Curiosity a second time once your BSB reaches +9, choosing a different spell."
+   ]
+  },
+  "Stalker’s Ambush": {
+   "heading": "STALKER’S AMBUSH",
+   "section": "class",
+   "traitsLine": "RANGER",
+   "lines": [
+    "*Once you have chosen your prey, you wait for the single moment when it cannot defend itself.*",
+    "**Prerequisites** Level 4, Hunt Prey",
+    "While Stalker Hunter is your active Hunter's Method, the first Strike you make each round against your hunted prey while you are Hidden or Undetected from it gains the Keen trait and inflicts +2 base damage.",
+    "Only the first Strike made against your hunted prey each round can benefit from Stalker's Ambush."
+   ]
+  },
+  "Stand Between": {
+   "heading": "STAND BETWEEN",
+   "section": "class",
+   "traitsLine": "DREAMFOCUS MENTAL NIGHTMARE-WARDEN",
+   "lines": [
+    "*Some nightmares must go through you first.*",
+    "**Prerequisites** Nightmare Warden, Dream Lore 6 ranks",
+    "**Action** R; **Trigger** A creature protected by your Dream Vigil and within the same Dreamscape takes damage to its Dream HP.",
+    "You interpose your own dream form.",
+    "Reduce the triggering damage by an amount up to twice your level. You suffer the amount prevented as mental damage to your own Dream HP.",
+    "This transferred damage cannot itself be reduced or redirected.",
+    "If this reduces you to 0 Dream HP, you suffer Dream Defeat normally."
+   ]
+  },
+  "Stitch The Seam": {
+   "heading": "STITCH THE SEAM",
+   "section": "class",
+   "traitsLine": "CONCENTRATE ETHEREAL SEAMWALKER",
+   "lines": [
+    "**Prerequisites** Seamwalker, Threshold Lore 10 ranks",
+    "**Action** 1 minute",
+    "**Requirements** You are adjacent to an identified supernatural boundary.",
+    "Attempt a Threshold Lore check against the boundary's DC.",
+    "Choose to reinforce or loosen the boundary before rolling.",
+    "**Critical** Shift the boundary one state in the chosen direction for 1 hour.",
+    "**Success** Shift the boundary one state in the chosen direction for 10 minutes.",
+    "**Partial** The boundary does not change state but becomes Stable if reinforcing it or Unstable if loosening it for 1 minute.",
+    "**Failure** Nothing changes.",
+    "**Fumble** The boundary reacts unpredictably; the GM may make it Unstable or produce a brief planar disturbance.",
+    "Reinforcing moves Breached -\\> Open -\\> Thin -\\> Latent.",
+    "Loosening moves Latent -\\> Thin -\\> Open -\\> Breached.",
+    "You cannot use Stitch the Seam upon a boundary whose underlying effect explicitly says its state cannot be altered, and changing a Breached boundary does not automatically repair physical destruction surrounding it."
+   ]
+  },
+  "Story For Every Battle": {
+   "heading": "STORY FOR EVERY BATTLE",
+   "section": "class",
+   "traitsLine": "ADVENTURER BARD DILETTANTE",
+   "lines": [
+    "*Your stories can even assist your companions in battle.*",
+    "**Prerequisites** Diplomacy or Perform 8 ranks, Story for Every Scar",
+    "You may use Perform or Diplomacy in place of your AB when making Aid Defensive and Aid Offensive checks."
+   ]
+  },
+  "Story For Every Scar": {
+   "heading": "STORY FOR EVERY SCAR",
+   "section": "class",
+   "traitsLine": "ADVENTURER BARD DILETTANTE",
+   "lines": [
+    "*You've woven your wounds into tales and your failures into legends. You always have a story that fits the moment.*",
+    "**Prerequisites** Diplomacy or Perform 4 ranks",
+    "You may use Perform or Diplomacy in place of another skill when making Aid checks."
+   ]
+  },
+  "Sudden Obsession": {
+   "heading": "SUDDEN OBSESSION",
+   "section": "class",
+   "traitsLine": "DILETTANTE",
+   "lines": [
+    "*Yesterday you knew almost nothing about it. Unfortunately for everyone else, you have become interested.*",
+    "**Prerequisites** Current Obsession",
+    "**Action** 1 AP; **Cost** 1 Conviction Point",
+    "Choose one skill. That skill becomes a Current Obsession for 10 minutes.",
+    "If you are already maintaining the maximum number of Current Obsessions allowed by your class, choose one existing Current Obsession to suppress for the duration. When Sudden Obsession ends, the suppressed skill becomes your Current Obsession again.",
+    "You cannot select the same skill with Sudden Obsession more than once before your next Daily Preparation."
+   ]
+  },
+  "Supporting Papers": {
+   "heading": "SUPPORTING PAPERS",
+   "section": "class",
+   "traitsLine": "FALSEFACE",
+   "lines": [
+    "*The right seal opens more doors than the right face.*",
+    "**Prerequisites** Linguistics 4 ranks",
+    "When you use Establish Cover, you may simultaneously create mundane supporting materials appropriate to the identity, provided you possess reasonable writing materials.",
+    "These can include letters, permits, employment papers, introductions, travel documents, receipts and similar records.",
+    "A creature merely inspecting these documents does not gain any additional opportunity to penetrate your cover. A creature that actively investigates them must overcome your Deception DC or the relevant forgery DC.",
+    "Supporting Papers cannot reproduce magical seals, unknown official information or records that would require access to systems you have never encountered."
+   ]
+  },
+  "Threshold Readiness": {
+   "heading": "THRESHOLD READINESS",
+   "section": "class",
+   "traitsLine": "EXPLORER NIGHTBLADE VEXBLADE",
+   "lines": [
+    "*You have learned never to assume that the other side of a supernatural doorway is empty.*",
+    "**Prerequisites** Perception 6 ranks",
+    "When you knowingly cross an Open or Breached Shadescape Boundary, physically enter a Dreamscape or emerge from such a supernatural threshold, you gain a +10-circumstance bonus to Initiative checks made within the next minute.",
+    "If combat begins immediately as part of crossing the threshold, you also gain a +2-circumstance bonus to DB until the beginning of your first turn.",
+    "This feat grants no ability to cross a boundary that you could not normally traverse."
+   ]
+  },
+  "Toxin Marked": {
+   "heading": "TOXIN MARKED",
+   "section": "class",
+   "traitsLine": "ALCHEMIST ASSASSIN",
+   "lines": [
+    "*You’ve rigged your toxins to respond to your mark—targeted death by design.*",
+    "**Prerequisites** Crafting or Nature 6 ranks, Alchemical Crafting",
+    "Any poison applied to a weapon or injury-based delivery method deals an additional +1 damage per die.",
+    "Additionally, the target suffers a –2 penalty to saves against poisons you deliver."
+   ]
+  },
+  "Treasure Nose": {
+   "heading": "TREASURE NOSE",
+   "section": "class",
+   "traitsLine": "ADVENTURER",
+   "lines": [
+    "*You’ve got a sixth sense for riches and rare things—you know the sound of a hollow wall and the gleam of ancient coin.*",
+    "**Prerequisites** Culture 2 ranks",
+    "You may use the Culture skill to make Evaluate checks instead of Crafting.",
+    "In addition, once per day, you may ask the GM if an object or area within 30 feet is “valuable” in some way—the GM must answer truthfully (though cryptically)."
+   ]
+  },
+  "Trick Of The Trade": {
+   "heading": "TRICK OF THE TRADE",
+   "section": "class",
+   "traitsLine": "ADVENTURER EXPERT",
+   "lines": [
+    "*You’ve picked up a few roguish tricks in your time—from tavern cons to ancient vault bypasses.*",
+    "**Prerequisites** Thievery 4 ranks or Deception 4 ranks",
+    "You gain advantage on all Aid actions made to assist the Deception or Thievery skills."
+   ]
+  },
+  "Unseen Angle": {
+   "heading": "UNSEEN ANGLE",
+   "section": "class",
+   "traitsLine": "VEXBLADE",
+   "lines": [
+    "*The important part of disappearing is choosing where to reappear.*",
+    "**Prerequisites** Step of the Shadow, Stealth 8 ranks",
+    "When Step of the Shadow successfully makes you Hidden from a creature, the first Veiled Strike you make against that creature before the end of your next turn gains a +2-circumstance bonus to its attack roll.",
+    "Furthermore, the target cannot use reactions triggered by your movement immediately before that Strike."
+   ]
+  },
+  "Unseen Execution": {
+   "heading": "UNSEEN EXECUTION",
+   "section": "class",
+   "traitsLine": "ASSASSIN ROGUE",
+   "lines": [
+    "*The body falling to the floor is often the first indication that anybody was present at all.*",
+    "**Prerequisites** Level 8, Sneak Attack or Death Mark",
+    "When a Strike causes a creature to be defeated, and that Strike either inflicted your Sneak Attack damage or targeted your Death Mark, you may use Unseen Execution if you were Hidden or Undetected immediately before making the Strike.",
+    "For the purposes of this feat, a creature is defeated if the Strike causes any of the following:",
+    "- the creature is reduced to 0 HP;",
+    "- the creature is killed outright, including through a Critical Injury;",
+    "- the creature is rendered Unconscious by a Critical Injury or another direct consequence of the Strike.",
+    "Creatures other than the defeated target do not automatically detect you because of the Strike.",
+    "Against those creatures, you retain the same detection state you possessed immediately before making the attack unless some other circumstance reveals you.",
+    "Unseen Execution does not conceal the defeated creature, the wound, the sound of its body falling, obvious missile trajectories or other evidence of the attack. It prevents the attack itself from automatically revealing your position."
+   ]
+  },
+  "Vanishing Ascent": {
+   "heading": "VANISHING ASCENT",
+   "section": "class",
+   "traitsLine": "EAVESWALKER MOVEMENT",
+   "lines": [
+    "**Prerequisites** Stealth 8 ranks",
+    "**Action** R; **Trigger** a creature's movement or change of position would cause you to lose the cover or concealment allowing you to remain Hidden.",
+    "**Requirements** You are adjacent to a surface you can Climb.",
+    "You immediately move up to 5 feet using your Climb Speed.",
+    "If this movement carries you into suitable cover, concealment or another position from which the creature cannot clearly observe you, you remain Hidden without making another Hide check.",
+    "Otherwise, you become Observed normally."
+   ]
+  },
+  "Vein-Reading Strike": {
+   "heading": "VEIN-READING STRIKE",
+   "section": "class",
+   "traitsLine": "SLEUTH VEXBLADE",
+   "lines": [
+    "*The shoulder tightens. The eye shifts. Weight moves towards the front foot. The attack has already begun.*",
+    "**Prerequisites** Perception 6 ranks, Sense Motive 6 ranks",
+    "**Action** R; **Trigger** A creature you can clearly perceive begins its turn.",
+    "Before the creature takes its next action, predict one specific action that you believe it will perform, such as Strike, Stride, Cast a Spell, Feint, Interact or Raise a Shield.",
+    "The prediction must be recorded secretly and passed to the GM or another player who is not controlling the predicted creature. Whoever controls the creature must not see the prediction until after its next action has been declared.",
+    "If the creature performs the predicted action, you successfully read its micro-tells.",
+    "Until the end of your next turn, the first successful weapon Strike you make against that creature inflicts an additional 1d6 precision damage. This increases to 2d6 at 10th level and 3d6 at 18th level.",
+    "Furthermore, if the correctly predicted action is directed against you, any d20 check the creature makes as part of that action against you is made at Disadvantage.",
+    "If the action does not require a check against you, this part of the feat has no effect. If the creature performs a different action, nothing happens.",
+    "This is observation and prediction rather than mind reading. Effects that conceal a creature's body language or make its actions genuinely unreadable may prevent use of the feat."
+   ]
+  },
+  "Venom In The Shadow": {
+   "heading": "VENOM IN THE SHADOW",
+   "section": "class",
+   "traitsLine": "CONCENTRATE MANIPULATE NIGHTBLADE SHADOW",
+   "lines": [
+    "*Your shadow carries more than darkness. It carries whatever you have taught it to deliver.*",
+    "**Prerequisites** Level 6, Shadow Bond, Shadow Attack",
+    "**Action** 1 AP",
+    "**Requirements** You are carrying one dose of an Injury Poison and your bonded shadow is clearly visible, or you are standing in Dim Light or Darkness.",
+    "You feed one dose of Injury Poison into your Shadow Bond. The poison disappears into your bonded shadow and remains stored there until discharged, you use this ability again, you complete your next Daily Preparations, or the poison would normally cease to function.",
+    "You may have only one poison stored within your Shadow Bond at a time.",
+    "The next time you successfully inflict Shadow Attack damage with a weapon Strike, you may discharge the stored poison through that Strike. The target is exposed to the poison exactly as though it had been delivered normally by the weapon.",
+    "Once successfully delivered, the dose is consumed normally."
+   ]
+  },
+  "Vexing Throw": {
+   "heading": "VEXING THROW",
+   "section": "class",
+   "traitsLine": "VEXBLADE",
+   "lines": [
+    "*Distance does not make your tricks more honest.*",
+    "**Prerequisites** Deception 6 ranks",
+    "When you successfully Strike a Flat-Footed creature with a thrown weapon within its first range increment, the Strike qualifies for Veiled Strike normally.",
+    "Furthermore, if you moved at least 10 feet before making the Strike, you may use the 0 AP Feint granted by Veiled Strike against that creature even though you are not within melee range.",
+    "The target must be able to see you."
+   ]
+  },
+  "Walk The Shadow": {
+   "heading": "WALK THE SHADOW",
+   "section": "class",
+   "traitsLine": "ETHEREAL FOCUS MOVEMENT SHADEBOUND TELEPORTATION",
+   "lines": [
+    "**Prerequisites** Occultism 8 ranks, Stealth 10 ranks",
+    "**Action** 2 AP",
+    "**Requirements** Your Detached Shadow is within 60 feet and occupies a surface adjacent to an unoccupied space capable of holding you.",
+    "You collapse into your own shadow and emerge from the location occupied by your Detached Shadow.",
+    "Teleport to the chosen adjacent space.",
+    "Shadow Projection immediately ends after the teleportation.",
+    "This movement does not provoke reactions caused by movement through the intervening spaces."
+   ]
+  },
+  "Whispered Counsel": {
+   "heading": "WHISPERED COUNSEL",
+   "section": "class",
+   "traitsLine": "CONCENTRATE ENTITY-POSSESSED FOCUS",
+   "lines": [
+    "*There is another opinion inside your head. Occasionally it is even useful.*",
+    "**Prerequisites** Entity Possessed, Planes 4 ranks",
+    "**Action** R; **Trigger** you produce a Failure on a Recall Knowledge, Perception or Sense Motive check.",
+    "Your entity intrudes with a fragment of insight.",
+    "Add a +2-circumstance bonus to the triggering check and recalculate the result.",
+    "The GM may describe the information through the entity's own personality, memories or worldview."
+   ]
+  },
+  "Widened Vigil": {
+   "heading": "WIDENED VIGIL",
+   "section": "class",
+   "traitsLine": "DREAM NIGHTMARE-WARDEN",
+   "lines": [
+    "**Prerequisites** Occultism 4 ranks",
+    "Your Dream Vigil may protect a number of creatures equal to your Class Bonus, minimum two.",
+    "Each target must be touched and willing when the vigil is established, but all may be included within the same 10-minute preparation.",
+    "You become aware when any protected creature enters a supernatural Dreamscape while within 120 feet of you.",
+    "If several vigils trigger simultaneously, you may enter only one Dreamscape unless another ability allows otherwise."
+   ]
+  },
+  "Tongue of Parlay": {
+   "heading": "TONGUE OF PARLAY",
+   "section": "general",
+   "traitsLine": "LANGUAGE-MASTER",
+   "lines": [
+    "*Speak to people in the shape of their own words, and doors open.*",
+    "**Prerequisites** Diplomacy 4 ranks",
+    "When conversing in a creature’s native language/dialect, gain +2 to Diplomacy checks to Make an Impression or Request (GM adjudicates dialect availability).",
+    "Environmental penalties to social checks from noise, distance, or a crowd are reduced by 2 while you are actively interpreting or code-switching for the group."
+   ]
+  }
+ },
+ "order": [
+  "Counterwatcher",
+  "Check The Tail",
+  "Turn The Watch",
+  "Dabbler",
+  "Dreamwalker",
+  "Dreamwalk",
+  "Eaveswalker",
+  "Ghost Entry (ability)",
+  "Entity Possessed",
+  "Entity Control",
+  "Falseface",
+  "Never Break Character",
+  "Knife Fighter",
+  "Language Master",
+  "Bridge Tongue",
+  "Lay Healer",
+  "Sense Injury",
+  "Mentalist",
+  "Misdirector",
+  "Nightmare Warden",
+  "Dream Vigil",
+  "Dreamguard",
+  "Pathfinder",
+  "Seamwalker",
+  "Threshold Sense",
+  "Pass The Seam",
+  "Shadebound",
+  "Shadow Projection",
+  "Shadow Ethereal",
+  "Sleuth",
+  "Casework",
+  "Annotated Memory",
+  "Applied Scholarship",
+  "Armour Gap",
+  "Baited Guard",
+  "Battlefield Cant",
+  "Bleeding Precision",
+  "Blood Signature",
+  "Borrowed Authority",
+  "Borrowed Knack",
+  "Call Of The Road",
+  "Cantrip Collector",
+  "Chained Analysis",
+  "Chorus Cant",
+  "Cipherwright",
+  "Confusing Defence",
+  "Counter Cant",
+  "Countermeasure",
+  "Crippling Mark",
+  "Cross-Disciplinary Recall",
+  "Decoy Line",
+  "Deep Diagnosis",
+  "Delay Conflict",
+  "Direct The Kill",
+  "Distant Feint",
+  "Draw Out Affliction",
+  "Dreamscape Cartographer",
+  "Dream Seal",
+  "Dream Shaper",
+  "Echoes Of The Forgotten",
+  "Eclectic Cadence",
+  "Encyclopaedic Mastery",
+  "Exploit Opening",
+  "Exploit The Moment",
+  "Fallback Identity",
+  "False Retreat",
+  "False Trail",
+  "Lay False Trail",
+  "Feed The Tail",
+  "Flexible Repertoire",
+  "Flick-Trap Improviser",
+  "Hidden Connections",
+  "Inside The Guard",
+  "Killer’s Patience",
+  "Knife Parry",
+  "Lead Through",
+  "Legend Marked",
+  "Living Library",
+  "Long Shadow",
+  "Lucid Guide",
+  "Lucid Instinct",
+  "Manifested Aspect",
+  "Marked For Poison",
+  "Master Of Misdirection",
+  "Measured Stalker",
+  "Memory-Slip Touch",
+  "Mind Palace",
+  "One With The Kill",
+  "Oneiric Resolve",
+  "Perfect Killing Angle",
+  "Perfect Read",
+  "Polyglot’s Ear",
+  "Practised Amateur",
+  "Predatory Opening",
+  "Predictive Defence",
+  "Premonitory Instinct",
+  "Psychometric Reading",
+  "Rapid Appraisal",
+  "Rapid Assessment",
+  "Read The Anchor",
+  "Read The Seam",
+  "Researcher’s Method",
+  "Reverse Surveillance",
+  "Rooftop Runner",
+  "Ruthless Precision",
+  "Second Skin",
+  "Scholar’s Rebuttal",
+  "Shadow Hand",
+  "Share The Burden",
+  "Shared Passage",
+  "Shared Reins",
+  "Shared Weakness",
+  "Silent Breach",
+  "Silent Finish",
+  "Silent Hunt",
+  "Silent Signs",
+  "Slip-Blade Riposte",
+  "Specialist Curiosity",
+  "Stalker’s Ambush",
+  "Stand Between",
+  "Stitch The Seam",
+  "Story For Every Battle",
+  "Story For Every Scar",
+  "Sudden Obsession",
+  "Supporting Papers",
+  "Threshold Readiness",
+  "Toxin Marked",
+  "Treasure Nose",
+  "Trick Of The Trade",
+  "Unseen Angle",
+  "Unseen Execution",
+  "Vanishing Ascent",
+  "Vein-Reading Strike",
+  "Venom In The Shadow",
+  "Vexing Throw",
+  "Walk The Shadow",
+  "Whispered Counsel",
+  "Widened Vigil",
+  "Tongue of Parlay"
+ ]
+}

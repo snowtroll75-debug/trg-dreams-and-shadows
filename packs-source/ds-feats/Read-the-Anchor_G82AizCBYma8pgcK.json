@@ -1,0 +1,45 @@
+{
+  "_id": "G82AizCBYma8pgcK",
+  "name": "Read the Anchor",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Dream Lore or Occultism 6 ranks",
+    "active": true,
+    "description": "<p><strong>ADEPT DREAM EXPERT</strong></p>\n<p><em>Every constructed reality depends upon something. You have become skilled at recognising what the dream refuses to lose.</em></p>\n<p><strong>Prerequisites</strong> Dream Lore or Occultism 6 ranks</p>\n<p>After spending at least 1 minute observing something you believe may be a Dreamscape Anchor, make a Dream Lore or Occultism check against the Dreamscape DC.</p>\n<p><strong>Critical</strong> You determine whether the subject is an Anchor and whether it appears to be the only Anchor presently sustaining the Dreamscape.</p>\n<p><strong>Success</strong> You determine whether the subject is an Anchor.</p>\n<p><strong>Partial</strong> You determine whether the subject appears unusually important to the Dreamscape but cannot confirm why.</p>\n<p><strong>Failure</strong> You learn nothing reliable.</p>\n<p><strong>Fumble</strong> You mistake symbolism or repetition for structural significance; the GM may provide a plausible false conclusion.</p>\n<p>This ability does not reveal how to destroy, remove or manipulate an Anchor.</p>\n<p><em>Use button (1 minute): Dream Lore or Occultism against the Dreamscape DC. The result is whispered to the GM, who answers (the Dreamscape panel shows what is an Anchor).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Adept, Dream, Expert",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!G82AizCBYma8pgcK"
+}

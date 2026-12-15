@@ -1,0 +1,45 @@
+{
+  "_id": "E2MCQEJJuFcNJlwL",
+  "name": "Borrowed Authority",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Dreamwalker, Dream Lore 10 ranks",
+    "active": true,
+    "description": "<p><strong>DREAM DREAMWALKER MENTAL</strong></p>\n<p><em>Some dreams open only when their owner chooses to hand you the key.</em></p>\n<p><strong>Prerequisites</strong> Dreamwalker, Dream Lore 10 ranks</p>\n<p>While within a Personal Dreamscape, its conscious Anchor may deliberately grant you Dream Authority.</p>\n<p>Granting this permission requires 1 AP from the Anchor, and it must be capable of communicating its consent.</p>\n<p>You gain Dream Authority over that Personal Dreamscape until one of the following occurs: the Anchor revokes permission, the Anchor leaves the Dreamscape, you leave the Dreamscape or the Dreamscape collapses.</p>\n<p>Borrowed Authority does not transfer ownership of the Dreamscape and does not permit you to access memories or information that are not actually manifested there.</p>\n<p><em>Use button for the Anchor: while you are both in its Personal Dreamscape, the Anchor (1 AP) grants you Dream Authority there. It ends when the Anchor revokes it (the same button), either of you leaves, or the Dreamscape collapses.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Dream, Dreamwalker, Mental",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!E2MCQEJJuFcNJlwL"
+}

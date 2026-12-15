@@ -1,0 +1,39 @@
+{
+  "_id": "XcJet9WTrRpr3TvK",
+  "name": "Silent Ingress",
+  "img": "icons/svg/aura.svg",
+  "type": "ability",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>MANIPULATE</strong></p>\n<p>Whenever you use Pick a Lock or Disable Device while Hidden, your interaction does not automatically reveal you.</p>\n<p>After completing the action, make a Stealth check against the Perception DC of each creature capable of noticing what you are doing.</p>\n<p><strong>Critical</strong> You remain Hidden and leave no obvious evidence that the lock or device has been tampered with.</p>\n<p><strong>Success</strong> You remain Hidden.</p>\n<p><strong>Failure</strong> You become observed by any creature whose Perception DC you failed to overcome.</p>\n<p><strong>Fumble</strong> As Failure, and the manipulation produces an obvious sound or disturbance.</p>\n<p>Finally, when you successfully Sneak while climbing, hanging from a ledge or moving across a rooftop or similarly elevated structure, you may move using your Climb Speed rather than the normal Sneak movement allowance.</p>\n<p><em>Offered after Pick a Lock or Disable Device while Hidden: a Stealth check against the highest Perception DC of the creatures you choose as able to notice you. A Success keeps you Hidden; on a Failure or Fumble you become Observed, and the card says what they notice.</em></p>\n<p><em>Climbing Sneak: when you Sneak while climbing or on an elevated structure, you may move with your Climb Speed (a note on the card).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "traits": "Manipulate"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!XcJet9WTrRpr3TvK"
+}

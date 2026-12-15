@@ -1,0 +1,49 @@
+{
+  "_id": "KdVBLEhOd2RQkogU",
+  "name": "Dream Shaper",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Mental Focus 6 ranks",
+    "active": true,
+    "description": "<p><strong>ADEPT DREAM</strong></p>\n<p><em>Once you recognise that the wall is only a rule, changing the wall becomes considerably easier.</em></p>\n<p><strong>Prerequisites</strong> Mental Focus 6 ranks</p>\n<p>When you use Shape the Dream, reduce the modifier applied for the scale of the alteration by 2, to a minimum of +0.</p>\n<p>This changes the modifiers as follows:</p>\n<p>- <strong>Subtle</strong> remains +0.</p>\n<p>- <strong>Practical</strong> becomes +0.</p>\n<p>- <strong>Major</strong> becomes +3.</p>\n<p>- <strong>Fundamental</strong> becomes +8.</p>\n<p>You must still possess Dream Authority to attempt Fundamental alterations.</p>\n<p><em>Applied automatically: Shape the Dream's scale modifiers are Subtle +0, Practical +0, Major +3, Fundamental +8. Fundamental still needs Dream Authority.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Adept, Dream",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "dsShapeScaleReduction": 2
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!KdVBLEhOd2RQkogU"
+}

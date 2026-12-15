@@ -1,0 +1,46 @@
+{
+  "_id": "QQXEolYYHpGbHbYZ",
+  "name": "Lay Healer",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Ethereal Caster, BSB +2",
+    "active": true,
+    "description": "<p><strong>ADEPT</strong></p>\n<p><em>You are aware of the pain of other and can draw injuries upon yourself with a touch.</em></p>\n<p><strong>Prerequisites</strong> Ethereal Caster, BSB +2</p>\n<p>You gain the Transfer specialist spell and also add the Stabilise cantrip to your spell repertoire.</p>\n<p>Furthermore, you gain the Sense Injury action.</p>\n<p><strong>Progression Requirements</strong> Mental Focus +10 ranks</p>\n<p><em>Granted: Transfer (specialist spell) and the Stabilise cantrip, and Sense Injury.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Adept",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "Transfer, Stabilise",
+    "grantedAbilities": "Sense Injury",
+    "grantedFeats": "",
+    "progressionRequirements": "Mental Focus +10 ranks"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!QQXEolYYHpGbHbYZ"
+}

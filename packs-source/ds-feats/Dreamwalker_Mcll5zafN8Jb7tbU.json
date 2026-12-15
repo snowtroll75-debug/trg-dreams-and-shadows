@@ -1,0 +1,50 @@
+{
+  "_id": "Mcll5zafN8Jb7tbU",
+  "name": "Dreamwalker",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Mental Focus 2 ranks, Occultism 2 ranks",
+    "active": true,
+    "description": "<p><strong>ADEPT EXPERT</strong></p>\n<p><em>Sleep is not a barrier to you. It is a door.</em></p>\n<p><strong>Prerequisites</strong> Mental Focus 2 ranks, Occultism 2 ranks</p>\n<p>You have learned to deliberately project your consciousness into the dreams of others. You gain Dream Lore as a specialist skill and gain the Dreamwalk ability.</p>\n<p><strong>Progression Requirements</strong> Occultism +10 ranks</p>\n<p><em>Granted: Dream Lore (specialist skill) and Dreamwalk.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Adept, Expert",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "Dreamwalk",
+    "grantedFeats": "",
+    "progressionRequirements": "Occultism +10 ranks"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "grantedSpecialistSkills": "Dream Lore"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Mcll5zafN8Jb7tbU"
+}

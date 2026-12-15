@@ -1,0 +1,46 @@
+{
+  "_id": "lcXnZUFwaspqz3wa",
+  "name": "Misdirector",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Dex +2, Acrobatics 2 ranks, Deception 2 ranks, Non-Vexblade",
+    "active": true,
+    "description": "<p><em>You have learned that the easiest opening to exploit is often the one your opponent thinks you have given them.</em></p>\n<p><strong>Prerequisites</strong> Dex +2, Acrobatics 2 ranks, Deception 2 ranks, Non-Vexblade</p>\n<p>You gain the Combat Glide ability. After you successfully make a melee or thrown Strike, you may Step 5 feet as a 0 AP action. Combat Glide has the Focus trait and is expended when used; it is restored normally through Refocus.</p>\n<p>You may select either Acrobatics or Deception as a class skill.</p>\n<p>Finally, you may also learn feats which are available only to the Vexblade (Expert) class.</p>\n<p><strong>Progression Requirements</strong> Deception +10 ranks</p>\n<p><em>Granted: Combat Glide (the Vexblade's ability, Focus).</em></p>\n<p><em>Asked when taken: Acrobatics or Deception as a class skill.</em></p>\n<p><em>Applied automatically: you may take Vexblade (Expert) class feats.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "Combat Glide",
+    "grantedFeats": "",
+    "progressionRequirements": "Deception +10 ranks"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!lcXnZUFwaspqz3wa"
+}

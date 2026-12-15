@@ -1,0 +1,45 @@
+{
+  "_id": "AqN2m7tFeTfwYvy9",
+  "name": "Feed the Tail",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Counterwatcher, Deception 6 ranks",
+    "active": true,
+    "description": "<p><strong>COUNTERWATCHER</strong></p>\n<p><em>Once you know somebody is watching, they become another audience.</em></p>\n<p><strong>Prerequisites</strong> Counterwatcher, Deception 6 ranks</p>\n<p>When you achieve a Success or Critical result with Turn the Watch, you may deliberately feed the observer a specific false conclusion.</p>\n<p>Examples include a false destination, fictitious meeting, incorrect accomplice, apparent objective or misleading timetable.</p>\n<p>On a Success, the observer accepts the conclusion until they encounter clear evidence contradicting it.</p>\n<p>On a Critical, the deception is sufficiently convincing that the observer initially rationalises minor contradictory evidence rather than immediately abandoning the false conclusion.</p>\n<p><em>Said on Turn the Watch's card on a Success or Critical: name the false conclusion fed to the observer (the GM rules how it holds).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Counterwatcher",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!AqN2m7tFeTfwYvy9"
+}

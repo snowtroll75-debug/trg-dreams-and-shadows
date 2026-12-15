@@ -1,0 +1,63 @@
+{
+  "_id": "8qrFWlMCmumJwGKC",
+  "name": "Oneiric Resolve",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Mental Focus 6 ranks",
+    "active": true,
+    "description": "<p><strong>ADEPT DREAM EXPERT</strong></p>\n<p><em>You have learned that waking is an act of will rather than panic.</em></p>\n<p><strong>Prerequisites</strong> Mental Focus 6 ranks</p>\n<p>You gain a +2-circumstance bonus to:</p>\n<p>- Will saves made as part of Wake Yourself in a Binding Dreamscape.</p>\n<p>- Will saves made against Nightmare Backlash.</p>\n<p>- Saving throws against a Waking Consequence that possesses the Dream or Mental trait.</p>\n<p><em>Applied automatically: +2 circumstance to Wake Yourself's Will save in a Binding Dreamscape and to saves against Nightmare Backlash; a tick-box +2 to saves against a Waking Consequence with the Dream or Mental trait.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Adept, Dream, Expert",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Oneiric Resolve",
+          "scope": "Saves against a Waking Consequence with the Dream or Mental trait",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "save"
+            ]
+          },
+          "value": 2,
+          "type": "circumstance"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!8qrFWlMCmumJwGKC"
+}

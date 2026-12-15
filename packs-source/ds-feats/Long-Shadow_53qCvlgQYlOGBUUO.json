@@ -1,0 +1,45 @@
+{
+  "_id": "53qCvlgQYlOGBUUO",
+  "name": "Long Shadow",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Dreams & Shadows",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Stealth 4 ranks",
+    "active": true,
+    "description": "<p><strong>SHADEBOUND SHADOW</strong></p>\n<p><strong>Prerequisites</strong> Stealth 4 ranks</p>\n<p>The maximum distance between you and your Detached Shadow increases from 60 feet to 120 feet.</p>\n<p>Furthermore, when you spend 1 AP to move your Detached Shadow, it may move up to twice your Speed.</p>\n<p>It must still travel across connected surfaces normally.</p>\n<p><em>Applied automatically: your Detached Shadow returns only beyond 120 feet, and its 1 AP move is up to twice your Speed.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Shadebound, Shadow",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!53qCvlgQYlOGBUUO"
+}
