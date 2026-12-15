@@ -233,3 +233,36 @@ Test world, GM "Testing Dude". Snapshotted first and restored exactly afterwards
 
 **Noted, not changed:** Nine Lives' card says "still at 0 HP and Unconscious" before "Restored to 1 HP" (the core's line about leaving Dying is written before the floor is applied); the character does wake at 1 HP.
 
+## Block 7a — 15 December 2026: the archetypes and their class feats (0.8.0 on core 3.721.54)
+
+Test world, GM "Testing Dude". Snapshotted first and restored exactly afterwards: 20 actors, 18 tokens and 3,281 messages as before; world time 122; paused; schema 3.721.52. The two ZZ D7 test characters (a level 20 Ranger and Bard) and their tokens were deleted. The "Caves" scene was made a Dreamscape for the test and the flag removed.
+
+**Passed:**
+- The *Feats* compendium holds 136 entries and *Abilities* 61. The core's Language Master is hidden from the archetype, class and general feat pickers; the book's is offered.
+- **Eaveswalker:** a 15-foot climb (half of 30); 30 with Rooftop Runner; removed with the archetype, Silent Ingress with it.
+- **Shadebound:** Darkvision; Perfect Darkvision for a creature that already has Darkvision; removed with the archetype.
+- **Language Master:** +2 class Linguistics.
+- **Knife Fighter:** on a real Strike with a dagger, +1 class AB and "Knife Fighter — +2 precision damage" (5d4 + 2); nothing with a sword.
+- **Entity Control:** offered when a Strike would drop the character; Yes held them at 0 HP with 100 temporary HP, no Dying, no Unconscious, +6 DB (Class Bonus). Entity Control ended after 1 minute; the temporary HP after 1 hour.
+- **Whispered Counsel:** offered on a failed Perception check; +2 and the result read again; Focus spent, not offered a second time.
+- **Share the Burden:** 30 damage to an ally: 20 taken by the Lay Healer, unreduced, 10 by the ally.
+- **Shadow Projection:** the Detached Shadow token (tinted, its own vision, 1 minute); it stays within 60 feet, passes through an enemy's square, and returns beyond 60 feet or when the minute ends. It does not flank (a Strike with an ally in the same square got Flanking +2; with the shadow, nothing). **Walk the Shadow** moved the character beside it and ended the projection.
+- **Check the Tail:** under Perception's actions (with Rapid Appraisal's 3 AP version); the GM's DC on the card gave the book's Success row.
+- **Silent Ingress:** after Pick a Lock while Hidden, a Stealth check against each creature within 60 feet; "You remain Hidden".
+- **Dabbler:** at daily preparation, a cantrip (Guidance, innate) and a class skill (Survival, shown as "Dabbler").
+- **Dream Vigil** with Dream Seal (+2): when the warded creature fell into a Dreamscape, its warden was told and followed, Lucid (Projected Entry). **Lucid Instinct** offered Test the Dream for 0 AP with +2; Success, Lucid. **Stand Between** took 40 Dream HP damage onto the warden's form; **Dreamguard** held the warded form at 1 Dream HP (5 mental damage to the warden).
+- **Sense Injury** (HP and conditions); **Draw Out Affliction** (the choice, after the fix below).
+
+**Found and fixed during the test:**
+1. **Two climbs and two Darkvisions** when several feats arrived at once: the sync ran concurrently. It now runs one at a time per actor, and tidies duplicates.
+2. **Knife Fighter's 2 precision damage was dropped** (core): a weapon rule's damage packet takes dice only. Core 3.721.54 lets a weapon rule answer `precision: n`, added as a flat precision rider (none if immune, half if resistant).
+3. **Share the Burden's damage was reduced** by the healer's defences. The book: it "cannot be reduced". Now applied ignoring defences.
+4. **The Detached Shadow was treated as a creature** (core): dragging it was a Stride, an enemy's square refused it, and it could threaten and flank. Core 3.721.54 adds `registerNonCreatureTokens`; the shadow is registered.
+5. **The shadow's range check read the old position**: Foundry 14 reports a moving token's animated position. Distances now read the stored position, and a character's own token is never its shadow.
+6. **Walk the Shadow used Foundry's deprecated teleport option**; now a displacement waypoint.
+7. **Draw Out Affliction offered Bleeding and Weakened as if they qualified.** The book allows "Mental" conditions, and neither the book nor the core lists which conditions are Mental, so a plain condition is offered marked "only if it is Mental, the GM's call". *Question for Graham.*
+
+**Noted, not changed:** Silent Ingress's Stealth card shows the core's "Set DC" box although the module compares against each observer itself. Eldritch Arts' own movement hook logs Foundry's teleport deprecation warning (Eldritch Arts, not this release).
+
+**Not live tested** (covered by verify-block7a and mutate-block7a): Turn the Watch, Bridge Tongue, Feed the Tail, Reverse Surveillance, Falseface and Never Break Character, Fallback Identity, Supporting Papers, Second Skin, the Seamwalker, Casework and the Sleuth's checks, Mentalist, Misdirector, Pathfinder, Shadow Ethereal, Manifested Aspect, Shared Reins, Memory-Slip Touch, Dreamwalk, Shared Passage, Lucid Guide, Dream Shaper, Oneiric Resolve, Widened Vigil.
+

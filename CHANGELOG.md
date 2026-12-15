@@ -6,6 +6,13 @@ Needs TRG Prime 3.721.54. Audit and Graham's rulings: `docs/blocks/BLOCK7_AUDIT.
 
 - **17 archetypes, 14 granted abilities, 37 class feats and Tongue of Parlay.** Language Master replaces the core's (Q3). The Eaveswalker's ability is Silent Ingress (Q2). Never Break Character's results are set in order (Q4). Shadow Ethereal's name follows Graham's 11 December ruling.
 - **Automated:** archetype access and class skills, Knife Fighter, the Eaveswalker climb, Shadebound's sight, Entity Control (held at 0 HP) and Shared Reins, Never Break Character, Whispered Counsel, Share the Burden, Dream Vigil with Dreamguard / Stand Between / Dream Seal / Widened Vigil, Dreamwalk and Shared Passage, Lucid Instinct and Lucid Guide, Dream Shaper, Oneiric Resolve, the Seamwalker's sense / read / stitch / pass, the Detached Shadow, the Counterwatcher's actions, Silent Ingress and Silent Breach, Casework and the Sleuth's checks, Sense Injury and Draw Out Affliction, and the Pathfinder's Expedition Expertise.
+- **Live-test fixes (15 December):**
+  - The archetypes' sync runs one at a time (no duplicate climb or Darkvision).
+  - Share the Burden's damage cannot be reduced.
+  - The Detached Shadow is not a creature to the core (core 3.721.54); its range is measured from where it is.
+  - Walk the Shadow and Pass the Seam teleport as Foundry 14 expects.
+  - Knife Fighter's precision uses core 3.721.54's flat precision.
+  - Draw Out Affliction marks plain conditions as the GM's call.
 - **Earlier suites re-scoped:**
   - verify-block1 A4 and A7 (the feats and abilities packs now hold 7a's).
   - verify-block2a F22b (Test the Dream's free version) and G5 (the shadow's damage route).

@@ -36,7 +36,8 @@ const levelOf = (actor) => Number(actor?.system?.identity?.level ?? 0) || 0;
 const classBonusOf = (actor) => Number(actor?.system?.identity?.classBonus ?? 0) || 0;
 const state = (actor) => actor?.getFlag?.(MODULE_ID, B7) ?? {};
 const setState = (actor, patch) => actor.setFlag(MODULE_ID, B7, { ...state(actor), ...patch });
-const tokenOf = (actor) => actor?.token?.object ?? actor?.getActiveTokens?.()[0] ?? null;
+// Never the Detached Shadow, which is a token of the same actor (found live, 15 December).
+const tokenOf = (actor) => actor?.token?.object ?? (actor?.getActiveTokens?.() ?? []).find((t) => !t.document?.getFlag?.("trg-dreams-and-shadows", "shadowOf")) ?? null;
 const focusReady = (item) => Boolean(item) && Number(item.system?.usesValue ?? 0) > 0;
 const spendFocus = async (item) => item?.update({ "system.usesValue": Math.max(0, Number(item.system?.usesValue ?? 0) - 1) });
 const ranks = (actor, key) => Number(actor?.system?.skills?.[key]?.ranks ?? 0) || 0;
@@ -44,7 +45,12 @@ const feetBetween = (a, b) => {
   if (!a || !b) return Infinity;
   const g = Number(globalThis.canvas?.grid?.size ?? 100);
   const d = Number(globalThis.canvas?.scene?.grid?.distance ?? 5);
-  return gridFeet({ x: a.x ?? a.document?.x, y: a.y ?? a.document?.y }, { x: b.x ?? b.document?.x, y: b.y ?? b.document?.y }, g, d);
+  // Where the token IS, by its stored source: while a move animates, Foundry 14
+  // reports the animated position from both the placeable and the document's
+  // `x`/`y` (found live, 15 December: the shadow moved 65 feet away did not
+  // return, and one moved back to 25 feet was sent home).
+  const at = (t) => { const d = t.document ?? t; return { x: d._source?.x ?? d.x, y: d._source?.y ?? d.y }; };
+  return gridFeet(at(a), at(b), g, d);
 };
 const targetActor = () => globalThis.game?.user?.targets?.first?.()?.actor ?? null;
 const targetToken = () => globalThis.game?.user?.targets?.first?.() ?? null;
@@ -146,7 +152,7 @@ export function knifeFighterEnhancement(weapon, actor) {
   if (!own(actor, "Knife Fighter")) return null;
   const groups = String(weapon?.system?.group ?? "").toLowerCase().split(/[,/]/).map((g) => g.trim());
   if (!groups.includes("knife") && !groups.includes("knives")) return null;
-  return { label: "Knife Fighter", attack: 1, attackType: "class", packets: [{ dice: "2", type: "precision" }] };
+  return { label: "Knife Fighter", attack: 1, attackType: "class", precision: 2 };
 }
 
 /** Entity Possessed takes no archetype pick ("you may freely take another Archetype feat"). */
@@ -365,7 +371,8 @@ export async function shareTheBurden(actor, amount, ctx = {}) {
     if (globalThis.game?.combat?.started) await healer.update({ "system.resources.reactions.value": Math.max(0, Number(healer.system.resources.reactions.value) - 1) });
     sharing.add(healer.id);
     try {
-      await h().applyTypedDamage(healer, { amount: take, type: (ctx.damageTypes ?? [])[0] ?? "untyped", dr: null, naturalArmourDr: null, sourceName: `Share the Burden (${actor.name})`, direct: true });
+      // "Cannot be reduced" (found live, 15 December: the healer's own defences took 4 of it).
+      await h().applyTypedDamage(healer, { amount: take, type: (ctx.damageTypes ?? [])[0] ?? "untyped", ignoreDefences: true, sourceName: `Share the Burden (${actor.name})` });
     } finally { sharing.delete(healer.id); }
     await card(healer, "Share the Burden", [p(`${esc(healer.name)} takes <strong>${take}</strong> of ${esc(actor.name)}'s damage.`)]);
     return { taken: take };
@@ -696,7 +703,7 @@ async function crossSeam({ regionUuid, actors }) {
     if (!t) continue;
     const data = { ...t.toObject(), x: c.x + (i % 3) * g - g, y: c.y + Math.floor(i / 3) * g - g / 2 };
     delete data._id;
-    if (dest.parent?.id === t.parent?.id) await t.update({ x: data.x, y: data.y }, { animate: false, teleport: true });
+    if (dest.parent?.id === t.parent?.id) await displaceToken(t, data.x, data.y);
     else { await dest.parent.createEmbeddedDocuments("Token", [data]); await t.delete(); }
   }
 }
@@ -705,6 +712,14 @@ async function crossSeam({ regionUuid, actors }) {
 /* Shadebound: the Detached Shadow (Q8)                                 */
 /* ================================================================== */
 
+/**
+ * A teleport, as Foundry 14 writes one: a displacement waypoint, which the
+ * core's movement gate leaves to the Teleportation trait (the old `teleport`
+ * option is deprecated; found live, 15 December).
+ */
+const displaceToken = (doc, x, y) => doc.update({ x, y }, { animate: false, movement: { [doc.id]: { method: "api", waypoints: [{ x, y, action: "displace" }] } } });
+/** A Detached Shadow's token (TRG Prime registerNonCreatureTokens). */
+export const isShadowToken = (doc) => Boolean(doc?.getFlag?.(MODULE_ID, "shadowOf"));
 const shadowTokens = (actor) => Array.from(globalThis.canvas?.scene?.tokens ?? []).filter((t) => t.getFlag(MODULE_ID, "shadowOf") === actor.uuid);
 
 async function shadowProjection(actor) {
@@ -775,7 +790,7 @@ async function walkTheShadow(actor) {
   if (!await apSpend(actor, 2, "Walk the Shadow")) return false;
   await spendFocus(item);
   const g = Number(canvas.grid.size ?? 100);
-  await me.document.update({ x: s.x + g, y: s.y }, { animate: false, teleport: true });
+  await displaceToken(me.document, s.x + g, s.y);
   await s.delete();
   await card(actor, "Walk the Shadow", [p("You collapse into your shadow and emerge beside it (move to the exact adjacent space if needed). No movement reactions; Shadow Projection ends.")]);
   return true;
@@ -807,7 +822,13 @@ async function drawOutAffliction(actor) {
   if (!t) return warn("Draw Out Affliction: target the willing creature you touch.");
   const item = own(actor, "Draw Out Affliction");
   if (!focusReady(item)) return warn("Draw Out Affliction: its Focus use is spent.");
-  const options = Array.from(t.effects ?? []).filter((e) => !e.disabled && (e.flags?.[SYSTEM_ID]?.affliction || e.statuses?.size || /poison|disease|curse/i.test(e.name))).map((e) => [e.id, e.name]);
+  // "One poison, disease, curse or Mental condition." Neither the book nor the
+  // core lists which conditions are Mental, so a plain condition is offered
+  // marked as the GM's call (found live, 15 December: Bleeding and Weakened
+  // were offered as if they qualified).
+  const afflictionLike = (e) => Boolean(e.flags?.[SYSTEM_ID]?.affliction) || /poison|disease|curse/i.test(e.name);
+  const options = Array.from(t.effects ?? []).filter((e) => !e.disabled && (afflictionLike(e) || e.statuses?.size))
+    .map((e) => [e.id, afflictionLike(e) ? e.name : `${e.name} (a condition: only if it is Mental, the GM's call)`]);
   if (!options.length) return warn(`Draw Out Affliction: nothing on ${t.name} to draw out.`);
   const id = await h().chooseFromList("Draw Out Affliction", "The poison, disease, curse or Mental condition", options);
   const e = t.effects.get(id);
@@ -995,10 +1016,26 @@ export async function onDailyPreparationB7a({ actor } = {}) {
 /* Abilities that change with the feats: Eaveswalker's climb, Darkvision */
 /* ================================================================== */
 
-export async function syncB7a(actor) {
+/**
+ * One sync at a time per actor: several feats created together each fire
+ * the item hook, and two syncs running at once would each grant the climb
+ * and the sight (found live, 15 December 2026).
+ */
+const syncChains = new Map();
+export function syncB7a(actor) {
+  if (!actor?.isOwner) return Promise.resolve();
+  const key = actor.uuid;
+  const next = (syncChains.get(key) ?? Promise.resolve()).then(() => syncB7aNow(actor)).catch((err) => console.error(`${MODULE_ID} | Block 7a sync`, err));
+  syncChains.set(key, next);
+  next.finally(() => { if (syncChains.get(key) === next) syncChains.delete(key); });
+  return next;
+}
+async function syncB7aNow(actor) {
   if (!actor?.isOwner) return;
   const land = Number(actor.system?.combat?.movement?.land?.base ?? 0);
   const climbKey = "dsEaveswalkerClimb";
+  const climbs = ownEffects(actor, climbKey);
+  if (climbs.length > 1) await actor.deleteEmbeddedDocuments("ActiveEffect", climbs.slice(1).map((e) => e.id));
   if (own(actor, "Eaveswalker")) {
     const feet = eaveswalkerClimb(land, Boolean(own(actor, "Rooftop Runner")));
     const current = ownEffects(actor, climbKey)[0]?.changes?.[0]?.value;
@@ -1009,7 +1046,11 @@ export async function syncB7a(actor) {
   } else if (ownEffects(actor, climbKey).length) await replaceEffect(actor, climbKey, null);
   // Shadebound: Darkvision, or Perfect Darkvision if Darkvision is already yours.
   const sb = own(actor, "Shadebound");
-  const granted = Array.from(actor.items).filter((i) => i.getFlag(MODULE_ID, "shadeboundSight"));
+  let granted = Array.from(actor.items).filter((i) => i.getFlag(MODULE_ID, "shadeboundSight"));
+  if (granted.length > 1) {
+    await actor.deleteEmbeddedDocuments("Item", granted.slice(1).map((i) => i.id));
+    granted = granted.slice(0, 1);
+  }
   if (sb && !granted.length) {
     const has = Array.from(actor.items).some((i) => i.type === "ability" && i.name === "Darkvision");
     const want = has ? "Perfect Darkvision" : "Darkvision";

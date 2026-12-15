@@ -15,6 +15,12 @@ const DS = path.join(ROOT, "module/dreamscape.mjs");
 const B1 = path.join(ROOT, "module/block1-automations.mjs");
 const B3 = path.join(ROOT, "module/block3-workflow.mjs");
 const MUTATIONS = [
+  [W, "any condition offered plainly", "afflictionLike(e) ? e.name : `${e.name} (a condition: only if it is Mental, the GM's call)`", "e.name"],
+  [W, "every token a shadow", "export const isShadowToken = (doc) => Boolean(doc?.getFlag?.(MODULE_ID, \"shadowOf\"));", "export const isShadowToken = () => true;"],
+  [W, "distance from the animating position", "return { x: d._source?.x ?? d.x, y: d._source?.y ?? d.y }; };", "return { x: d.x, y: d.y }; };"],
+  [W, "the shadow counts as your token", ".find((t) => !t.document?.getFlag?.(\"trg-dreams-and-shadows\", \"shadowOf\"))", ".find(() => true)"],
+  [W, "Share the Burden reduced by the healer's defences", "ignoreDefences: true, sourceName: `Share the Burden", "ignoreDefences: false, sourceName: `Share the Burden"],
+  [W, "the sync is not serialised", "const next = (syncChains.get(key) ?? Promise.resolve()).then(() => syncB7aNow(actor))", "const next = syncB7aNow(actor)"],
   [R, "Eaveswalker climbs at full Speed", "return rooftop ? n : Math.floor(n / 2 / 5) * 5;", "return n;"],
   [R, "Entity Control: level × 4", "Math.max(0, int(level)) * 5;", "Math.max(0, int(level)) * 4;"],
   [R, "Whispered Counsel +3", "resolveDegree(Number(total) + 2 - Number(dc));", "resolveDegree(Number(total) + 3 - Number(dc));"],
@@ -42,6 +48,7 @@ const MUTATIONS = [
   [C, "Entity Possessed without Conviction", "flags: { convictionPool: 1, grantInnate: true } }", "flags: { grantInnate: true } }"],
   [C, "Nightmare Warden without Dream Lore", "\"Granted: Dream Lore (specialist skill), Dream Vigil and Dreamguard.\", \"Its Progression Requirement is printed \\\"Stealth +10 ranks\\\" and built as printed (Graham, 15 December 2026).\"], { specialist: \"Dream Lore\" }", "\"Granted: Dream Lore (specialist skill), Dream Vigil and Dreamguard.\", \"Its Progression Requirement is printed \\\"Stealth +10 ranks\\\" and built as printed (Graham, 15 December 2026).\"], {}"],
   [C, "a hyphenated archetype trait unread", "\"NIGHTMARE-WARDEN\": [\"Nightmare Warden\"],", ""],
+  [W, "Knife Fighter's precision 1", "attackType: \"class\", precision: 2 };", "attackType: \"class\", precision: 1 };"],
   [W, "Knife Fighter on every weapon", "if (!groups.includes(\"knife\") && !groups.includes(\"knives\")) return null;", ""],
   [W, "Entity Control does not hold", "return { held: true, label: \"Entity Control\"", "return { held: false, label: \"Entity Control\""],
   [W, "Share the Burden passed on again", "if (!actor || !(amount > 0) || sharing.has(actor.id)) return null;", "if (!actor || !(amount > 0)) return null;"],

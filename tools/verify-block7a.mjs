@@ -151,17 +151,37 @@ ok("W5 Falseface and Supporting Papers on Establish Cover's card", /has\("Falsef
 const B3 = read("module/block3-workflow.mjs");
 ok("W6 a Pathfinder's Expedition Expertise is the chosen class skill alone", /if \(!explorer && own\(actor, "Pathfinder"\)\) \{[\s\S]{0,300}await item\.setFlag\(MODULE_ID, SKILLS_FLAG, \[pathSkill\]\);/.test(B3));
 ok("W7 Entity Control holds at 0 (core 3.721.54) with temporary HP and the 1-minute effect", /return \{ held: true, label: "Entity Control"/.test(W) && /"system\.resources\.hp\.temp": Math\.max\(now, temp\)/.test(W) && /seconds: ENTITY_CONTROL_SECONDS/.test(W) && /kind: "advantage", label: "Entity Control", scope: "Will saves"/.test(W));
-ok("W8 Share the Burden: a reaction (Focus), within 30 feet, never passed on again", /sharing\.has\(actor\.id\)/.test(W) && /feetBetween\(tokenOf\(a\), mine\) <= 30/.test(W) && /return \{ taken: take \};/.test(W));
+ok("W8 Share the Burden: a reaction (Focus), within 30 feet, never passed on again", /sharing\.has\(actor\.id\)/.test(W) && /feetBetween\(tokenOf\(a\), mine\) <= 30/.test(W) && /return \{ taken: take \};/.test(W) && /amount: take, type: [^\n]*ignoreDefences: true/.test(W));
 {
   const M = await imp("module/block7a-workflow.mjs");
   const actor = { items: [{ name: "Knife Fighter" }] };
   equal("W9 Knife Fighter: +1 class AB and 2 precision with a knife, nothing with a sword", [M.knifeFighterEnhancement({ system: { group: "Knife" } }, actor), M.knifeFighterEnhancement({ system: { group: "Blade" } }, actor), M.knifeFighterEnhancement({ system: { group: "Knife" } }, { items: [] })],
-    [{ label: "Knife Fighter", attack: 1, attackType: "class", packets: [{ dice: "2", type: "precision" }] }, null, null]);
+    [{ label: "Knife Fighter", attack: 1, attackType: "class", precision: 2 }, null, null]);
   equal("W10 Entity Possessed's free archetype pick", [M.entityPossessedPicks({ items: [{ name: "Entity Possessed" }] }), M.entityPossessedPicks({ items: [] })], [{ label: "Entity Possessed (a free archetype)", archetype: 1 }, null]);
   equal("W11 the four actions: keys, skills, cost, the feat each needs", M.ACTIONS_B7A.map((a) => [a.key, a.skills.join("/"), a.apCost, a.requiresFeat]),
     [["dsCheckTheTail", "perception/senseMotive", "1 minute", "Check the Tail"], ["dsCheckTheTailQuick", "perception/senseMotive", "3", "Rapid Appraisal"], ["dsTurnTheWatch", "deception", "2 AP", "Turn the Watch"], ["dsBridgeTongue", "linguistics", "1 AP", "Bridge Tongue"]]);
   ok("W11b their result rows are the book's", M.ACTIONS_B7A.every((a) => ["critical", "success", "partial", "failure", "fumble"].every((d) => a.outcomes[d] && JSON.parse(read("tools/content/book-text-block7.json")).entries[{ dsBridgeTongue: "Bridge Tongue", dsTurnTheWatch: "Turn The Watch" }[a.key] ?? "Check The Tail"].lines.some((l) => l.endsWith(a.outcomes[d])))));
   ok("W12 the Detached Shadow is not a creature: damage does nothing", (await M.SHADOW_ROUTE.damage()).case === "detached-shadow");
+  {
+    // L1 (live, 15 December): feats created together sync one at a time, so the climb and the sight are granted once.
+    const effects = [];
+    const items = [{ name: "Eaveswalker", getFlag: () => null }, { name: "Shadebound", type: "feat", getFlag: () => null }];
+    let creates = 0;
+    const actor = {
+      uuid: "Actor.L1", isOwner: true, effects, items,
+      system: { combat: { movement: { land: { base: 30 } } } },
+      createEmbeddedDocuments: async (kind, docs) => { creates += 1; await new Promise((r) => setTimeout(r, 5)); for (const d of docs) (kind === "Item" ? items : effects).push({ ...d, id: `x${creates}`, changes: d.changes ?? d.system?.changes, getFlag: (m, k) => d.flags?.[m]?.[k] }); return docs; },
+      deleteEmbeddedDocuments: async () => []
+    };
+    const prev = globalThis.game;
+    globalThis.game = { ...(prev ?? {}), trgPrime: { modules: { helpers: { createEffectsOn: (a, docs) => a.createEmbeddedDocuments("ActiveEffect", docs) } } }, packs: { get: () => ({ getIndex: async () => [{ name: "Darkvision", _id: "dv" }], getDocument: async () => ({ toObject: () => ({ name: "Darkvision", type: "ability", flags: {} }) }) }) } };
+    try { await Promise.all([M.syncB7a(actor), M.syncB7a(actor), M.syncB7a(actor)]); } catch (e) { failures.push(`L1 threw — ${e.message}`); }
+    globalThis.game = prev;
+    equal("L1 three syncs at once: one climb, one Darkvision", [effects.length, items.filter((i) => i.name === "Darkvision").length], [1, 1]);
+  }
+  ok("L2 distances read the token's stored position (not the animating one), and a creature's own token is never its Detached Shadow", /const at = \(t\) => \{ const d = t\.document \?\? t; return \{ x: d\._source\?\.x \?\? d\.x, y: d\._source\?\.y \?\? d\.y \}; \};/.test(W) && /\.find\(\(t\) => !t\.document\?\.getFlag\?\.\("trg-dreams-and-shadows", "shadowOf"\)\)/.test(W));
+  equal("L3 the Detached Shadow is not a creature to the core (moves freely, blocks and flanks nobody)", [M.isShadowToken({ getFlag: (m, k) => (m === "trg-dreams-and-shadows" && k === "shadowOf" ? "Actor.x" : undefined) }), M.isShadowToken({ getFlag: () => undefined }), /api\.registerNonCreatureTokens\?\.\("ds-detached-shadow", isShadowToken, moduleId\);/.test(read("module/registration.mjs"))], [true, false, true]);
+  ok("L4 Draw Out Affliction: a plain condition is offered only as the GM's call (the book's \"Mental condition\" is not listed anywhere)", /afflictionLike\(e\) \? e\.name : `\$\{e\.name\} \(a condition: only if it is Mental, the GM's call\)`/.test(W));
   const names = Object.keys(M.B7A_AUTOMATIONS);
   ok("W13 every Use button is named for a 7a feat or ability", names.every((n) => [...C.FEATS_B7A, ...C.ABILITIES_B7A].some((d) => d.name.toLowerCase() === n)), names.filter((n) => ![...C.FEATS_B7A, ...C.ABILITIES_B7A].some((d) => d.name.toLowerCase() === n)).join(", "));
 }

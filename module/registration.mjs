@@ -16,7 +16,7 @@ import {
 import { B6_AUTOMATIONS, B6_CHECK_REACTIONS, B6_REACTION_STEPS, UMBRAL_OFFER, nineLivesOffer } from "./block6-workflow.mjs";
 import { SKILL_SUBSTITUTIONS_B6 } from "./block6-data.mjs";
 import {
-  ACTIONS_B7A, B7A_AUTOMATIONS, B7A_CHECK_REACTIONS, B7A_REACTION_STEPS, ENTITY_CONTROL_OFFER, SHADOW_ROUTE,
+  ACTIONS_B7A, B7A_AUTOMATIONS, B7A_CHECK_REACTIONS, B7A_REACTION_STEPS, ENTITY_CONTROL_OFFER, SHADOW_ROUTE, isShadowToken,
   entityPossessedPicks, knifeFighterEnhancement, shareTheBurden
 } from "./block7a-workflow.mjs";
 
@@ -118,6 +118,8 @@ export function registerContent(api, moduleId) {
   api.registerUnconsciousOffer?.("ds-entity-control", { ...ENTITY_CONTROL_OFFER }, moduleId);
   api.registerDamageShare?.("ds-share-the-burden", (actor, amount, ctx) => shareTheBurden(actor, amount, ctx), moduleId);
   api.registerDamageRoute?.("ds-detached-shadow", { ...SHADOW_ROUTE }, moduleId);
+  // Not a creature (core 3.721.54, found live 15 December): moves freely, blocks nobody, never threatens or flanks.
+  api.registerNonCreatureTokens?.("ds-detached-shadow", isShadowToken, moduleId);
   for (const [key, spec] of Object.entries(B7A_CHECK_REACTIONS)) api.registerCheckReaction(key, { ...spec }, moduleId);
   for (const [name, run] of Object.entries(B7A_REACTION_STEPS)) api.registerReactionStep(name, run, moduleId);
   for (const [name, entry] of Object.entries(B7A_AUTOMATIONS)) api.registerFeatAutomation(name, entry, moduleId);
