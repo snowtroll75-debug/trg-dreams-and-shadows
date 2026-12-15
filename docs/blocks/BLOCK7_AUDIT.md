@@ -320,3 +320,9 @@ Readings taken without asking, as the audit's Q14 and the rulings above imply:
 - Countermeasure's +2 to saves is a tick-box against that creature; its +2 to DB against one ability is the GM's to add, which the card says: the core's per-attack DB cannot tell a creature's attacks apart.
 - Inside the Guard's first sentence changes nothing: the core gives a Grabbed attacker no penalty to a knife attack. Its +1 is a tick-box, since "a larger melee weapon" is the table's judgement.
 - Ruthless Precision's Flourish trait is not counted (it is a choice on the injury card, not an action); Perfect Killing Angle's is.
+
+### 0.9.1 — Graham's rulings after the 0.9.0 live test (15 December 2026)
+
+- Silent Finish: the DC comes only from creatures that could see you. Conscious, not Blinded and in sight are ticked by the board; whoever answers confirms the list.
+- Blood Signature: not offered on a creature the hit has already reduced to 0 HP.
+- Goblin Defiance (Block 1) and Nightmare Hunter (Block 6): read the turn that ended, so a bonus gained on your own turn lasts until the end of your next turn.

@@ -85,6 +85,18 @@ equal("P4 Crippling Mark: Slowed on a Failure; and Flat-Footed to you on a Fumbl
   ok("P5c the turn's end keys Killer's Patience and Measured Stalker by the ended turn", /endedTurnOf\(\{ round: c\?\.round, turn: c\?\.turn, index: Array\.from\(c\?\.turns \?\? \[\]\)\.findIndex\(\(t\) => t\.id === combatant\?\.id\) \}\)/.test(body)
     && /\$\{c\.id\}:\$\{ended\.round\}:\$\{ended\.turn\}/.test(body) && /round: ended\.round \}\);/.test(body) && !/c\.round \?\? 0\)\}:/.test(body));
 }
+{
+  // 0.9.1 (Graham, 15 December 2026): Silent Finish counts only creatures that could see you.
+  equal("P5d Silent Finish: only creatures that could see you set the DC", [P.couldSee({}), P.couldSee({ conscious: false }), P.couldSee({ blinded: true }), P.couldSee({ sightBlocked: true }),
+    P.silentFinishDC([{ sees: true, perception: 12 }, { sees: false, perception: 22 }, { sees: true, perception: 5 }]), P.silentFinishDC([{ sees: false, perception: 22 }]), P.silentFinishDC([])], [true, false, false, false, 22, null, null]);
+  const wf = read("module", "block7b-workflow.mjs");
+  const sf = wf.slice(wf.indexOf("async function silentFinishStep"), wf.indexOf("async function silentFinishStep") + 1600);
+  ok("P5e …the step ticks them by the board, confirms them, and reads the DC from those alone", /const likely = hostile\.filter\(\(t\) => couldSee\(/.test(sf) && /sightBlocked: sightBlocked\(t, me\)/.test(sf) && /await whoCouldSee\(likely\)/.test(sf) && /silentFinishDC\(seers\.map/.test(sf) && !/Math\.max\(\.\.\.observers/.test(wf));
+  ok("P5f Blood Signature is not offered on a creature already at 0 HP", /async function offerBloodSignature\(a, t\) \{\n[^\n]*\n  if \(Number\(t\?\.system\?\.resources\?\.hp\?\.value \?\? 1\) <= 0\) return;/.test(wf));
+  const b1 = read("module", "block1-automations.mjs"); const b6 = read("module", "block6-workflow.mjs");
+  const keyed = (src, fn) => { const body = src.slice(src.indexOf(`export async function ${fn}(`)); return /\.\.\.endedTurnOf\(\{ round: combat\.round, turn: combat\.turn, index: Array\.from\(combat\.turns \?\? \[\]\)\.findIndex\(\(t\) => t\.id === combatant\?\.id\) \}\)/.test(body.slice(0, 700)); };
+  ok("P5g Goblin Defiance and Nightmare Hunter read the turn that ended (gained on your own turn, kept to your next)", keyed(b1, "onTurnEndedB1") && keyed(b6, "onTurnEndedB6") && /import \{ endedTurnOf \} from "\.\/block7b\.mjs";/.test(b1) && /import \{ endedTurnOf \} from "\.\/block7b\.mjs";/.test(b6));
+}
 equal("P6 One with the Kill, by the target's degree (Graham: Fumble and Blunder read row 100)", ["critical", "success", "partial", "failure", "fumble", "blunder"].map((d) => { const r = P.oneWithTheKill(d); return [r.raise, r.zeroHP, r.injuryResult]; }),
   [[0, false, null], [1, false, null], [2, false, null], [2, true, null], [0, false, 100], [0, false, 100]]);
 equal("P7 …one step better for a target not flat-footed to it, and the Blunder said unmodified", [P.oneWithTheKill("failure", { flatFooted: false }).degree, P.oneWithTheKill("critical", { flatFooted: false }).degree, P.oneWithTheKill("blunder", { flatFooted: false }).degree, /unmodified 100/.test(P.oneWithTheKill("blunder").line), /modified 100/.test(P.oneWithTheKill("fumble").line)],
@@ -223,7 +235,7 @@ const ride = async (a, more) => (await W.strikeRiderB7b(ctxOf(a, more))) ?? [];
   ok("W6 Blood Signature: one at a time, fading with a new mark, ending at 0 HP, and bleeding once past 10 feet on its turn",
     /async function oneSignature\(effectDoc\)/.test(WF) && /f\?\.uuid === holder\.uuid && f\.markUuid !== newMark/.test(WF) && /if \(hp !== undefined && Number\(hp\) <= 0\)/.test(WF) && /if \(bloodSignatureBleeds\(feet, flag\.bled\)\) \{/.test(WF));
   ok("W7 Silent Finish: offered when the mark falls; Hide against the highest Perception DC; one step higher in deep darkness or invisible",
-    /deathMarkOf\(a\) !== victim\.uuid/.test(WF) && /Math\.max\(\.\.\.observers\.map\(\(t\) => skillDC\(total\(t\.actor, "perception"\)\)\)\)/.test(WF) && /if \(dark && d\) d = stepUp\(d\);/.test(WF));
+    /deathMarkOf\(a\) !== victim\.uuid/.test(WF) && /const dc = silentFinishDC\(seers\.map\(\(t\) => \(\{ sees: true, perception: total\(t\.actor, "perception"\) \}\)\)\);/.test(WF) && /\? Math\.max\(\.\.\.seen\.map\(\(o\) => skillDC\(o\.perception\)\)\) : null/.test(read("module", "block7b.mjs")) && /if \(dark && d\) d = stepUp\(d\);/.test(WF));
   ok("W8 Sense Weakness's hook: Perfect Read's card, Countermeasure, Chained Analysis once a round (never from a free use)",
     /if \(d === "critical" && own\(a, "Perfect Read"\)\)/.test(WF) && /if \(!free && own\(a, "Chained Analysis"\) && freshThisRound\(state\(a\)\.chainRound, roundKey\(\)\)\)/.test(WF)
     && /h\(\)\.useSenseWeakness\(a, \{ target: next, free: true, observationAP: CHAINED\.observationAP/.test(WF));
@@ -259,7 +271,8 @@ const ride = async (a, more) => (await W.strikeRiderB7b(ctxOf(a, more))) ?? [];
 /* M — manifest and records */
 {
   const m = JSON.parse(read("module.json"));
-  equal("M1 0.9.0 on core 3.721.57, in both places", [m.version, m.relationships.systems[0].compatibility.minimum, JSON.parse(read("package.json")).version], ["0.9.0", "3.721.57", "0.9.0"]);
+  equal("M1 0.9.1 on core 3.721.57, in both places", [m.version, m.relationships.systems[0].compatibility.minimum, JSON.parse(read("package.json")).version], ["0.9.1", "3.721.57", "0.9.1"]);
+  ok("M3 0.9.1's notes and changelog", /Silent Finish/.test(read("docs/releases/0.9.1.md")) && /## 0\.9\.1/.test(read("CHANGELOG.md")));
   ok("M2 the release notes and the changelog", /Block 7b/.test(read("docs/releases/0.9.0.md")) && /## 0\.9\.0/.test(read("CHANGELOG.md")));
   ok("M3 the rulings are on record", /## 8\. Block 7b — Graham's rulings, 15 December 2026/.test(read("docs/blocks/BLOCK7_AUDIT.md")) && /Per attacker/.test(read("docs/blocks/BLOCK7_AUDIT.md")));
 }

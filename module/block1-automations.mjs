@@ -16,6 +16,7 @@
  *
  * Rulings: docs/blocks/BLOCK1_AUDIT.md (Graham, 11 December 2026).
  */
+import { endedTurnOf } from "./block7b.mjs";
 import { ACTION_KEYS } from "./block1-actions.mjs";
 
 // BLOCK 6 (0.7.0): racial feats that change these abilities (Good Enough!, Spiteful Defiance, Fortress of Self).
@@ -423,10 +424,11 @@ export function defianceEnds(granted, ended) {
   if (!ended || ended.combatId !== granted.combatId) return true;
   return !(ended.round === granted.round && ended.turn === granted.turn);
 }
-export async function onTurnEndedB1({ actor, combat } = {}) {
+export async function onTurnEndedB1({ actor, combatant, combat } = {}) {
   if (!actor) return;
   const effects = Array.from(actor.effects ?? []).filter((e) => e.getFlag?.(MODULE_ID, SOURCE_FLAG) === "ds-goblin-defiance");
-  const ended = combat ? { combatId: combat.id, round: combat.round, turn: combat.turn } : null;
+  // The turn that ENDED: the core fires this after the combat has advanced (found live, 0.9.0).
+  const ended = combat ? { combatId: combat.id, ...endedTurnOf({ round: combat.round, turn: combat.turn, index: Array.from(combat.turns ?? []).findIndex((t) => t.id === combatant?.id) }) } : null;
   const gone = effects.filter((e) => defianceEnds(e.getFlag(MODULE_ID, DEFIANCE_FLAG), ended)).map((e) => e.id);
   if (gone.length && actor.isOwner) await actor.deleteEmbeddedDocuments("ActiveEffect", gone);
 }

@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.9.1 — 15 December 2026
+
+Graham's rulings after the 0.9.0 live test. Notes: `docs/releases/0.9.1.md`.
+
+- **Silent Finish** counts only the creatures that could see you (ticked by the board, confirmed by whoever answers).
+- **Blood Signature** is not offered on a creature already at 0 HP.
+- **Goblin Defiance and Nightmare Hunter**, gained on your own turn, last until the end of your next turn (they read the turn that ended).
+
 ## 0.9.0 — 15 December 2026: Block 7b, the Assassin, Rogue, Knife Fighter, Mastermind and Ranger class feats (Chapter 5)
 
 Needs TRG Prime 3.721.57. Audit and Graham's rulings: `docs/blocks/BLOCK7_AUDIT.md` (§8). Notes: `docs/releases/0.9.0.md`.

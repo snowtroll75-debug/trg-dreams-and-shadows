@@ -15,7 +15,7 @@ import {
   skillDC, sneakOrMark, freshThisRound, armourGap, bloodSignaturePrecision, BLOOD_SIGNATURE_SECONDS, bloodSignatureBleeds,
   cripplingMarkResult, KILLERS_PATIENCE_DICE, endedTurnOf, measuredStalkerStep, oneWithTheKill, ONE_WITH_THE_KILL_IMMUNITY_SECONDS,
   PERFECT_ANGLE, RUTHLESS_RAISE, stepUp, bookDegreeB7b, isPoison, injuryDelivered, bleedingPrecision, isKnife,
-  exploitOpeningDice, CHAINED, DIRECT_RANGE, PREDICTIVE, STALKER_AMBUSH
+  exploitOpeningDice, couldSee, silentFinishDC, CHAINED, DIRECT_RANGE, PREDICTIVE, STALKER_AMBUSH
 } from "./block7b.mjs";
 import { gridFeet } from "./block7a.mjs";
 
@@ -226,6 +226,8 @@ export async function onStrikeResolvedB7b(ctx = {}) {
 }
 
 async function offerBloodSignature(a, t) {
+  // Not on a creature this hit has already reduced to 0 HP: the signature would end at once (Graham, 15 December 2026).
+  if (Number(t?.system?.resources?.hp?.value ?? 1) <= 0) return;
   if (!await confirm("Blood Signature", `<p>Leave a <strong>Blood Signature</strong> on ${esc(t.name)}? It lasts 1 minute or until it is reduced to 0 HP. Only one at a time: any other you have left fades.</p>`)) return;
   const disposition = Number(tokenOf(a)?.document?.disposition ?? 0);
   await h().createEffectsOn(t, [effect("ds-blood-signature", {
@@ -484,11 +486,36 @@ export async function onDamageAppliedB7b({ actor: victim, sourceUuid } = {}) {
     step: "ds-silent-finish", data: { victimUuid: victim.uuid }
   }).catch(() => null);
 }
+/** Does a wall block `from`'s sight of `to`? (No canvas, no walls: not blocked.) */
+function sightBlocked(from, to) {
+  if (!from?.center || !to?.center) return false;
+  try {
+    const backend = globalThis.CONFIG?.Canvas?.polygonBackends?.sight;
+    return Boolean(backend?.testCollision?.(from.center, to.center, { mode: "any", type: "sight" }));
+  } catch (_e) { return false; }
+}
+/** The creatures that could see you, ticked by the board and confirmed by whoever answers. */
+async function whoCouldSee(tokens) {
+  const rows = tokens.map((t, i) => `<label style="display:block"><input type="checkbox" name="s${i}" checked> ${esc(t.name ?? t.actor?.name ?? "a creature")}</label>`).join("");
+  const picked = await foundry.applications.api.DialogV2.wait({
+    window: { title: "Silent Finish" }, rejectClose: false,
+    content: `<p>Which of these creatures could see you? (Conscious, not Blinded and in sight are ticked; untick any too far away or otherwise unable to see you.)</p>${rows}`,
+    buttons: [{ action: "ok", label: "Hide", default: true, callback: (_e, button) => tokens.filter((_t, i) => button.form?.elements?.[`s${i}`]?.checked) }]
+  }).catch(() => null);
+  return Array.isArray(picked) ? picked : tokens;
+}
 async function silentFinishStep(actor) {
   const me = tokenOf(actor);
-  const observers = Array.from(globalThis.canvas?.tokens?.placeables ?? []).filter((t) => t.actor && t !== me && !t.document?.getFlag?.(MODULE_ID, "shadowOf")
-    && Number(t.document?.disposition ?? 0) !== Number(me?.document?.disposition ?? 0) && Number(t.actor.system?.resources?.hp?.value ?? 0) > 0);
-  const dc = observers.length ? Math.max(...observers.map((t) => skillDC(total(t.actor, "perception")))) : null;
+  const hostile = Array.from(globalThis.canvas?.tokens?.placeables ?? []).filter((t) => t.actor && t !== me && !t.document?.getFlag?.(MODULE_ID, "shadowOf")
+    && Number(t.document?.disposition ?? 0) !== Number(me?.document?.disposition ?? 0));
+  // ONLY THOSE WHO COULD SEE YOU (Graham, 15 December 2026): conscious, not Blinded, sight not walled off; then confirmed.
+  const likely = hostile.filter((t) => couldSee({
+    conscious: Number(t.actor.system?.resources?.hp?.value ?? 0) > 0 && !["unconscious", "dying", "dead"].some((c) => t.actor.hasCondition?.(c)),
+    blinded: Boolean(t.actor.hasCondition?.("blinded")),
+    sightBlocked: sightBlocked(t, me)
+  }));
+  const seers = likely.length ? await whoCouldSee(likely) : [];
+  const dc = silentFinishDC(seers.map((t) => ({ sees: true, perception: total(t.actor, "perception") })));
   const dark = actor.hasCondition?.("invisible") ? true
     : await confirm("Silent Finish", "<p>Are you in an illumination of <strong>Shadowy Darkness or less</strong>? (One step higher if so.)</p>");
   const check = await h().rollCheck({ actor, type: "skill", subject: "stealth", label: `Silent Finish — Hide${dc ? ` (the highest Perception DC, ${dc})` : ""}`, dc,

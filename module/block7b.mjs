@@ -59,6 +59,18 @@ export const KILLERS_PATIENCE_DICE = 2;
  * the combat's own round and turn name the NEXT turn. The ended combatant's
  * place in the order says which: at or after the new turn, the round wrapped.
  */
+/**
+ * Silent Finish: "the highest Perception DC of the creatures that could see
+ * you" (Graham, 15 December 2026: not every hostile creature on the scene).
+ * A creature could see you when it is conscious, not Blinded, and no wall
+ * blocks its sight; the GM or player then confirms the list.
+ */
+export const couldSee = ({ conscious = true, blinded = false, sightBlocked = false } = {}) => Boolean(conscious) && !blinded && !sightBlocked;
+export function silentFinishDC(observers = []) {
+  const seen = (observers ?? []).filter((o) => o?.sees);
+  return seen.length ? Math.max(...seen.map((o) => skillDC(o.perception))) : null;
+}
+
 export function endedTurnOf({ round = 0, turn = 0, index = -1 } = {}) {
   const r = int(round);
   const t = int(turn);

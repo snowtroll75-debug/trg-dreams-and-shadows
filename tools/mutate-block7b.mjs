@@ -10,6 +10,8 @@ const W = path.join(ROOT, "module/block7b-workflow.mjs");
 const C = path.join(ROOT, "tools/content/block7b.mjs");
 const G = path.join(ROOT, "module/registration.mjs");
 const S = path.join(ROOT, "scripts/dreams-and-shadows.mjs");
+const B1 = path.join(ROOT, "module/block1-automations.mjs");
+const B6 = path.join(ROOT, "module/block6-workflow.mjs");
 
 const MUTATIONS = [
   // R — the rules
@@ -19,6 +21,15 @@ const MUTATIONS = [
   [R, "Blood Signature's precision every 2 ranks", "Math.floor(int(stealthRanks) / 3)", "Math.floor(int(stealthRanks) / 2)"],
   [R, "Blood Signature bleeds at 10 feet", "!alreadyBled && Number(feetThisTurn) > 10", "!alreadyBled && Number(feetThisTurn) >= 10"],
   [R, "Crippling Mark's Fumble is not Flat-Footed", "if (d === \"fumble\" || d === \"blunder\") return { slowed: true, flatFootedToYou: true };", ""],
+  [R, "Silent Finish counts the unconscious", "Boolean(conscious) && !blinded && !sightBlocked", "!blinded && !sightBlocked"],
+  [R, "Silent Finish counts the Blinded", "Boolean(conscious) && !blinded && !sightBlocked", "Boolean(conscious) && !sightBlocked"],
+  [R, "Silent Finish sees through walls", "Boolean(conscious) && !blinded && !sightBlocked", "Boolean(conscious) && !blinded"],
+  [R, "Silent Finish counts those who could not see", "const seen = (observers ?? []).filter((o) => o?.sees);", "const seen = observers ?? [];"],
+  [W, "Silent Finish's DC from every hostile creature", "const dc = silentFinishDC(seers.map((t) => ({ sees: true, perception: total(t.actor, \"perception\") })));", "const dc = silentFinishDC(hostile.map((t) => ({ sees: true, perception: total(t.actor, \"perception\") })));"],
+  [W, "Silent Finish never asks who could see", "const seers = likely.length ? await whoCouldSee(likely) : [];", "const seers = likely;"],
+  [W, "Blood Signature offered at 0 HP", "  if (Number(t?.system?.resources?.hp?.value ?? 1) <= 0) return;\n", ""],
+  [B1, "Goblin Defiance keyed by the advanced turn", "...endedTurnOf({ round: combat.round, turn: combat.turn, index: Array.from(combat.turns ?? []).findIndex((t) => t.id === combatant?.id) })", "round: combat.round, turn: combat.turn"],
+  [B6, "Nightmare Hunter keyed by the advanced turn", "...endedTurnOf({ round: combat.round, turn: combat.turn, index: Array.from(combat.turns ?? []).findIndex((t) => t.id === combatant?.id) })", "round: combat.round, turn: combat.turn"],
   [R, "the ended turn is the advanced one", "return { round: i >= t ? Math.max(0, r - 1) : r, turn: i };", "return { round: r, turn: t };"],
   [R, "the ended turn never wraps the round", "round: i >= t ? Math.max(0, r - 1) : r", "round: r"],
   [W, "the turn's end keyed by the advanced turn", "const tk = c?.started ? `${c.id}:${ended.round}:${ended.turn}` : null;", "const tk = c?.started ? `${c.id}:${Number(c.round ?? 0)}:${Number(c.turn ?? 0)}` : null;"],

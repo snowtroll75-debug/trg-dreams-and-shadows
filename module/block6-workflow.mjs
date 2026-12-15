@@ -15,6 +15,7 @@
  * `syncB6`, run when a feat arrives or leaves and at daily preparation; what
  * it changes it records, so removing the feat puts the ability back.
  */
+import { endedTurnOf } from "./block7b.mjs";
 import {
   crackcrawlerDegree, roostConsensusApplies, checkWasAided, nightmareHunterApplies, nightmareHunterRows,
   unconventionalMasteryApplies, forgotItemAllowed, forgotRemaining, forgotCap, blackwingRound, blackwingEnds,
@@ -283,9 +284,10 @@ export async function onCombatUpdatedB6(combat, changes) {
 }
 
 /** A turn ends: Nightmare Hunter's "until the end of your next turn". */
-export async function onTurnEndedB6({ actor, combat } = {}) {
+export async function onTurnEndedB6({ actor, combatant, combat } = {}) {
   if (!actor || !actsForB6(actor)) return;
-  const ended = combat ? { combatId: combat.id, round: combat.round, turn: combat.turn } : null;
+  // The turn that ENDED: the core fires this after the combat has advanced (found live, 0.9.0).
+  const ended = combat ? { combatId: combat.id, ...endedTurnOf({ round: combat.round, turn: combat.turn, index: Array.from(combat.turns ?? []).findIndex((t) => t.id === combatant?.id) }) } : null;
   const gone = ownEffects(actor, "ds-nightmare-hunter").filter((e) => {
     const g = e.getFlag(MODULE_ID, "granted");
     if (!g || !ended || ended.combatId !== g.combatId) return true;
