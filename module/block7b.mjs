@@ -53,6 +53,20 @@ export function cripplingMarkResult(degree) {
 export const KILLERS_PATIENCE_DICE = 2;
 
 /** Measured Stalker: rounds observed undetected, and whether the next round's first attack is armed. */
+/**
+ * The turn that has just ENDED. The core fires trgPrimeTurnEnded after the
+ * combat has advanced (combat.mjs: "the combat has already advanced"), so
+ * the combat's own round and turn name the NEXT turn. The ended combatant's
+ * place in the order says which: at or after the new turn, the round wrapped.
+ */
+export function endedTurnOf({ round = 0, turn = 0, index = -1 } = {}) {
+  const r = int(round);
+  const t = int(turn);
+  const i = Number.isInteger(index) ? index : -1;
+  if (i < 0) return { round: r, turn: t };
+  return { round: i >= t ? Math.max(0, r - 1) : r, turn: i };
+}
+
 export function measuredStalkerStep(prev = {}, { markUuid = "", undetected = false, attackedMark = false, round = 0 } = {}) {
   const watching = Boolean(markUuid) && Boolean(undetected) && !attackedMark;
   if (!watching) return { markUuid: "", rounds: 0, armedRound: 0 };

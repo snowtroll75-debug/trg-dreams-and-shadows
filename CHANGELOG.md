@@ -7,6 +7,7 @@ Needs TRG Prime 3.721.57. Audit and Graham's rulings: `docs/blocks/BLOCK7_AUDIT.
 - **27 class feats**: 14 Assassin and Rogue, 3 Knife Fighter, 8 Mastermind, 2 Ranger. Silent Hunt keeps Graham's name (printed "Silent Pursuit").
 - **Sense Weakness is Flat-Footed against your attacks only**, as printed (Graham, 15 December 2026; core 3.721.57).
 - Built on core 3.721.57's strike riders, affliction modifiers, Sense Weakness helpers and Swift Pursuit's declared reach.
+- **Found in the live test:** the core fires its turn-ended hook after the combat has advanced, so Killer's Patience and Measured Stalker read the next turn as the one that ended. A Strike that turn was missed: Measured Stalker kept counting after you attacked your mark, and Killer's Patience offered the creature you had just struck. Both now key by the turn that ended (`endedTurnOf`; verify-block7b P5b–P5c, four new mutations).
 
 ## 0.8.1 — 15 December 2026
 

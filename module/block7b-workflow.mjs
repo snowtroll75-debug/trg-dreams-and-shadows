@@ -13,7 +13,7 @@
  */
 import {
   skillDC, sneakOrMark, freshThisRound, armourGap, bloodSignaturePrecision, BLOOD_SIGNATURE_SECONDS, bloodSignatureBleeds,
-  cripplingMarkResult, KILLERS_PATIENCE_DICE, measuredStalkerStep, oneWithTheKill, ONE_WITH_THE_KILL_IMMUNITY_SECONDS,
+  cripplingMarkResult, KILLERS_PATIENCE_DICE, endedTurnOf, measuredStalkerStep, oneWithTheKill, ONE_WITH_THE_KILL_IMMUNITY_SECONDS,
   PERFECT_ANGLE, RUTHLESS_RAISE, stepUp, bookDegreeB7b, isPoison, injuryDelivered, bleedingPrecision, isKnife,
   exploitOpeningDice, CHAINED, DIRECT_RANGE, PREDICTIVE, STALKER_AMBUSH
 } from "./block7b.mjs";
@@ -313,14 +313,16 @@ export function afflictionModifierB7b({ target, item, source, delivery, initial,
 /* The turn's end (the acting GM): Killer's Patience, Measured Stalker   */
 /* ================================================================== */
 
-export async function onTurnEndedB7b({ actor, combat: c } = {}) {
+export async function onTurnEndedB7b({ actor, combatant, combat: c } = {}) {
   if (!actor || !actingGM()) return;
-  const tk = c?.started ? `${c.id}:${Number(c.round ?? 0)}:${Number(c.turn ?? 0)}` : null;
+  // The turn that ENDED, not the one the combat has already advanced to (found live, 0.9.0).
+  const ended = endedTurnOf({ round: c?.round, turn: c?.turn, index: Array.from(c?.turns ?? []).findIndex((t) => t.id === combatant?.id) });
+  const tk = c?.started ? `${c.id}:${ended.round}:${ended.turn}` : null;
   const st = state(actor);
   const struck = st.struckTurn === tk ? (st.struck ?? []) : [];
   if (own(actor, "Measured Stalker")) {
     const mark = deathMarkOf(actor);
-    const next = measuredStalkerStep(st.measured, { markUuid: mark, undetected: undetectedNow(actor), attackedMark: struck.includes(mark), round: Number(c?.round ?? 0) });
+    const next = measuredStalkerStep(st.measured, { markUuid: mark, undetected: undetectedNow(actor), attackedMark: struck.includes(mark), round: ended.round });
     await setState(actor, { measured: next });
     if (next.armedRound && !st.measured?.armedRound) {
       await card(actor, "Measured Stalker", [p("You have observed your Death Mark undetected for 2 full rounds: your first attack against it next round has Advantage and one more precision die.")], { ownersOnly: true });

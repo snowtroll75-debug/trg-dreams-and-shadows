@@ -76,6 +76,15 @@ equal("P4 Crippling Mark: Slowed on a Failure; and Flat-Footed to you on a Fumbl
   const newMark = P.measuredStalkerStep(s, { markUuid: "n", undetected: true, round: 3 });
   equal("P5 Measured Stalker: two full rounds arm the next round; seen, attacking or a new mark start again", [seen, broken.rounds, attacked.rounds, newMark.rounds, newMark.armedRound], [[0, 3], 0, 0, 1, 0]);
 }
+{
+  // Found live (0.9.0): the core fires trgPrimeTurnEnded after the combat has advanced.
+  const two = [P.endedTurnOf({ round: 1, turn: 1, index: 0 }), P.endedTurnOf({ round: 2, turn: 0, index: 1 }), P.endedTurnOf({ round: 3, turn: 0, index: 0 }), P.endedTurnOf({ round: 4, turn: 2, index: -1 })];
+  equal("P5b the turn that ENDED: same round before the new turn, the round before when it wrapped", two, [{ round: 1, turn: 0 }, { round: 1, turn: 1 }, { round: 2, turn: 0 }, { round: 4, turn: 2 }]);
+  const wf = read("module", "block7b-workflow.mjs");
+  const body = wf.slice(wf.indexOf("export async function onTurnEndedB7b"), wf.indexOf("async function killersPatienceStep"));
+  ok("P5c the turn's end keys Killer's Patience and Measured Stalker by the ended turn", /endedTurnOf\(\{ round: c\?\.round, turn: c\?\.turn, index: Array\.from\(c\?\.turns \?\? \[\]\)\.findIndex\(\(t\) => t\.id === combatant\?\.id\) \}\)/.test(body)
+    && /\$\{c\.id\}:\$\{ended\.round\}:\$\{ended\.turn\}/.test(body) && /round: ended\.round \}\);/.test(body) && !/c\.round \?\? 0\)\}:/.test(body));
+}
 equal("P6 One with the Kill, by the target's degree (Graham: Fumble and Blunder read row 100)", ["critical", "success", "partial", "failure", "fumble", "blunder"].map((d) => { const r = P.oneWithTheKill(d); return [r.raise, r.zeroHP, r.injuryResult]; }),
   [[0, false, null], [1, false, null], [2, false, null], [2, true, null], [0, false, 100], [0, false, 100]]);
 equal("P7 …one step better for a target not flat-footed to it, and the Blunder said unmodified", [P.oneWithTheKill("failure", { flatFooted: false }).degree, P.oneWithTheKill("critical", { flatFooted: false }).degree, P.oneWithTheKill("blunder", { flatFooted: false }).degree, /unmodified 100/.test(P.oneWithTheKill("blunder").line), /modified 100/.test(P.oneWithTheKill("fumble").line)],
