@@ -26,7 +26,7 @@ import {
 } from "../module/block7a-workflow.mjs";
 
 const MODULE_ID = "trg-dreams-and-shadows";
-export const REQUIRED_SYSTEM = "3.721.54";
+export const REQUIRED_SYSTEM = "3.721.56";
 
 Hooks.on("trgPrime.registerContent", (api) => registerContent(api, MODULE_ID));
 

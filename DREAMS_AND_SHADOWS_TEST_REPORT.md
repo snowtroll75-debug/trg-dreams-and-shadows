@@ -260,7 +260,7 @@ Test world, GM "Testing Dude". Snapshotted first and restored exactly afterwards
 4. **The Detached Shadow was treated as a creature** (core): dragging it was a Stride, an enemy's square refused it, and it could threaten and flank. Core 3.721.54 adds `registerNonCreatureTokens`; the shadow is registered.
 5. **The shadow's range check read the old position**: Foundry 14 reports a moving token's animated position. Distances now read the stored position, and a character's own token is never its shadow.
 6. **Walk the Shadow used Foundry's deprecated teleport option**; now a displacement waypoint.
-7. **Draw Out Affliction offered Bleeding and Weakened as if they qualified.** The book allows "Mental" conditions, and neither the book nor the core lists which conditions are Mental, so a plain condition is offered marked "only if it is Mental, the GM's call". *Question for Graham.*
+7. **Draw Out Affliction offered Bleeding and Weakened as if they qualified.** The book allows "Mental" conditions, and neither the book nor the core lists which conditions are Mental, so a plain condition is offered marked "only if it is Mental, the GM's call". *Question for Graham.* *Settled in 0.8.1:* Graham ruled the Mental conditions on 15 December 2026 (Confused, Controlled, Dazed, Fixated, Fleeing, Frightened). The core carries the trait from 3.721.56, and only those conditions are offered.
 
 **Noted, not changed:** Silent Ingress's Stealth card shows the core's "Set DC" box although the module compares against each observer itself. Eldritch Arts' own movement hook logs Foundry's teleport deprecation warning (Eldritch Arts, not this release).
 

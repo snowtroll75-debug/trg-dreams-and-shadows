@@ -75,7 +75,7 @@ const MUTATIONS = [
   [G, "no surge cost", "  api.registerCastCostModifier?.(\"ds-psychic-surge\", (ctx) => surgeCostModifier(ctx), moduleId);\n", ""],
   [G, "no Chaotic Thoughts", "  api.registerCheckReaction(\"ds-chaotic-thoughts\", { after: (ctx) => CHAOTIC_THOUGHTS.after(ctx) }, moduleId);\n", ""],
   [G, "no Focused Recovery action", "  api.registerSkillActions([{ ...FOCUSED_RECOVERY_ACTION, outcomes: { ...FOCUSED_RECOVERY_ACTION.outcomes } }], moduleId);\n", ""],
-  [S, "the old core accepted", "export const REQUIRED_SYSTEM = \"3.721.54\";", "export const REQUIRED_SYSTEM = \"3.721.49\";"],
+  [S, "the old core accepted", "export const REQUIRED_SYSTEM = \"3.721.56\";", "export const REQUIRED_SYSTEM = \"3.721.49\";"],
   [S, "no turn-end hook", "Hooks.on(\"trgPrimeTurnEnded\", (ctx) => { onTurnEndedB5(", "Hooks.on(\"trgPrimeTurnEndedX\", (ctx) => { onTurnEndedB5("],
   [T, "a surge row retyped", "Gain +2 status DR for 1d4 minutes.", "Gain +3 status DR for 1d4 minutes."],
   [C, "Undying's Caster Level replaced too", "({ level: i + 1, bab, bdb, pp, bsb })", "({ level: i + 1, bab, bdb, pp, bsb, casterLevel: bsb })"],

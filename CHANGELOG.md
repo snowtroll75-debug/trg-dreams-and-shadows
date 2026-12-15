@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.8.1 — 15 December 2026
+
+Draw Out Affliction offers only the Mental conditions (Confused, Controlled, Dazed, Fixated, Fleeing, Frightened, the core's trait, Graham's ruling) besides a poison, disease or curse. Needs TRG Prime 3.721.56.
+
 ## 0.8.0 — 15 December 2026: Block 7a, the archetypes and their class feats (Chapter 5)
 
 Needs TRG Prime 3.721.54. Audit and Graham's rulings: `docs/blocks/BLOCK7_AUDIT.md`. Notes: `docs/releases/0.8.0.md`.

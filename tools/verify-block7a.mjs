@@ -181,12 +181,13 @@ ok("W8 Share the Burden: a reaction (Focus), within 30 feet, never passed on aga
   }
   ok("L2 distances read the token's stored position (not the animating one), and a creature's own token is never its Detached Shadow", /const at = \(t\) => \{ const d = t\.document \?\? t; return \{ x: d\._source\?\.x \?\? d\.x, y: d\._source\?\.y \?\? d\.y \}; \};/.test(W) && /\.find\(\(t\) => !t\.document\?\.getFlag\?\.\("trg-dreams-and-shadows", "shadowOf"\)\)/.test(W));
   equal("L3 the Detached Shadow is not a creature to the core (moves freely, blocks and flanks nobody)", [M.isShadowToken({ getFlag: (m, k) => (m === "trg-dreams-and-shadows" && k === "shadowOf" ? "Actor.x" : undefined) }), M.isShadowToken({ getFlag: () => undefined }), /api\.registerNonCreatureTokens\?\.\("ds-detached-shadow", isShadowToken, moduleId\);/.test(read("module/registration.mjs"))], [true, false, true]);
-  ok("L4 Draw Out Affliction: a plain condition is offered only as the GM's call (the book's \"Mental condition\" is not listed anywhere)", /afflictionLike\(e\) \? e\.name : `\$\{e\.name\} \(a condition: only if it is Mental, the GM's call\)`/.test(W));
+  ok("L4 Draw Out Affliction offers a poison, disease or curse, or a Mental condition by the core's trait (Graham's ruling, 15 December 2026), and no other condition", /const mental = \(e\) => Array\.from\(e\.statuses \?\? \[\]\)\.some\(\(s\) => h\(\)\.conditionHasTrait\?\.\(s, "mental"\)\);/.test(W)
+    && /filter\(\(e\) => !e\.disabled && \(afflictionLike\(e\) \|\| mental\(e\)\)\)/.test(W) && !/e\.statuses\?\.size\)\)/.test(W));
   const names = Object.keys(M.B7A_AUTOMATIONS);
   ok("W13 every Use button is named for a 7a feat or ability", names.every((n) => [...C.FEATS_B7A, ...C.ABILITIES_B7A].some((d) => d.name.toLowerCase() === n)), names.filter((n) => ![...C.FEATS_B7A, ...C.ABILITIES_B7A].some((d) => d.name.toLowerCase() === n)).join(", "));
 }
 const S = read("scripts/dreams-and-shadows.mjs");
-ok("W14 the entry script requires core 3.721.54 and wires Block 7a's hooks", /REQUIRED_SYSTEM = "3\.721\.54"/.test(S)
+ok("W14 the entry script requires core 3.721.54 (0.8.1: 3.721.56) and wires Block 7a's hooks", /REQUIRED_SYSTEM = "3\.721\.5[4-9]"/.test(S)
   && ["trgPrimeActionResolved", "updateCombat", "trgPrimeDailyPreparation", "createItem", "deleteItem", "deleteActiveEffect", "updateWorldTime", "updateToken"].every((hk) => new RegExp(`Hooks\\.on\\("${hk}", \\([^)]*\\) => \\{ on[A-Za-z]*B7a`).test(S))
   && /onDreamStateChanged\(actor, \{ sceneId: before \}, now\)/.test(S) && /bindCardButtonsB7a\(message, html\)/.test(S));
 
@@ -213,7 +214,8 @@ ok("W14 the entry script requires core 3.721.54 and wires Block 7a's hooks", /RE
 /* M — manifest and records */
 {
   const m = JSON.parse(read("module.json"));
-  equal("M1 0.8.0 on core 3.721.54, in both places", [m.version, m.relationships.systems[0].compatibility.minimum, JSON.parse(read("package.json")).version], ["0.8.0", "3.721.54", "0.8.0"]);
+  ok("M1 0.8.0 on core 3.721.54, or 0.8.1 on 3.721.56, in both places", [["0.8.0", "3.721.54"], ["0.8.1", "3.721.56"]].some(([v, c]) => m.version === v && m.relationships.systems[0].compatibility.minimum === c && JSON.parse(read("package.json")).version === v));
+  ok("M3 0.8.1's notes and changelog (the Mental conditions)", /Mental/.test(read("docs/releases/0.8.1.md")) && /## 0\.8\.1/.test(read("CHANGELOG.md")));
   ok("M2 the release notes and the changelog", fs.existsSync(path.join(ROOT, "docs/releases/0.8.0.md")) && /archetype/i.test(read("docs/releases/0.8.0.md")) && /## 0\.8\.0/.test(read("CHANGELOG.md")));
   ok("M3 the rulings are on record", /Graham's rulings — 15 December 2026/.test(read("docs/blocks/BLOCK7_AUDIT.md")) && /Silent Ingress/.test(read("docs/blocks/BLOCK7_AUDIT.md")));
 }

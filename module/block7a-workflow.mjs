@@ -822,13 +822,14 @@ async function drawOutAffliction(actor) {
   if (!t) return warn("Draw Out Affliction: target the willing creature you touch.");
   const item = own(actor, "Draw Out Affliction");
   if (!focusReady(item)) return warn("Draw Out Affliction: its Focus use is spent.");
-  // "One poison, disease, curse or Mental condition." Neither the book nor the
-  // core lists which conditions are Mental, so a plain condition is offered
-  // marked as the GM's call (found live, 15 December: Bleeding and Weakened
-  // were offered as if they qualified).
+  // "One poison, disease, curse or Mental condition." The Mental conditions
+  // are the core's (Graham's ruling, 15 December 2026: Confused, Controlled,
+  // Dazed, Fixated, Fleeing, Frightened; core 3.721.56 carries the trait).
+  // Any other condition (Bleeding, Weakened) is not offered.
   const afflictionLike = (e) => Boolean(e.flags?.[SYSTEM_ID]?.affliction) || /poison|disease|curse/i.test(e.name);
-  const options = Array.from(t.effects ?? []).filter((e) => !e.disabled && (afflictionLike(e) || e.statuses?.size))
-    .map((e) => [e.id, afflictionLike(e) ? e.name : `${e.name} (a condition: only if it is Mental, the GM's call)`]);
+  const mental = (e) => Array.from(e.statuses ?? []).some((s) => h().conditionHasTrait?.(s, "mental"));
+  const options = Array.from(t.effects ?? []).filter((e) => !e.disabled && (afflictionLike(e) || mental(e)))
+    .map((e) => [e.id, e.name]);
   if (!options.length) return warn(`Draw Out Affliction: nothing on ${t.name} to draw out.`);
   const id = await h().chooseFromList("Draw Out Affliction", "The poison, disease, curse or Mental condition", options);
   const e = t.effects.get(id);

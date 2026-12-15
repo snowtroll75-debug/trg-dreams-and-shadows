@@ -57,3 +57,4 @@ Not changed; each needs Graham's approval.
 - Shadow Bond's Spell Adder: core Spell Adder support.
 - Mnethri Perfect Recollection: core Study Target.
 - Versatility and Obsessive Resolve: Conviction maximum grants.
+- Draw Out Affliction's Mental conditions: core `helpers.conditionHasTrait(id, "mental")` (3.721.56; Graham's ruling of 15 December 2026).

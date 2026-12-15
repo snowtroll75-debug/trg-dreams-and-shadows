@@ -15,7 +15,8 @@ const DS = path.join(ROOT, "module/dreamscape.mjs");
 const B1 = path.join(ROOT, "module/block1-automations.mjs");
 const B3 = path.join(ROOT, "module/block3-workflow.mjs");
 const MUTATIONS = [
-  [W, "any condition offered plainly", "afflictionLike(e) ? e.name : `${e.name} (a condition: only if it is Mental, the GM's call)`", "e.name"],
+  [W, "any condition offered", "(afflictionLike(e) || mental(e))", "(afflictionLike(e) || e.statuses?.size)"],
+  [W, "the Mental trait not asked", 'h().conditionHasTrait?.(s, "mental")', 'h().conditionHasTrait?.(s, "poison")'],
   [W, "every token a shadow", "export const isShadowToken = (doc) => Boolean(doc?.getFlag?.(MODULE_ID, \"shadowOf\"));", "export const isShadowToken = () => true;"],
   [W, "distance from the animating position", "return { x: d._source?.x ?? d.x, y: d._source?.y ?? d.y }; };", "return { x: d.x, y: d.y }; };"],
   [W, "the shadow counts as your token", ".find((t) => !t.document?.getFlag?.(\"trg-dreams-and-shadows\", \"shadowOf\"))", ".find(() => true)"],
@@ -65,7 +66,7 @@ const MUTATIONS = [
   [G, "Language Master not superseded", "api.registerSupersededFeats?.([\"Language Master\"], moduleId);", ""],
   [G, "Entity Possessed takes a pick", "api.registerFeatPickBonus?.(\"ds-entity-possessed\", (actor) => entityPossessedPicks(actor), moduleId);", ""],
   [G, "Mentalist opens no class", "\"Mentalist\": { classGrants: [\"Mindweaver\"], tierGrants: [\"Adept\"] }", "\"Mentalist\": {}"],
-  [S, "the old core accepted", "export const REQUIRED_SYSTEM = \"3.721.54\";", "export const REQUIRED_SYSTEM = \"3.721.53\";"],
+  [S, "the old core accepted", "export const REQUIRED_SYSTEM = \"3.721.56\";", "export const REQUIRED_SYSTEM = \"3.721.53\";"],
   [S, "the dream-entry hook unwired", "onDreamStateChanged(actor, { sceneId: before }, now)", "void 0"]
 ];
 const build = () => execFileSync(process.execPath, [path.join(ROOT, "tools/build-packs.mjs"), "--json"], { stdio: "pipe" });
