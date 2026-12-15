@@ -73,6 +73,7 @@ equal("C8 once a day: Legend Marked and Treasure Nose", [F("Legend Marked").syst
 const P = await imp("module/block7c.mjs");
 equal("P1 Decoy Line: all denied, the first lost, +2 DB, nothing, −2 DB", ["critical", "success", "partial", "failure", "fumble", "heroic", "blunder"].map((d) => P.decoyLineOutcome(d)),
   [{ deny: "all", db: 0 }, { deny: "first", db: 0 }, { deny: null, db: 2 }, { deny: null, db: 0 }, { deny: null, db: -2 }, { deny: "all", db: 0 }, { deny: null, db: -2 }]);
+equal("P1b a check's outcome degree is an object: its key is read (found live)", [P.bookDegree({ key: "blunder", label: "Blunder" }), P.bookDegree({ key: "success" }), P.bookDegree("heroic")], ["fumble", "success", "critical"]);
 equal("P2 Confusing Defence: −3, −2, nothing", ["critical", "success", "partial", "failure"].map(P.confusingDefencePenalty), [-3, -2, 0, 0]);
 equal("P3 False Retreat's Step; Master of Misdirection once a round on a Success or better", [P.glideStepFeet(true), P.glideStepFeet(false), P.misdirectionOffered({ degree: "success" }), P.misdirectionOffered({ degree: "partial" }), P.misdirectionOffered({ degree: "critical", usedThisRound: true })], [10, 5, true, false, false]);
 equal("P4 Veiled Strike's Feint: in melee reach; or thrown, first increment, seen, with Vexing Throw",
@@ -152,7 +153,7 @@ const B3 = read("module", "block3-workflow.mjs");
     && /await setState\(a, \{ veinRead: \{ targetUuid,/.test(WF));
   ok("W10 Borrowed Knack: the old one removed; a General feat met, marked lent (core S7) and free (granted by the feat)",
     /if \(old\.length\) await actor\.deleteEmbeddedDocuments\("Item", old\.map\(\(i\) => i\.id\)\);/.test(WF) && /notPrerequisite: "Borrowed Knack", grantedBy: \{ sourceId: knack\.id, name: "Borrowed Knack" \}/.test(WF)
-    && /withPrerequisitesGate\(null, actor, "generalFeat"\)/.test(WF) && /if \(gate && !gate\(e\)\) continue;/.test(WF) && /norm\(e\.system\?\.category\) !== "general"/.test(WF));
+    && /withPrerequisitesGate\(null, actor, "generalFeat", await knownPrerequisiteNames\(\)\)/.test(WF) && /if \(gate && !gate\(e\)\) continue;/.test(WF) && /norm\(e\.system\?\.category\) !== "general"/.test(WF));
   ok("W11 Sudden Obsession: 1 AP and 1 Conviction; the Jack exemption follows; its end restores the suppressed skill",
     /if \(!await apSpend\(a, 1, "Sudden Obsession"\)\) return false;\n\s*if \(!\(await h\(\)\.spendConviction\(a\)\)\)/.test(WF) && /await jack\.setFlag\(SYSTEM_ID, "classSkillBonusAdjust", \{ \.\.\.adjust, exempt: \[\.\.\.new Set\(keys\)\] \}\);/.test(WF)
     && /const back = s\.suppressed && !now\.includes\(s\.suppressed\) \? \[\.\.\.now, s\.suppressed\] : now;/.test(WF));

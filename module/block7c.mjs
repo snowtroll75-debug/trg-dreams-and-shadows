@@ -10,7 +10,8 @@
 
 /** A check's degree, as the book reads it: a Heroic is a Critical, a Blunder a Fumble. */
 export function bookDegree(degree) {
-  const d = String(degree ?? "").toLowerCase();
+  // A check's outcome carries its degree as `{ key, label }` (found live, 0.10.0); an action's hook as a word.
+  const d = String((degree && typeof degree === "object" ? degree.key : degree) ?? "").toLowerCase();
   if (d === "heroic") return "critical";
   if (d === "blunder") return "fumble";
   return d;

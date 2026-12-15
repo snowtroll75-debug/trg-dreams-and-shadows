@@ -454,7 +454,9 @@ async function generalFeatsMet(actor) {
   let gate = null;
   try {
     const { withPrerequisitesGate } = await import("/systems/trg-prime/module/picker-filters.mjs");
-    gate = withPrerequisitesGate(null, actor, "generalFeat");
+    // THE NAMES THE PICKER KNOWS (found live, 0.10.0): without them a feat named as a prerequisite passes open.
+    const { knownPrerequisiteNames } = await import("/systems/trg-prime/module/picker-workflow.mjs");
+    gate = withPrerequisitesGate(null, actor, "generalFeat", await knownPrerequisiteNames());
   } catch { gate = null; }
   const out = [];
   for (const pack of Array.from(globalThis.game?.packs ?? []).filter((pk) => pk.documentName === "Item")) {

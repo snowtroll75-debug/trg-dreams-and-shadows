@@ -6,6 +6,7 @@ Needs TRG Prime 3.721.58. Notes: `docs/releases/0.10.0.md`; rulings and readings
 
 - Chapter 5's Vexblade, Dilettante, Loremaster, Adventurer and Language Master class feats (40), and Venom in the Shadow and False Trail (Block 7a's, not built there), with Lay False Trail.
 - Veiled Strike's 0 AP Feint now needs the Feint's range (melee reach, or a thrown Strike within its first increment with Vexing Throw).
+- **Found in the live test:** a check's degree arrives as an object (`{ key, label }`), so Decoy Line read every result as "not deceived"; and Borrowed Knack's list asked the prerequisite gate without the known feat names, so a feat named as a prerequisite passed open. Both fixed (verify-block7c P1b and W10; mutate-block7c 73/73).
 
 ## 0.9.1 — 15 December 2026
 

@@ -15,6 +15,7 @@ const DW = path.join(ROOT, "module/dreamscape-workflow.mjs");
 
 const MUTATIONS = [
   // R — the rules
+  [R, "the outcome's degree object unread", "const d = String((degree && typeof degree === \"object\" ? degree.key : degree) ?? \"\").toLowerCase();", "const d = String(degree ?? \"\").toLowerCase();"],
   [R, "Decoy Line's Critical only loses the first", 'if (d === "critical") return { deny: "all", db: 0 };', 'if (d === "critical") return { deny: "first", db: 0 };'],
   [R, "Decoy Line's Fumble costs nothing", 'if (d === "fumble") return { deny: null, db: -2 };', 'if (d === "fumble") return { deny: null, db: 0 };'],
   [R, "Confusing Defence's Critical is −2", 'return d === "critical" ? -3 : d === "success" ? -2 : 0;', 'return d === "critical" ? -2 : d === "success" ? -2 : 0;'],
