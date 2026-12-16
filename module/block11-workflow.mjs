@@ -281,7 +281,8 @@ export const B11_CHECK_REACTIONS = Object.freeze({
       });
       if (out?.answer !== "yes" || out.result === false) return null;
       await spend(found.item, "dsBastionOfTheWakingSelf", "1/hour");
-      return { degree: "success", label: "Bastion of the Waking Self", line: "Bastion of the Waking Self: the Partial is treated as a Success." };
+      // The core's card already says "Bastion of the Waking Self: Partial is treated as Success" (found in the live drive: a second line repeated it).
+      return { degree: "success", label: "Bastion of the Waking Self" };
     }
   },
   /** The Brooch of the Unfinished Sentence: a Fumble under Mental Static's penalty, rerolled (the new result stands). */
