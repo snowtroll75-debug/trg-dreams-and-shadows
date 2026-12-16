@@ -1,0 +1,104 @@
+{
+  "_id": "wtnEbIvm1DYoYZnu",
+  "name": "Trace of Passage",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "divinity, verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 2,
+    "castAP": 2,
+    "range": "touch",
+    "area": "",
+    "targets": "1 area of ground no larger than a 5-foot square",
+    "duration": "1 minute",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "conditional",
+        "label": "Trace of Passage",
+        "target": "self",
+        "grants": [
+          {
+            "kind": "modifier",
+            "value": 2,
+            "type": "status",
+            "bonusType": "status",
+            "label": "Trace of Passage",
+            "scope": "Track (Survival) and Search (Perception) about traces in that space from the last hour",
+            "when": {
+              "actions": [
+                "track",
+                "search"
+              ]
+            },
+            "auto": true
+          }
+        ]
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "Increase the examined area to a 15-foot burst centred on the touched space.",
+        "mods": {
+          "areaOverride": "15-foot burst"
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "Extend the period examined to 24 hours.",
+        "mods": {}
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Insight",
+    "description": "<p><strong>INSIGHT UTILITY</strong></p>\n<p><strong>Tradition</strong> divinity, verdant</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> touch; Targets 1 area of ground no larger than a 5-foot square</p>\n<p><strong>Duration</strong> 1 minute</p>\n<p>You perceive faint impressions of recent physical disturbance. You gain a +2-status bonus to Track (Survival) and Search (Perception) checks concerning traces in that space made during the last hour. The spell cannot reconstruct a trail where no evidence remains, reveal a creature's identity or follow a teleportation.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> Increase the examined area to a 15-foot burst centred on the touched space.</p>\n<p><strong>+2 PP:</strong> Extend the period examined to 24 hours.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!wtnEbIvm1DYoYZnu"
+}

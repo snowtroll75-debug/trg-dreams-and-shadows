@@ -1,0 +1,107 @@
+{
+  "_id": "D9Y1UO5OBEKAyHTH",
+  "name": "Anticipate Peril",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, ethereal",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 2,
+    "castAP": 2,
+    "range": "30 feet",
+    "area": "",
+    "targets": "1 creature",
+    "duration": "10 minutes",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "conditional",
+        "label": "Anticipate Peril",
+        "target": "targets",
+        "grants": [
+          {
+            "kind": "modifier",
+            "value": 10,
+            "type": "status",
+            "bonusType": "status",
+            "label": "Anticipate Peril",
+            "scope": "your next Initiative roll",
+            "when": {
+              "checkTypes": [
+                "initiative"
+              ]
+            },
+            "auto": true,
+            "oneShot": true
+          }
+        ]
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 1,
+        "text": "the status bonus increases by 5, to a maximum of +30.",
+        "mods": {
+          "bonusValue": 5,
+          "bonusMax": 30
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "the duration increases to 1 hour.",
+        "mods": {
+          "durationText": "1 hour"
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Insight",
+    "description": "<p><strong>INSIGHT UTILITY</strong></p>\n<p><strong>Tradition</strong> arcane, ethereal</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 30 feet; <strong>Targets</strong> 1 creature</p>\n<p><strong>Duration</strong> 10 minutes</p>\n<p>You grant the target brief foresight. The target gains a +10-status bonus to its next initiative roll, after which the spell ends.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+1 PP:</strong> the status bonus increases by 5, to a maximum of +30.</p>\n<p><strong>+2 PP:</strong> the duration increases to 1 hour.</p>\n<p><em>The +10 is applied to the target's next Initiative roll, then the spell ends.</em></p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!D9Y1UO5OBEKAyHTH"
+}

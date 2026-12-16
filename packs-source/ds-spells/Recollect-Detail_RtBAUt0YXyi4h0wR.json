@@ -1,0 +1,109 @@
+{
+  "_id": "RtBAUt0YXyi4h0wR",
+  "name": "Recollect Detail",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, divinity, ethereal, verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 2,
+    "castAP": 2,
+    "range": "touch",
+    "area": "",
+    "targets": "1 willing creature",
+    "duration": "10 minutes",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "conditional",
+        "label": "Recollect Detail",
+        "target": "targets",
+        "grants": [
+          {
+            "kind": "modifier",
+            "value": 2,
+            "type": "status",
+            "bonusType": "status",
+            "label": "Recollect Detail",
+            "scope": "one Recall Knowledge, Perception or Sense Motive check to recall a detail of that event",
+            "when": {
+              "checkTypes": [
+                "skill"
+              ]
+            },
+            "auto": false,
+            "oneShot": true
+          }
+        ]
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "The event may have occurred within the last 7 days.",
+        "mods": {}
+      },
+      {
+        "ppCost": 2,
+        "text": "Affect one additional willing creature.",
+        "mods": {
+          "extraTargets": 1
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "The event may have occurred within the last year.",
+        "mods": {}
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Insight, Mental",
+    "description": "<p><strong>INSIGHT MENTAL UTILITY</strong></p>\n<p><strong>Tradition</strong> all</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> touch; Targets 1 willing creature</p>\n<p><strong>Duration</strong> 10 minutes</p>\n<p>The target concentrates upon one event it personally experienced within the last 24 hours. It gains a +2-status bonus to a single Recall Knowledge, Perception or Sense Motive check made to recall a detail it perceived during that event. The spell ends after the check. The GM may rule a detail was never perceived; this spell cannot reveal information the creature did not originally acquire or restore magically erased memories.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> The event may have occurred within the last 7 days.</p>\n<p><strong>+2 PP:</strong> Affect one additional willing creature.</p>\n<p><strong>+4 PP:</strong> The event may have occurred within the last year.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!RtBAUt0YXyi4h0wR"
+}

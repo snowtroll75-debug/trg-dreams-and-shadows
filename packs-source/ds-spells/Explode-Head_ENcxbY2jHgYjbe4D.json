@@ -1,0 +1,96 @@
+{
+  "_id": "ENcxbY2jHgYjbe4D",
+  "name": "Explode Head",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "ethereal",
+    "category": "save",
+    "level": 0,
+    "ppCost": 14,
+    "castAP": 2,
+    "range": "30 feet",
+    "area": "",
+    "targets": "1 creature that has a head and would die if it were lost",
+    "duration": "",
+    "defence": "Will",
+    "baseDamage": "1d6",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "saveLadder",
+        "target": "targets",
+        "ladder": {
+          "success": "5d6",
+          "partial": "7d6",
+          "failure": "10d6",
+          "fumble": "15d6"
+        },
+        "damageType": "mental",
+        "criticalOn": {
+          "failure": "minor",
+          "fumble": "serious"
+        }
+      },
+      {
+        "kind": "note",
+        "text": "Unaffected.",
+        "onSave": [
+          "critical",
+          "heroic"
+        ]
+      },
+      {
+        "kind": "note",
+        "text": "Q5: if the spell reduces the target to 0 HP and it is still alive, it makes a Fortitude save; on a Failure or worse it dies, and every other creature within 20 feet suffers a Minor Piercing Critical (applied)."
+      }
+    ],
+    "warps": [],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Invocation, Mental",
+    "description": "<p><strong>INVOCATION MENTAL SAVE</strong></p>\n<p><strong>Tradition</strong> ethereal</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 30-feet; <strong>Targets</strong> 1 creature that has a head and would die if it were lost.</p>\n<p><strong>Base Damage</strong> 1d6</p>\n<p><strong>Saving Throw</strong> Will; Fortitude (see below)</p>\n<p>You cause incredible pressure to build in the target’s head. The result depends upon its Will saving throw.</p>\n<p><strong>Critical</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The target takes 5d6 mental damage.</p>\n<p><strong>Partial</strong> The target takes 7d6 mental damage.</p>\n<p><strong>Failure</strong> The target takes 10d6 mental damage and a Minor Mental Critical.</p>\n<p><strong>Fumble</strong> The target takes 15d6 mental damage and a Serious Mental Critical.</p>\n<p>If the spell reduces the target to 0 HP and it is still alive, it must make a Fortitude saving throw. On Failure or worse, the target dies instantly and all other creatures within 20-feet suffer a Minor Piercing Critical. A creature already killed by the spell requires no further saving throw.</p>\n<p><em>F5: the damage is the degree's own (a ladder, not a basic save). Whether the target has a head it would die without is the caster's and the GM's call.</em></p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!ENcxbY2jHgYjbe4D"
+}

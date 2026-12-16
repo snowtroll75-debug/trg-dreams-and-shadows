@@ -1,0 +1,90 @@
+{
+  "_id": "O2xQjy8xMCrsE40n",
+  "name": "Refracted Moment",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, ethereal",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 8,
+    "castAP": 2,
+    "range": "30 feet",
+    "area": "",
+    "targets": "1 willing creature",
+    "duration": "1 minute",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Once, after the target rolls a Reflex save (Will with +4 PP), it may use its reaction to reroll and take the better result: offered on the save's card. Not on a roll with Advantage or another reroll."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "Affect an additional willing target.",
+        "mods": {
+          "extraTargets": 1
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "Allow the target to use the effect on a Will save instead of a Reflex save.",
+        "mods": {
+          "unlocks": [
+            "dsRefractedWill"
+          ]
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Insight, Mental",
+    "description": "<p><strong>INSIGHT MENTAL UTILITY</strong></p>\n<p><strong>Tradition</strong> arcane, ethereal</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 30 feet; Targets 1 willing creature</p>\n<p><strong>Duration</strong> 1 minute</p>\n<p>You impress the possibility of a near-future error upon the target's mind. Once during the duration, after the target rolls a Reflex save but before its result is resolved, it may use its reaction to roll again and take the better result. The spell then ends. It cannot be used on a roll already made with Advantage or on a roll modified by another reroll effect.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> Affect an additional willing target.</p>\n<p><strong>+4 PP:</strong> Allow the target to use the effect on a Will save instead of a Reflex save.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!O2xQjy8xMCrsE40n"
+}

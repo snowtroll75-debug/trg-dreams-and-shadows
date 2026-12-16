@@ -1,0 +1,86 @@
+{
+  "_id": "nkKWduqaMkHPY6ob",
+  "name": "False Silhouette",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, ethereal",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 2,
+    "castAP": 2,
+    "range": "60 feet",
+    "area": "one 5-foot space",
+    "targets": "",
+    "duration": "1 minute (S)",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "A silhouette marker is placed in the space; disbelieve against your Spell DC. It grants no cover or flanking and is not a creature's shadow."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "Increase the duration to 10 minutes (S).",
+        "mods": {
+          "durationText": "10 minutes (S)"
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "Create one additional silhouette in a space within range.",
+        "mods": {}
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": true,
+    "sustainType": "duration",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Shadow",
+    "description": "<p><strong>SHADOW UTILITY</strong></p>\n<p><strong>Tradition</strong> arcane, ethereal</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 60 feet; <strong>Area</strong> one 5-foot space</p>\n<p><strong>Duration</strong> 1 minute (S)</p>\n<p>A stationary, silent illusion of a creature's shadow appears on a surface you can see. You may alter its pose when you Sustain the Spell. It cannot grant cover, Flanking, physical interaction or produce sound. A creature observing the silhouette may attempt to disbelieve it normally. It is not an actual creature's shadow and cannot fulfil the requirements of shadow-based movement abilities.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> Increase the duration to 10 minutes (S).</p>\n<p><strong>+2 PP:</strong> Create one additional silhouette in a space within range.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!nkKWduqaMkHPY6ob"
+}

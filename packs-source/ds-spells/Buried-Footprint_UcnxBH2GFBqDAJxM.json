@@ -1,0 +1,87 @@
+{
+  "_id": "UcnxBH2GFBqDAJxM",
+  "name": "Buried Footprint",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "divinity, verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 6,
+    "castAP": 2,
+    "range": "60 feet",
+    "area": "20-foot burst on natural ground",
+    "targets": "",
+    "duration": "instantaneous",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Track checks about movement through the area in the previous 10 minutes (1 hour with the warp) take −4 circumstance; the GM applies it."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "Increase the radius by 10 feet (maximum 50 feet).",
+        "mods": {
+          "areaGrowth": 10,
+          "areaMax": 50
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "Affect tracks up to 1 hour old instead.",
+        "mods": {}
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Alteration, Warding",
+    "description": "<p><strong>ALTERATION UTILITY WARDING</strong></p>\n<p><strong>Tradition</strong> divinity, verdant</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 60 feet; <strong>Area</strong> 20-foot burst on natural ground</p>\n<p><strong>Duration</strong> instantaneous</p>\n<p>The ground settles over recent mundane signs of passage. Track checks concerning movement through the area during the previous 10 minutes take a -4-circumstance penalty. This does not destroy objects, remove magical marks, suppress scents outside the area or obscure signs on artificial surfaces. The physical alteration remains after the spell ends; any subsequent tracks are unaffected.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> Increase the radius by 10 feet (maximum 50 feet).</p>\n<p><strong>+2 PP:</strong> Affect tracks up to 1 hour old instead.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!UcnxBH2GFBqDAJxM"
+}

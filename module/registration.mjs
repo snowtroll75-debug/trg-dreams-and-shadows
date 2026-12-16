@@ -27,6 +27,7 @@ import {
   B7C_AUTOMATIONS, B7C_CHECK_REACTIONS, B7C_REACTION_STEPS, REBUTTAL_OFFER, REBUTTAL_ALLY_OFFER, SKILL_SUBSTITUTIONS_B7C, DEGREE_UPGRADES_B7C,
   LAY_FALSE_TRAIL, strikeRiderB7c, practisedAmateur, spellGateB7c, curiosityAccess, registerFlickTrapOp
 } from "./block7c-workflow.mjs";
+import { B9A_CHECK_REACTIONS, B9A_REACTION_STEPS } from "./block9a-workflow.mjs";
 import { registerExistingFeats } from "./existing-feats.mjs";
 import { B8_AUTOMATIONS, SKILL_SUBSTITUTIONS_B8, strikeRiderB8 } from "./block8-workflow.mjs";
 
@@ -170,4 +171,8 @@ export function registerContent(api, moduleId) {
   // CHAPTER 5's "EXISTING FEATS" (0.11.1; Graham's text of 16 December 2026): the core racial, archetype and class
   // feats the book opens to its races and classes.
   registerExistingFeats(api, moduleId);
+  // BLOCK 9a (0.12.0): the Grimoire's combat and general spells. Their rows are the core's; Refracted Moment's reroll
+  // and Shadow Reprisal's reaction step are here, the rest answers the spell hooks (scripts/dreams-and-shadows.mjs).
+  for (const [key, spec] of Object.entries(B9A_CHECK_REACTIONS)) api.registerCheckReaction(key, { ...spec }, moduleId);
+  for (const [name, run] of Object.entries(B9A_REACTION_STEPS)) api.registerReactionStep(name, run, moduleId);
 }

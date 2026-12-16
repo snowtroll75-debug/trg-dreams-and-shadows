@@ -1,0 +1,91 @@
+{
+  "_id": "XDEu7jQTZhhjHM55",
+  "name": "Chalk of the Impossible",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, divinity, ethereal, verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 0,
+    "castAP": 1,
+    "range": "touch",
+    "area": "",
+    "targets": "one fixed, mundane surface",
+    "duration": "10 minutes",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [
+      {
+        "threshold": 8,
+        "recurring": false,
+        "damageDice": "",
+        "saveDC": 0,
+        "attack": 0,
+        "text": "You may place up to three marks with the same casting on surfaces within reach."
+      },
+      {
+        "threshold": 16,
+        "recurring": false,
+        "damageDice": "",
+        "saveDC": 0,
+        "attack": 0,
+        "text": "Increase the duration to 1 hour.",
+        "durationText": "1 hour"
+      }
+    ],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "A reference mark only; the comparison is yours and the GM's."
+      }
+    ],
+    "warps": [],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Insight",
+    "description": "<p><strong>CANTRIP INSIGHT UTILITY</strong></p>\n<p><strong>Tradition</strong> all</p>\n<p><strong>Cast</strong> 1 AP (somatic, verbal)</p>\n<p><strong>Range</strong> touch; <strong>Targets</strong> one fixed, mundane surface</p>\n<p><strong>Duration</strong> 10 minutes</p>\n<p>You impress a thin straight line or simple circle upon the surface. The mark follows the surface if it moves or deforms; you may inspect it to compare apparent shape with the mark you originally drew. The spell neither detects illusions nor establishes whether a change is supernatural. It supplies a reference for ordinary investigation and disappears without leaving a physical trace.</p>\n<p>CASTER LEVEL MODIFICATIONS</p>\n<p><strong>CL 8+:</strong> You may place up to three marks with the same casting on surfaces within reach.</p>\n<p><strong>CL 16+:</strong> Increase the duration to 1 hour.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!XDEu7jQTZhhjHM55"
+}

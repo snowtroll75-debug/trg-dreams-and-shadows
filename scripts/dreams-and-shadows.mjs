@@ -36,6 +36,9 @@ import {
   onInitiativeRolledB8, onActionAttemptB8, onActionResolvedB8, onStrikeResolvedB8, onTokenMovedB8, onTurnEndedB8,
   onDailyPreparationB8, onEffectDeletedB8, bindCardButtonsB8
 } from "../module/block8-workflow.mjs";
+import {
+  onSpellSettledB9a, onSpellSustainedB9a, onTurnEndedB9a, onStrikeResolvedB9a, onEffectDeletedB9a, bindCardButtonsB9a
+} from "../module/block9a-workflow.mjs";
 
 const MODULE_ID = "trg-dreams-and-shadows";
 export const REQUIRED_SYSTEM = "3.721.59";
@@ -165,6 +168,14 @@ Hooks.on("trgPrimeTurnEnded", (ctx) => { onTurnEndedB8(ctx).catch(b8("Unmoving S
 Hooks.on("trgPrimeDailyPreparation", (ctx) => { onDailyPreparationB8(ctx).catch(b8("daily preparation")); });
 Hooks.on("deleteActiveEffect", (effect) => { onEffectDeletedB8(effect).catch(b8("Unmoving Shadow's end")); });
 Hooks.on("renderChatMessageHTML", (message, html) => bindCardButtonsB8(message, html));
+// Block 9a (0.12.0): the Grimoire's combat and general spells.
+const b9a = (what) => (err) => console.warn(`Dreams & Shadows | Block 9a (${what}) failed:`, err);
+Hooks.on("trgPrimeSpellSettled", (ctx) => { onSpellSettledB9a(ctx).catch(b9a("a Grimoire spell's cast")); });
+Hooks.on("trgPrimeSpellSustained", (ctx) => { onSpellSustainedB9a(ctx).catch(b9a("a Grimoire spell sustained")); });
+Hooks.on("trgPrimeTurnEnded", (ctx) => { onTurnEndedB9a(ctx).catch(b9a("Shadow Pin's save")); });
+Hooks.on("trgPrimeStrikeResolved", (ctx) => { onStrikeResolvedB9a(ctx).catch(b9a("Shadow Reprisal")); });
+Hooks.on("deleteActiveEffect", (effect) => { onEffectDeletedB9a(effect).catch(b9a("a Grimoire effect's end")); });
+Hooks.on("renderChatMessageHTML", (message, html) => bindCardButtonsB9a(message, html));
 // A dreamer's entry: Dream Vigil's warning and Lucid Instinct's offer (the GM's client).
 const lastDreamScene = new Map();
 Hooks.on("updateActor", (actor, changes) => {

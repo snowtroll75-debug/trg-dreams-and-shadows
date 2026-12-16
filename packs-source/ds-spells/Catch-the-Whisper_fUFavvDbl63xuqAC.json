@@ -1,0 +1,84 @@
+{
+  "_id": "fUFavvDbl63xuqAC",
+  "name": "Catch the Whisper",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, ethereal",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 4,
+    "castAP": "reaction",
+    "range": "",
+    "area": "",
+    "targets": "",
+    "duration": "1 round",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Make a Perception check to understand the words, ignoring up to 4 points (6 with the warp) of circumstance penalties from competing sound or distance (enter them on the roll)."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "Ignore up to 6 points of the applicable penalties instead.",
+        "mods": {}
+      },
+      {
+        "ppCost": 2,
+        "text": "You may repeat the words aloud once before the spell ends, reproducing their sound without granting Mimicry.",
+        "mods": {}
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": false,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Auditory, Insight",
+    "description": "<p><strong>AUDITORY INSIGHT UTILITY</strong></p>\n<p><strong>Tradition</strong> arcane, ethereal</p>\n<p><strong>Cast</strong> R (somatic); <strong>Trigger</strong> You hear a creature speak a word or phrase but cannot make out its meaning because of distance, competing sound, or a physical obstruction.</p>\n<p><strong>Duration</strong> 1 round</p>\n<p>The last few seconds of audible speech repeat clearly in your mind. You may immediately make a Perception check to understand the words, ignoring up to 4 points of circumstance penalties caused solely by competing sound or distance. The spell cannot recover speech that never reached your ears, penetrate magical Silence or translate an unknown language.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> Ignore up to 6 points of the applicable penalties instead.</p>\n<p><strong>+2 PP:</strong> You may repeat the words aloud once before the spell ends, reproducing their sound without granting Mimicry.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!fUFavvDbl63xuqAC"
+}

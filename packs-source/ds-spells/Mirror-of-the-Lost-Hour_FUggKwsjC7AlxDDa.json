@@ -1,0 +1,93 @@
+{
+  "_id": "FUggKwsjC7AlxDDa",
+  "name": "Mirror of the Lost Hour",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, divinity, ethereal",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 12,
+    "castAP": "1 minute",
+    "range": "touch",
+    "area": "",
+    "targets": "1 willing creature",
+    "duration": "",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "counteractRoll",
+        "target": "targets",
+        "label": "the effect suppressing or altering the memory",
+        "outcomes": {
+          "critical": "The memory is restored, as far as it still exists.",
+          "success": "The memory is restored, as far as it still exists.",
+          "failure": "The memory stays as it is.",
+          "fumble": "The memory stays as it is."
+        }
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "Affect a second suppressed or altered memory of the same target, attempting a separate counteract check if needed.",
+        "mods": {}
+      },
+      {
+        "ppCost": 4,
+        "text": "Increase the range to 30 feet.",
+        "mods": {
+          "rangeOverride": "30 feet"
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": true,
+      "focus": false
+    },
+    "traits": "Mental, Warding",
+    "description": "<p><strong>MENTAL UTILITY WARDING</strong></p>\n<p><strong>Tradition</strong> arcane, divinity, ethereal</p>\n<p><strong>Cast</strong> 1 minute (material, somatic, verbal)</p>\n<p><strong>Range</strong> touch; <strong>Targets</strong> 1 willing creature</p>\n<p>You guide the target through the fractured recollection of one event it experienced. Select one ongoing magical effect that suppresses or alters that memory and attempt to counteract it. A successful counteract restores only the affected memory of that event, to the extent that the original memory still exists. The spell cannot restore naturally forgotten information, undo a completed instantaneous effect that is no longer susceptible to counteracting or reveal the objective truth of an event the target misperceived.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> Affect a second suppressed or altered memory of the same target, attempting a separate counteract check if needed.</p>\n<p><strong>+4 PP:</strong> Increase the range to 30 feet.</p>\n<p><em>Q6: the GM names the effect and its level in the counteract dialog.</em></p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!FUggKwsjC7AlxDDa"
+}

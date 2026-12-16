@@ -1,0 +1,91 @@
+{
+  "_id": "iUEjvpxCmE0EYRl1",
+  "name": "Fading Mark",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, ethereal",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 0,
+    "castAP": 1,
+    "range": "touch",
+    "area": "",
+    "targets": "one unattended mundane mark or inscription covering no more than 1 square foot",
+    "duration": "10 minutes",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [
+      {
+        "threshold": 8,
+        "recurring": false,
+        "damageDice": "",
+        "saveDC": 0,
+        "attack": 0,
+        "text": "Increase the maximum area to 5 square feet."
+      },
+      {
+        "threshold": 16,
+        "recurring": false,
+        "damageDice": "",
+        "saveDC": 0,
+        "attack": 0,
+        "text": "Increase the duration to 1 hour.",
+        "durationText": "1 hour"
+      }
+    ],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Disbelieve against your Spell DC."
+      }
+    ],
+    "warps": [],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Shadow",
+    "description": "<p><strong>CANTRIP SHADOW UTILITY</strong></p>\n<p><strong>Tradition</strong> arcane, ethereal</p>\n<p><strong>Cast</strong> 1 AP (somatic, verbal)</p>\n<p><strong>Range</strong> touch; <strong>Targets</strong> one unattended mundane mark or inscription covering no more than 1 square foot.</p>\n<p><strong>Duration</strong> 10 minutes</p>\n<p>You obscure a mark with a thin illusion of the surrounding surface. It remains physically present and can be touched or uncovered by ordinary means. A creature examining the surface may attempt to disbelieve the illusion normally. This does not suppress magical writing, traps or runes.</p>\n<p>CASTER LEVEL MODIFICATIONS</p>\n<p><strong>CL 8+:</strong> Increase the maximum area to 5 square feet.</p>\n<p><strong>CL 16+:</strong> Increase the duration to 1 hour.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!iUEjvpxCmE0EYRl1"
+}

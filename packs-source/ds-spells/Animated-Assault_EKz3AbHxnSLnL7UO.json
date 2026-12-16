@@ -1,0 +1,79 @@
+{
+  "_id": "EKz3AbHxnSLnL7UO",
+  "name": "Animated Assault",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "ethereal",
+    "category": "save",
+    "level": 0,
+    "ppCost": 4,
+    "castAP": 2,
+    "range": "120 feet",
+    "area": "20-foot radius",
+    "targets": "",
+    "duration": "1 minute (S)",
+    "defence": "Basic Reflex",
+    "baseDamage": "1d8",
+    "damage": {
+      "formula": "2d8",
+      "type": "bludgeoning",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "The initial damage increases by 2d8, and the subsequent damage increases by 1d8.",
+        "mods": {
+          "damageDice": "2d8",
+          "unlocks": [
+            "dsAssaultSustainDie"
+          ]
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": true,
+    "sustainType": "duration",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Invocation",
+    "description": "<p><strong>INVOCATION SAVE</strong></p>\n<p><strong>Tradition</strong> ethereal</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 120 feet; <strong>Area</strong> 20-foot radius</p>\n<p><strong>Duration</strong> 1 minute (S)</p>\n<p><strong>Base Damage</strong> 1d8</p>\n<p><strong>Saving Throw</strong> Basic Reflex</p>\n<p>You use your mind to manipulate unattended objects in the area, temporarily animating them to attack. The objects hover in the air, then hurl themselves at nearby creatures in a chaotic flurry of debris. This assault deals 2d8 bludgeoning damage (basic Reflex save) to each creature in the area. On subsequent rounds, the first time each round you Sustain this Spell, it deals 1d8 bludgeoning damage (basic Reflex save) to each creature in the area.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> The initial damage increases by 2d8, and the subsequent damage increases by 1d8.</p>\n<p><em>Each time you Sustain the Spell (the first time each round), the card rolls 1d8 bludgeoning (+1d8 for each +2 PP taken) and a basic Reflex save for every creature in the area.</em></p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!EKz3AbHxnSLnL7UO"
+}

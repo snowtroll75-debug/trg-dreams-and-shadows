@@ -1,0 +1,119 @@
+{
+  "_id": "QLZBfvdXl1LeJBuZ",
+  "name": "Revealing Veil",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, ethereal",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 4,
+    "castAP": 2,
+    "range": "60 feet",
+    "area": "15-foot burst",
+    "targets": "",
+    "duration": "1 minute (S)",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "conditional",
+        "label": "Revealing Veil",
+        "target": "targets",
+        "grants": [
+          {
+            "kind": "modifier",
+            "value": 2,
+            "type": "circumstance",
+            "bonusType": "circumstance",
+            "label": "Revealing Veil",
+            "scope": "saving throws and disbelief checks against illusions in the area",
+            "when": {
+              "checkTypes": [
+                "save",
+                "skill"
+              ]
+            },
+            "auto": false
+          }
+        ]
+      },
+      {
+        "kind": "note",
+        "text": "Illusions of PP 4 or lower in the area are revealed (the GM's); exclude up to 2 creatures or objects."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 1,
+        "text": "Increase the PP of the illusions affected by 1 PP.",
+        "mods": {}
+      },
+      {
+        "ppCost": 2,
+        "text": "Also attempt a counteract check against each eligible illusion within the area when the spell is cast.",
+        "mods": {
+          "unlocks": [
+            "dsVeilCounteract"
+          ]
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "Increase the radius to 30 feet and the duration to 10 minutes (S). Select this option only once.",
+        "mods": {
+          "areaOverride": "30-foot burst",
+          "durationText": "10 minutes (S)",
+          "once": true
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": true,
+    "sustainType": "duration",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Insight",
+    "description": "<p><strong>INSIGHT UTILITY</strong></p>\n<p><strong>Tradition</strong> arcane, ethereal</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 60 feet; Area 15-foot burst</p>\n<p><strong>Duration</strong> 1 minute (S)</p>\n<p>You chant a phrase in an echoing tongue, and a ripple of silver-black energy spreads from your hand. Within the area, any illusion effects of PP 4 or lower become translucent, shimmer visibly, or flicker unnaturally, visually revealing their presence and rough outline without fully dispelling them.</p>\n<p>All creatures in the area who are observing the illusions gain a +2-circumstance bonus to saving throws and disbelief checks against them for the duration.</p>\n<p>You can choose to exclude up to 2 creatures or objects from this effect when casting (typically allies or items you do not want to reveal). Illusions affecting those excluded creatures or objects are not revealed by this spell.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+1 PP:</strong> Increase the PP of the illusions affected by 1 PP.</p>\n<p><strong>+2 PP:</strong> Also attempt a counteract check against each eligible illusion within the area when the spell is cast.</p>\n<p><strong>+4 PP:</strong> Increase the radius to 30 feet and the duration to 10 minutes (S). Select this option only once.</p>\n<p><em>F8: the +1 PP warp may be taken more than once. Q6: with +2 PP, the card rolls a counteract against each illusion the GM names.</em></p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!QLZBfvdXl1LeJBuZ"
+}

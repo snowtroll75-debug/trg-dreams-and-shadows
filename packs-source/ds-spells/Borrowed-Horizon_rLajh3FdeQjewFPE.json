@@ -1,0 +1,84 @@
+{
+  "_id": "rLajh3FdeQjewFPE",
+  "name": "Borrowed Horizon",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, ethereal, verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 8,
+    "castAP": "1 minute",
+    "range": "touch",
+    "area": "",
+    "targets": "1 willing creature",
+    "duration": "10 minutes (S)",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "You perceive through the chosen sense of the target; the GM describes it."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "Select one additional natural sense.",
+        "mods": {}
+      },
+      {
+        "ppCost": 4,
+        "text": "Increase maximum separation to 10 miles.",
+        "mods": {}
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": true,
+    "sustainType": "duration",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Insight, Scrying",
+    "description": "<p><strong>INSIGHT SCRYING UTILITY</strong></p>\n<p><strong>Tradition</strong> arcane, verdant, ethereal</p>\n<p><strong>Cast</strong> 1 minute (somatic, verbal)</p>\n<p><strong>Range</strong> touch; <strong>Targets</strong> 1 willing creature</p>\n<p><strong>Duration</strong> 10 minutes (S)</p>\n<p>You perceive through one natural sense of the target, selected when casting, instead of through your corresponding sense. Your body remains in place and your other senses function normally. The link works while both creatures remain on the same plane and within 1 mile. Use your own Perception modifier and the target's sensory range and limitations. The target may end the link at any time. This does not grant line of effect for spells or actions through the target.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> Select one additional natural sense.</p>\n<p><strong>+4 PP:</strong> Increase maximum separation to 10 miles.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!rLajh3FdeQjewFPE"
+}

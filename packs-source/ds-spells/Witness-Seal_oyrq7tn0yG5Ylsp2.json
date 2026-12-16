@@ -1,0 +1,88 @@
+{
+  "_id": "oyrq7tn0yG5Ylsp2",
+  "name": "Witness Seal",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, divinity",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 4,
+    "castAP": "1 minute",
+    "range": "touch",
+    "area": "",
+    "targets": "1 unattended mundane object or closed container",
+    "duration": "24 hours",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Examine the sigil with 1 AP (Concentrate): the GM says whether it was moved or opened, and roughly when."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "Affect an additional object within reach.",
+        "mods": {
+          "extraTargets": 1
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "Increase the duration to 7 days.",
+        "mods": {
+          "durationText": "7 days"
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": true,
+      "focus": false
+    },
+    "traits": "Insight, Warding",
+    "description": "<p><strong>INSIGHT UTILITY WARDING</strong></p>\n<p><strong>Tradition</strong> arcane, divinity</p>\n<p><strong>Cast</strong> 1 minute (material, somatic, verbal)</p>\n<p><strong>Range</strong> touch; Targets 1 unattended mundane object or closed container</p>\n<p><strong>Duration</strong> 24 hours</p>\n<p>A tiny magical sigil records whether the target is moved from its original position or, in the case of a container, opened. You can examine the sigil with a 1 AP Concentrate action to learn whether either event occurred and approximately how long ago the first event occurred. It does not identify the person responsible or prevent interference. Dispelling the seal destroys the record.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> Affect an additional object within reach.</p>\n<p><strong>+4 PP:</strong> Increase the duration to 7 days.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!oyrq7tn0yG5Ylsp2"
+}

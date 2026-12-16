@@ -444,7 +444,7 @@ export function gear({ name, description, price = 0, weight = 1, traits = "", fl
 }
 
 /** A spell in the shape TRG Prime's spells pack uses. */
-export function spell({ name, description, tradition, category = "utility", ppCost = 0, castAP = 1, range = "", area = "", targets = "", duration = "", defence = "", traits = "", effects = [], components = { somatic: false, verbal: true, material: false, focus: false }, innate = false, usesPerDay = "", flags = {}, img = "icons/svg/holy-symbol.svg", baseDamage = "", damage = null, sustained = false, sustainType = "", warps = [], specialist = false, specialistClass = "", areaTargeting = "all" }) {
+export function spell({ name, description, tradition, category = "utility", ppCost = 0, castAP = 1, range = "", area = "", targets = "", duration = "", defence = "", traits = "", effects = [], components = { somatic: false, verbal: true, material: false, focus: false }, innate = false, usesPerDay = "", flags = {}, img = "icons/svg/holy-symbol.svg", baseDamage = "", damage = null, sustained = false, sustainType = "", warps = [], specialist = false, specialistClass = "", areaTargeting = "all", casterLevelMods = [] }) {
   const id = stableId(`spells:${name}`);
   return {
     _id: id,
@@ -464,7 +464,7 @@ export function spell({ name, description, tradition, category = "utility", ppCo
       defence,
       baseDamage,
       damage: { formula: "", type: "", persistent: "", ...(damage ?? {}) },
-      casterLevelMods: [],
+      casterLevelMods,
       effects,
       warps,
       apOptions: [],

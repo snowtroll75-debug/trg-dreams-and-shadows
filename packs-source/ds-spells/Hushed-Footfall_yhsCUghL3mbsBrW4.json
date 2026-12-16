@@ -1,0 +1,108 @@
+{
+  "_id": "yhsCUghL3mbsBrW4",
+  "name": "Hushed Footfall",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, ethereal, verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 2,
+    "castAP": 2,
+    "range": "touch",
+    "area": "",
+    "targets": "1 willing creature",
+    "duration": "10 minutes",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "conditional",
+        "label": "Hushed Footfall",
+        "target": "targets",
+        "grants": [
+          {
+            "kind": "modifier",
+            "value": 2,
+            "type": "status",
+            "bonusType": "status",
+            "label": "Hushed Footfall",
+            "scope": "Stealth where the principal risk is being heard while moving on foot",
+            "when": {
+              "checkTypes": [
+                "skill"
+              ],
+              "subjects": [
+                "stealth"
+              ]
+            },
+            "auto": false
+          }
+        ]
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "Affect an additional target.",
+        "mods": {
+          "extraTargets": 1
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "Increase the duration to 1 hour.",
+        "mods": {
+          "durationText": "1 hour"
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Alteration",
+    "description": "<p><strong>ALTERATION UTILITY</strong></p>\n<p><strong>Tradition</strong> arcane, verdant, ethereal</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> touch; Targets 1 willing creature</p>\n<p><strong>Duration</strong> 10 minutes</p>\n<p>The target's ordinary footsteps become muffled. It gains a +2-status bonus to Stealth checks where the principal risk is being heard while moving on foot. The spell does not suppress speech, verbal components, weapon strikes, falling objects or visible evidence of movement.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> Affect an additional target.</p>\n<p><strong>+2 PP:</strong> Increase the duration to 1 hour.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!yhsCUghL3mbsBrW4"
+}

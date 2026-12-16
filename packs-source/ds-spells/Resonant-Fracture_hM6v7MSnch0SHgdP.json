@@ -1,0 +1,114 @@
+{
+  "_id": "hM6v7MSnch0SHgdP",
+  "name": "Resonant Fracture",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, ethereal",
+    "category": "save",
+    "level": 0,
+    "ppCost": 8,
+    "castAP": 2,
+    "range": "60 feet",
+    "area": "10-foot burst",
+    "targets": "",
+    "duration": "",
+    "defence": "Basic Will",
+    "baseDamage": "1d10",
+    "damage": {
+      "formula": "4d10",
+      "type": "mental",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "conditional",
+        "label": "Resonant Fracture",
+        "target": "targets",
+        "grants": [
+          {
+            "kind": "modifier",
+            "value": -2,
+            "type": "status",
+            "bonusType": "status",
+            "label": "Resonant Fracture",
+            "scope": "Mental Focus checks until the end of its next turn",
+            "when": {
+              "checkTypes": [
+                "skill"
+              ],
+              "subjects": [
+                "mentalFocus"
+              ]
+            },
+            "auto": true
+          }
+        ],
+        "onSave": [
+          "failure",
+          "fumble",
+          "blunder"
+        ],
+        "duration": "until the end of its next turn"
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "Increase the damage by 1d10.",
+        "mods": {
+          "damageDice": "1d10"
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "Increase the radius to 20 feet.",
+        "mods": {
+          "areaOverride": "20-foot burst"
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Invocation, Mental",
+    "description": "<p><strong>INVOCATION MENTAL SAVE</strong></p>\n<p><strong>Tradition</strong> arcane, ethereal</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 60 feet; <strong>Area</strong> 10-foot burst</p>\n<p><strong>Base Damage</strong> 1d10</p>\n<p><strong>Saving Throw</strong> Basic Will</p>\n<p>You release a pulse of discordant thought. Creatures in the area take 4d10 mental damage (basic Will). A creature that fails or fumbles its save also takes a -2-status penalty to Mental Focus checks until the end of its next turn. The pulse does not generate a persistent Psychic Disturbance.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> Increase the damage by 1d10.</p>\n<p><strong>+4 PP:</strong> Increase the radius to 20 feet.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!hM6v7MSnch0SHgdP"
+}

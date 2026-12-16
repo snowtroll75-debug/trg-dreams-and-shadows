@@ -1,0 +1,90 @@
+{
+  "_id": "dLMPORgRTdXQE6Hu",
+  "name": "Assimilate",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "ethereal",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 12,
+    "castAP": 3,
+    "range": "touch",
+    "area": "",
+    "targets": "1 willing creature",
+    "duration": "1 hour",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Q4: the link develops minute by minute; the card posts each stage (memories, then attack bonuses, saves and skills, then spells, then abilities) for the GM to apply. It ends if you succumb to a Mental effect, become Stunned or lose consciousness."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "You may target an unwilling creature. The spell gains the Save trait in place of Utility; the target must succeed on a Will save to resist the spell and may repeat the save every 10 minutes, ending the spell on a Success or better.",
+        "mods": {
+          "unlocks": [
+            "dsAssimilateUnwilling"
+          ]
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "increase the range to 30 feet.",
+        "mods": {
+          "rangeOverride": "30 feet"
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Alteration, Mental",
+    "description": "<p><strong>ALTERATION MENTAL UTILITY</strong></p>\n<p><strong>Tradition</strong> ethereal</p>\n<p><strong>Cast</strong> 3 AP (somatic, verbal)</p>\n<p><strong>Range</strong> touch; <strong>Targets</strong> 1 willing creature</p>\n<p><strong>Duration</strong> 1 hour</p>\n<p>You touch a willing creature and initiate a magical process that temporarily merges their consciousness with yours. During this time, you can access the knowledge, skills, and abilities of the target creature as if they were your own. The target creature retains their own consciousness but cannot control their actions while this spell is in effect. The link develops over the first 5 minutes, and the accumulated benefits persist until the spell ends, as follows:</p>\n<p><strong>1st Minute</strong> You establish a mental link with the target creature.</p>\n<p><strong>2nd Minute</strong> You gain access to the targets memories which allows you to use their skills for Recall Knowledge checks.</p>\n<p><strong>3rd Minute</strong> You gain access to all the targets attack bonuses, saving throws and skills and may use these values to make such checks.</p>\n<p><strong>4th Minute</strong> You may cast spells known by the target of a PP cost no greater than the total PP used to cast Assimilate, subject to your own PP limit and using your own PP and spellcasting statistics.</p>\n<p><strong>5th Minute</strong> You may use special abilities or class features possessed by the target, such as Sneak Attack or Hunt Prey, if you meet their normal requirements. You use your own expendable resources; the spell does not grant additional PP, Focus uses, Conviction or other resource pools.</p>\n<p>The target creature remains in a dormant state during this time and is unaware of their surroundings. If you succumb to an effect with the mental trait, become stunned or lose consciousness for any reason, the target creature regains control of their body, and you lose access to their abilities.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> You may target an unwilling creature. The spell gains the Save trait in place of Utility; the target must succeed on a Will save to resist the spell and may repeat the save every 10 minutes, ending the spell on a Success or better.</p>\n<p><strong>+2 PP:</strong> increase the range to 30 feet.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!dLMPORgRTdXQE6Hu"
+}

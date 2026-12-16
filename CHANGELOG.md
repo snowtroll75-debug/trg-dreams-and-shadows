@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.12.0 — 16 December 2026: Block 9a, the Grimoire's combat and general spells
+
+Needs TRG Prime 3.721.59. Notes: `docs/releases/0.12.0.md`; audit and rulings: `docs/blocks/BLOCK9_AUDIT.md`.
+
+- 40 of Chapter 8's Grimoire spells, the combat and general ones. The 31 Dream, Shadescape and Psychic Disturbance spells follow in Block 9b.
+
 ## 0.11.1 — 16 December 2026: Chapter 5's existing feats
 
 Needs TRG Prime 3.721.59. Notes: `docs/releases/0.11.1.md`; Graham's text: `docs/sources/existing-feats-2026-12-16.md`.

@@ -1,0 +1,107 @@
+{
+  "_id": "FED9PfcVDkmlu0MU",
+  "name": "Glass of Contradiction",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, ethereal",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 2,
+    "castAP": 2,
+    "range": "30 feet",
+    "area": "",
+    "targets": "1 creature or object you can perceive",
+    "duration": "1 minute",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "conditional",
+        "label": "Glass of Contradiction",
+        "target": "self",
+        "grants": [
+          {
+            "kind": "modifier",
+            "value": 2,
+            "type": "status",
+            "bonusType": "status",
+            "label": "Glass of Contradiction",
+            "scope": "one check to notice a discrepancy between the target's appearance and its behaviour",
+            "when": {
+              "checkTypes": [
+                "skill"
+              ],
+              "subjects": [
+                "perception"
+              ]
+            },
+            "auto": false,
+            "oneShot": true
+          }
+        ]
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "Increase the duration to 10 minutes.",
+        "mods": {
+          "durationText": "10 minutes"
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "The pane also reproduces sound originating from the target, allowing the bonus to apply to an appropriate auditory check instead.",
+        "mods": {}
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Insight",
+    "description": "<p><strong>INSIGHT UTILITY</strong></p>\n<p><strong>Tradition</strong> arcane, ethereal</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 30 feet; <strong>Targets</strong> 1 creature or object you can perceive</p>\n<p><strong>Duration</strong> 1 minute</p>\n<p>You create a small floating pane that reproduces the visible surface of the target. When examining the target, you gain a +2-status bonus to a single check to notice a discrepancy between its appearance and physical behaviour, such as a reflection inconsistent with its movement. The spell then ends. It reproduces apparent reality, not objective truth; illusions may be reflected and a successful check does not automatically disbelieve them.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> Increase the duration to 10 minutes.</p>\n<p><strong>+2 PP:</strong> The pane also reproduces sound originating from the target, allowing the bonus to apply to an appropriate auditory check instead.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!FED9PfcVDkmlu0MU"
+}

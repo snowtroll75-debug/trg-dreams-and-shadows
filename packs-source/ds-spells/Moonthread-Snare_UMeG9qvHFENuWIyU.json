@@ -1,0 +1,126 @@
+{
+  "_id": "UMeG9qvHFENuWIyU",
+  "name": "Moonthread Snare",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "ethereal, verdant",
+    "category": "save",
+    "level": 0,
+    "ppCost": 4,
+    "castAP": 2,
+    "range": "60 feet",
+    "area": "",
+    "targets": "1 creature",
+    "duration": "1 minute (S)",
+    "defence": "Reflex",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "bonus",
+        "target": "targets",
+        "slot": "speed",
+        "bonusType": "circumstance",
+        "value": -5,
+        "onSave": [
+          "partial"
+        ],
+        "duration": "1 round"
+      },
+      {
+        "kind": "bonus",
+        "target": "targets",
+        "slot": "speed",
+        "bonusType": "circumstance",
+        "value": -10,
+        "onSave": [
+          "failure",
+          "fumble",
+          "blunder"
+        ],
+        "duration": "1 round"
+      },
+      {
+        "kind": "note",
+        "text": "It cannot Step until the start of your next turn.",
+        "onSave": [
+          "failure",
+          "fumble",
+          "blunder"
+        ]
+      },
+      {
+        "kind": "note",
+        "text": "The spell ends.",
+        "onSave": [
+          "critical",
+          "heroic",
+          "success"
+        ]
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "Increase the range to 120 feet.",
+        "mods": {
+          "rangeOverride": "120 feet"
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "Affect an additional creature within range; each saves separately.",
+        "mods": {
+          "extraTargets": 1
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": true,
+    "sustainType": "duration",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Invocation",
+    "description": "<p><strong>INVOCATION SAVE</strong></p>\n<p><strong>Tradition</strong> verdant, ethereal</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 60 feet; <strong>Targets</strong> 1 creature</p>\n<p><strong>Duration</strong> 1 minute (S)</p>\n<p><strong>Saving Throw</strong> Reflex</p>\n<p>Pale strands of magical energy gather around the target’s feet. On a Critical or Success, the spell ends. On a Partial the target takes a -5-foot penalty to its land Speed until the beginning of your next turn, then the spell ends. On a Failure or worse the target takes a -10-foot penalty to land Speed and cannot use Step until the beginning of your next turn. The first time each round you Sustain the Spell, the affected target repeats the saving throw; apply the new result until the beginning of your next turn. The spell does not affect other movement speeds.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> Increase the range to 120 feet.</p>\n<p><strong>+4 PP:</strong> Affect an additional creature within range; each saves separately.</p>\n<p><em>The first time each round you Sustain it, the target saves again and the new result applies (the card rolls it).</em></p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!UMeG9qvHFENuWIyU"
+}

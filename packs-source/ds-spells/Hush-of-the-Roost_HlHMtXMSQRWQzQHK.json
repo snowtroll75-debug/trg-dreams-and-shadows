@@ -1,0 +1,86 @@
+{
+  "_id": "HlHMtXMSQRWQzQHK",
+  "name": "Hush of the Roost",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "ethereal, verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 2,
+    "castAP": 2,
+    "range": "30 feet",
+    "area": "",
+    "targets": "1 unattended mundane object of medium size or smaller",
+    "duration": "10 minutes",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Whoever handles the object: +2 status to Stealth made solely to avoid the sound of its ordinary movement (tick it on the check)."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "Affect up to three eligible objects.",
+        "mods": {}
+      },
+      {
+        "ppCost": 2,
+        "text": "Increase the duration to 1 hour.",
+        "mods": {
+          "durationText": "1 hour"
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Alteration, Auditory",
+    "description": "<p><strong>ALTERATION AUDITORY UTILITY</strong></p>\n<p><strong>Tradition</strong> verdant, ethereal</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 30 feet; <strong>Targets</strong> 1 unattended mundane object of medium size or smaller</p>\n<p><strong>Duration</strong> 10 minutes</p>\n<p>You dampen the incidental noises made when the object is handled or moved. A creature handling the object gains a +2-status bonus to Stealth checks made solely to avoid the sound of its ordinary movement. Deliberate sounds, speech, musical performance, weapon Strikes, breaking the object and magical or mechanical alarms remain audible. This spell does not silence the creature handling it.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> Affect up to three eligible objects.</p>\n<p><strong>+2 PP:</strong> Increase the duration to 1 hour.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!HlHMtXMSQRWQzQHK"
+}

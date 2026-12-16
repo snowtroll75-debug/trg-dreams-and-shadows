@@ -1,0 +1,76 @@
+{
+  "_id": "cOBiDzs4mIB46O77",
+  "name": "Crystal Shard",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "ethereal",
+    "category": "attack",
+    "level": 0,
+    "ppCost": 2,
+    "castAP": 2,
+    "range": "50 feet",
+    "area": "",
+    "targets": "1 creature",
+    "duration": "",
+    "defence": "",
+    "baseDamage": "1d8",
+    "damage": {
+      "formula": "2d8",
+      "type": "piercing",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "you create an additional shard which you may launch at the same target or an additional target. You use the same attack check when targeting multiple foes.",
+        "mods": {
+          "extraTargets": 1
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Invocation",
+    "description": "<p><strong>ATTACK INVOCATION</strong></p>\n<p><strong>Tradition</strong> ethereal</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 50-feet; <strong>Targets</strong> 1 creature</p>\n<p><strong>Base Damage</strong> 1d8</p>\n<p>You create a razor-sharp shard and propel it at great speed towards your target. The shard inflicts 2d8 piercing damage and has the serrated weapon trait.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> you create an additional shard which you may launch at the same target or an additional target. You use the same attack check when targeting multiple foes.</p>\n<p><em>The shard has the Serrated weapon trait (applied to its critical). With +2 PP, each extra shard uses the same attack roll.</em></p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!cOBiDzs4mIB46O77"
+}

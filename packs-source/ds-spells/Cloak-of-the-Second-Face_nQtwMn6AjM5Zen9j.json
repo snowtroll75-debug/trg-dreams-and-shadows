@@ -1,0 +1,86 @@
+{
+  "_id": "nQtwMn6AjM5Zen9j",
+  "name": "Cloak of the Second Face",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, ethereal",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 6,
+    "castAP": 2,
+    "range": "touch",
+    "area": "",
+    "targets": "1 willing creature",
+    "duration": "10 minutes",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Disbelieve against your Spell DC. The target switches appearance with 1 AP (Concentrate), once each round."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "Increase the duration to 1 hour.",
+        "mods": {
+          "durationText": "1 hour"
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "Select two alternate appearances; the target may switch between either or its actual appearance.",
+        "mods": {}
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Shadow, Visual",
+    "description": "<p><strong>SHADOW UTILITY VISUAL</strong></p>\n<p><strong>Tradition</strong> arcane, ethereal</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> touch; <strong>Targets</strong> 1 willing creature</p>\n<p><strong>Duration</strong> 10 minutes</p>\n<p>You place a second visual appearance over the target. Unlike a conventional disguise, this spell remains dormant until the target spends 1 AP (Concentrate) to reveal the selected appearance. It may use another 1 AP to return to its actual appearance, once each round. The alternate appearance must be chosen at casting, remain within the same size category and cannot change voice, scent, physical form, or equipment function. Observers may attempt to disbelieve normally; a successful disbelief applies to that casting regardless of subsequent changes. This spell grants no automatic success on Establish Cover or Pierce Disguise checks.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> Increase the duration to 1 hour.</p>\n<p><strong>+4 PP:</strong> Select two alternate appearances; the target may switch between either or its actual appearance.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!nQtwMn6AjM5Zen9j"
+}

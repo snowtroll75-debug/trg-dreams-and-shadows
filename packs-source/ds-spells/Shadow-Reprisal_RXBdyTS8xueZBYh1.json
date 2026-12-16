@@ -1,0 +1,85 @@
+{
+  "_id": "RXBdyTS8xueZBYh1",
+  "name": "Shadow Reprisal",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, ethereal",
+    "category": "save",
+    "level": 0,
+    "ppCost": 6,
+    "castAP": "reaction",
+    "range": "30 feet",
+    "area": "",
+    "targets": "1 creature casting a discernible shadow",
+    "duration": "",
+    "defence": "Basic Reflex",
+    "baseDamage": "1d8",
+    "damage": {
+      "formula": "3d8",
+      "type": "slashing",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "Increase the damage by 1d8.",
+        "mods": {
+          "damageDice": "1d8"
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "The trigger may instead be a successful melee Strike against an ally within range; the attacker must also be within range.",
+        "mods": {
+          "unlocks": [
+            "dsReprisalAlly"
+          ]
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": false,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Invocation, Shadow",
+    "description": "<p><strong>INVOCATION SAVE SHADOW</strong></p>\n<p><strong>Tradition</strong> arcane, ethereal</p>\n<p><strong>Cast</strong> Reaction (somatic)</p>\n<p><strong>Range</strong> 30 feet; <strong>Targets</strong> 1 creature casting a discernible shadow</p>\n<p><strong>Base Damage</strong> 1d8</p>\n<p><strong>Saving Throw</strong> Basic Reflex</p>\n<p>Trigger: A creature within range that casts a discernible shadow successfully hits you with a melee Strike. Its shadow briefly lashes outward after the Strike is resolved. The triggering creature takes 3d8 slashing damage (basic Reflex). The spell cannot change the result of the triggering attack. If the creature no longer casts a discernible shadow when the spell resolves, the spell has no effect.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> Increase the damage by 1d8.</p>\n<p><strong>+4 PP:</strong> The trigger may instead be a successful melee Strike against an ally within range; the attacker must also be within range.</p>\n<p><em>Q7: offered as a reaction when a creature within 30 feet that casts a shadow hits you with a melee Strike (an ally within range, with +4 PP).</em></p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!RXBdyTS8xueZBYh1"
+}

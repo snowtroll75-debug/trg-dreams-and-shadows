@@ -1,0 +1,94 @@
+{
+  "_id": "eF0NdBd0ef9Fjh88",
+  "name": "Shatter the False World",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, divinity, ethereal",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 14,
+    "castAP": 3,
+    "range": "120 feet",
+    "area": "30-foot burst",
+    "targets": "",
+    "duration": "",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "counteractRoll",
+        "target": "targets",
+        "label": "each illusion in the area (one roll per illusion the GM names)",
+        "outcomes": {
+          "critical": "It ends (or is suppressed here, if its source is outside the area).",
+          "success": "It ends (or is suppressed here, if its source is outside the area).",
+          "failure": "It remains.",
+          "fumble": "It remains."
+        }
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "Increase the radius by 10 feet (maximum 60 feet).",
+        "mods": {
+          "areaGrowth": 10,
+          "areaMax": 60
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "Illusions with sources outside the area that are successfully counteracted are suppressed within the area for 1 minute instead.",
+        "mods": {}
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Insight, Warding",
+    "description": "<p><strong>INSIGHT UTILITY WARDING</strong></p>\n<p><strong>Tradition</strong> arcane, divinity, ethereal</p>\n<p><strong>Cast</strong> 3 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 120 feet; Area 30-foot burst</p>\n<p>You unleash a wave of revelation. Attempt one counteract check against each illusion spell in the area, using your normal counteract rules and this spell's PP. A successfully counteracted illusion ends in its entirety if its source is within the area; otherwise suppress only its manifestation within the area until the end of your next turn. This does not dispel actual darkness, mundane disguises, altered memories, physical transformations or Dreamscape geography merely because they appear unreal.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> Increase the radius by 10 feet (maximum 60 feet).</p>\n<p><strong>+4 PP:</strong> Illusions with sources outside the area that are successfully counteracted are suppressed within the area for 1 minute instead.</p>\n<p><em>Q6: one counteract per illusion; the GM names each and its level.</em></p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!eF0NdBd0ef9Fjh88"
+}

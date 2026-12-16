@@ -1,0 +1,1133 @@
+{
+ "intro": [
+  "*The candle flame bent towards the empty chair.*",
+  "*Sereth had been reading the same line for almost an hour. Every time she reached the end, the ink rearranged itself into a different sentence. Across the table, a sealed letter lay beneath a little silver ward, its wax unbroken. The room smelled of rain, although the windows were closed.*",
+  "*Arashi asked whether the letter was enchanted. Sereth shook her head. 'The letter is real. The chair is real. Something wants us to believe the man sitting in it is real, too.'*",
+  "*She spoke a word, and the air rippled. A silhouette appeared where there had been nothing at all. In the mirror behind it, the figure had no reflection.*",
+  "*'Now,' she said, drawing her chair away from the table, 'we can begin asking the right questions.'*",
+  "### MAGIC BEYOND THE VISIBLE",
+  "Magic in Dreams & Shadows is concerned with the things that lie beneath ordinary perception: concealed paths, imperfect memories, the sleeping mind, false images, boundaries between worlds and the strange influence of shadow. Some spells assist travellers and investigators; others protect the mind or allow a spellcaster to confront forces that cannot be understood by sight alone.",
+  "The Grimoire adds spells to all four traditions: Arcane, Divinity, Verdant and Ethereal. A spell is available only to the traditions listed in its entry; Tradition all means any of the four, subject to the normal class, repertoire, preparation and PP restrictions. Specialist spells are listed separately and are not added to a general spell list merely by sharing a tradition.",
+  "Spells with the Dream trait use the rules in Chapter 7. A dream is not automatically an illusion, and a shadow is not automatically a passage into the Shadescape. Mental effects are resisted as specified in the spell; illusions use the Core disbelief rules where applicable. All other casting, saving throws, spell damage, counteracting, sustaining and warping use the Core Rulebook.",
+  "Invoke True Name (PP 0, all traditions) is already published in Eldritch Arts; use that version, including its caster level modifications, rather than treating it as a new spell in this chapter.",
+  "The spells below are presented alphabetically. Their Tradition entry determines which spell lists they belong to. Unless stated otherwise, their warping options follow the usual Core rules; alternative ranges or durations do not stack with one another."
+ ],
+ "spells": {
+  "Agonising Anguish": {
+   "pp": 6,
+   "traitsLine": "EMOTION ENCHANTMENT FEAR MENTAL SAVE",
+   "lines": [
+    "**Tradition** ethereal",
+    "**Cast** 2 AP (somatic, verbal)",
+    "**Range** 60 feet; **Targets** 1 creature",
+    "**Base Damage** 1d10",
+    "**Saving Throw** Basic Will",
+    "You reach into the targets mind and bring forth powerful memories of anguish. The target takes 3d10 mental damage."
+   ]
+  },
+  "Animated Assault": {
+   "pp": 4,
+   "traitsLine": "INVOCATION SAVE",
+   "lines": [
+    "**Tradition** ethereal",
+    "**Cast** 2 AP (somatic, verbal)",
+    "**Range** 120 feet; **Area** 20-foot radius",
+    "**Duration** 1 minute (S)",
+    "**Base Damage** 1d8",
+    "**Saving Throw** Basic Reflex",
+    "You use your mind to manipulate unattended objects in the area, temporarily animating them to attack. The objects hover in the air, then hurl themselves at nearby creatures in a chaotic flurry of debris. This assault deals 2d8 bludgeoning damage (basic Reflex save) to each creature in the area. On subsequent rounds, the first time each round you Sustain this Spell, it deals 1d8 bludgeoning damage (basic Reflex save) to each creature in the area.",
+    "WARPING OPTIONS",
+    "**+2 PP:** The initial damage increases by 2d8, and the subsequent damage increases by 1d8."
+   ]
+  },
+  "Anticipate Peril": {
+   "pp": 2,
+   "traitsLine": "INSIGHT UTILITY",
+   "lines": [
+    "**Tradition** arcane, ethereal",
+    "**Cast** 2 AP (somatic, verbal)",
+    "**Range** 30 feet; **Targets** 1 creature",
+    "**Duration** 10 minutes",
+    "You grant the target brief foresight. The target gains a +10-status bonus to its next initiative roll, after which the spell ends.",
+    "WARPING OPTIONS",
+    "**+1 PP:** the status bonus increases by 5, to a maximum of +30.",
+    "**+2 PP:** the duration increases to 1 hour."
+   ]
+  },
+  "Assimilate": {
+   "pp": 12,
+   "traitsLine": "ALTERATION MENTAL UTILITY",
+   "lines": [
+    "**Tradition** ethereal",
+    "**Cast** 3 AP (somatic, verbal)",
+    "**Range** touch; **Targets** 1 willing creature",
+    "**Duration** 1 hour",
+    "You touch a willing creature and initiate a magical process that temporarily merges their consciousness with yours. During this time, you can access the knowledge, skills, and abilities of the target creature as if they were your own. The target creature retains their own consciousness but cannot control their actions while this spell is in effect. The link develops over the first 5 minutes, and the accumulated benefits persist until the spell ends, as follows:",
+    "**1st Minute** You establish a mental link with the target creature.",
+    "**2nd Minute** You gain access to the targets memories which allows you to use their skills for Recall Knowledge checks.",
+    "**3rd Minute** You gain access to all the targets attack bonuses, saving throws and skills and may use these values to make such checks.",
+    "**4th Minute** You may cast spells known by the target of a PP cost no greater than the total PP used to cast Assimilate, subject to your own PP limit and using your own PP and spellcasting statistics.",
+    "**5th Minute** You may use special abilities or class features possessed by the target, such as Sneak Attack or Hunt Prey, if you meet their normal requirements. You use your own expendable resources; the spell does not grant additional PP, Focus uses, Conviction or other resource pools.",
+    "The target creature remains in a dormant state during this time and is unaware of their surroundings. If you succumb to an effect with the mental trait, become stunned or lose consciousness for any reason, the target creature regains control of their body, and you lose access to their abilities.",
+    "WARPING OPTIONS",
+    "**+2 PP:** You may target an unwilling creature. The spell gains the Save trait in place of Utility; the target must succeed on a Will save to resist the spell and may repeat the save every 10 minutes, ending the spell on a Success or better.",
+    "**+2 PP:** increase the range to 30 feet."
+   ]
+  },
+  "Astral Weapon": {
+   "pp": 2,
+   "traitsLine": "ALTERATION UTILITY",
+   "lines": [
+    "**Tradition** ethereal",
+    "**Cast** 2 AP (somatic, verbal)",
+    "**Range** Touch; **Targets** 1 medium or smaller melee weapon",
+    "**Duration** Sustained (1 minute)",
+    "You transform one weapon into pure magical energy. This changes its damage type to force.",
+    "WARPING OPTIONS",
+    "**+2 PP:** the spell may be cast upon a missile weapon.",
+    "**+2 PP:** increase the size of the weapon by one step.",
+    "**+4 PP:** the duration changes to 1 minute."
+   ]
+  },
+  "Bark of the Hidden Grove": {
+   "pp": 4,
+   "traitsLine": "SHADOW UTILITY",
+   "lines": [
+    "**Tradition** verdant, ethereal",
+    "**Cast** 2 AP (somatic, verbal)",
+    "**Range** 30 feet; **Area** a 10-foot burst on natural terrain",
+    "**Duration** 10 minutes (S)",
+    "You drape an illusion of ordinary undergrowth, fallen leaves or exposed roots over the chosen area. The illusion is visual only and can conceal stationary mundane objects or creatures that fit beneath its apparent surface. It does not block movement or line of effect. Observers may disbelieve it normally; a creature that moves outside the apparent vegetation is no longer concealed by it.",
+    "WARPING OPTIONS",
+    "**+2 PP:** Increase the radius by 5 feet (maximum 25 feet).",
+    "**+4 PP:** Increase the duration to 1 hour (S)."
+   ]
+  },
+  "Borrowed Horizon": {
+   "pp": 8,
+   "traitsLine": "INSIGHT SCRYING UTILITY",
+   "lines": [
+    "**Tradition** arcane, verdant, ethereal",
+    "**Cast** 1 minute (somatic, verbal)",
+    "**Range** touch; **Targets** 1 willing creature",
+    "**Duration** 10 minutes (S)",
+    "You perceive through one natural sense of the target, selected when casting, instead of through your corresponding sense. Your body remains in place and your other senses function normally. The link works while both creatures remain on the same plane and within 1 mile. Use your own Perception modifier and the target's sensory range and limitations. The target may end the link at any time. This does not grant line of effect for spells or actions through the target.",
+    "WARPING OPTIONS",
+    "**+2 PP:** Select one additional natural sense.",
+    "**+4 PP:** Increase maximum separation to 10 miles."
+   ]
+  },
+  "Borrowed Scent": {
+   "pp": 2,
+   "traitsLine": "ALTERATION UTILITY",
+   "lines": [
+    "**Tradition** verdant, ethereal",
+    "**Cast** 2 AP (somatic, verbal)",
+    "**Range** touch; **Targets** 1 willing creature",
+    "**Duration** 10 minutes",
+    "You lend the target the scent of a familiar, harmless plant or animal. Creatures relying upon scent to recognize the target must succeed on a Perception check against your Spell Save DC to distinguish its true scent from the imposed one. This spell does not hide the target from scent-based detection, change its appearance or prevent tracking by physical evidence.",
+    "WARPING OPTIONS",
+    "**+2 PP:** Increase the duration to 1 hour.",
+    "**+2 PP:** Affect an additional willing creature, selecting its scent separately."
+   ]
+  },
+  "Buried Footprint": {
+   "pp": 6,
+   "traitsLine": "ALTERATION UTILITY WARDING",
+   "lines": [
+    "**Tradition** divinity, verdant",
+    "**Cast** 2 AP (somatic, verbal)",
+    "**Range** 60 feet; **Area** 20-foot burst on natural ground",
+    "**Duration** instantaneous",
+    "The ground settles over recent mundane signs of passage. Track checks concerning movement through the area during the previous 10 minutes take a -4-circumstance penalty. This does not destroy objects, remove magical marks, suppress scents outside the area or obscure signs on artificial surfaces. The physical alteration remains after the spell ends; any subsequent tracks are unaffected.",
+    "WARPING OPTIONS",
+    "**+2 PP:** Increase the radius by 10 feet (maximum 50 feet).",
+    "**+2 PP:** Affect tracks up to 1 hour old instead."
+   ]
+  },
+  "Call the Thought Echo": {
+   "pp": 6,
+   "traitsLine": "MENTAL UTILITY",
+   "lines": [
+    "**Tradition** divinity, ethereal",
+    "**Cast** 2 AP (somatic, verbal)",
+    "**Range** 30 feet; **Targets** 1 identified Thought Echo",
+    "**Duration** 1 minute (S)",
+    "You imitate the emotional or mental stimulus associated with one known trigger of a Thought Echo, allowing you to examine its response without reproducing the original event physically. You must have identified the trigger beforehand. If the Thought Echo has a Level, make an Occultism check against its Level DC; on a Success or better it responds exactly as if that known trigger occurred. The spell cannot compel an echo to answer questions, alter its contents, bypass any specific requirements for triggering it or create an echo where none exists. Any effects of a successfully triggered echo resolve normally.",
+    "WARPING OPTIONS",
+    "**+2 PP:** Gain a +2-status bonus to the Occultism check.",
+    "**+4 PP:** Increase the range to 120 feet."
+   ]
+  },
+  "Candle of Consensus": {
+   "pp": 4,
+   "traitsLine": "DREAM MENTAL UTILITY",
+   "lines": [
+    "**Tradition** all",
+    "**Cast** 2 AP (somatic, verbal)",
+    "**Range** 30 feet; **Targets** up to 3 willing creatures in your current Dreamscape",
+    "**Duration** 10 minutes",
+    "Each target sees a small flame hovering above its own hand. Whenever two or more affected Lucid creatures can perceive one another, one may use Aid to assist another with Shape the Dream without sharing the same language, provided both understand the intended alteration. The assisting creature gains a +2-status bonus to that Aid check. Only one affected creature may Aid each attempt; the spell grants neither Lucidity nor Dream Authority.",
+    "WARPING OPTIONS",
+    "**+2 PP:** Affect up to 3 additional willing creatures.",
+    "**+4 PP:** Increase the duration to 1 hour."
+   ]
+  },
+  "Catch the Whisper": {
+   "pp": 4,
+   "traitsLine": "AUDITORY INSIGHT UTILITY",
+   "lines": [
+    "**Tradition** arcane, ethereal",
+    "**Cast** R (somatic); **Trigger** You hear a creature speak a word or phrase but cannot make out its meaning because of distance, competing sound, or a physical obstruction.",
+    "**Duration** 1 round",
+    "The last few seconds of audible speech repeat clearly in your mind. You may immediately make a Perception check to understand the words, ignoring up to 4 points of circumstance penalties caused solely by competing sound or distance. The spell cannot recover speech that never reached your ears, penetrate magical Silence or translate an unknown language.",
+    "WARPING OPTIONS",
+    "**+2 PP:** Ignore up to 6 points of the applicable penalties instead.",
+    "**+2 PP:** You may repeat the words aloud once before the spell ends, reproducing their sound without granting Mimicry."
+   ]
+  },
+  "Censer of Quiet Thought": {
+   "pp": 6,
+   "traitsLine": "MENTAL UTILITY WARDING",
+   "lines": [
+    "**Tradition** divinity, verdant",
+    "**Cast** 3 AP (material, somatic, verbal)",
+    "**Range** touch; **Area** 10-foot emanation from a fixed point",
+    "**Duration** 10 minutes (S)",
+    "A faint haze settles over the area, dampening psychic interference rather than sound. Creatures of your choice within the area ignore up to 2 points of penalties to Concentrate or Mental actions imposed by a Psychic Disturbance. If the disturbance expressly prohibits an action, the spell does not permit it. It does not counteract the disturbance, alter its triggers or protect against ordinary spellcasting disruption.",
+    "WARPING OPTIONS",
+    "**+2 PP:** Increase the radius by 5 feet (maximum 25 feet).",
+    "**+4 PP:** Ignore up to 4 points of the applicable penalties instead."
+   ]
+  },
+  "Chalk of the Impossible": {
+   "pp": 0,
+   "traitsLine": "CANTRIP INSIGHT UTILITY",
+   "lines": [
+    "**Tradition** all",
+    "**Cast** 1 AP (somatic, verbal)",
+    "**Range** touch; **Targets** one fixed, mundane surface",
+    "**Duration** 10 minutes",
+    "You impress a thin straight line or simple circle upon the surface. The mark follows the surface if it moves or deforms; you may inspect it to compare apparent shape with the mark you originally drew. The spell neither detects illusions nor establishes whether a change is supernatural. It supplies a reference for ordinary investigation and disappears without leaving a physical trace.",
+    "CASTER LEVEL MODIFICATIONS",
+    "**CL 8+:** You may place up to three marks with the same casting on surfaces within reach.",
+    "**CL 16+:** Increase the duration to 1 hour."
+   ]
+  },
+  "Choke": {
+   "pp": 6,
+   "traitsLine": "INVOCATION SAVE",
+   "lines": [
+    "**Tradition** ethereal",
+    "**Cast** 2 AP (somatic, verbal)",
+    "**Range** 30-feet; **Targets** 1 creature",
+    "**Saving Throw** Fortitude",
+    "**Duration** Sustained (1 minute)",
+    "You create a spectral hand that reaches out to grasp the throat of a target that you can see within range. The target must make a saving throw:",
+    "**Critical** the target is unaffected and the spell ends.",
+    "**Success** the target takes 1d6 subdual damage and begins to suffocate.",
+    "**Partial** as success but the target loses an additional rounds worth of air and takes an additional 1d6 subdual damage.",
+    "**Failure** as partial but the target takes 3d6 subdual damage.",
+    "**Fumble** the target takes 4d6 subdual damage and loses 3 rounds worth of air.",
+    "Each time that you sustain the spell, the target must make a new saving throw and will slowly suffocate.",
+    "Be aware that a target who is being suffocated by this spell cannot complete verbal spell components.",
+    "WARPING OPTIONS",
+    "**+2 PP:** affect an additional target.",
+    "**+4 PP:** on a result of failure or less, the target gains the immobilized condition for 1 round."
+   ]
+  },
+  "Citadel of the Mind": {
+   "pp": 12,
+   "traitsLine": "DREAM MENTAL UTILITY WARDING",
+   "lines": [
+    "**Tradition** divinity, ethereal",
+    "**Cast** 1 minute (material, somatic, verbal)",
+    "**Range** self",
+    "**Duration** 1 hour",
+    "While Lucid within a Dreamscape where you already possess Dream Authority, your ability to Resist Shaping is strengthened. You gain a +4-status bonus to checks made as part of Resist Shaping. Once during the spell, if your Resist Shaping check fails, you may immediately reroll it and must use the new result. This spell does not grant Authority, alter Stability, or prohibit other creatures from attempting to Shape the Dream. It ends if you leave the Dreamscape.",
+    "WARPING OPTIONS",
+    "**+2 PP:** Increase the duration to 8 hours.",
+    "**+4 PP:** Affect one additional willing creature within 30-feet that already possesses Dream Authority in the same Dreamscape."
+   ]
+  },
+  "Cloak of the Second Face": {
+   "pp": 6,
+   "traitsLine": "SHADOW UTILITY VISUAL",
+   "lines": [
+    "**Tradition** arcane, ethereal",
+    "**Cast** 2 AP (somatic, verbal)",
+    "**Range** touch; **Targets** 1 willing creature",
+    "**Duration** 10 minutes",
+    "You place a second visual appearance over the target. Unlike a conventional disguise, this spell remains dormant until the target spends 1 AP (Concentrate) to reveal the selected appearance. It may use another 1 AP to return to its actual appearance, once each round. The alternate appearance must be chosen at casting, remain within the same size category and cannot change voice, scent, physical form, or equipment function. Observers may attempt to disbelieve normally; a successful disbelief applies to that casting regardless of subsequent changes. This spell grants no automatic success on Establish Cover or Pierce Disguise checks.",
+    "WARPING OPTIONS",
+    "**+2 PP:** Increase the duration to 1 hour.",
+    "**+4 PP:** Select two alternate appearances; the target may switch between either or its actual appearance."
+   ]
+  },
+  "Coil of Dread": {
+   "pp": 4,
+   "traitsLine": "EMOTION ENCHANTMENT FEAR MENTAL SAVE",
+   "lines": [
+    "**Tradition** divinity, ethereal",
+    "**Cast** 2 AP (somatic, verbal)",
+    "**Range** 60-feet; **Targets** 1 creature",
+    "**Duration** varies.",
+    "**Saving Throw** Will",
+    "A fleeting impression of danger surrounds the target. The spell has the following results based upon the saving throw:",
+    "**Success** target is unaffected.",
+    "**Partial** the target takes a -1-status penalty to its next reaction-based attack before the end of its next turn.",
+    "**Failure** target takes a -2-status penalty to all reaction-based attacks until the end of its next turn.",
+    "**Fumble** target may not use reaction-based attacks until the end of its next turn.",
+    "The spell ends after that turn; it does not remove reactions or affect reactions that do not involve an attack.",
+    "WARPING OPTIONS",
+    "**+2 PP:** Affect an additional target within range.",
+    "**+4 PP:** On a Failure or worse, extend the penalty until the end of the target’s second turn after casting."
+   ]
+  },
+  "Crystal Shard": {
+   "pp": 2,
+   "traitsLine": "ATTACK INVOCATION",
+   "lines": [
+    "**Tradition** ethereal",
+    "**Cast** 2 AP (somatic, verbal)",
+    "**Range** 50-feet; **Targets** 1 creature",
+    "**Base Damage** 1d8",
+    "You create a razor-sharp shard and propel it at great speed towards your target. The shard inflicts 2d8 piercing damage and has the serrated weapon trait.",
+    "WARPING OPTIONS",
+    "**+2 PP:** you create an additional shard which you may launch at the same target or an additional target. You use the same attack check when targeting multiple foes."
+   ]
+  },
+  "Dissonant Reflection": {
+   "pp": 4,
+   "traitsLine": "ENCHANTMENT MENTAL SAVE",
+   "lines": [
+    "**Tradition** arcane, ethereal",
+    "**Cast** 2 AP (somatic, verbal)",
+    "**Range** 60-feet; **Targets** 1 creature",
+    "**Saving Throw** Will",
+    "**Duration** 1 round",
+    "You cause the target to perceive an unsettling delay in its own reflection and motion with the following result:",
+    "**Success** target is unaffected.",
+    "**Partial** it takes a -1-status penalty to AB until the start of your next turn.",
+    "**Failure** the penalty becomes -2, and the target cannot use reactions until the start of your next turn.",
+    "**Fumble** as Failure, lasting until the end of your next turn.",
+    "This is a Mental effect, not an illusion to be disbelieved.",
+    "WARPING OPTIONS",
+    "**+2 PP:** Affect an additional target.",
+    "**+4 PP:** On Failure or worse, the target is also Dazed 1 for the same duration."
+   ]
+  },
+  "Dream Armour": {
+   "pp": 4,
+   "traitsLine": "DREAM MENTAL UTILITY WARDING",
+   "lines": [
+    "**Tradition** all",
+    "**Cast** 2 AP (somatic, verbal)",
+    "**Range** touch; **Targets** 1 willing creature present through Mental or Projected Entry in your current Dreamscape",
+    "**Duration** 1 minute",
+    "Layers of familiar imagery surround the target’s dream form. It gains 8 temporary Dream HP for the duration, subject to the normal rules for temporary HP. These points protect only its Dream HP, cannot be transferred to physical HP and disappear when the spell ends, or the target leaves the Dreamscape. The spell does not prevent Dream Defeat caused by an outright lethal Critical Injury.",
+    "WARPING OPTIONS",
+    "**+2 PP:** Increase the temporary Dream HP by 4.",
+    "**+2 PP:** Affect an additional eligible target."
+   ]
+  },
+  "Dream Beacon": {
+   "pp": 4,
+   "traitsLine": "DREAM INSIGHT UTILITY",
+   "lines": [
+    "**Tradition** all",
+    "**Cast** 1 minute (material, somatic, verbal)",
+    "**Range** touch; **Targets** one small unattended object belonging to a willing dreamer, or an unattended object present in a Dreamscape.",
+    "**Duration** 24 hours",
+    "You attune the object to one known Dreamscape associated with the object or its owner. It becomes a Dream Beacon under Chapter 7, providing the normal +2 circumstance bonus on appropriate navigation or search checks. The object does not create a Dream Connection, grant passage, or reveal the location of the owner's waking body. Only one Dreamscape may be associated with a given object at a time.",
+    "WARPING OPTIONS",
+    "**+2 PP:** Increase the duration to 7 days.",
+    "**+4 PP:** Increase the duration to 30 days instead."
+   ]
+  },
+  "Dream Cartography": {
+   "pp": 2,
+   "traitsLine": "DREAM INSIGHT UTILITY",
+   "lines": [
+    "**Tradition** all",
+    "**Cast** 1 minute (somatic, verbal)",
+    "**Range** personal",
+    "**Duration** 10 minutes",
+    "While Lucid inside a Dreamscape, you preserve a symbolic record of the route you personally travel. For the duration you can distinguish locations you previously visited from unfamiliar but superficially identical locations, provided their identity has not been changed by Dream Shaping, Dream Laws or other supernatural effects. If such an effect makes the comparison uncertain, the GM grants a clue rather than a definite answer. You gain a +2-status bonus to checks to retrace your recorded route. The spell reveals no unexplored route or exit and ends when you leave the Dreamscape.",
+    "WARPING OPTIONS",
+    "**+2 PP:** Increase the duration to 1 hour.",
+    "**+2 PP:** You may share the record with up to two willing creatures accompanying you, who receive the same benefit while within 30 feet of you."
+   ]
+  },
+  "Dream Forge": {
+   "pp": 8,
+   "traitsLine": "DREAM MENTAL UTILITY",
+   "lines": [
+    "**Tradition** arcane, verdant, ethereal",
+    "**Cast** 2 AP (somatic, verbal)",
+    "**Range** 30 feet; **Targets** 1 unattended space within your current Dreamscape",
+    "**Duration** 10 minutes",
+    "If you are Lucid, you may attempt Shape the Dream as part of casting to produce a mundane Level 0 tool or simple structure normally permitted by a Practical alteration. Apply the normal Dreamscape DC, Stability, and scale modifiers, but gain a +4-status bonus to the check. The result follows the normal degrees of Shape the Dream, except that a successful alteration cannot outlast this spell. A created object cannot be magical, consumable, charged or removed from the Dreamscape. This spell does not grant Dream Authority or permit forbidden alterations.",
+    "WARPING OPTIONS",
+    "**+2 PP:** You may attempt a Major alteration instead, applying its normal scale modifier.",
+    "**+4 PP:** Increase the maximum duration to 1 hour."
+   ]
+  },
+  "Dream Law Lens": {
+   "pp": 6,
+   "traitsLine": "DREAM INSIGHT UTILITY",
+   "lines": [
+    "**Tradition** all",
+    "**Cast** 2 AP (somatic, verbal)",
+    "While Lucid in a Dreamscape, you focus upon one recurring pattern you have personally observed. Immediately attempt Discern Dream Law without the normal 1-minute action cost or observation requirement, using Occultism or Dream Lore as normal. You gain a +2-status bonus to this check. You cannot use the spell to investigate the same pattern again until you observe meaningful new evidence. The spell does not alter, ignore, or disbelieve any Dream Law.",
+    "WARPING OPTIONS",
+    "**+2 PP:** Increase the status bonus to +4.",
+    "**+4 PP:** On a Success or better, also learn whether the identified Law applies throughout the Dreamscape or only to the observed locality if the distinction is discernible."
+   ]
+  },
+  "Dream Visitation": {
+   "pp": 6,
+   "traitsLine": "DREAM MENTAL TRANSLOCATION UTILITY",
+   "lines": [
+    "**Tradition** divinity, ethereal",
+    "**Cast** 1 minute (somatic, verbal)",
+    "**Range** touch; **Targets** 1 willing naturally sleeping creature.",
+    "**Duration** 10 minutes",
+    "Your consciousness enters the target's existing personal Dreamscape by Projected Entry. Your waking body remains behind and is unaware of its surroundings. The dreamer becomes aware of your arrival but gains no automatic Lucidity or Dream Authority. You may use Test the Dream normally. If the target is not in a supernatural Dreamscape, the spell instead creates a simple Stable shared scene anchored to the sleeping target; both participants may converse and leave freely, but neither gains Dream Authority or may use Shape the Dream there. No combat or memory extraction is possible in that simple scene. The spell ends if either participant wakes or returns to physical awareness, the Dreamscape collapses, or you suffer Dream Defeat. You cannot bring physical objects out of the dream.",
+    "WARPING OPTIONS",
+    "**+2 PP:** Increase the duration to 1 hour.",
+    "**+4 PP:** Bring one additional willing creature touching you into the Dreamscape via Projected Entry."
+   ]
+  },
+  "Dreamkeeper's Blessing": {
+   "pp": 2,
+   "traitsLine": "DREAM MENTAL UTILITY WARDING",
+   "lines": [
+    "**Tradition** divinity, verdant, ethereal",
+    "**Cast** 1 minute (somatic, verbal)",
+    "**Range** touch; **Targets** 1 willing creature",
+    "**Duration** 8 hours",
+    "A gentle ward accompanies the target into sleep. It gains a +2-status bonus to saving throws against effects with the Dream trait while sleeping or present in a Dreamscape. It also gains a +2-status bonus to its first Test the Dream check in each Dreamscape entered during the duration. The spell does not itself induce sleep, grant Dream Authority, or prevent Dream Defeat.",
+    "WARPING OPTIONS",
+    "**+2 PP:** Affect an additional willing target.",
+    "**+4 PP:** Increase the status bonuses to +3."
+   ]
+  },
+  "Dreamward Covenant": {
+   "pp": 12,
+   "traitsLine": "DREAM MENTAL UTILITY WARDING",
+   "lines": [
+    "**Tradition** all",
+    "**Cast** 3 AP (somatic, verbal)",
+    "**Range** touch; **Targets** 1 willing creature present through Mental or Projected Entry in your current Dreamscape",
+    "**Duration** 10 minutes",
+    "You bind the target’s dream form to a vivid affirmation of its waking identity. Once during the spell, if ordinary damage would reduce it to 0 Dream HP, it may use a Reaction to remain at 1 Dream HP instead. The spell then ends. This protection does not prevent Dream Defeat arising from an outright lethal Critical Injury, prevent a condition or other injury inflicted by the attack, protect physical HP or allow a target to survive the collapse of a Dreamscape. It ends if the target leaves the Dreamscape.",
+    "WARPING OPTIONS",
+    "**+2 PP:** Affect an additional eligible target; the protection is expended separately for each.",
+    "**+4 PP:** Increase the duration to 1 hour."
+   ]
+  },
+  "Echo Anchor": {
+   "pp": 8,
+   "traitsLine": "INSIGHT UTILITY WARDING",
+   "lines": [
+    "**Tradition** divinity, ethereal",
+    "**Cast** 1 minute (material, somatic, verbal)",
+    "**Range** touch; **Targets** 1 identified Passive Psychic Disturbance at a fixed location.",
+    "**Duration** 1 hour",
+    "You temporarily preserve a Fading Psychic Imprint or Thought Echo in its present state. Its natural fading is suspended for the duration, allowing investigators to examine the existing impressions. This does not make a dormant imprint perceptible, restore lost information, change what the echo contains or prevent deliberate resolution of its source. If the disturbance would otherwise have ended through natural fading, it ends when this spell expires.",
+    "WARPING OPTIONS",
+    "**+2 PP:** Increase the duration to 8 hours.",
+    "**+4 PP:** Increase the duration to 24 hours instead."
+   ]
+  },
+  "Echo of Intent": {
+   "pp": 2,
+   "traitsLine": "INSIGHT MENTAL UTILITY",
+   "lines": [
+    "**Tradition** divinity, ethereal",
+    "**Cast** 2 AP (somatic, verbal)",
+    "**Duration** 1 minute",
+    "You heighten your sensitivity to the emotional emphasis in a conversation you can hear. Once during the spell, when you attempt a Sense Motive check to determine the emotional state or immediate intent of a creature you are conversing with, you gain a +2-status bonus to the check. The spell then ends. You do not read thoughts, distinguish true statements automatically or learn motives that are not expressed through the conversation.",
+    "WARPING OPTIONS",
+    "**+2 PP:** You may benefit from the bonus on up to three such checks during the duration.",
+    "**+2 PP:** Increase the duration to 10 minutes."
+   ]
+  },
+  "Eclipse of Authority": {
+   "pp": 10,
+   "traitsLine": "DREAM ENCHANTMENT MENTAL SAVE",
+   "lines": [
+    "**Tradition** arcane, ethereal",
+    "**Cast** 2 AP (somatic, verbal)",
+    "**Range** 60-feet; **Targets** 1 creature possessing Dream Authority in your current Dreamscape.",
+    "**Duration** 1 minute (S)",
+    "**Saving Throw** Will",
+    "You interrupt the target’s ability to impose its will upon a dream. On a Critical or Success the spell ends. On a Partial the target loses the +2-circumstance bonus granted by Dream Authority to Shape the Dream until the beginning of your next turn, then the spell ends. On a Failure or worse the target also cannot use Resist Shaping until the beginning of your next turn. The first time each round that you Sustain the Spell, the target repeats its saving throw; apply the new result until the beginning of your next turn. The target retains Dream Authority and may still attempt Fundamental alterations. This spell cannot remove an Anchor, change Stability or end the Dreamscape.",
+    "WARPING OPTIONS",
+    "**+2 PP:** Increase the range to 120 feet.",
+    "**+4 PP:** Affect an additional eligible target within range; each saves separately."
+   ]
+  },
+  "Explode Head": {
+   "pp": 14,
+   "traitsLine": "INVOCATION MENTAL SAVE",
+   "lines": [
+    "**Tradition** ethereal",
+    "**Cast** 2 AP (somatic, verbal)",
+    "**Range** 30-feet; **Targets** 1 creature that has a head and would die if it were lost.",
+    "**Base Damage** 1d6",
+    "**Saving Throw** Will; Fortitude (see below)",
+    "You cause incredible pressure to build in the target’s head. The result depends upon its Will saving throw.",
+    "**Critical** The creature is unaffected.",
+    "**Success** The target takes 5d6 mental damage.",
+    "**Partial** The target takes 7d6 mental damage.",
+    "**Failure** The target takes 10d6 mental damage and a Minor Mental Critical.",
+    "**Fumble** The target takes 15d6 mental damage and a Serious Mental Critical.",
+    "If the spell reduces the target to 0 HP and it is still alive, it must make a Fortitude saving throw. On Failure or worse, the target dies instantly and all other creatures within 20-feet suffer a Minor Piercing Critical. A creature already killed by the spell requires no further saving throw."
+   ]
+  },
+  "Fading Mark": {
+   "pp": 0,
+   "traitsLine": "CANTRIP SHADOW UTILITY",
+   "lines": [
+    "**Tradition** arcane, ethereal",
+    "**Cast** 1 AP (somatic, verbal)",
+    "**Range** touch; **Targets** one unattended mundane mark or inscription covering no more than 1 square foot.",
+    "**Duration** 10 minutes",
+    "You obscure a mark with a thin illusion of the surrounding surface. It remains physically present and can be touched or uncovered by ordinary means. A creature examining the surface may attempt to disbelieve the illusion normally. This does not suppress magical writing, traps or runes.",
+    "CASTER LEVEL MODIFICATIONS",
+    "**CL 8+:** Increase the maximum area to 5 square feet.",
+    "**CL 16+:** Increase the duration to 1 hour."
+   ]
+  },
+  "False Silhouette": {
+   "pp": 2,
+   "traitsLine": "SHADOW UTILITY",
+   "lines": [
+    "**Tradition** arcane, ethereal",
+    "**Cast** 2 AP (somatic, verbal)",
+    "**Range** 60 feet; **Area** one 5-foot space",
+    "**Duration** 1 minute (S)",
+    "A stationary, silent illusion of a creature's shadow appears on a surface you can see. You may alter its pose when you Sustain the Spell. It cannot grant cover, Flanking, physical interaction or produce sound. A creature observing the silhouette may attempt to disbelieve it normally. It is not an actual creature's shadow and cannot fulfil the requirements of shadow-based movement abilities.",
+    "WARPING OPTIONS",
+    "**+2 PP:** Increase the duration to 10 minutes (S).",
+    "**+2 PP:** Create one additional silhouette in a space within range."
+   ]
+  },
+  "Familiar Anchor": {
+   "pp": 4,
+   "traitsLine": "DREAM INSIGHT UTILITY",
+   "lines": [
+    "**Tradition** divinity, ethereal, verdant",
+    "**Cast** 2 AP (somatic, verbal)",
+    "**Duration** 1 minute",
+    "While Lucid, you compare an object, creature, or location you can perceive in the Dreamscape with the patterns sustaining that dream. Choose one candidate and make an Occultism or Dream Lore check against the Dreamscape DC. Critical: you learn whether the candidate is an Anchor and one clue to the way it sustains the Dreamscape. Success: you learn whether it is an Anchor. Partial: you learn whether its presence appears significant, without confirmation. Failure or worse: no reliable information. This spell does not locate an unseen Anchor or reveal how to destroy one.",
+    "WARPING OPTIONS",
+    "**+2 PP:** Gain a +2-status bonus to the check.",
+    "**+2 PP:** You may examine one additional candidate during the duration, using 2 AP (Concentrate) and making a separate check."
+   ]
+  },
+  "Glass of Contradiction": {
+   "pp": 2,
+   "traitsLine": "INSIGHT UTILITY",
+   "lines": [
+    "**Tradition** arcane, ethereal",
+    "**Cast** 2 AP (somatic, verbal)",
+    "**Range** 30 feet; **Targets** 1 creature or object you can perceive",
+    "**Duration** 1 minute",
+    "You create a small floating pane that reproduces the visible surface of the target. When examining the target, you gain a +2-status bonus to a single check to notice a discrepancy between its appearance and physical behaviour, such as a reflection inconsistent with its movement. The spell then ends. It reproduces apparent reality, not objective truth; illusions may be reflected and a successful check does not automatically disbelieve them.",
+    "WARPING OPTIONS",
+    "**+2 PP:** Increase the duration to 10 minutes.",
+    "**+2 PP:** The pane also reproduces sound originating from the target, allowing the bonus to apply to an appropriate auditory check instead."
+   ]
+  },
+  "Grove Between Worlds": {
+   "pp": 12,
+   "traitsLine": "DREAM TRANSLOCATION UTILITY",
+   "lines": [
+    "**Tradition** divinity, verdant, ethereal",
+    "**Cast** 10 minutes (material, somatic, verbal)",
+    "**Range** touch; Targets yourself and up to 3 willing creatures touching a living tree",
+    "**Duration** 1 hour",
+    "You create a Stable Shared Dreamscape, anchored to the tree and to yourself, consisting of a quiet grove no more than 100 feet across. Participants enter through Projected Entry, become Lucid, and can converse, plan and practice non-damaging activities. You possess Dream Authority but may only make Subtle or Practical changes. No combat, creation of exits, transfer of physical objects, healing of physical HP or recovery of expendable resources is possible within this Dreamscape. Any participant may Wake Yourself without a check. The spell ends if you withdraw, the tree dies or your physical body loses consciousness from an external cause. All participants return to physical awareness when it ends.",
+    "WARPING OPTIONS",
+    "**+2 PP:** Affect up to two additional willing creatures.",
+    "**+4 PP:** Increase the duration to 8 hours; this does not provide sleep or rest."
+   ]
+  },
+  "Hush of the Roost": {
+   "pp": 2,
+   "traitsLine": "ALTERATION AUDITORY UTILITY",
+   "lines": [
+    "**Tradition** verdant, ethereal",
+    "**Cast** 2 AP (somatic, verbal)",
+    "**Range** 30 feet; **Targets** 1 unattended mundane object of medium size or smaller",
+    "**Duration** 10 minutes",
+    "You dampen the incidental noises made when the object is handled or moved. A creature handling the object gains a +2-status bonus to Stealth checks made solely to avoid the sound of its ordinary movement. Deliberate sounds, speech, musical performance, weapon Strikes, breaking the object and magical or mechanical alarms remain audible. This spell does not silence the creature handling it.",
+    "WARPING OPTIONS",
+    "**+2 PP:** Affect up to three eligible objects.",
+    "**+2 PP:** Increase the duration to 1 hour."
+   ]
+  },
+  "Hushed Footfall": {
+   "pp": 2,
+   "traitsLine": "ALTERATION UTILITY",
+   "lines": [
+    "**Tradition** arcane, verdant, ethereal",
+    "**Cast** 2 AP (somatic, verbal)",
+    "**Range** touch; Targets 1 willing creature",
+    "**Duration** 10 minutes",
+    "The target's ordinary footsteps become muffled. It gains a +2-status bonus to Stealth checks where the principal risk is being heard while moving on foot. The spell does not suppress speech, verbal components, weapon strikes, falling objects or visible evidence of movement.",
+    "WARPING OPTIONS",
+    "**+2 PP:** Affect an additional target.",
+    "**+2 PP:** Increase the duration to 1 hour."
+   ]
+  },
+  "Ink of the Waking World": {
+   "pp": 2,
+   "traitsLine": "DREAM INSIGHT UTILITY",
+   "lines": [
+    "**Tradition** all",
+    "**Cast** 1 minute (material, somatic, verbal)",
+    "**Range** touch; Targets a willing creature and one blank page or journal",
+    "**Duration** 8 hours",
+    "The marked page records a brief symbolic account of the target's next dream when it awakens naturally. The target determines which remembered images, feelings or words are recorded; no hidden memories are disclosed. The record grants a +2-item bonus to one Interpret Dream check concerning the recorded dream and then becomes ordinary writing. The spell does not itself create a dream or determine whether it was prophetic.",
+    "WARPING OPTIONS",
+    "**+2 PP:** Affect an additional willing creature and page.",
+    "**+2 PP:** The record may preserve up to three distinct scenes; each can support one separate Interpret Dream check."
+   ]
+  },
+  "Lantern Across the Seam": {
+   "pp": 8,
+   "traitsLine": "INSIGHT SCRYING UTILITY",
+   "lines": [
+    "**Tradition** arcane, divinity, ethereal",
+    "**Cast** 2 AP (somatic, verbal)",
+    "**Range** 30 feet; **Targets** 1 identified Thin or Open Shadescape Boundary",
+    "**Duration** 1 minute (S)",
+    "A pale window reveals the immediately corresponding location on the other side of the selected boundary, to 30 feet from its counterpart. You perceive it visually as though standing at the counterpart; normal light, concealment and cover there apply. Use your own Perception modifier. This spell establishes no physical passage, does not grant line of effect across the boundary and cannot override a specific effect that prevents cross-planar observation.",
+    "WARPING OPTIONS",
+    "**+2 PP:** You may also hear sounds at the counterpart.",
+    "**+4 PP:** Increase the duration to 10 minutes (S)."
+   ]
+  },
+  "Mirror of the Lost Hour": {
+   "pp": 12,
+   "traitsLine": "MENTAL UTILITY WARDING",
+   "lines": [
+    "**Tradition** arcane, divinity, ethereal",
+    "**Cast** 1 minute (material, somatic, verbal)",
+    "**Range** touch; **Targets** 1 willing creature",
+    "You guide the target through the fractured recollection of one event it experienced. Select one ongoing magical effect that suppresses or alters that memory and attempt to counteract it. A successful counteract restores only the affected memory of that event, to the extent that the original memory still exists. The spell cannot restore naturally forgotten information, undo a completed instantaneous effect that is no longer susceptible to counteracting or reveal the objective truth of an event the target misperceived.",
+    "WARPING OPTIONS",
+    "**+2 PP:** Affect a second suppressed or altered memory of the same target, attempting a separate counteract check if needed.",
+    "**+4 PP:** Increase the range to 30 feet."
+   ]
+  },
+  "Moonthread Snare": {
+   "pp": 4,
+   "traitsLine": "INVOCATION SAVE",
+   "lines": [
+    "**Tradition** verdant, ethereal",
+    "**Cast** 2 AP (somatic, verbal)",
+    "**Range** 60 feet; **Targets** 1 creature",
+    "**Duration** 1 minute (S)",
+    "**Saving Throw** Reflex",
+    "Pale strands of magical energy gather around the target’s feet. On a Critical or Success, the spell ends. On a Partial the target takes a -5-foot penalty to its land Speed until the beginning of your next turn, then the spell ends. On a Failure or worse the target takes a -10-foot penalty to land Speed and cannot use Step until the beginning of your next turn. The first time each round you Sustain the Spell, the affected target repeats the saving throw; apply the new result until the beginning of your next turn. The spell does not affect other movement speeds.",
+    "WARPING OPTIONS",
+    "**+2 PP:** Increase the range to 120 feet.",
+    "**+4 PP:** Affect an additional creature within range; each saves separately."
+   ]
+  },
+  "Nightmare Rebuke": {
+   "pp": 6,
+   "traitsLine": "DREAM INVOCATION MENTAL SAVE",
+   "lines": [
+    "**Tradition** divinity, ethereal",
+    "**Cast** 2 AP (somatic, verbal)",
+    "**Range** 60 feet; **Targets** 1 creature within your current Dreamscape",
+    "**Base Damage** 1d8",
+    "**Saving Throw** Basic Will",
+    "You turn the oppressive imagery of a nightmare back upon its source. The target takes 3d8 mental damage (basic Will). If the Dreamscape possesses the Nightmare property and the target possesses Dream Authority, increase the damage by 1d8. This spell does not remove Nightmare, revoke Authority or transfer Dream HP damage to the waking body.",
+    "WARPING OPTIONS",
+    "**+2 PP:** Increase the base total damage by 1d8; the additional Nightmare damage is unchanged.",
+    "**+4 PP:** Affect an additional creature within range."
+   ]
+  },
+  "Oneiric Exchange": {
+   "pp": 4,
+   "traitsLine": "DREAM TRANSLOCATION UTILITY",
+   "lines": [
+    "**Tradition** arcane, verdant, ethereal",
+    "**Cast** 2 AP (somatic, verbal)",
+    "**Range** 30 feet; **Targets** 2 willing creatures present through Mental or Projected Entry in your current Dreamscape",
+    "You exchange the positions of two dream forms within the same Dreamscape. Both targets must be visible to you, be within range and be capable of occupying the other creature’s space. The exchange fails if either space is unsuitable or a Dream Law prohibits the movement. Neither target’s waking body moves; neither gains an Exit, a new Dream Connection or the ability to leave the Dreamscape. This is teleportation and follows the normal rules for translocation.",
+    "WARPING OPTIONS",
+    "**+2 PP:** Increase the range to 60 feet.",
+    "**+4 PP:** You may exchange the positions of three eligible creatures, assigning each to the space vacated by another."
+   ]
+  },
+  "Pledge of the Waking Name": {
+   "pp": 4,
+   "traitsLine": "DREAM MENTAL UTILITY WARDING",
+   "lines": [
+    "**Tradition** divinity, ethereal",
+    "**Cast** 2 AP (somatic, verbal)",
+    "**Range** touch; **Targets** 1 willing creature",
+    "**Duration** 8 hours",
+    "You ask the target to speak its own name, then bind that declaration to its sense of self. Once during the spell, when an effect would specifically suppress its Lucidity, it may attempt to counteract that effect using this spell’s PP and your casting statistics. On success the suppression fails; on failure it applies normally. The pledge then ends. The spell does not confer Lucidity, immunity to Mental effects or the ability to identify an illusion.",
+    "WARPING OPTIONS",
+    "**+2 PP:** Affect an additional willing creature.",
+    "**+4 PP:** The pledge lasts until the next Daily Preparations of the caster instead."
+   ]
+  },
+  "Quieted Reflection": {
+   "pp": 0,
+   "traitsLine": "CANTRIP SHADOW UTILITY VISUAL",
+   "lines": [
+    "**Tradition** arcane, ethereal",
+    "**Cast** 1 AP (somatic)",
+    "**Range** touch; **Targets** 1 reflective mundane surface no larger than 1 square foot",
+    "**Duration** 1 minute",
+    "The selected surface appears dull and unreflective. Its physical properties remain unchanged, and it still reflects light normally; only the visible image is obscured by illusion. A creature examining it may disbelieve the effect normally. The spell cannot conceal light emitted by the object, suppress a magical mirror or prevent scrying.",
+    "CASTER LEVEL MODIFICATIONS",
+    "**CL 8+:** Affect a surface up to 5 square feet.",
+    "**CL 16+:** Increase the duration to 10 minutes."
+   ]
+  },
+  "Recollect Detail": {
+   "pp": 2,
+   "traitsLine": "INSIGHT MENTAL UTILITY",
+   "lines": [
+    "**Tradition** all",
+    "**Cast** 2 AP (somatic, verbal)",
+    "**Range** touch; Targets 1 willing creature",
+    "**Duration** 10 minutes",
+    "The target concentrates upon one event it personally experienced within the last 24 hours. It gains a +2-status bonus to a single Recall Knowledge, Perception or Sense Motive check made to recall a detail it perceived during that event. The spell ends after the check. The GM may rule a detail was never perceived; this spell cannot reveal information the creature did not originally acquire or restore magically erased memories.",
+    "WARPING OPTIONS",
+    "**+2 PP:** The event may have occurred within the last 7 days.",
+    "**+2 PP:** Affect one additional willing creature.",
+    "**+4 PP:** The event may have occurred within the last year."
+   ]
+  },
+  "Reflected Crossing": {
+   "pp": 10,
+   "traitsLine": "SHADOW TRANSLOCATION UTILITY",
+   "lines": [
+    "**Tradition** arcane, divinity, ethereal",
+    "**Cast** 3 AP (material, somatic, verbal)",
+    "**Range** touch; Targets yourself",
+    "**Duration** 1 round",
+    "You open a temporary passage at an existing Thin Shadescape Boundary whose exact intersection you have identified. The boundary must be capable of supporting physical passage, as determined by the GM. You may cross it once as part of a normal Move action before the end of your next turn. The spell does not create a boundary where none exists, defeat specific wards, select an unrelated destination or stabilise a Breach. Passage closes once all eligible creatures have crossed or the spell ends, whichever occurs first. If the boundary is magically sealed, counteract the seal separately before passage is possible.",
+    "WARPING OPTIONS",
+    "**+2 PP:** One additional willing creature touching you can cross during the duration using its own Move action.",
+    "**+4 PP:** Increase the duration to 1 minute (S); each eligible creature may still cross only once."
+   ]
+  },
+  "Refracted Moment": {
+   "pp": 8,
+   "traitsLine": "INSIGHT MENTAL UTILITY",
+   "lines": [
+    "**Tradition** arcane, ethereal",
+    "**Cast** 2 AP (somatic, verbal)",
+    "**Range** 30 feet; Targets 1 willing creature",
+    "**Duration** 1 minute",
+    "You impress the possibility of a near-future error upon the target's mind. Once during the duration, after the target rolls a Reflex save but before its result is resolved, it may use its reaction to roll again and take the better result. The spell then ends. It cannot be used on a roll already made with Advantage or on a roll modified by another reroll effect.",
+    "WARPING OPTIONS",
+    "**+2 PP:** Affect an additional willing target.",
+    "**+4 PP:** Allow the target to use the effect on a Will save instead of a Reflex save."
+   ]
+  },
+  "Resonant Fracture": {
+   "pp": 8,
+   "traitsLine": "INVOCATION MENTAL SAVE",
+   "lines": [
+    "**Tradition** arcane, ethereal",
+    "**Cast** 2 AP (somatic, verbal)",
+    "**Range** 60 feet; **Area** 10-foot burst",
+    "**Base Damage** 1d10",
+    "**Saving Throw** Basic Will",
+    "You release a pulse of discordant thought. Creatures in the area take 4d10 mental damage (basic Will). A creature that fails or fumbles its save also takes a -2-status penalty to Mental Focus checks until the end of its next turn. The pulse does not generate a persistent Psychic Disturbance.",
+    "WARPING OPTIONS",
+    "**+2 PP:** Increase the damage by 1d10.",
+    "**+4 PP:** Increase the radius to 20 feet."
+   ]
+  },
+  "Returning Step": {
+   "pp": 10,
+   "traitsLine": "TRANSLOCATION UTILITY",
+   "lines": [
+    "**Tradition** arcane, divinity, ethereal",
+    "**Cast** 1 minute (material, somatic, verbal)",
+    "**Duration** 10 minutes",
+    "You anchor your location in time so that you can swiftly retrace your steps later with complex chronomancy. The space that you are in when you cast the spell becomes your temporal anchor space. While you’re within 500 feet of your temporal anchor space, you can spend 1 AP (Concentrate) to instantly return to that space, the spell then ends. You bring any items that are in your possession with you when you take the action to return.",
+    "If the anchor space is occupied when you attempt to return to it or if this spell would bring another creature with you, the spell fails to transport you and then ends.",
+    "WARPING OPTIONS",
+    "**+2 PP:** you can bring a willing target with you.",
+    "**+2 PP:** You may bring one adjacent unwilling creature with you. The spell also gains the Save trait; the creature makes a Will save when you attempt to return and remains behind on a Success or better.",
+    "**+4 PP:** you can return if you’re within 1,000 feet of your anchor space. Select only one distance option.",
+    "**+8 PP:** you can return if you’re within 1 mile of your anchor space. Select only one distance option."
+   ]
+  },
+  "Revealing Veil": {
+   "pp": 4,
+   "traitsLine": "INSIGHT UTILITY",
+   "lines": [
+    "**Tradition** arcane, ethereal",
+    "**Cast** 2 AP (somatic, verbal)",
+    "**Range** 60 feet; Area 15-foot burst",
+    "**Duration** 1 minute (S)",
+    "You chant a phrase in an echoing tongue, and a ripple of silver-black energy spreads from your hand. Within the area, any illusion effects of PP 4 or lower become translucent, shimmer visibly, or flicker unnaturally, visually revealing their presence and rough outline without fully dispelling them.",
+    "All creatures in the area who are observing the illusions gain a +2-circumstance bonus to saving throws and disbelief checks against them for the duration.",
+    "You can choose to exclude up to 2 creatures or objects from this effect when casting (typically allies or items you do not want to reveal). Illusions affecting those excluded creatures or objects are not revealed by this spell.",
+    "WARPING OPTIONS",
+    "**+1 PP:** Increase the PP of the illusions affected by 1 PP.",
+    "**+2 PP:** Also attempt a counteract check against each eligible illusion within the area when the spell is cast.",
+    "**+4 PP:** Increase the radius to 30 feet and the duration to 10 minutes (S). Select this option only once."
+   ]
+  },
+  "Roots of Remembrance": {
+   "pp": 4,
+   "traitsLine": "DREAM MENTAL UTILITY WARDING",
+   "lines": [
+    "**Tradition** divinity, verdant",
+    "**Cast** 1 minute (somatic, verbal)",
+    "**Range** touch; Targets 1 willing creature",
+    "**Duration** 8 hours",
+    "You give the target a vivid image of a familiar place in waking reality. While within a Dreamscape through Mental or Projected Entry, it gains a +2-status bonus to Wake Yourself checks. If Dream Defeat expels it from a Dreamscape, it gains a +2-status bonus to any Nightmare Backlash saving throw arising from that defeat. The spell cannot end a Trapped state or create an Exit.",
+    "WARPING OPTIONS",
+    "**+2 PP:** Affect an additional willing creature.",
+    "**+4 PP:** Increase both bonuses to +4."
+   ]
+  },
+  "Roots of the Threshold": {
+   "pp": 10,
+   "traitsLine": "EARTH UTILITY WARDING",
+   "lines": [
+    "**Tradition** divinity, verdant",
+    "**Cast** 3 AP (material, somatic, verbal)",
+    "**Range** touch; **Targets** 1 identified Shadescape Boundary Anchor that is a fixed object or natural feature",
+    "**Duration** 10 minutes (S)",
+    "You bind the Anchor to its current physical location. If a magical effect would move or teleport the Anchor, you may attempt to counteract that effect using this spell’s PP and your casting statistics. On success the Anchor remains in place; on failure the effect proceeds normally. This protection applies only once per round. The spell cannot repair the Anchor, prevent its destruction, change the boundary’s state or halt an instability that does not involve relocation of the Anchor.",
+    "WARPING OPTIONS",
+    "**+2 PP:** Increase the duration to 1 hour (S).",
+    "**+4 PP:** The protection can apply to one additional eligible Anchor within 30 feet of the first."
+   ]
+  },
+  "Sanctuary of Sleep": {
+   "pp": 8,
+   "traitsLine": "DREAM MENTAL UTILITY WARDING",
+   "lines": [
+    "**Tradition** divinity, verdant, ethereal",
+    "**Cast** 1 minute (material, somatic, verbal)",
+    "**Area** 15-foot emanation centred on a fixed point you touch",
+    "**Duration** 8 hours",
+    "Willing creatures sleeping within the ward gain a +2-status bonus to Will saves against supernatural dream intrusion. When an effect would establish an unwilling Dream Connection to one of those sleepers, you make a counteract check using this spell's PP and casting statistics. On success the connection fails to form. This occurs once per casting for each sleeper and does not close existing connections or prevent ordinary dreams. The ward does not block willing entry or physical attacks against sleepers.",
+    "WARPING OPTIONS",
+    "**+2 PP:** Increase the radius by 10 feet (maximum 45 feet).",
+    "**+4 PP:** Increase the status bonus to +4."
+   ]
+  },
+  "Seamlight": {
+   "pp": 4,
+   "traitsLine": "INSIGHT UTILITY",
+   "lines": [
+    "**Tradition** all",
+    "**Cast** 2 AP (somatic, verbal)",
+    "**Range** 60 feet; Area 15-foot burst",
+    "**Duration** 1 minute (S)",
+    "Pale lines gather around an existing supernatural boundary within the area. You learn whether a boundary is present, but not its destination or method of passage. You gain a +2-status bonus to Find the Seam checks within the area. Latent boundaries still require a check to locate their precise intersection; concealed boundaries may require a successful counteract check before they are revealed. The spell cannot open, close or cross a boundary.",
+    "WARPING OPTIONS",
+    "**+2 PP:** Increase the radius by 10 feet (maximum 45 feet).",
+    "**+2 PP:** Increase the duration to 10 minutes (S)."
+   ]
+  },
+  "Sever the Dream Thread": {
+   "pp": 10,
+   "traitsLine": "DREAM MENTAL UTILITY WARDING",
+   "lines": [
+    "**Tradition** divinity, ethereal",
+    "**Cast** 2 AP (somatic, verbal)",
+    "**Range** 60 feet; Targets 1 willing creature or one Dream Connection you can perceive",
+    "Choose one ongoing magical effect that maintains a Dream Connection to the target or creates the selected Connection. Attempt a counteract check against that effect. On success the Connection closes and no further travel along it is possible. Existing travellers are not automatically expelled unless that effect is their only means of remaining in the Dreamscape. This does not destroy a Dreamscape Anchor, close a natural Dream Route or end a Trapped state by itself.",
+    "WARPING OPTIONS",
+    "**+2 PP:** Increase the range to 120 feet.",
+    "**+4 PP:** Attempt a separate counteract check against a second magical Dream Connection within range."
+   ]
+  },
+  "Shadow Pin": {
+   "pp": 6,
+   "traitsLine": "INVOCATION SAVE SHADOW",
+   "lines": [
+    "**Tradition** arcane, ethereal",
+    "**Cast** 2 AP (somatic, verbal)",
+    "**Range** 60 feet; Targets 1 creature casting a discernible shadow",
+    "**Saving Throw** Reflex",
+    "**Duration** 1 minute (S)",
+    "You fasten the target's shadow to its present location with a spike of dark magic. Critical or Success: the spell ends. Partial: the target's Speed is reduced by 10 feet until the start of your next turn and the spell ends. Failure: the target is Immobilised until the end of your next turn. Fumble or Blunder: as Failure, and the target is Flat-Footed for the same time. The target can attempt a new Reflex save at the end of each turn; a Success or better ends the spell. The spell also ends if the target ceases to cast a discernible shadow. Each time you Sustain the Spell, extend the ongoing effect of a Failure or worse until the end of your next turn. A successful subsequent save ends the effect immediately.",
+    "WARPING OPTIONS",
+    "**+2 PP:** Affect an additional creature casting a discernible shadow.",
+    "**+4 PP:** Increase the range to 120 feet."
+   ]
+  },
+  "Shadow Reprisal": {
+   "pp": 6,
+   "traitsLine": "INVOCATION SAVE SHADOW",
+   "lines": [
+    "**Tradition** arcane, ethereal",
+    "**Cast** Reaction (somatic)",
+    "**Range** 30 feet; **Targets** 1 creature casting a discernible shadow",
+    "**Base Damage** 1d8",
+    "**Saving Throw** Basic Reflex",
+    "Trigger: A creature within range that casts a discernible shadow successfully hits you with a melee Strike. Its shadow briefly lashes outward after the Strike is resolved. The triggering creature takes 3d8 slashing damage (basic Reflex). The spell cannot change the result of the triggering attack. If the creature no longer casts a discernible shadow when the spell resolves, the spell has no effect.",
+    "WARPING OPTIONS",
+    "**+2 PP:** Increase the damage by 1d8.",
+    "**+4 PP:** The trigger may instead be a successful melee Strike against an ally within range; the attacker must also be within range."
+   ]
+  },
+  "Shatter the False World": {
+   "pp": 14,
+   "traitsLine": "INSIGHT UTILITY WARDING",
+   "lines": [
+    "**Tradition** arcane, divinity, ethereal",
+    "**Cast** 3 AP (somatic, verbal)",
+    "**Range** 120 feet; Area 30-foot burst",
+    "You unleash a wave of revelation. Attempt one counteract check against each illusion spell in the area, using your normal counteract rules and this spell's PP. A successfully counteracted illusion ends in its entirety if its source is within the area; otherwise suppress only its manifestation within the area until the end of your next turn. This does not dispel actual darkness, mundane disguises, altered memories, physical transformations or Dreamscape geography merely because they appear unreal.",
+    "WARPING OPTIONS",
+    "**+2 PP:** Increase the radius by 10 feet (maximum 60 feet).",
+    "**+4 PP:** Illusions with sources outside the area that are successfully counteracted are suppressed within the area for 1 minute instead."
+   ]
+  },
+  "Still the Boundary": {
+   "pp": 16,
+   "traitsLine": "TRANSLOCATION UTILITY WARDING",
+   "lines": [
+    "**Tradition** arcane, divinity, ethereal",
+    "**Cast** 1 minute (material, somatic, verbal)",
+    "**Range** 30 feet; **Targets** 1 identified Unstable Shadescape Boundary",
+    "**Duration** 10 minutes (S)",
+    "You temporarily steady one fluctuating aspect of the boundary, selecting its crossing point, its currently functioning direction of passage or its current destination. Attempt a counteract check against the magical effect responsible for the instability, or, if it has no counter actable source, make an Occultism check against the boundary hazard’s DC (or Level DC if none is specified). On a Success or better the selected aspect remains as it was at casting for the duration; all other properties remain unchanged. This spell cannot open a Latent Boundary, grant physical passage at a Thin Boundary, stop a Breach from collapsing or override an explicit immunity to stabilisation. A failure does not change the boundary.",
+    "WARPING OPTIONS",
+    "**+2 PP:** Attempt to steady a second aspect of the same boundary, using the same result.",
+    "**+4 PP:** Increase the duration to 1 hour (S)."
+   ]
+  },
+  "Still the Echo": {
+   "pp": 4,
+   "traitsLine": "DREAM MENTAL UTILITY WARDING",
+   "lines": [
+    "**Tradition** divinity, ethereal",
+    "**Cast** 2 AP (somatic, verbal)",
+    "**Range** 30 feet; Targets 1 willing creature",
+    "**Duration** 1 minute",
+    "You steady a mind disturbed by psychic residue. The target gains a +2-status bonus to saving throws against Psychic Disturbances and Dream Echo effects. If the target is already suffering an ongoing magical Mental effect originating from such a phenomenon, you may make one counteract check against that effect when casting. Success ends only that effect on the target, not the source of the Disturbance.",
+    "WARPING OPTIONS",
+    "**+2 PP:** Affect an additional willing creature.",
+    "**+2 PP:** Increase the duration to 10 minutes."
+   ]
+  },
+  "Thicket of False Paths": {
+   "pp": 6,
+   "traitsLine": "SHADOW UTILITY",
+   "lines": [
+    "**Tradition** arcane, verdant",
+    "**Cast** 3 AP (somatic, verbal)",
+    "**Range** 120 feet; Area 20-foot burst",
+    "**Duration** 10 minutes (S)",
+    "You superimpose illusory paths, landmarks and vegetation over existing terrain. The illusion does not alter actual terrain or create physical obstructions. Creatures navigating the area that have not successfully disbelieved it take a -2-circumstance penalty to Survival checks to navigate or follow a trail. Creatures can attempt to disbelieve when they encounter contradictory evidence. Designate up to six creatures that automatically recognise the illusion for what it is.",
+    "WARPING OPTIONS",
+    "**+2 PP:** Increase the radius by 10 feet (maximum 50 feet).",
+    "**+4 PP:** Increase the duration to 1 hour (S)."
+   ]
+  },
+  "Thread of Return": {
+   "pp": 6,
+   "traitsLine": "DREAM MENTAL UTILITY WARDING",
+   "lines": [
+    "**Tradition** all",
+    "**Cast** 2 AP (somatic, verbal)",
+    "**Range** touch; Targets 1 willing creature present through Mental or Projected Entry in your current Dreamscape",
+    "**Duration** 10 minutes",
+    "A bright thread links the target symbolically to its waking body. Once during the duration, after the target fails a Wake Yourself check, it may immediately reroll that check and must use the new result. The spell then ends. The thread is not a physical object, does not provide a new Exit and cannot overcome Trapped Minds or a Dream Law that explicitly forbids waking.",
+    "WARPING OPTIONS",
+    "**+2 PP:** Affect an additional eligible target.",
+    "**+4 PP:** Increase the duration to 1 hour."
+   ]
+  },
+  "Trace of Passage": {
+   "pp": 2,
+   "traitsLine": "INSIGHT UTILITY",
+   "lines": [
+    "**Tradition** divinity, verdant",
+    "**Cast** 2 AP (somatic, verbal)",
+    "**Range** touch; Targets 1 area of ground no larger than a 5-foot square",
+    "**Duration** 1 minute",
+    "You perceive faint impressions of recent physical disturbance. You gain a +2-status bonus to Track (Survival) and Search (Perception) checks concerning traces in that space made during the last hour. The spell cannot reconstruct a trail where no evidence remains, reveal a creature's identity or follow a teleportation.",
+    "WARPING OPTIONS",
+    "**+2 PP:** Increase the examined area to a 15-foot burst centred on the touched space.",
+    "**+2 PP:** Extend the period examined to 24 hours."
+   ]
+  },
+  "Trail of Pollen": {
+   "pp": 2,
+   "traitsLine": "ALTERATION INSIGHT UTILITY",
+   "lines": [
+    "**Tradition** verdant",
+    "**Cast** 2 AP (somatic, verbal)",
+    "**Range** 30 feet; Targets 1 willing creature",
+    "**Duration** 10 minutes",
+    "Faint motes drift from the target's footsteps and settle on natural terrain. For the duration, creatures designated when casting gain a +2-status bonus to Track checks to follow the target's physical trail. The motes do not reveal a creature's current location, persist through planar travel or overcome an effect that entirely prevents tracks.",
+    "WARPING OPTIONS",
+    "**+2 PP:** Increase the duration to 1 hour.",
+    "**+2 PP:** Affect one additional willing creature."
+   ]
+  },
+  "Veil of the Archive": {
+   "pp": 6,
+   "traitsLine": "MENTAL UTILITY WARDING",
+   "lines": [
+    "**Tradition** arcane, divinity, ethereal",
+    "**Cast** 2 AP (somatic, verbal)",
+    "**Range** touch; Targets 1 willing creature",
+    "**Duration** 1 hour",
+    "Choose one subject known to the target, such as a particular journey, person or meeting. The target gains a +4-status bonus to saves against effects that directly read, extract or compel disclosure of memories or thoughts concerning that subject. If the effect has no saving throw, the ward attempts to counteract it when it first seeks that subject, then ends. This spell does not affect ordinary questioning, Detect Deception or evidence obtained independently.",
+    "WARPING OPTIONS",
+    "**+2 PP:** Affect an additional willing target, selecting its protected subject separately.",
+    "**+4 PP:** Increase the duration to 8 hours."
+   ]
+  },
+  "Waking Bell": {
+   "pp": 8,
+   "traitsLine": "DREAM MENTAL UTILITY WARDING",
+   "lines": [
+    "**Tradition** all",
+    "**Cast** 2 AP (somatic, verbal)",
+    "**Range** 30 feet; Targets 1 willing creature present in your current Dreamscape via Mental or Projected Entry",
+    "You sound a bell that resonates with waking consciousness. If the target is Lucid, it immediately attempts Wake Yourself as part of the spell, without spending AP. If not Lucid, it first attempts Test the Dream, and may then attempt Wake Yourself if it becomes Lucid. A Binding Dreamscape still requires its normal save; a Trapped Mind or explicitly prohibited exit is not automatically released. The spell cannot transport a physical entrant.",
+    "WARPING OPTIONS",
+    "**+2 PP:** Affect an additional eligible target.",
+    "**+4 PP:** Grant affected targets a +2-status bonus to their checks made as part of this spell."
+   ]
+  },
+  "Warp Space": {
+   "pp": 8,
+   "traitsLine": "COLD DARKNESS SAVE TRANSLOCATION",
+   "lines": [
+    "**Tradition** ethereal",
+    "**Cast** 2 AP (somatic, verbal)",
+    "**Range** 100 feet; Area 20-foot radius",
+    "**Duration** Sustained (1 minute)",
+    "**Saving Throw** Fortitude & Reflex",
+    "You conjure a portal to the mysterious void, a realm teeming with enigmatic horrors. A sphere of absolute darkness and bone-chilling cold materializes within the range of the spell. This eerie void is filled with unsettling whispers and eerie slurping sounds, audible up to a distance of 30 feet. The darkness created by this spell is Abyssal Darkness (No Visibility).",
+    "The void distorts the very fabric of space, making the terrain within it treacherous and difficult to traverse. Any creature that begins its turn within the area suffers 2d6 points of cold damage (basic Fortitude). Furthermore, any creature that ends its turn inside the void must make a basic Reflex saving throw to avoid 2d6 points of acid damage as strange, ghostly tentacles brushes against it.",
+    "WARPING OPTIONS",
+    "**+2 PP:** Increase the radius by 10 feet (maximum 50 feet).",
+    "**+2 PP:** Change the duration to 1 minute (not sustained).",
+    "**+6 PP:** Change the duration to 1 hour (not sustained). Choose only one duration option."
+   ]
+  },
+  "Wayfarer's Notch": {
+   "pp": 0,
+   "traitsLine": "CANTRIP INSIGHT UTILITY",
+   "lines": [
+    "**Tradition** all",
+    "**Cast** 1 AP (somatic, verbal)",
+    "**Range** touch; Targets one fixed surface",
+    "**Duration** 1 hour",
+    "You leave a faint coloured sigil on a fixed surface. You and creatures you designate when casting can recognise the sigil at a distance of 30 feet if they can see the surface. Others can see the mark only by examining the surface closely; it provides no illumination. The mark contains one simple directional symbol of your choosing. It cannot serve as a Dream Beacon or track a moving target.",
+    "CASTER LEVEL MODIFICATIONS",
+    "**CL 8+:** Duration increases to 8 hours.",
+    "**CL 16+:** Duration increases to 24 hours."
+   ]
+  },
+  "Witness Seal": {
+   "pp": 4,
+   "traitsLine": "INSIGHT UTILITY WARDING",
+   "lines": [
+    "**Tradition** arcane, divinity",
+    "**Cast** 1 minute (material, somatic, verbal)",
+    "**Range** touch; Targets 1 unattended mundane object or closed container",
+    "**Duration** 24 hours",
+    "A tiny magical sigil records whether the target is moved from its original position or, in the case of a container, opened. You can examine the sigil with a 1 AP Concentrate action to learn whether either event occurred and approximately how long ago the first event occurred. It does not identify the person responsible or prevent interference. Dispelling the seal destroys the record.",
+    "WARPING OPTIONS",
+    "**+2 PP:** Affect an additional object within reach.",
+    "**+4 PP:** Increase the duration to 7 days."
+   ]
+  }
+ },
+ "order": [
+  "Agonising Anguish",
+  "Animated Assault",
+  "Anticipate Peril",
+  "Assimilate",
+  "Astral Weapon",
+  "Bark of the Hidden Grove",
+  "Borrowed Horizon",
+  "Borrowed Scent",
+  "Buried Footprint",
+  "Call the Thought Echo",
+  "Candle of Consensus",
+  "Catch the Whisper",
+  "Censer of Quiet Thought",
+  "Chalk of the Impossible",
+  "Choke",
+  "Citadel of the Mind",
+  "Cloak of the Second Face",
+  "Coil of Dread",
+  "Crystal Shard",
+  "Dissonant Reflection",
+  "Dream Armour",
+  "Dream Beacon",
+  "Dream Cartography",
+  "Dream Forge",
+  "Dream Law Lens",
+  "Dream Visitation",
+  "Dreamkeeper's Blessing",
+  "Dreamward Covenant",
+  "Echo Anchor",
+  "Echo of Intent",
+  "Eclipse of Authority",
+  "Explode Head",
+  "Fading Mark",
+  "False Silhouette",
+  "Familiar Anchor",
+  "Glass of Contradiction",
+  "Grove Between Worlds",
+  "Hush of the Roost",
+  "Hushed Footfall",
+  "Ink of the Waking World",
+  "Lantern Across the Seam",
+  "Mirror of the Lost Hour",
+  "Moonthread Snare",
+  "Nightmare Rebuke",
+  "Oneiric Exchange",
+  "Pledge of the Waking Name",
+  "Quieted Reflection",
+  "Recollect Detail",
+  "Reflected Crossing",
+  "Refracted Moment",
+  "Resonant Fracture",
+  "Returning Step",
+  "Revealing Veil",
+  "Roots of Remembrance",
+  "Roots of the Threshold",
+  "Sanctuary of Sleep",
+  "Seamlight",
+  "Sever the Dream Thread",
+  "Shadow Pin",
+  "Shadow Reprisal",
+  "Shatter the False World",
+  "Still the Boundary",
+  "Still the Echo",
+  "Thicket of False Paths",
+  "Thread of Return",
+  "Trace of Passage",
+  "Trail of Pollen",
+  "Veil of the Archive",
+  "Waking Bell",
+  "Warp Space",
+  "Wayfarer's Notch",
+  "Witness Seal"
+ ]
+}

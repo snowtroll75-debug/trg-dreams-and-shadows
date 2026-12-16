@@ -1,0 +1,89 @@
+{
+  "_id": "6siYP2I7YF2xhdYl",
+  "name": "Bark of the Hidden Grove",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "ethereal, verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 4,
+    "castAP": 2,
+    "range": "30 feet",
+    "area": "a 10-foot burst on natural terrain",
+    "targets": "",
+    "duration": "10 minutes (S)",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Disbelieve against your Spell DC. What it conceals, and whether a creature fits beneath it, is the GM's."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "Increase the radius by 5 feet (maximum 25 feet).",
+        "mods": {
+          "areaGrowth": 5,
+          "areaMax": 25
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "Increase the duration to 1 hour (S).",
+        "mods": {
+          "durationText": "1 hour (S)"
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": true,
+    "sustainType": "duration",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Shadow",
+    "description": "<p><strong>SHADOW UTILITY</strong></p>\n<p><strong>Tradition</strong> verdant, ethereal</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 30 feet; <strong>Area</strong> a 10-foot burst on natural terrain</p>\n<p><strong>Duration</strong> 10 minutes (S)</p>\n<p>You drape an illusion of ordinary undergrowth, fallen leaves or exposed roots over the chosen area. The illusion is visual only and can conceal stationary mundane objects or creatures that fit beneath its apparent surface. It does not block movement or line of effect. Observers may disbelieve it normally; a creature that moves outside the apparent vegetation is no longer concealed by it.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> Increase the radius by 5 feet (maximum 25 feet).</p>\n<p><strong>+4 PP:</strong> Increase the duration to 1 hour (S).</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!6siYP2I7YF2xhdYl"
+}

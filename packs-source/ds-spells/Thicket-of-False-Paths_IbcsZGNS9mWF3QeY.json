@@ -1,0 +1,113 @@
+{
+  "_id": "IbcsZGNS9mWF3QeY",
+  "name": "Thicket of False Paths",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 6,
+    "castAP": 3,
+    "range": "120 feet",
+    "area": "20-foot burst",
+    "targets": "",
+    "duration": "10 minutes (S)",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "conditional",
+        "label": "Thicket of False Paths",
+        "target": "targets",
+        "grants": [
+          {
+            "kind": "modifier",
+            "value": -2,
+            "type": "circumstance",
+            "bonusType": "circumstance",
+            "label": "Thicket of False Paths",
+            "scope": "Survival to navigate or follow a trail through the illusion, unless disbelieved",
+            "when": {
+              "checkTypes": [
+                "skill"
+              ],
+              "subjects": [
+                "survival"
+              ]
+            },
+            "auto": false
+          }
+        ]
+      },
+      {
+        "kind": "note",
+        "text": "Disbelieve against your Spell DC; designate up to six creatures who see through it."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "Increase the radius by 10 feet (maximum 50 feet).",
+        "mods": {
+          "areaGrowth": 10,
+          "areaMax": 50
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "Increase the duration to 1 hour (S).",
+        "mods": {
+          "durationText": "1 hour (S)"
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": true,
+    "sustainType": "duration",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Shadow",
+    "description": "<p><strong>SHADOW UTILITY</strong></p>\n<p><strong>Tradition</strong> arcane, verdant</p>\n<p><strong>Cast</strong> 3 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 120 feet; Area 20-foot burst</p>\n<p><strong>Duration</strong> 10 minutes (S)</p>\n<p>You superimpose illusory paths, landmarks and vegetation over existing terrain. The illusion does not alter actual terrain or create physical obstructions. Creatures navigating the area that have not successfully disbelieved it take a -2-circumstance penalty to Survival checks to navigate or follow a trail. Creatures can attempt to disbelieve when they encounter contradictory evidence. Designate up to six creatures that automatically recognise the illusion for what it is.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> Increase the radius by 10 feet (maximum 50 feet).</p>\n<p><strong>+4 PP:</strong> Increase the duration to 1 hour (S).</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!IbcsZGNS9mWF3QeY"
+}

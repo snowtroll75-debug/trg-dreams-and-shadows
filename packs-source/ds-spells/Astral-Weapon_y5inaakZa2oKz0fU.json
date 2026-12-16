@@ -1,0 +1,96 @@
+{
+  "_id": "y5inaakZa2oKz0fU",
+  "name": "Astral Weapon",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "ethereal",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 2,
+    "castAP": 2,
+    "range": "Touch",
+    "area": "",
+    "targets": "1 medium or smaller melee weapon",
+    "duration": "Sustained (1 minute)",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Choose the weapon when you cast: its damage type becomes force while the spell lasts (applied to the weapon, restored when the spell ends)."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "the spell may be cast upon a missile weapon.",
+        "mods": {
+          "unlocks": [
+            "dsAstralMissile"
+          ]
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "increase the size of the weapon by one step.",
+        "mods": {}
+      },
+      {
+        "ppCost": 4,
+        "text": "the duration changes to 1 minute.",
+        "mods": {
+          "durationText": "1 minute",
+          "endsSustain": true
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": true,
+    "sustainType": "duration",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Alteration",
+    "description": "<p><strong>ALTERATION UTILITY</strong></p>\n<p><strong>Tradition</strong> ethereal</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> Touch; <strong>Targets</strong> 1 medium or smaller melee weapon</p>\n<p><strong>Duration</strong> Sustained (1 minute)</p>\n<p>You transform one weapon into pure magical energy. This changes its damage type to force.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> the spell may be cast upon a missile weapon.</p>\n<p><strong>+2 PP:</strong> increase the size of the weapon by one step.</p>\n<p><strong>+4 PP:</strong> the duration changes to 1 minute.</p>\n<p><em>F2: Sustained (1 minute); with +4 PP it lasts 1 minute without sustaining. The size warp is the GM's.</em></p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!y5inaakZa2oKz0fU"
+}

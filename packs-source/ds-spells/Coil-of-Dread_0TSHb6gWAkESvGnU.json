@@ -1,0 +1,145 @@
+{
+  "_id": "0TSHb6gWAkESvGnU",
+  "name": "Coil of Dread",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "divinity, ethereal",
+    "category": "save",
+    "level": 0,
+    "ppCost": 4,
+    "castAP": 2,
+    "range": "60 feet",
+    "area": "",
+    "targets": "1 creature",
+    "duration": "until the end of the target's next turn",
+    "defence": "Will",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "conditional",
+        "label": "Coil of Dread",
+        "target": "targets",
+        "grants": [
+          {
+            "kind": "modifier",
+            "value": -1,
+            "type": "status",
+            "bonusType": "status",
+            "label": "Coil of Dread",
+            "scope": "its next reaction-based attack before the end of its next turn",
+            "when": {
+              "checkTypes": [
+                "attack"
+              ],
+              "reaction": true
+            },
+            "auto": true,
+            "oneShot": true
+          }
+        ],
+        "onSave": [
+          "partial"
+        ]
+      },
+      {
+        "kind": "conditional",
+        "label": "Coil of Dread",
+        "target": "targets",
+        "grants": [
+          {
+            "kind": "modifier",
+            "value": -2,
+            "type": "status",
+            "bonusType": "status",
+            "label": "Coil of Dread",
+            "scope": "reaction-based attacks until the end of its next turn",
+            "when": {
+              "checkTypes": [
+                "attack"
+              ],
+              "reaction": true
+            },
+            "auto": true
+          }
+        ],
+        "onSave": [
+          "failure"
+        ]
+      },
+      {
+        "kind": "note",
+        "text": "It may not make reaction-based attacks until the end of its next turn (its other reactions are unaffected).",
+        "onSave": [
+          "fumble",
+          "blunder"
+        ]
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "Affect an additional target within range.",
+        "mods": {
+          "extraTargets": 1
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "On a Failure or worse, extend the penalty until the end of the target’s second turn after casting.",
+        "mods": {
+          "unlocks": [
+            "dsCoilSecondTurn"
+          ]
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Emotion, Enchantment, Fear, Mental",
+    "description": "<p><strong>EMOTION ENCHANTMENT FEAR MENTAL SAVE</strong></p>\n<p><strong>Tradition</strong> divinity, ethereal</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 60-feet; <strong>Targets</strong> 1 creature</p>\n<p><strong>Duration</strong> varies.</p>\n<p><strong>Saving Throw</strong> Will</p>\n<p>A fleeting impression of danger surrounds the target. The spell has the following results based upon the saving throw:</p>\n<p><strong>Success</strong> target is unaffected.</p>\n<p><strong>Partial</strong> the target takes a -1-status penalty to its next reaction-based attack before the end of its next turn.</p>\n<p><strong>Failure</strong> target takes a -2-status penalty to all reaction-based attacks until the end of its next turn.</p>\n<p><strong>Fumble</strong> target may not use reaction-based attacks until the end of its next turn.</p>\n<p>The spell ends after that turn; it does not remove reactions or affect reactions that do not involve an attack.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> Affect an additional target within range.</p>\n<p><strong>+4 PP:</strong> On a Failure or worse, extend the penalty until the end of the target’s second turn after casting.</p>\n<p><em>F3: the effects last until the end of the target's next turn (its second turn after casting with +4 PP).</em></p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!0TSHb6gWAkESvGnU"
+}

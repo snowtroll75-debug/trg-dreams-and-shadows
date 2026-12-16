@@ -1,0 +1,134 @@
+{
+  "_id": "mNjaO5q5ef9BYttF",
+  "name": "Shadow Pin",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, ethereal",
+    "category": "save",
+    "level": 0,
+    "ppCost": 6,
+    "castAP": 2,
+    "range": "60 feet",
+    "area": "",
+    "targets": "1 creature casting a discernible shadow",
+    "duration": "1 minute (S)",
+    "defence": "Reflex",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "bonus",
+        "target": "targets",
+        "slot": "allSpeeds",
+        "bonusType": "circumstance",
+        "value": -10,
+        "onSave": [
+          "partial"
+        ],
+        "duration": "1 round"
+      },
+      {
+        "kind": "condition",
+        "target": "targets",
+        "condition": "immobilised",
+        "onSave": [
+          "failure",
+          "fumble",
+          "blunder"
+        ],
+        "duration": "until the end of your next turn"
+      },
+      {
+        "kind": "condition",
+        "target": "targets",
+        "condition": "flatFooted",
+        "onSave": [
+          "fumble",
+          "blunder"
+        ],
+        "duration": "until the end of your next turn"
+      },
+      {
+        "kind": "note",
+        "text": "The spell ends.",
+        "onSave": [
+          "critical",
+          "heroic",
+          "success"
+        ]
+      },
+      {
+        "kind": "note",
+        "text": "At the end of each of its turns it makes a new Reflex save (the card rolls it); a Success or better ends the spell. Each Sustain extends a Failure's effects to the end of your next turn.",
+        "onSave": [
+          "failure",
+          "fumble",
+          "blunder"
+        ]
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "Affect an additional creature casting a discernible shadow.",
+        "mods": {
+          "extraTargets": 1
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "Increase the range to 120 feet.",
+        "mods": {
+          "rangeOverride": "120 feet"
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": true,
+    "sustainType": "duration",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Invocation, Shadow",
+    "description": "<p><strong>INVOCATION SAVE SHADOW</strong></p>\n<p><strong>Tradition</strong> arcane, ethereal</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 60 feet; Targets 1 creature casting a discernible shadow</p>\n<p><strong>Saving Throw</strong> Reflex</p>\n<p><strong>Duration</strong> 1 minute (S)</p>\n<p>You fasten the target's shadow to its present location with a spike of dark magic. Critical or Success: the spell ends. Partial: the target's Speed is reduced by 10 feet until the start of your next turn and the spell ends. Failure: the target is Immobilised until the end of your next turn. Fumble or Blunder: as Failure, and the target is Flat-Footed for the same time. The target can attempt a new Reflex save at the end of each turn; a Success or better ends the spell. The spell also ends if the target ceases to cast a discernible shadow. Each time you Sustain the Spell, extend the ongoing effect of a Failure or worse until the end of your next turn. A successful subsequent save ends the effect immediately.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> Affect an additional creature casting a discernible shadow.</p>\n<p><strong>+4 PP:</strong> Increase the range to 120 feet.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!mNjaO5q5ef9BYttF"
+}

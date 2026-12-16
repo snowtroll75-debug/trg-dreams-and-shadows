@@ -1,0 +1,92 @@
+{
+  "_id": "mHAkBRlNuBW1phNj",
+  "name": "Wayfarer's Notch",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, divinity, ethereal, verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 0,
+    "castAP": 1,
+    "range": "touch",
+    "area": "",
+    "targets": "one fixed surface",
+    "duration": "1 hour",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [
+      {
+        "threshold": 8,
+        "recurring": false,
+        "damageDice": "",
+        "saveDC": 0,
+        "attack": 0,
+        "text": "Duration increases to 8 hours.",
+        "durationText": "8 hours"
+      },
+      {
+        "threshold": 16,
+        "recurring": false,
+        "damageDice": "",
+        "saveDC": 0,
+        "attack": 0,
+        "text": "Duration increases to 24 hours.",
+        "durationText": "24 hours"
+      }
+    ],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "A sigil you and your designated creatures recognise at 30 feet."
+      }
+    ],
+    "warps": [],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Insight",
+    "description": "<p><strong>CANTRIP INSIGHT UTILITY</strong></p>\n<p><strong>Tradition</strong> all</p>\n<p><strong>Cast</strong> 1 AP (somatic, verbal)</p>\n<p><strong>Range</strong> touch; Targets one fixed surface</p>\n<p><strong>Duration</strong> 1 hour</p>\n<p>You leave a faint coloured sigil on a fixed surface. You and creatures you designate when casting can recognise the sigil at a distance of 30 feet if they can see the surface. Others can see the mark only by examining the surface closely; it provides no illumination. The mark contains one simple directional symbol of your choosing. It cannot serve as a Dream Beacon or track a moving target.</p>\n<p>CASTER LEVEL MODIFICATIONS</p>\n<p><strong>CL 8+:</strong> Duration increases to 8 hours.</p>\n<p><strong>CL 16+:</strong> Duration increases to 24 hours.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!mHAkBRlNuBW1phNj"
+}

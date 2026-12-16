@@ -89,7 +89,8 @@ ok("A13 Silent Caster for Ethereal spells (Mind component)", JSON.stringify(abil
 ok("A14 Focused Recovery: one Focus use a day", Number(abilities["Focused Recovery"].system.usesPerDay ?? 0) === 1 || /1/.test(String(abilities["Focused Recovery"].system.usesPerDay)));
 
 /* S — the spells */
-const spells = Object.fromEntries(docs("ds-spells").map((d) => [d.name, d]));
+// RE-SCOPED AT 0.12.0: Block 9's Grimoire spells share the pack; Block 5's are the specialist spells and Warp Space.
+const spells = Object.fromEntries(docs("ds-spells").filter((d) => !d.flags?.["trg-prime"]?.block9).map((d) => [d.name, d]));
 const S = (n) => spells[n];
 equal("S1 twenty-six spells: the twenty-five and Warp Space", Object.keys(spells).length, 26);
 ok("S1b every specialist spell is in the pack", Object.keys(book.specialist.spells).every((n) => spells[n]) && Boolean(spells["Warp Space"]));
@@ -230,7 +231,7 @@ ok("W10 the entry script requires core 3.721.50 (3.721.53 from 0.7.0) and wires 
   const m = JSON.parse(read("module.json"));
   // 0.6.1 (the compendium folder, 14 Dec 2026) needs nothing newer from the core.
   // 0.7.0 (Block 6) needs core 3.721.53.
-  { const v = m.version; const min = m.relationships.systems[0].compatibility.minimum; ok("M1 0.6.0 or 0.6.1 on core 3.721.50 (0.7.0: 3.721.53), in both places", ((["0.6.0", "0.6.1"].includes(v) && min === "3.721.50") || (v === "0.7.0" && min === "3.721.53") || (v === "0.8.0" && min === "3.721.54") || (v === "0.8.1" && min === "3.721.56") || (["0.9.0", "0.9.1"].includes(v) && min === "3.721.57") || (v === "0.10.0" && min === "3.721.58") || (["0.11.0", "0.11.1"].includes(v) && min === "3.721.59")) && JSON.parse(read("package.json")).version === v); }
+  { const v = m.version; const min = m.relationships.systems[0].compatibility.minimum; ok("M1 0.6.0 or 0.6.1 on core 3.721.50 (0.7.0: 3.721.53), in both places", ((["0.6.0", "0.6.1"].includes(v) && min === "3.721.50") || (v === "0.7.0" && min === "3.721.53") || (v === "0.8.0" && min === "3.721.54") || (v === "0.8.1" && min === "3.721.56") || (["0.9.0", "0.9.1"].includes(v) && min === "3.721.57") || (v === "0.10.0" && min === "3.721.58") || (["0.11.0", "0.11.1", "0.12.0"].includes(v) && min === "3.721.59")) && JSON.parse(read("package.json")).version === v); }
   equal("M2 the spells pack federates with the core's", m.packs.filter((p) => p.name === "ds-spells").map((p) => [p.type, p.flags["trg-prime"].extends]), [["Item", "spells"]]);
   ok("M3 the release notes and the changelog", fs.existsSync(path.join(ROOT, "docs/releases/0.6.0.md")) && /Mindweaver/.test(read("docs/releases/0.6.0.md")) && /## 0\.6\.0/.test(read("CHANGELOG.md")));
   ok("M4 the rulings are on record", /Graham's rulings — 13 December 2026/.test(read("docs/blocks/BLOCK5_AUDIT.md")));

@@ -1,0 +1,110 @@
+{
+  "_id": "FwoN9ubLqVRcRuYx",
+  "name": "Returning Step",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, divinity, ethereal",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 10,
+    "castAP": "1 minute",
+    "range": "self",
+    "area": "",
+    "targets": "",
+    "duration": "10 minutes",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Your space becomes the temporal anchor. Its Use button (1 AP, Concentrate) returns you within 500 feet (1,000 feet or 1 mile with the warps), if the space is free."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "you can bring a willing target with you.",
+        "mods": {
+          "unlocks": [
+            "dsReturnWilling"
+          ]
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "You may bring one adjacent unwilling creature with you. The spell also gains the Save trait; the creature makes a Will save when you attempt to return and remains behind on a Success or better.",
+        "mods": {
+          "unlocks": [
+            "dsReturnUnwilling"
+          ]
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "you can return if you’re within 1,000 feet of your anchor space. Select only one distance option.",
+        "mods": {
+          "unlocks": [
+            "dsReturn1000"
+          ]
+        }
+      },
+      {
+        "ppCost": 8,
+        "text": "you can return if you’re within 1 mile of your anchor space. Select only one distance option.",
+        "mods": {
+          "unlocks": [
+            "dsReturnMile"
+          ]
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": true,
+      "focus": false
+    },
+    "traits": "Translocation",
+    "description": "<p><strong>TRANSLOCATION UTILITY</strong></p>\n<p><strong>Tradition</strong> arcane, divinity, ethereal</p>\n<p><strong>Cast</strong> 1 minute (material, somatic, verbal)</p>\n<p><strong>Duration</strong> 10 minutes</p>\n<p>You anchor your location in time so that you can swiftly retrace your steps later with complex chronomancy. The space that you are in when you cast the spell becomes your temporal anchor space. While you’re within 500 feet of your temporal anchor space, you can spend 1 AP (Concentrate) to instantly return to that space, the spell then ends. You bring any items that are in your possession with you when you take the action to return.</p>\n<p>If the anchor space is occupied when you attempt to return to it or if this spell would bring another creature with you, the spell fails to transport you and then ends.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> you can bring a willing target with you.</p>\n<p><strong>+2 PP:</strong> You may bring one adjacent unwilling creature with you. The spell also gains the Save trait; the creature makes a Will save when you attempt to return and remains behind on a Success or better.</p>\n<p><strong>+4 PP:</strong> you can return if you’re within 1,000 feet of your anchor space. Select only one distance option.</p>\n<p><strong>+8 PP:</strong> you can return if you’re within 1 mile of your anchor space. Select only one distance option.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!FwoN9ubLqVRcRuYx"
+}

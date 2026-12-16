@@ -1,0 +1,91 @@
+{
+  "_id": "GEJz42xPAKPjGz3Q",
+  "name": "Quieted Reflection",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, ethereal",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 0,
+    "castAP": 1,
+    "range": "touch",
+    "area": "",
+    "targets": "1 reflective mundane surface no larger than 1 square foot",
+    "duration": "1 minute",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [
+      {
+        "threshold": 8,
+        "recurring": false,
+        "damageDice": "",
+        "saveDC": 0,
+        "attack": 0,
+        "text": "Affect a surface up to 5 square feet."
+      },
+      {
+        "threshold": 16,
+        "recurring": false,
+        "damageDice": "",
+        "saveDC": 0,
+        "attack": 0,
+        "text": "Increase the duration to 10 minutes.",
+        "durationText": "10 minutes"
+      }
+    ],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Disbelieve against your Spell DC."
+      }
+    ],
+    "warps": [],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": false,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Shadow, Visual",
+    "description": "<p><strong>CANTRIP SHADOW UTILITY VISUAL</strong></p>\n<p><strong>Tradition</strong> arcane, ethereal</p>\n<p><strong>Cast</strong> 1 AP (somatic)</p>\n<p><strong>Range</strong> touch; <strong>Targets</strong> 1 reflective mundane surface no larger than 1 square foot</p>\n<p><strong>Duration</strong> 1 minute</p>\n<p>The selected surface appears dull and unreflective. Its physical properties remain unchanged, and it still reflects light normally; only the visible image is obscured by illusion. A creature examining it may disbelieve the effect normally. The spell cannot conceal light emitted by the object, suppress a magical mirror or prevent scrying.</p>\n<p>CASTER LEVEL MODIFICATIONS</p>\n<p><strong>CL 8+:</strong> Affect a surface up to 5 square feet.</p>\n<p><strong>CL 16+:</strong> Increase the duration to 10 minutes.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!GEJz42xPAKPjGz3Q"
+}

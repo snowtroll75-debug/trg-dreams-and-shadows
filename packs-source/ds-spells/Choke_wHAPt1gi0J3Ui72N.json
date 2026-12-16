@@ -1,0 +1,109 @@
+{
+  "_id": "wHAPt1gi0J3Ui72N",
+  "name": "Choke",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "ethereal",
+    "category": "save",
+    "level": 0,
+    "ppCost": 6,
+    "castAP": 2,
+    "range": "30 feet",
+    "area": "",
+    "targets": "1 creature",
+    "duration": "Sustained (1 minute)",
+    "defence": "Fortitude",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "saveLadder",
+        "target": "targets",
+        "ladder": {
+          "success": "1d6",
+          "partial": "2d6",
+          "failure": "3d6",
+          "fumble": "4d6"
+        },
+        "damageType": "subdual"
+      },
+      {
+        "kind": "note",
+        "text": "Unaffected — and the spell ends.",
+        "onSave": [
+          "critical",
+          "heroic"
+        ]
+      },
+      {
+        "kind": "note",
+        "text": "Q3: the damage and the lost air are applied, and the target begins to suffocate (core suffocation). While choked it cannot complete verbal components. Each Sustain repeats the save."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "affect an additional target.",
+        "mods": {
+          "extraTargets": 1
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "on a result of failure or less, the target gains the immobilized condition for 1 round.",
+        "mods": {
+          "unlocks": [
+            "dsChokeImmobilise"
+          ]
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": true,
+    "sustainType": "duration",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Invocation",
+    "description": "<p><strong>INVOCATION SAVE</strong></p>\n<p><strong>Tradition</strong> ethereal</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 30-feet; <strong>Targets</strong> 1 creature</p>\n<p><strong>Saving Throw</strong> Fortitude</p>\n<p><strong>Duration</strong> Sustained (1 minute)</p>\n<p>You create a spectral hand that reaches out to grasp the throat of a target that you can see within range. The target must make a saving throw:</p>\n<p><strong>Critical</strong> the target is unaffected and the spell ends.</p>\n<p><strong>Success</strong> the target takes 1d6 subdual damage and begins to suffocate.</p>\n<p><strong>Partial</strong> as success but the target loses an additional rounds worth of air and takes an additional 1d6 subdual damage.</p>\n<p><strong>Failure</strong> as partial but the target takes 3d6 subdual damage.</p>\n<p><strong>Fumble</strong> the target takes 4d6 subdual damage and loses 3 rounds worth of air.</p>\n<p>Each time that you sustain the spell, the target must make a new saving throw and will slowly suffocate.</p>\n<p>Be aware that a target who is being suffocated by this spell cannot complete verbal spell components.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> affect an additional target.</p>\n<p><strong>+4 PP:</strong> on a result of failure or less, the target gains the immobilized condition for 1 round.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!wHAPt1gi0J3Ui72N"
+}

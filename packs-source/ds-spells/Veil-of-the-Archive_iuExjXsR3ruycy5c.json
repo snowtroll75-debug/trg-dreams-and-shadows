@@ -1,0 +1,109 @@
+{
+  "_id": "iuExjXsR3ruycy5c",
+  "name": "Veil of the Archive",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, divinity, ethereal",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 6,
+    "castAP": 2,
+    "range": "touch",
+    "area": "",
+    "targets": "1 willing creature",
+    "duration": "1 hour",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "conditional",
+        "label": "Veil of the Archive",
+        "target": "targets",
+        "grants": [
+          {
+            "kind": "modifier",
+            "value": 4,
+            "type": "status",
+            "bonusType": "status",
+            "label": "Veil of the Archive",
+            "scope": "saves against effects that read, extract or compel disclosure of the protected subject",
+            "when": {
+              "checkTypes": [
+                "save"
+              ]
+            },
+            "auto": false
+          }
+        ]
+      },
+      {
+        "kind": "note",
+        "text": "If such an effect has no saving throw, the ward counteracts it when it first seeks the subject, then ends (the GM's)."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "Affect an additional willing target, selecting its protected subject separately.",
+        "mods": {
+          "extraTargets": 1
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "Increase the duration to 8 hours.",
+        "mods": {
+          "durationText": "8 hours"
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Mental, Warding",
+    "description": "<p><strong>MENTAL UTILITY WARDING</strong></p>\n<p><strong>Tradition</strong> arcane, divinity, ethereal</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> touch; Targets 1 willing creature</p>\n<p><strong>Duration</strong> 1 hour</p>\n<p>Choose one subject known to the target, such as a particular journey, person or meeting. The target gains a +4-status bonus to saves against effects that directly read, extract or compel disclosure of memories or thoughts concerning that subject. If the effect has no saving throw, the ward attempts to counteract it when it first seeks that subject, then ends. This spell does not affect ordinary questioning, Detect Deception or evidence obtained independently.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> Affect an additional willing target, selecting its protected subject separately.</p>\n<p><strong>+4 PP:</strong> Increase the duration to 8 hours.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!iuExjXsR3ruycy5c"
+}
