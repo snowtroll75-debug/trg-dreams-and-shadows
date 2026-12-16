@@ -423,10 +423,18 @@ const BUTTONS = {
     const caster = actorOf(await fromUuid(casterUuid));
     if (!caster) return warn("Counteract: the caster is gone.");
     const { rollCounteractCheck } = await import("/systems/trg-prime/module/combat/counteract-workflow.mjs");
-    const out = await rollCounteractCheck(caster, { targetLevel: 0, dc: null, circumstance: 0, dcFromLevel: true });
+    // "Using this spell's PP" (found live, 16 Dec): the core's dialog opens at the most PP you can cast, so the
+    // module fills in this spell's PP when it opens. The caster can still change it.
+    const fill = Hooks.once("renderDialogV2", (app, el) => {
+      const acting = (el instanceof HTMLElement ? el : el?.[0])?.querySelector?.("input[name=\"acting\"]");
+      if (acting) acting.value = String(pp);
+    });
+    let out;
+    try { out = await rollCounteractCheck(caster, { targetLevel: 0, dc: null, circumstance: 0, dcFromLevel: true }); }
+    finally { Hooks.off("renderDialogV2", fill); }
     const d = degreeOf(out?.outcome?.degree);
     if (!d) return null;
-    return card(caster, title, [p(`Counteract: <strong>${esc(d)}</strong> — ${esc(["critical", "success"].includes(d) ? result.split(";")[0] : "It proceeds normally.")}`), p(`<em>Counteract at this spell's PP (${pp}): enter it as your level/PP.</em>`)]);
+    return card(caster, title, [p(`Counteract: <strong>${esc(d)}</strong> — ${esc(["critical", "success"].includes(d) ? result.split(";")[0] : "It proceeds normally.")}`), p(`<em>Counteracted at this spell's PP (${pp}), as the roll's card shows.</em>`)]);
   }
 };
 

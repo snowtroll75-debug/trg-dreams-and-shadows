@@ -61,6 +61,7 @@ const MUTATIONS = [
   [W, "the Grove's entrants not Lucid", 'entry: "projected", lucid: true, source: "Grove Between Worlds"', 'entry: "projected", source: "Grove Between Worlds"'],
   [W, "any spell answered", '!spell?.getFlag?.(SYSTEM_ID, "block9b")) return;', ") return;"],
   [W, "Dream Armour on a physical entrant", '      if (!(await dreamFormed(t))) { lines.push(p(`${esc(t.name)} is not in a Dreamscape by Mental or Projected Entry: no effect.`)); continue; }\n      const s = D.stateOf(t);', "      const s = D.stateOf(t);"],
+  [W, "the counteract dialog keeps your most PP", "      if (acting) acting.value = String(pp);\n", ""],
   // G and S
   [G, "the yes-step not registered", "  for (const [name, run] of Object.entries(B9B_REACTION_STEPS)) api.registerReactionStep(name, run, moduleId);\n", ""],
   [S, "the settle hook unwired", 'Hooks.on("trgPrimeSpellSettled", (ctx) => { onSpellSettledB9b(ctx).catch(b9b("a dream spell\'s cast")); });\n', ""]
