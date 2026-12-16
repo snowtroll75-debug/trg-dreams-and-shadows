@@ -132,8 +132,7 @@ const SPECS = [
   S("Choke", {
     defence: "Fortitude",
     effects: [
-      { kind: "saveLadder", target: "targets", ladder: { success: "1d6", partial: "2d6", failure: "3d6", fumble: "4d6" }, damageType: "subdual" },
-      note("Unaffected — and the spell ends.", { onSave: ["critical", "heroic"] }),
+      { kind: "saveLadder", target: "targets", ladder: { critical: "", success: "1d6", partial: "2d6", failure: "3d6", fumble: "4d6" }, damageType: "subdual" },
       note("Q3: the damage and the lost air are applied, and the target begins to suffocate (core suffocation). While choked it cannot complete verbal components. Each Sustain repeats the save.")
     ],
     warpMods: [{ extraTargets: 1 }, { unlocks: ["dsChokeImmobilise"] }]
@@ -177,8 +176,7 @@ const SPECS = [
   S("Explode Head", {
     defence: "Will",
     effects: [
-      { kind: "saveLadder", target: "targets", ladder: { success: "5d6", partial: "7d6", failure: "10d6", fumble: "15d6" }, damageType: "mental", criticalOn: { failure: "minor", fumble: "serious" } },
-      note("Unaffected.", { onSave: ["critical", "heroic"] }),
+      { kind: "saveLadder", target: "targets", ladder: { critical: "", success: "5d6", partial: "7d6", failure: "10d6", fumble: "15d6" }, damageType: "mental", criticalOn: { failure: "minor", fumble: "serious" } },
       note("Q5: if the spell reduces the target to 0 HP and it is still alive, it makes a Fortitude save; on a Failure or worse it dies, and every other creature within 20 feet suffers a Minor Piercing Critical (applied).")
     ],
     notes: ["F5: the damage is the degree's own (a ladder, not a basic save). Whether the target has a head it would die without is the caster's and the GM's call."]
@@ -210,8 +208,7 @@ const SPECS = [
     effects: [
       bonus("speed", -5, ["partial"], { duration: "1 round", bonusType: "circumstance" }),
       bonus("speed", -10, ["failure", "fumble", "blunder"], { duration: "1 round", bonusType: "circumstance" }),
-      note("It cannot Step until the start of your next turn.", { onSave: ["failure", "fumble", "blunder"] }),
-      note("The spell ends.", { onSave: ["critical", "heroic", "success"] })
+      note("It cannot Step until the start of your next turn.", { onSave: ["failure", "fumble", "blunder"] })
     ],
     warpMods: [{ rangeOverride: "120 feet" }, { extraTargets: 1 }],
     notes: ["The first time each round you Sustain it, the target saves again and the new result applies (the card rolls it)."]
@@ -249,7 +246,6 @@ const SPECS = [
       bonus("allSpeeds", -10, ["partial"], { duration: "1 round", bonusType: "circumstance" }),
       cond("immobilised", ["failure", "fumble", "blunder"], { duration: "until the end of your next turn" }),
       cond("flatFooted", ["fumble", "blunder"], { duration: "until the end of your next turn" }),
-      note("The spell ends.", { onSave: ["critical", "heroic", "success"] }),
       note("At the end of each of its turns it makes a new Reflex save (the card rolls it); a Success or better ends the spell. Each Sustain extends a Failure's effects to the end of your next turn.", { onSave: ["failure", "fumble", "blunder"] })
     ],
     warpMods: [{ extraTargets: 1 }, { rangeOverride: "120 feet" }]

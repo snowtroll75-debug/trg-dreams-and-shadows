@@ -56,15 +56,6 @@
       },
       {
         "kind": "note",
-        "text": "The spell ends.",
-        "onSave": [
-          "critical",
-          "heroic",
-          "success"
-        ]
-      },
-      {
-        "kind": "note",
         "text": "At the end of each of its turns it makes a new Reflex save (the card rolls it); a Success or better ends the spell. Each Sustain extends a Failure's effects to the end of your next turn.",
         "onSave": [
           "failure",

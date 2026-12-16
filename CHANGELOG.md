@@ -5,6 +5,7 @@
 Needs TRG Prime 3.721.59. Notes: `docs/releases/0.12.0.md`; audit and rulings: `docs/blocks/BLOCK9_AUDIT.md`.
 
 - 40 of Chapter 8's Grimoire spells, the combat and general ones. The 31 Dream, Shadescape and Psychic Disturbance spells follow in Block 9b.
+- Live-test fixes: an empty Critical rung on Choke and Explode Head (a Critical no longer takes the Success rung); module effects are added to the cast's target list, so ending Choke ends the choking; records of ended casts are pruned.
 
 ## 0.11.1 — 16 December 2026: Chapter 5's existing feats
 

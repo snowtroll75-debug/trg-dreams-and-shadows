@@ -69,10 +69,37 @@ async function castEntryOf(caster, spellName) {
   const all = getActiveSpells(caster).filter((e) => e.name === spellName);
   return all[all.length - 1] ?? null;
 }
+/*
+ * PLACE AN EFFECT AND TELL THE CORE WHERE IT WENT (found live, 16 Dec).
+ * The core ends a spell by sweeping the creatures its own entry lists, and
+ * it lists only those its own rows touched. A Choke whose ladder is damage
+ * alone lists nobody, so ending the spell left the Choked effect (and the
+ * suffocation) behind. Every effect this module stamps with a castId is
+ * placed through here, which adds the creature to the entry's list.
+ */
+async function placeEffect(caster, target, data) {
+  await h().createEffectsOn(target, [data]);
+  const castId = data?.flags?.[SYSTEM_ID]?.castId;
+  if (!castId || !target?.uuid || target === caster) return;
+  const AS = await import("/systems/trg-prime/module/magic/active-spells.mjs");
+  const entries = AS.getActiveSpells(caster);
+  const entry = entries.find((e) => e.id === castId);
+  if (!entry || (entry.targets ?? []).includes(target.uuid)) return;
+  await AS.setActiveSpells(caster, entries.map((e) => e.id === castId ? { ...e, targets: [...(e.targets ?? []), target.uuid] } : e));
+}
 const records = (caster) => caster?.getFlag?.(MODULE_ID, B9) ?? {};
+/*
+ * A RECORD LIVES AS LONG AS ITS CAST (found live, 16 Dec). The core calls
+ * no hook when a spell ends, so records of ended casts are pruned here,
+ * each time a new one is saved, against the core's list of active casts.
+ */
 async function saveRecord(caster, castId, rec) {
   if (!castId) return;
-  await caster.setFlag(MODULE_ID, B9, { ...records(caster), [castId]: rec });
+  const { getActiveSpells } = await import("/systems/trg-prime/module/magic/active-spells.mjs");
+  const live = new Set(getActiveSpells(caster).map((e) => e.id));
+  const kept = Object.fromEntries(Object.entries(records(caster)).filter(([id]) => live.has(id)));
+  await caster.unsetFlag(MODULE_ID, B9);
+  await caster.setFlag(MODULE_ID, B9, { ...kept, [castId]: rec });
 }
 async function dropRecord(caster, castId) {
   const all = { ...records(caster) };
@@ -129,7 +156,7 @@ const SETTLED = {
       if (!span) continue;
       const clock = span === "startOfCasterTurn" ? untilStartOf(caster) : untilEndOfNext(caster);
       const tags = [];
-      await h().createEffectsOn(target, [effect("ds-dissonant", { name: "Dissonant Reflection: no reactions", img: "icons/svg/mystery-man.svg", description: "It cannot use reactions.", seconds: clock.seconds, sys: { ...clock.sys, noReactions: true }, castId: entry?.id ?? "" })]);
+      await placeEffect(caster, target, effect("ds-dissonant", { name: "Dissonant Reflection: no reactions", img: "icons/svg/mystery-man.svg", description: "It cannot use reactions.", seconds: clock.seconds, sys: { ...clock.sys, noReactions: true }, castId: entry?.id ?? "" }));
       if (unlocksOf(ctx).includes("dsDissonantDazed")) tags.push({ key: "dazed", label: "Dazed", value: 1 });
       if (tags.length) await h().applyConditionTagsTo(target, tags, { duration: span === "startOfCasterTurn" ? "1 round" : "until the end of your next turn" });
       await card(caster, "Dissonant Reflection", [p(`<strong>${esc(target.name)}</strong> cannot use reactions ${span === "startOfCasterTurn" ? "until the start of your next turn" : "until the end of your next turn"}${tags.length ? ", and is Dazed 1" : ""}.`)]);
@@ -195,11 +222,11 @@ const SETTLED = {
     const save = unlocksOf(ctx).includes("dsRefractedWill") ? "will" : "reflex";
     const targets = Array.from(globalThis.game?.user?.targets ?? []).map((t) => t.actor).filter(Boolean);
     for (const t of (targets.length ? targets : [caster])) {
-      await h().createEffectsOn(t, [effect("ds-refracted-moment", {
+      await placeEffect(caster, t, effect("ds-refracted-moment", {
         name: `Refracted Moment (${save === "will" ? "Will" : "Reflex"})`, img: "icons/svg/clockwork.svg",
         description: `Once: after a ${save === "will" ? "Will" : "Reflex"} save, reroll with your reaction and take the better result.`,
         seconds: 60, castId: entry?.id ?? "", extra: { save }
-      })]);
+      }));
     }
   },
   "Animated Assault": async (caster, spell, ctx) => {
@@ -245,7 +272,7 @@ async function chokeTarget(caster, target, degree, { castId = "", immobilise = f
   if (state && r.airLost) await target.setFlag(SYSTEM_ID, "drowning", { ...state, air: Math.max(0, Number(state.air ?? 0) - r.airLost) });
   if (r.airLost) lines.push(p(`It loses <strong>${r.airLost}</strong> round${r.airLost === 1 ? "" : "s"} of air.`));
   if (!Array.from(target.effects ?? []).some((e) => e.getFlag?.(MODULE_ID, SOURCE_FLAG) === "ds-choked" && e.getFlag?.(SYSTEM_ID, "castId") === castId)) {
-    await h().createEffectsOn(target, [effect("ds-choked", { name: "Choked", img: "icons/svg/silenced.svg", description: "Suffocating: it cannot complete verbal components.", sys: { castingRestriction: "verbal" }, castId, extra: { casterUuid: caster.uuid } })]);
+    await placeEffect(caster, target, effect("ds-choked", { name: "Choked", img: "icons/svg/silenced.svg", description: "Suffocating: it cannot complete verbal components.", sys: { castingRestriction: "verbal" }, castId, extra: { casterUuid: caster.uuid } }));
     lines.push(p("It begins to suffocate, and cannot complete verbal spell components while choked."));
   }
   if (chokeImmobilises(degree, immobilise)) {
@@ -311,7 +338,7 @@ async function snare(caster, target, degree, castId) {
     seconds: clock.seconds, castId, sys: { ...clock.sys }, extra: { speed: r.speed }
   });
   data.changes = [{ key: "system.combat.movement.land.circumstance", type: CHANGE_TYPE.CUSTOM, value: String(r.speed) }];
-  await h().createEffectsOn(target, [data]);
+  await placeEffect(caster, target, data);
   return card(caster, "Moonthread Snare", [p(`<strong>${esc(target.name)}</strong>: <strong>${r.speed} feet</strong> to its land Speed${r.noStep ? " and it cannot Step" : ""} until the start of your next turn (${esc(degreeOf(degree))}).`)]);
 }
 

@@ -26,20 +26,13 @@
         "kind": "saveLadder",
         "target": "targets",
         "ladder": {
+          "critical": "",
           "success": "1d6",
           "partial": "2d6",
           "failure": "3d6",
           "fumble": "4d6"
         },
         "damageType": "subdual"
-      },
-      {
-        "kind": "note",
-        "text": "Unaffected — and the spell ends.",
-        "onSave": [
-          "critical",
-          "heroic"
-        ]
       },
       {
         "kind": "note",

@@ -50,8 +50,9 @@ equal("C7 the reaction casts (F6)", [sys("Shadow Reprisal").castAP, sys("Catch t
 equal("C8 the basic saves and their damage", ["Agonising Anguish", "Animated Assault", "Resonant Fracture", "Shadow Reprisal"].map((n) => [sys(n).defence, sys(n).damage.formula, sys(n).damage.type]),
   [["Basic Will", "3d10", "mental"], ["Basic Reflex", "2d8", "bludgeoning"], ["Basic Will", "4d10", "mental"], ["Basic Reflex", "3d8", "slashing"]]);
 const row = (n, kind) => (sys(n).effects ?? []).filter((e) => e.kind === kind);
-equal("C9 Explode Head's ladder (F5), with the mental criticals on a Failure and a Fumble", row("Explode Head", "saveLadder")[0], { kind: "saveLadder", target: "targets", ladder: { success: "5d6", partial: "7d6", failure: "10d6", fumble: "15d6" }, damageType: "mental", criticalOn: { failure: "minor", fumble: "serious" } });
-equal("C10 Choke's ladder: subdual 1d6 / 2d6 / 3d6 / 4d6, nothing on a Critical (F4)", row("Choke", "saveLadder")[0]?.ladder, { success: "1d6", partial: "2d6", failure: "3d6", fumble: "4d6" });
+equal("C9 Explode Head's ladder (F5), with the mental criticals on a Failure and a Fumble", row("Explode Head", "saveLadder")[0], { kind: "saveLadder", target: "targets", ladder: { critical: "", success: "5d6", partial: "7d6", failure: "10d6", fumble: "15d6" }, damageType: "mental", criticalOn: { failure: "minor", fumble: "serious" } });
+// A Critical needs its own empty rung: without it the core walks down to the Success rung (found live, 16 Dec).
+equal("C10 Choke's ladder: subdual 1d6 / 2d6 / 3d6 / 4d6, nothing on a Critical (F4)", row("Choke", "saveLadder")[0]?.ladder, { critical: "", success: "1d6", partial: "2d6", failure: "3d6", fumble: "4d6" });
 equal("C11 the cantrips' Caster Level Modifications", ["Chalk of the Impossible", "Fading Mark", "Quieted Reflection", "Wayfarer's Notch"].map((n) => sys(n).casterLevelMods.map((m) => [m.threshold, m.durationText ?? ""])),
   [[[8, ""], [16, "1 hour"]], [[8, ""], [16, "1 hour"]], [[8, ""], [16, "10 minutes"]], [[8, "8 hours"], [16, "24 hours"]]]);
 const g = (n) => row(n, "conditional").flatMap((c) => c.grants);
@@ -117,6 +118,18 @@ const R = await imp("module/block9a.mjs");
   registerContent(api, "trg-dreams-and-shadows");
   const of = (n) => calls.filter((c) => c[0] === n);
   ok("G1 Refracted Moment's check reaction and the two reaction steps", of("registerCheckReaction").some((c) => c[1] === "ds-refracted-moment") && ["ds-shadow-reprisal", "ds-refracted-moment-ok"].every((k) => of("registerReactionStep").some((c) => c[1] === k)));
+}
+
+/* T — the core learns where the module's effects went (found live, 16 Dec) */
+{
+  const src = read("module/block9a-workflow.mjs");
+  ok("T1 every castId-stamped effect is placed through placeEffect, which adds the creature to the cast's entry", !/createEffectsOn\((?!target, \[data\]\))/.test(src.replace(/async function placeEffect[\s\S]*?\n}\n/, "")) && /setActiveSpells\(caster, entries\.map\(\(e\) => e\.id === castId \? \{ \.\.\.e, targets: \[\.\.\.\(e\.targets \?\? \[\]\), target\.uuid\] \}/.test(src));
+  ok("T2 Choke, Dissonant Reflection, Refracted Moment and Moonthread Snare go through it", ["ds-choked", "ds-dissonant", "ds-refracted-moment"].every((k) => src.includes(`placeEffect(caster, ${k === "ds-refracted-moment" ? "t" : "target"}, effect("${k}"`)) && src.includes("await placeEffect(caster, target, data);"));
+}
+
+{
+  const src = read("module/block9a-workflow.mjs");
+  ok("T3 a new record prunes the records of casts the core no longer lists", /const live = new Set\(getActiveSpells\(caster\)\.map\(\(e\) => e\.id\)\);\n  const kept = Object\.fromEntries\(Object\.entries\(records\(caster\)\)\.filter\(\(\[id\]\) => live\.has\(id\)\)\);/.test(src));
 }
 
 /* M — manifest and records */

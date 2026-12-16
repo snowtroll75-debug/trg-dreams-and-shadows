@@ -54,15 +54,6 @@
           "fumble",
           "blunder"
         ]
-      },
-      {
-        "kind": "note",
-        "text": "The spell ends.",
-        "onSave": [
-          "critical",
-          "heroic",
-          "success"
-        ]
       }
     ],
     "warps": [

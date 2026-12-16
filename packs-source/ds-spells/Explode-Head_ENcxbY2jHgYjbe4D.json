@@ -26,6 +26,7 @@
         "kind": "saveLadder",
         "target": "targets",
         "ladder": {
+          "critical": "",
           "success": "5d6",
           "partial": "7d6",
           "failure": "10d6",
@@ -36,14 +37,6 @@
           "failure": "minor",
           "fumble": "serious"
         }
-      },
-      {
-        "kind": "note",
-        "text": "Unaffected.",
-        "onSave": [
-          "critical",
-          "heroic"
-        ]
       },
       {
         "kind": "note",
