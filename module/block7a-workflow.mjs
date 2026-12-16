@@ -16,6 +16,7 @@ import {
   shareCap, DRAW_OUT, MEMORY_SLIP, CASEWORK_ROWS, MIND_PALACE, PSYCHOMETRY
 } from "./block7a.mjs";
 import { BOOK_B7A } from "./block7a-text.mjs";
+import { apCostOf } from "./block1-actions.mjs";
 
 export const MODULE_ID = "trg-dreams-and-shadows";
 const SYSTEM_ID = "trg-prime";
@@ -132,7 +133,7 @@ async function rollSkill(actor, key, label, dc, extra = []) {
 
 const T = BOOK_B7A;
 const granted = (key, name, skills, apCost, against, requiresFeat, traits) => ({
-  key, name, skills, apCost, against, requiresFeat, traits, checkType: "skill", proficiency: "", minRank: 0, outcomesApplied: true
+  key, name, skills, apCost: apCostOf(apCost), against, requiresFeat, traits, checkType: "skill", proficiency: "", minRank: 0, outcomesApplied: true
 });
 /** Check the Tail, Turn the Watch, Bridge Tongue, and Rapid Appraisal's 3 AP Check the Tail. */
 export const ACTIONS_B7A = Object.freeze([

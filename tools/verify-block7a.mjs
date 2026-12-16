@@ -159,7 +159,7 @@ ok("W8 Share the Burden: a reaction (Focus), within 30 feet, never passed on aga
     [{ label: "Knife Fighter", attack: 1, attackType: "class", precision: 2 }, null, null]);
   equal("W10 Entity Possessed's free archetype pick", [M.entityPossessedPicks({ items: [{ name: "Entity Possessed" }] }), M.entityPossessedPicks({ items: [] })], [{ label: "Entity Possessed (a free archetype)", archetype: 1 }, null]);
   equal("W11 the four actions: keys, skills, cost, the feat each needs", M.ACTIONS_B7A.map((a) => [a.key, a.skills.join("/"), a.apCost, a.requiresFeat]),
-    [["dsCheckTheTail", "perception/senseMotive", "1 minute", "Check the Tail"], ["dsCheckTheTailQuick", "perception/senseMotive", "3", "Rapid Appraisal"], ["dsTurnTheWatch", "deception", "2 AP", "Turn the Watch"], ["dsBridgeTongue", "linguistics", "1 AP", "Bridge Tongue"]]);
+    [["dsCheckTheTail", "perception/senseMotive", "1 minute", "Check the Tail"], ["dsCheckTheTailQuick", "perception/senseMotive", "3", "Rapid Appraisal"], ["dsTurnTheWatch", "deception", "2", "Turn the Watch"], ["dsBridgeTongue", "linguistics", "1", "Bridge Tongue"]]); // re-scoped at 0.11.0: "N AP" is "N" to the core
   ok("W11b their result rows are the book's", M.ACTIONS_B7A.every((a) => ["critical", "success", "partial", "failure", "fumble"].every((d) => a.outcomes[d] && JSON.parse(read("tools/content/book-text-block7.json")).entries[{ dsBridgeTongue: "Bridge Tongue", dsTurnTheWatch: "Turn The Watch" }[a.key] ?? "Check The Tail"].lines.some((l) => l.endsWith(a.outcomes[d])))));
   ok("W12 the Detached Shadow is not a creature: damage does nothing", (await M.SHADOW_ROUTE.damage()).case === "detached-shadow");
   {

@@ -288,8 +288,9 @@ async function refinedToxin({ actorUuid }) {
   if (level === null) return warn(`Refined Toxin: ${item.name} is Level ${from}; it cannot rise above your Level (${levelOf(a)}).`);
   // Graham's Q3: the core does not record who made a poison, so you confirm it.
   if (!await confirm("Refined Toxin", `<p>Did you personally prepare this dose of <strong>${esc(item.name)}</strong>?</p>`)) return false;
-  const made = await oneDose(a, item, { name: `${item.name} (refined)`, "system.itemLevel": level, [`flags.${MODULE_ID}.refinedFrom`]: { name: item.name, level: from } });
-  return card(a, "Refined Toxin", [p(`One dose of <strong>${esc(item.name)}</strong>${made && made.id !== item.id ? " (now its own item)" : ""} is treated as Level <strong>${level}</strong> for its saving throw until your next daily preparation. Its damage, conditions, incubation, duration and stages do not change.`)]);
+  const original = item.name;
+  const made = await oneDose(a, item, { name: `${original} (refined)`, "system.itemLevel": level, [`flags.${MODULE_ID}.refinedFrom`]: { name: original, level: from } });
+  return card(a, "Refined Toxin", [p(`One dose of <strong>${esc(original)}</strong>${made && made.id !== item.id ? " (now its own item)" : ""} is treated as Level <strong>${level}</strong> for its saving throw until your next daily preparation. Its damage, conditions, incubation, duration and stages do not change.`)]);
 }
 
 /* ================================================================== */

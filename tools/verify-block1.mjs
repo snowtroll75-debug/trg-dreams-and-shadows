@@ -154,7 +154,8 @@ ok("F2 Chapter 4: every one is a Trained action (the core's 1-rank gate)", ACTIO
 for (const a of ACTIONS) {
   const k = Object.keys(book.actions).find((x) => book.actions[x].name === a.name);
   for (const d of ["critical", "success", "partial", "failure", "fumble"]) equal(`F3 ${a.name} ${d}: the book's row`, a.outcomes[d], bookPlain(book.actions[k].outcomes[d]));
-  equal(`F4 ${a.name}: the book's cost`, a.apCost, bookPlain(book.actions[k].meta.find((m) => m.startsWith("**Action**")).replace("**Action**", "")));
+  // RE-SCOPED AT 0.11.0: the book's "N AP" reaches the core as "N", the only form its AP parser charges (Block 8 live test).
+  equal(`F4 ${a.name}: the book's cost`, a.apCost, bookPlain(book.actions[k].meta.find((m) => m.startsWith("**Action**")).replace("**Action**", "")).replace(/^(\d+) AP$/, "$1"));
 }
 equal("F5 the granted actions are gated by their feature", GRANTED_ACTIONS.map((a) => a.requiresFeat), ["Jury-Rig", "Dead Drop"]);
 equal("F6 Dream Lore may stand in for Occultism (Interpret Dream, Find the Seam)", ACTIONS.filter((a) => a.specialistSkills).map((a) => a.key), ["dsInterpretDream", "dsFindTheSeam"]);

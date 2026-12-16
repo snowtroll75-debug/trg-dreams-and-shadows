@@ -69,6 +69,7 @@ const MUTATIONS = [
   [C, "Universal Speaker unlimited", '    { usesPerDay: "1" }),', "),"],
   // Block 1, registration and the entry script
   [B1, "Plant Object without its rule", "    guardedAutoFail: true, guardedAutoFailCite: PLANT_GUARDED_CITE })", "    guardedAutoFailCite: PLANT_GUARDED_CITE })"],
+  [B1, "\"2 AP\" charged as nothing again", "  return m ? m[1] : printed;", "  return printed;"],
   [G, "Persuasive Linguist not registered", "  for (const [name, entries] of Object.entries(SKILL_SUBSTITUTIONS_B8)) api.registerSkillSubstitution(name, entries.map((e) => ({ ...e })), moduleId);\n", ""],
   [G, "the rider not registered", '  api.registerStrikeRider?.("ds-block8", (ctx) => strikeRiderB8(ctx), moduleId);\n', ""],
   [S, "the old core accepted", "export const REQUIRED_SYSTEM = \"3.721.59\";", "export const REQUIRED_SYSTEM = \"3.721.58\";"],

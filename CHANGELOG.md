@@ -6,6 +6,7 @@ Needs TRG Prime 3.721.59. Notes: `docs/releases/0.11.0.md`; audit and rulings: `
 
 - Chapter 5's remaining 16 general feats. All 26 of the chapter's general feats are now in the compendium.
 - **Plant Object** now fails automatically against a creature in combat or on guard, as its text and Pick Pocket say (Graham's Q1). Under Their Nose turns that into DC +5.
+- **Found in the live test:** four actions printed as "N AP" (Mingle, Plant Object, Turn the Watch, Bridge Tongue) were charged no AP, because the core reads only a bare number. They now reach the core as "2" and "1". Refined Toxin's card named the dose by its new name. Both fixed (verify-block8 G3b; mutate-block8 57/57).
 
 ## 0.10.0 — 15 December 2026: Block 7c
 

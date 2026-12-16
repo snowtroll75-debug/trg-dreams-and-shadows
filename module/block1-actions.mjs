@@ -68,6 +68,16 @@ export const CAMPSITE_LADDER = Object.freeze({
   hint: "Choose before you roll: Shelter (weather and exposure) or Security (noticing what approaches)."
 });
 
+/**
+ * "1 AP" as the book prints it is "1" to the core: its AP parser reads a bare number, and "2 AP" was charged
+ * nothing (found in the Block 8 live test, 16 Dec 2026: Mingle, Plant Object, Turn the Watch, Bridge Tongue).
+ * Times ("10 minutes") are left as they are.
+ */
+export const apCostOf = (printed) => {
+  const m = /^\s*(\d+)\s*AP\s*$/i.exec(String(printed ?? ""));
+  return m ? m[1] : printed;
+};
+
 const base = (key, o) => ({
   key,
   checkType: "skill",
@@ -76,7 +86,7 @@ const base = (key, o) => ({
   // gated nothing (found in the Block 4 live test, 13 Dec 2026).
   proficiency: "trained",
   traits: traitsOf(key),
-  apCost: meta(key, "Action"),
+  apCost: apCostOf(meta(key, "Action")),
   requirements: ["Trained: at least 1 rank (Chapter 4).", meta(key, "Requirement")].filter(Boolean).join(" "),
   description: text(key),
   outcomes: bookOutcomes(key),

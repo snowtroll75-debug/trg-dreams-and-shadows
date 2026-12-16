@@ -148,6 +148,8 @@ const W = await imp("module/block8-workflow.mjs");
   const of = (n) => calls.filter((c) => c[0] === n);
   ok("G1 the strike rider and the Use buttons", of("registerStrikeRider").some((c) => c[1] === "ds-block8") && Object.keys(W.B8_AUTOMATIONS).every((k) => of("registerFeatAutomation").some((c) => c[1] === k)));
   equal("G2 Persuasive Linguist: Linguistics for Make an Impression and Request", of("registerSkillSubstitution").filter((c) => c[1] === "Persuasive Linguist").map((c) => c[2]), [[{ action: "makeAnImpression", skill: "linguistics" }, { action: "request", skill: "linguistics" }]]);
+  const costs = of("registerSkillActions").flatMap((c) => c[1]).filter((a) => /AP/i.test(String(a.apCost)));
+  equal("G3b no action reaches the core as \"N AP\", which it charges as nothing (found live, 16 Dec 2026)", costs.map((a) => a.key), []);
   const plant = of("registerSkillActions").flatMap((c) => c[1]).find((a) => a.key === "dsPlantObject");
   ok("G3 Plant Object reaches the core with its rule", plant?.guardedAutoFail === true && /Plant Object/.test(plant?.guardedAutoFailCite ?? ""));
   const CR = (...p) => fs.readFileSync(path.join(CORE, ...p), "utf8");
