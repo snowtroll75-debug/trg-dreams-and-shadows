@@ -1,0 +1,97 @@
+{
+  "_id": "dMyPSs3L5xUKhydu",
+  "name": "Rook's Debt",
+  "img": "icons/svg/sword.svg",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "weight": 2,
+    "price": 1450,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Agile, Corveth, Exotic, Finesse, Potency I, Thrown 20 ft, Trip",
+    "description": "<p>Usage held weapon; Weight 2 lbs.</p>\n<p>Activate Contemplative (0 AP); Trigger you successfully make a thrown Strike with the weapon; Frequency 1/minute.</p>\n<p><em>A copper coin bearing an unknown ruler's face has been set into the haft of this Roosthook. Corveth stories insist that the coin was once paid to a ferryman who carried travellers between the waking world and its shadow.</em></p>\n<p>Statistics: Roosthook; AB +1; Damage 1d6+1 P; Size S; FDC 8; Group Pick. Traits Agile, Corveth, Exotic, Finesse, Potency I, Thrown 20 ft, Trip..</p>\n<p>When you successfully Strike a creature with a thrown attack using the hook, you may designate that creature until the beginning of your next turn. If it voluntarily moves during this time, you gain a +2-circumstance bonus to your first Perception check to locate it before the end of your next turn, provided you could normally perceive it. The rune does not reveal invisible or otherwise imperceptible creatures.</p>\n<p>On the sheet: a Roosthook with Potency I. After a thrown hit, its Use (0 AP, 1/minute) designates the targeted creature and offers +2 circumstance on your first Perception check to locate it.</p>",
+    "attackBonus": 0,
+    "damage": "1d6",
+    "damageType": "piercing",
+    "baseDamage": 0,
+    "hands": 1,
+    "range": "",
+    "armourRending": 0,
+    "proficiency": "",
+    "fumbleDC": 8,
+    "attackMode": "melee",
+    "rangeIncrement": 0,
+    "group": "Pick",
+    "category": "Exotic",
+    "size": "small",
+    "itemLevel": 6,
+    "source": "Dreams & Shadows",
+    "quality": "standard",
+    "runes": "Potency I",
+    "superiorTraits": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "specificItem": {
+        "runes": [
+          {
+            "key": "potency",
+            "label": "Potency",
+            "tier": 1,
+            "printed": "Potency I"
+          }
+        ],
+        "runeText": "Potency I",
+        "traits": [
+          "Agile",
+          "Corveth",
+          "Exotic",
+          "Finesse",
+          "Potency I",
+          "Thrown 20 ft",
+          "Trip"
+        ],
+        "quality": "standard",
+        "material": "",
+        "printedItemBonus": 1
+      },
+      "wondrous": {
+        "base": "",
+        "tier": "",
+        "slotInferred": false,
+        "activate": "Contemplative (0 AP); Trigger you successfully make a thrown Strike with the weapon; Frequency 1/minute",
+        "frequency": "",
+        "noInvestment": false,
+        "abilities": [
+          {
+            "kind": "use",
+            "automation": "dsB11:rooksDebt",
+            "activation": "Contemplative (0 AP)",
+            "frequency": "1/minute",
+            "label": "Rook's Debt"
+          }
+        ]
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.64",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!dMyPSs3L5xUKhydu"
+}

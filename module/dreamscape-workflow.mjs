@@ -26,6 +26,8 @@ import {
 } from "./dreamscape.mjs";
 import { BOOK_B2A } from "./block2a-text.mjs";
 import { dreamSpellModifiers, dreamSpellBonus, rerollFor, eclipseOf, atLeastSuccess, failed, CITADEL_DC } from "./block9b.mjs";
+// BLOCK 11 (0.15.0): Chapter 9's items that the Dreamscape's own rolls read.
+import { projectionModifiersB11, backlashDamageB11, petalOfferB11, archivistResistB11 } from "./block11-workflow.mjs";
 
 const SYSTEM_ID = "trg-prime";
 const SOCKET = `module.${MODULE_ID}`;
@@ -306,14 +308,27 @@ async function nightmareBacklash(actor, profile, lines) {
   // BLOCK 9b: Roots of Remembrance, "to any Nightmare Backlash saving throw arising from that defeat".
   modifiers.push(...spellMods(actor, "backlash"));
   const save = await helpers().rollCheck({ actor, type: "save", subject: "will", label: "Nightmare Backlash — Will Save", dc, modifiers });
-  const degree = bookDegree(save?.outcome?.degree);
+  let degree = bookDegree(save?.outcome?.degree);
+  // BLOCK 11: the Petal of the Waking Star — a failed save rerolled, the better of the two standing.
+  if (failed(degree)) {
+    const petal = await petalOfferB11(actor);
+    if (petal) {
+      const again = await helpers().rollCheck({ actor, type: "save", subject: "will", label: `Nightmare Backlash — Will Save (${petal.label})`, dc, modifiers });
+      const was = degree;
+      degree = bookDegree(petal.better(degree, bookDegree(again?.outcome?.degree)));
+      lines.push(p(`<strong>${esc(petal.label)}:</strong> rerolled; the better result stands (${esc(was)} → ${esc(degree)}). The petal is spent.`));
+    }
+  }
   const plan = backlashPlan(degree, profile.level);
   lines.push(p(`<strong>Nightmare Backlash</strong> (Will DC ${dc}): ${esc(BOOK_B2A.ladders.nightmareBacklash.outcomes[degree] ?? degree)}`));
   if (!plan) return;
   if (plan.formula) {
     const roll = await new Roll(plan.formula).evaluate();
-    await helpers().applyTypedDamage(actor, { amount: roll.total, type: "mental", dr: null, naturalArmourDr: null, sourceName: `${profile.name} (Nightmare Backlash)` });
-    lines.push(p(`${roll.total} mental damage (${esc(plan.formula)}), genuine damage to the waking creature. No Critical Injury.`));
+    // BLOCK 11: the Bracelet of the Waking Pulse (−2d6, 1/day) and the Potion of the Second Breath (−10, once).
+    const reduced = await backlashDamageB11(actor, roll.total);
+    lines.push(...reduced.lines);
+    if (reduced.amount > 0) await helpers().applyTypedDamage(actor, { amount: reduced.amount, type: "mental", dr: null, naturalArmourDr: null, sourceName: `${profile.name} (Nightmare Backlash)` });
+    lines.push(p(`${reduced.amount} mental damage (${esc(plan.formula)}${reduced.amount !== roll.total ? `, ${roll.total} rolled` : ""}), genuine damage to the waking creature. No Critical Injury.`));
   }
   const tags = [];
   if (plan.frightened) tags.push({ key: "frightened", label: "Frightened", value: plan.frightened });
@@ -380,9 +395,12 @@ export const DREAM_ROUTE = {
 };
 
 /** Q7: "consumables, charged items, limited-use activations … cannot be used". */
-export function dreamItemRefusal(actor) {
+export function dreamItemRefusal(actor, item = null) {
   const s = stateOf(actor);
   if (!s || s.entry === "physical") return "";
+  // BLOCK 11 (0.15.0): "An entry that explicitly permits an activation through Reflected Gear is an exception;
+  // using it expends the actual item or its real use" (Chapter 9) — the Crown, the Bead, the Thread, the Archivist's Last Word.
+  if (item?.flags?.[MODULE_ID]?.reflectedGear === true) return "";
   return "a dream form's Reflected Gear does not duplicate consumables, charged items or limited-use activations (Chapter 7)";
 }
 
@@ -404,7 +422,10 @@ export async function onDamageApplied({ actor, amount, tokenUuid, routed }) {
   if (state.entry !== "projected") return;
   const profile = profileFor(actor);
   const dc = Number(state.projectionDC ?? dreamscapeDC(profile));
-  const save = await helpers().rollCheck({ actor, type: "save", subject: "will", label: "Projection — Will Save (the body is struck)", dc });
+  // BLOCK 11: Anchorstitch's +2 resistance, from the armour the body wears.
+  const anchor = await projectionModifiersB11(actor);
+  const projectionMods = anchor.length ? [...(actor.system?.combat?.saves?.will?.checkModifiers ?? [{ label: "Will save", value: Number(actor.system?.combat?.saves?.will?.total ?? 0), type: "untyped" }]), ...anchor] : undefined;
+  const save = await helpers().rollCheck({ actor, type: "save", subject: "will", label: "Projection — Will Save (the body is struck)", dc, ...(projectionMods ? { modifiers: projectionMods } : {}) });
   const degree = bookDegree(save?.outcome?.degree);
   if (projectionHolds(degree)) await card(actor, "Projection held", [p(`The body is struck; the projection is maintained (Will DC ${dc}).`)]);
   else await leaveDreamscape(actor, { reason: `The body is struck and the projection ends (Will DC ${dc}, ${degree}).` });
@@ -566,18 +587,21 @@ function skillModifiers(actor, key) {
 
 async function shapeTheDream(actor, state, profile, opts = {}) {
   const authority = holdsAuthority(profile, actor);
+  // BLOCK 11: the Crown of the Unwritten Law — one Fundamental alteration of a Dream Law without Authority
+  // (no Authority bonus unless held; at most 1 minute even on a Critical).
+  const fundamental = authority || opts.fundamentalLaw === true;
   // BLOCK 9b: Eclipse of Authority takes Authority's +2 away (Authority itself stays).
   const eclipse = eclipseOf(actor.effects);
   const authorityBonus = authority && !eclipse.noAuthorityBonus;
   // BLOCK 9b: Dream Forge allows only the scales it names (Practical, or Major with its warp).
   const allowed = Array.isArray(opts.scales) ? opts.scales : Object.keys(SCALES);
   const first = allowed.find((k) => SCALES[k]) ?? "subtle";
-  const options = Object.entries(SCALES).filter(([k]) => allowed.includes(k)).map(([k, s]) => `<label style="display:block"><input type="radio" name="scale" value="${k}" ${k === first ? "checked" : ""} ${s.authorityOnly && !authority ? "disabled" : ""}> <strong>${s.label} (+${s.modifier})</strong>${s.authorityOnly && !authority ? " — Dream Authority only" : ""}</label>`).join("");
+  const options = Object.entries(SCALES).filter(([k]) => allowed.includes(k)).map(([k, s]) => `<label style="display:block"><input type="radio" name="scale" value="${k}" ${k === first ? "checked" : ""} ${s.authorityOnly && !fundamental ? "disabled" : ""}> <strong>${s.label} (+${s.modifier})</strong>${s.authorityOnly && !fundamental ? " — Dream Authority only" : s.authorityOnly && !authority ? " — a Dream Law only (the Crown)" : ""}</label>`).join("");
   const title = opts.label ? `Shape the Dream (${opts.label})` : "Shape the Dream";
   const form = await ask(title, `<p>Dreamscape DC ${dreamscapeDC(profile)}, ${esc(profile.stability)} (${STABILITY[profile.stability] >= 0 ? "+" : ""}${STABILITY[profile.stability]}).${authorityBonus ? " You hold <strong>Dream Authority</strong> (+2 circumstance)." : authority ? " You hold Dream Authority, but <strong>Eclipse of Authority</strong> denies its +2." : ""}${opts.bonus ? ` <strong>${esc(opts.label)}:</strong> +${opts.bonus} status.` : ""}</p>${options}
     <label style="display:block;margin-top:6px">The change you describe<input type="text" name="change" style="width:100%"></label>`, actor, opts.apCost ?? "2");
   if (!form) return;
-  const why = shapeRefusal(profile, form.scale, { authority, lucid: state.lucid });
+  const why = shapeRefusal(profile, form.scale, { authority: fundamental, lucid: state.lucid });
   if (why) { ui.notifications.warn(`Shape the Dream: ${why}.`); return; }
 
   // RESIST SHAPING, before the roll: every other creature here with Authority.
@@ -585,15 +609,19 @@ async function shapeTheDream(actor, state, profile, opts = {}) {
   const resistLines = [];
   const resisters = [];
   for (const other of dreamersIn(state.sceneId)) {
-    if (other === actor || !holdsAuthority(profile, other) || !stateOf(other)?.lucid) continue;
+    if (other === actor || !stateOf(other)?.lucid) continue;
+    // BLOCK 11: The Archivist's Last Word — Resist Shaping a Fundamental alteration without Authority (Reaction, 1/hour).
+    const archivist = !holdsAuthority(profile, other) && SCALES[form.scale]?.authorityOnly ? await archivistResistB11(other) : null;
+    if (!holdsAuthority(profile, other) && !archivist) continue;
     // BLOCK 9b: Eclipse of Authority (Failure or worse): no Resist Shaping until the caster's next turn.
     if (eclipseOf(other.effects).noResist) continue;
     const out = await helpers().askReactor(other, {
-      title: "Resist Shaping",
-      content: `<p>${esc(actor.name)} attempts to Shape the Dream (${esc(SCALES[form.scale].label)}${form.change ? `: ${esc(form.change)}` : ""}). Spend your Reaction to Resist Shaping? Their DC becomes the higher of the modified Dreamscape DC or your Mental Focus DC.</p>`,
+      title: archivist ? "Resist Shaping (The Archivist's Last Word)" : "Resist Shaping",
+      content: `<p>${esc(actor.name)} attempts to Shape the Dream (${esc(SCALES[form.scale].label)}${form.change ? `: ${esc(form.change)}` : ""}). Spend your Reaction to Resist Shaping? Their DC becomes the higher of the modified Dreamscape DC or your Mental Focus DC.${archivist ? " <strong>The Archivist's Last Word</strong> lets you resist without Dream Authority (1/hour); it gives no Authority for any other purpose." : ""}</p>`,
       step: "ds-resist-shaping", data: { actorUuid: other.uuid }
     });
     if (out?.answer && out.answer !== "no" && out.result !== false) {
+      if (archivist) await archivist.spend();
       // BLOCK 9b, Q10: Citadel of the Mind raises this resister's DC by 4.
       const citadel = dreamSpellBonus(other.effects, "resistShaping");
       const dc = skillDC(other.system?.skills?.mentalFocus?.total) + (citadel ? citadel.value : 0);

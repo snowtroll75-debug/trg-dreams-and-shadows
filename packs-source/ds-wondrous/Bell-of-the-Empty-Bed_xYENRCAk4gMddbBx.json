@@ -1,0 +1,62 @@
+{
+  "_id": "xYENRCAk4gMddbBx",
+  "name": "Bell of the Empty Bed",
+  "img": "icons/svg/item-bag.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0.5,
+    "price": 3000,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Dream, Invested, Warding",
+    "description": "<p>Usage held in 1 hand; Weight ½ lb.</p>\n<p>Activate Engage (1 AP); Frequency 1/hour.</p>\n<p><em>This tiny bell makes no sound to waking ears. A sleeping creature hears it as a familiar voice calling from the next room.</em></p>\n<p>Choose one willing creature within 30 feet whose physical body is asleep or maintaining Projected Entry. The creature hears the bell within its current Dreamscape if it has one; if Lucid, it may immediately attempt Wake Yourself using its Reaction. All Binding and Trapped Mind restrictions apply. A naturally sleeping creature not in a Dreamscape may simply wake. The item does not reveal the creature's dream contents or provide communication beyond the signal.</p>\n<p>On the sheet: its Use (Engage 1 AP, 1/hour) posts the signal; the sleeper's Wake Yourself is theirs.</p>",
+    "slot": "",
+    "uses": 0,
+    "itemSize": "medium",
+    "itemLevel": 7,
+    "heldHands": 1,
+    "formulae": "",
+    "spellbookContainer": false,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "wondrous": {
+        "base": "",
+        "tier": "",
+        "slotInferred": false,
+        "activate": "Engage (1 AP); Frequency 1/hour",
+        "frequency": "",
+        "abilities": [
+          {
+            "kind": "use",
+            "automation": "dsB11:bellOfTheEmptyBed",
+            "activation": "Engage (1 AP)",
+            "frequency": "1/hour",
+            "label": "Ring the Bell"
+          }
+        ]
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.64",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!xYENRCAk4gMddbBx"
+}

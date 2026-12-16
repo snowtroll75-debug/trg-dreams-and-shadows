@@ -1,0 +1,63 @@
+{
+  "_id": "dGy5CSGadqAE5pmf",
+  "name": "Lantern of the Far Threshold",
+  "img": "icons/svg/item-bag.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 3,
+    "price": 6000,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Insight, Invested, Scrying",
+    "description": "<p>Usage held in 1 hand; Weight 3 lbs.</p>\n<p>Activate Command (2 AP); Frequency 1/day.</p>\n<p><em>A hinged shutter encloses a colourless flame which casts the shape of a narrow window rather than a pool of light.</em></p>\n<p>The lantern produces the effect of Lantern Across the Seam (Chapter 8, PP 8) against one identified Thin or Open Shadescape Boundary within 30 feet. Use the item's level for any item-based check or DC. You may Sustain the effect for up to 1 minute under the normal Sustain rules. The lantern occupies one hand while the effect lasts.</p>\n<p>On the sheet: its Use (Command 2 AP, 1/day) casts Lantern Across the Seam as an innate spell at the item's level.</p>",
+    "slot": "",
+    "uses": 0,
+    "itemSize": "medium",
+    "itemLevel": 9,
+    "heldHands": 1,
+    "formulae": "",
+    "spellbookContainer": false,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "wondrous": {
+        "base": "",
+        "tier": "",
+        "slotInferred": false,
+        "activate": "Command (2 AP); Frequency 1/day",
+        "frequency": "",
+        "abilities": [
+          {
+            "kind": "spell",
+            "spell": "Lantern Across the Seam",
+            "frequency": "daily",
+            "label": "Lantern of the Far Threshold",
+            "castAP": 2,
+            "note": "Command (2 AP), 1/day; the item's level sets any item-based check or DC; Sustain up to 1 minute"
+          }
+        ]
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.64",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!dGy5CSGadqAE5pmf"
+}

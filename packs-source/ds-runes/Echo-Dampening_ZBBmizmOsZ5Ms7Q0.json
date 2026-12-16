@@ -1,0 +1,54 @@
+{
+  "_id": "ZBBmizmOsZ5Ms7Q0",
+  "name": "Echo Dampening",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 4200,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Invested, Mental, Warding",
+    "description": "<p>Usage inscribed onto armour.</p>\n<p>Activate Contemplative (1 AP); Frequency 1/hour.</p>\n<p><em>The rune resembles an ear surrounded by concentric waves, each smaller than the last. A faint hum accompanies its activation.</em></p>\n<p>For 1 minute you ignore up to 2 points of circumstance penalties to Mental and Concentrate actions imposed by a Psychic Disturbance. You remain subject to all other effects of the disturbance. This does not remove Mental conditions or allow an action you are otherwise prohibited from taking.</p>\n<p>On the sheet: Its Activate button (1 AP, 1/hour) runs for 1 minute: a Psychic Disturbance's circumstance penalty to your Mental and Concentrate actions is reduced by up to 2.</p>",
+    "slot": "",
+    "uses": 0,
+    "itemSize": "medium",
+    "itemLevel": 8,
+    "heldHands": 0,
+    "formulae": "",
+    "spellbookContainer": false,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "rune": {
+        "key": "dsEchoDampening",
+        "tier": 1,
+        "on": [
+          "armour"
+        ],
+        "automation": "action"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.64",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!ZBBmizmOsZ5Ms7Q0"
+}

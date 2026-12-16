@@ -1,0 +1,62 @@
+{
+  "_id": "7W6j5gjbCCAkell5",
+  "name": "Orrery of the Fractured Worlds",
+  "img": "icons/svg/item-bag.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 8,
+    "price": 300000,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Insight, Invested, Scrying, Translocation",
+    "description": "<p>Usage held in 2 hands or placed; Weight 8 lbs.</p>\n<p>Activate Contemplative (1 minute); Frequency 1/day.</p>\n<p><em>A miniature black sun hangs within a cage of brass rings. Several rings rotate around points where no celestial body is visible. Threshold scholars believe that no two examples depict precisely the same set of worlds.</em></p>\n<p>Place the orrery within 30 feet of an identified Shadescape Boundary and activate it. For 10 minutes you can observe the corresponding location on the opposite side through the orrery, to a distance of 60 feet from the counterpart. You can see and hear as though standing there; use your own senses, and apply normal light, concealment and cover. This works on Latent, Thin, Open and Breached Boundaries, but does not permit observation if the boundary has no corresponding location or an effect explicitly prevents cross-planar scrying. Once during the duration, you may attempt Find the Seam using the orrery's information as part of the normal action and gain a +4-status bonus. No passage or line of effect is established. Moving the orrery or leaving its immediate vicinity ends the effect.</p>\n<p>On the sheet: its Use (Contemplative 1 minute, 1/day) marks the 10 minutes and offers +4 status on one Find the Seam.</p>",
+    "slot": "",
+    "uses": 0,
+    "itemSize": "medium",
+    "itemLevel": 19,
+    "heldHands": 2,
+    "formulae": "",
+    "spellbookContainer": false,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "wondrous": {
+        "base": "",
+        "tier": "",
+        "slotInferred": false,
+        "activate": "Contemplative (1 minute); Frequency 1/day",
+        "frequency": "",
+        "abilities": [
+          {
+            "kind": "use",
+            "automation": "dsB11:orreryOfTheFracturedWorlds",
+            "activation": "Contemplative (1 minute)",
+            "frequency": "1/day",
+            "label": "Observe Across the Boundary"
+          }
+        ]
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.64",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!7W6j5gjbCCAkell5"
+}

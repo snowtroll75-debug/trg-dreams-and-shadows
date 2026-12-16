@@ -1,0 +1,86 @@
+{
+  "_id": "1a9XY4bMmm2UtDry",
+  "name": "Dust of the Second Shadow",
+  "img": "icons/svg/item-bag.svg",
+  "type": "consumable",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 150,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Consumable, Insight, Shadow",
+    "description": "<p>Usage held in 1 hand.</p>\n<p>Activate Engage (2 AP).</p>\n<p><em>Fine silver dust traces the edges of any supernatural shadow it encounters.</em></p>\n<p>Scatter the dust over a single 5-foot space within reach. For 1 minute, if that space contains an active Shadescape Boundary that produces visible shadow distortions, the dust highlights the already-present distortions. If you begin Find the Seam immediately after scattering the dust, the check takes 1 minute instead of 10 minutes and gains a +2-status bonus. It does not open or close a boundary or reveal its destination.</p>",
+    "uses": {
+      "value": 1,
+      "max": 1
+    },
+    "activation": "Engage (2 AP)",
+    "itemLevel": 4,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "consumable": {
+        "kind": "other",
+        "costColumn": "consumable",
+        "hands": 1,
+        "traitOmitsConsumable": false,
+        "effect": {
+          "label": "Dust of the Second Shadow",
+          "duration": "1 minute",
+          "effects": [
+            {
+              "kind": "conditional",
+              "label": "Dust of the Second Shadow",
+              "target": "self",
+              "grants": [
+                {
+                  "kind": "modifier",
+                  "value": 2,
+                  "bonusType": "status",
+                  "label": "Dust of the Second Shadow",
+                  "scope": "Find the Seam begun immediately after scattering the dust (it takes 1 minute instead of 10)",
+                  "when": {
+                    "checkTypes": [
+                      "skill",
+                      "specialist"
+                    ],
+                    "actions": [
+                      "dsFindTheSeam"
+                    ]
+                  },
+                  "auto": false,
+                  "oneShot": true
+                }
+              ]
+            },
+            {
+              "kind": "note",
+              "text": "For 1 minute the dust highlights an active Shadescape Boundary's visible shadow distortions in the 5-foot space. It does not open or close a boundary or reveal its destination."
+            }
+          ]
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.64",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!1a9XY4bMmm2UtDry"
+}

@@ -1,0 +1,54 @@
+{
+  "_id": "747TE3OAgBBZ7cAu",
+  "name": "Severing the Echo",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 90000,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Dream, Invested, Invocation",
+    "description": "<p>Usage inscribed onto a melee weapon.</p>\n<p>Activate Contemplative (0 AP); Trigger you successfully Strike a Dream Echo while Lucid; Frequency 1/minute.</p>\n<p><em>An interrupted circle of silver runs along the blade. When it strikes a Dream Echo, the circle appears to close for a moment and then fractures again.</em></p>\n<p>When the triggering Strike damages a Dream Echo within a mechanically significant Dreamscape, the Echo must make a Will saving throw against the rune's Level DC. On a Failure, the Echo takes an additional 4d10 mental damage and cannot regain HP until the beginning of your next turn. On a Fumble, the prohibition lasts for 1 minute instead. On a Partial or better, no additional effect occurs. This damage does not inflict a separate Critical Injury. The rune does not sever an Anchor or permanently destroy a Dream Echo that would normally reform. It can be activated through Reflected Gear.</p>\n<p>On the sheet: After a hit on a Dream Echo while Lucid, offered (1/minute): its Will save against the rune's Level DC — Failure: +4d10 mental and no HP regained until your next turn; Fumble: no HP regained for 1 minute. May be used through Reflected Gear.</p>",
+    "slot": "",
+    "uses": 0,
+    "itemSize": "medium",
+    "itemLevel": 17,
+    "heldHands": 0,
+    "formulae": "",
+    "spellbookContainer": false,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "rune": {
+        "key": "dsSeveringTheEcho",
+        "tier": 1,
+        "on": [
+          "weapon"
+        ],
+        "automation": "event"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.64",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!747TE3OAgBBZ7cAu"
+}

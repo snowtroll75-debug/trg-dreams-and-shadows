@@ -1,0 +1,109 @@
+{
+  "_id": "48DJ1LPTnkPr3Ir8",
+  "name": "Coat of the Unwritten Name",
+  "img": "icons/svg/shield.svg",
+  "type": "armour",
+  "system": {
+    "quantity": 1,
+    "weight": 8,
+    "price": 2400,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 25,
+      "max": 25
+    },
+    "traits": "Discreet, Potency I",
+    "description": "<p>Usage worn armour; Weight 8 lbs.</p>\n<p><em>This Concealed Jack is lined with dozens of name labels, all blank. When a new identity is adopted, the lining briefly takes on colours associated with that role.</em></p>\n<p>Statistics: ACP 0; MAX DEX 7; DR 1; DB +1; HP 25; Speed 0. Traits Discreet, Potency I..</p>\n<p>After completing a successful Establish Cover action while wearing the coat, select that cover identity. Until your cover is abandoned or exposed, gain a +2-status bonus to Bluff and Disguise checks made to maintain that identity. You may have only one selected cover identity at a time. Additionally, once per hour you may change the visible colour and pattern of the coat as a Command (1 AP) activation. It does not change its size, protection or other clothing.</p>\n<p>On the sheet: a Concealed Jack with Potency I. +2 status is offered on Bluff and Disguise to maintain your selected cover identity; its Use changes the coat's colour (Command, 1 AP, 1/hour).</p>",
+    "category": "Light",
+    "material": "",
+    "isHelmet": false,
+    "dr": 1,
+    "hardness": 0,
+    "penalty": 0,
+    "proficiency": "",
+    "maxDexBonus": 7,
+    "speedPenalty": 0,
+    "itemLevel": 6,
+    "coversTorso": true,
+    "coversArms": false,
+    "coversLegs": false,
+    "source": "Dreams & Shadows",
+    "quality": "standard",
+    "runes": "Potency I",
+    "superiorTraits": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "specificItem": {
+        "runes": [
+          {
+            "key": "potency",
+            "label": "Potency",
+            "tier": 1,
+            "printed": "Potency I"
+          }
+        ],
+        "runeText": "Potency I",
+        "traits": [
+          "Discreet",
+          "Potency I"
+        ],
+        "quality": "standard",
+        "material": "",
+        "printedItemBonus": 1
+      },
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Coat of the Unwritten Name",
+          "scope": "Bluff and Disguise checks to maintain your selected cover identity (chosen after a successful Establish Cover; until the cover is abandoned or exposed)",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "actions": [
+              "bluff",
+              "disguise"
+            ]
+          },
+          "value": 2,
+          "type": "status"
+        }
+      ],
+      "wondrous": {
+        "base": "",
+        "tier": "",
+        "slotInferred": false,
+        "activate": "",
+        "frequency": "",
+        "noInvestment": false,
+        "abilities": [
+          {
+            "kind": "use",
+            "automation": "dsB11:coatOfTheUnwrittenName",
+            "activation": "Command (1 AP)",
+            "frequency": "1/hour",
+            "label": "Change Colour"
+          }
+        ]
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.64",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!48DJ1LPTnkPr3Ir8"
+}

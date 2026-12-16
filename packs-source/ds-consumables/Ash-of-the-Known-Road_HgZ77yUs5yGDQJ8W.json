@@ -1,0 +1,81 @@
+{
+  "_id": "HgZ77yUs5yGDQJ8W",
+  "name": "Ash of the Known Road",
+  "img": "icons/svg/item-bag.svg",
+  "type": "consumable",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 60,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Consumable, Insight",
+    "description": "<p>Usage held in 1 hand.</p>\n<p>Activate Engage (1 AP).</p>\n<p><em>Pale ash collected from ritual lamps is sealed in a small twist of paper. When scattered it arranges itself into the outline of a familiar landmark.</em></p>\n<p>Scatter the ash while physically present on a route you have previously travelled. For 1 hour you gain a +2-status bonus to Sense Direction checks made to retrace that specific route. The ash does not reveal new routes or negate a supernatural alteration to geography.</p>",
+    "uses": {
+      "value": 1,
+      "max": 1
+    },
+    "activation": "Engage (1 AP)",
+    "itemLevel": 2,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "consumable": {
+        "kind": "other",
+        "costColumn": "consumable",
+        "hands": 1,
+        "traitOmitsConsumable": false,
+        "effect": {
+          "label": "Ash of the Known Road",
+          "duration": "1 hour",
+          "effects": [
+            {
+              "kind": "conditional",
+              "label": "Ash of the Known Road",
+              "target": "self",
+              "grants": [
+                {
+                  "kind": "modifier",
+                  "value": 2,
+                  "bonusType": "status",
+                  "label": "Ash of the Known Road",
+                  "scope": "Sense Direction to retrace the route you scattered the ash on",
+                  "when": {
+                    "checkTypes": [
+                      "skill"
+                    ],
+                    "actions": [
+                      "senseDirection"
+                    ]
+                  },
+                  "auto": false,
+                  "oneShot": false
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.64",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!HgZ77yUs5yGDQJ8W"
+}

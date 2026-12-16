@@ -1,0 +1,65 @@
+{
+  "_id": "gFVaE37qP96Uauh0",
+  "name": "Crown of the Unwritten Law",
+  "img": "icons/svg/item-bag.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0.5,
+    "price": 120000,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Dream, Invested, Mental",
+    "description": "<p>Usage worn circlet; Weight ½ lb.</p>\n<p>Activate Contemplative (2 AP); includes the Shape the Dream action; Frequency 1/day.</p>\n<p><em>A band of tarnished silver carries small tablets engraved with laws that change according to the dreams of its bearer. The Somnari keep elaborate records of the circumstances in which such crowns have been recovered.</em></p>\n<p>While Lucid in a mechanically significant Dreamscape, you may use Shape the Dream to attempt one Fundamental alteration that modifies an existing Dream Law even if you do not possess Dream Authority. Make the normal check, including the Stability and Fundamental modifiers. You do not receive the +2-circumstance bonus for Dream Authority unless you possess it independently; existing Authority may Resist Shaping. The alteration cannot create or destroy an Exit, sever an Anchor, grant Authority, or alter another creature's statistics. It lasts for no more than 1 minute even on a Critical. This ability may be activated through Reflected Gear.</p>\n<p>On the sheet: its Use (Contemplative 2 AP, 1/day) is Shape the Dream, Fundamental, on a Dream Law, without Dream Authority; it lasts no more than 1 minute. May be used through Reflected Gear.</p>",
+    "slot": "head",
+    "uses": 0,
+    "itemSize": "medium",
+    "itemLevel": 17,
+    "heldHands": 0,
+    "formulae": "",
+    "spellbookContainer": false,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "wondrous": {
+        "base": "",
+        "tier": "",
+        "slotInferred": true,
+        "activate": "Contemplative (2 AP); includes the Shape the Dream action; Frequency 1/day",
+        "frequency": "",
+        "abilities": [
+          {
+            "kind": "use",
+            "automation": "dsB11:crownOfTheUnwrittenLaw",
+            "activation": "Contemplative (2 AP)",
+            "frequency": "1/day",
+            "label": "Rewrite a Law"
+          }
+        ]
+      }
+    },
+    "trg-dreams-and-shadows": {
+      "reflectedGear": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.64",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!gFVaE37qP96Uauh0"
+}

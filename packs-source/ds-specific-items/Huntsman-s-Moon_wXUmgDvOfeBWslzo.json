@@ -1,0 +1,96 @@
+{
+  "_id": "wXUmgDvOfeBWslzo",
+  "name": "Huntsman's Moon",
+  "img": "icons/svg/sword.svg",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "weight": 3,
+    "price": 2250,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Exotic, Felinaris, Finesse, Keen, Potency I, Sweep",
+    "description": "<p>Usage held weapon; Weight 3 lbs.</p>\n<p>Activate Contemplative (1 AP); Frequency 1/hour.</p>\n<p><em>The polished curve of this Lynxaran Huntblade catches even the faintest moonlight. Its grip is worn smooth by generations of Felinaris travellers.</em></p>\n<p>Statistics: Lynxaran Huntblade; AB +1; Damage 1d8+1 S; Size M; FDC 8; Group Sword. Traits Exotic, Felinaris, Finesse, Keen, Potency I, Sweep..</p>\n<p>Select one creature whose physical trail you have successfully tracked within the last hour. For 10 minutes, the first successful Strike each round against that creature with this weapon inflicts +2 base damage. The effect ends if the creature leaves your plane. It does not reveal its location or grant the Ranger's Hunt Prey ability.</p>\n<p>On the sheet: a Lynxaran Huntblade with Potency I. Its Use (1 AP, 1/hour) marks the targeted creature for 10 minutes: your first hit each round on it with the blade has +2 base damage.</p>",
+    "attackBonus": 0,
+    "damage": "1d8",
+    "damageType": "slashing",
+    "baseDamage": 0,
+    "hands": 1,
+    "range": "",
+    "armourRending": 0,
+    "proficiency": "",
+    "fumbleDC": 8,
+    "attackMode": "melee",
+    "rangeIncrement": 0,
+    "group": "Sword",
+    "category": "Exotic",
+    "size": "medium",
+    "itemLevel": 7,
+    "source": "Dreams & Shadows",
+    "quality": "standard",
+    "runes": "Potency I",
+    "superiorTraits": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "specificItem": {
+        "runes": [
+          {
+            "key": "potency",
+            "label": "Potency",
+            "tier": 1,
+            "printed": "Potency I"
+          }
+        ],
+        "runeText": "Potency I",
+        "traits": [
+          "Exotic",
+          "Felinaris",
+          "Finesse",
+          "Keen",
+          "Potency I",
+          "Sweep"
+        ],
+        "quality": "standard",
+        "material": "",
+        "printedItemBonus": 1
+      },
+      "wondrous": {
+        "base": "",
+        "tier": "",
+        "slotInferred": false,
+        "activate": "Contemplative (1 AP); Frequency 1/hour",
+        "frequency": "",
+        "noInvestment": false,
+        "abilities": [
+          {
+            "kind": "use",
+            "automation": "dsB11:huntsmansMoon",
+            "activation": "Contemplative (1 AP)",
+            "frequency": "1/hour",
+            "label": "Mark the Quarry"
+          }
+        ]
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.64",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!wXUmgDvOfeBWslzo"
+}

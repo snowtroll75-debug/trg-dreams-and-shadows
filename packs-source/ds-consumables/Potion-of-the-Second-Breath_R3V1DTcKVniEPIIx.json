@@ -1,0 +1,61 @@
+{
+  "_id": "R3V1DTcKVniEPIIx",
+  "name": "Potion of the Second Breath",
+  "img": "icons/svg/item-bag.svg",
+  "type": "consumable",
+  "system": {
+    "quantity": 1,
+    "weight": 0.5,
+    "price": 900,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Consumable, Dream, Warding",
+    "description": "<p>Usage held in 1 hand; Weight ½ lb.</p>\n<p>Activate Interact (1 AP).</p>\n<p><em>A pale blue potion tastes faintly of rain and cool morning air. Its label depicts a sleeper taking a deep breath.</em></p>\n<p>The first time you suffer Nightmare Backlash during the next 8 hours, reduce its mental damage by 10 (minimum 0). The effect then ends. It does not prevent Dream Defeat, other Backlash consequences or the loss of sleep benefits.</p>\n<p>On the sheet: drunk, its 8-hour effect is read by the next Nightmare Backlash, which takes 10 off the damage and ends it.</p>",
+    "uses": {
+      "value": 1,
+      "max": 1
+    },
+    "activation": "Interact (1 AP)",
+    "itemLevel": 8,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "consumable": {
+        "kind": "other",
+        "costColumn": "consumable",
+        "hands": 1,
+        "traitOmitsConsumable": false,
+        "effect": {
+          "label": "Potion of the Second Breath",
+          "duration": "8 hours",
+          "effects": [
+            {
+              "kind": "note",
+              "text": "The first Nightmare Backlash you suffer in the next 8 hours deals 10 less mental damage (minimum 0), on its own; the effect then ends. Dream Defeat, the other consequences and the lost sleep stand."
+            }
+          ]
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.64",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!R3V1DTcKVniEPIIx"
+}

@@ -1,0 +1,62 @@
+{
+  "_id": "CEcHTFyA1tlBF7Mn",
+  "name": "Ring of the Quiet Exit",
+  "img": "icons/svg/item-bag.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 24000,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Invested, Translocation, Warding",
+    "description": "<p>Usage worn ring.</p>\n<p>Activate Contemplative (Reaction); Trigger you would arrive at a destination chosen by your own teleportation effect; Frequency 1/hour.</p>\n<p><em>The ring appears as two incomplete silver circles that never quite meet. When the wearer is displaced, the circles briefly close.</em></p>\n<p>If the triggering teleportation permits you to arrive in a chosen unoccupied space, you may arrive up to 10 feet from the original destination instead, on the same plane and within the effect's normal maximum range and targeting restrictions. You must be able to perceive the alternate space from the original destination. This cannot bypass a barrier that prevents teleportation or alter a compulsory destination.</p>\n<p>On the sheet: its Use (Reaction, 1/hour) posts the moved arrival; place the token by hand.</p>",
+    "slot": "ring",
+    "uses": 0,
+    "itemSize": "medium",
+    "itemLevel": 13,
+    "heldHands": 0,
+    "formulae": "",
+    "spellbookContainer": false,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "wondrous": {
+        "base": "",
+        "tier": "",
+        "slotInferred": true,
+        "activate": "Contemplative (Reaction); Trigger you would arrive at a destination chosen by your own teleportation effect; Frequency 1/hour",
+        "frequency": "",
+        "abilities": [
+          {
+            "kind": "use",
+            "automation": "dsB11:ringOfTheQuietExit",
+            "activation": "Contemplative (Reaction)",
+            "frequency": "1/hour",
+            "label": "Quiet Exit"
+          }
+        ]
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.64",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!CEcHTFyA1tlBF7Mn"
+}

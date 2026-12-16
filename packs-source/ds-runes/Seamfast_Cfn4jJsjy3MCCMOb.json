@@ -1,0 +1,54 @@
+{
+  "_id": "Cfn4jJsjy3MCCMOb",
+  "name": "Seamfast",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 16000,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Invested, Translocation, Warding",
+    "description": "<p>Usage inscribed onto armour.</p>\n<p><em>Two interlocking rings are engraved over the breast. Their junction darkens when magic attempts to move the wearer against their will.</em></p>\n<p>When an effect with the Translocation trait would forcibly teleport you or carry you across a planar boundary and permits a saving throw, gain a +3-resistance bonus to that saving throw. Voluntary travel is unaffected. The rune does not grant a saving throw against an effect that normally allows none.</p>\n<p>On the sheet: +3 resistance is offered on saving throws against Translocation effects that would forcibly teleport you or carry you across a planar boundary.</p>",
+    "slot": "",
+    "uses": 0,
+    "itemSize": "medium",
+    "itemLevel": 12,
+    "heldHands": 0,
+    "formulae": "",
+    "spellbookContainer": false,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "rune": {
+        "key": "dsSeamfast",
+        "tier": 1,
+        "on": [
+          "armour"
+        ],
+        "automation": "conditional"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.64",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!Cfn4jJsjy3MCCMOb"
+}

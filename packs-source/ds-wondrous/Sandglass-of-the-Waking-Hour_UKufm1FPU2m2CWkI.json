@@ -1,0 +1,62 @@
+{
+  "_id": "UKufm1FPU2m2CWkI",
+  "name": "Sandglass of the Waking Hour",
+  "img": "icons/svg/item-bag.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 1,
+    "price": 750,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Dream, Insight, Invested",
+    "description": "<p>Usage held or placed; Weight 1 lb.</p>\n<p>Activate Engage (1 AP); Frequency 1/day.</p>\n<p><em>Sand flows through the glass even in dreams, but its upper chamber always seems to reflect a waking sky.</em></p>\n<p>Activate the glass before entering a Dreamscape. It measures actual waking-world elapsed time for up to 8 hours. While represented as Reflected Gear it continues to show that elapsed time regardless of the Dreamscape's Distorted Time property. It does not measure subjective duration or grant extra actions, rest, healing or recovery cycles. The glass can display time only while you remain connected to your physical body through Mental or Projected Entry.</p>\n<p>On the sheet: its Use (Engage 1 AP, 1/day) marks the 8 hours it measures.</p>",
+    "slot": "",
+    "uses": 0,
+    "itemSize": "medium",
+    "itemLevel": 4,
+    "heldHands": 1,
+    "formulae": "",
+    "spellbookContainer": false,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "wondrous": {
+        "base": "",
+        "tier": "",
+        "slotInferred": false,
+        "activate": "Engage (1 AP); Frequency 1/day",
+        "frequency": "",
+        "abilities": [
+          {
+            "kind": "use",
+            "automation": "dsB11:sandglassOfTheWakingHour",
+            "activation": "Engage (1 AP)",
+            "frequency": "1/day",
+            "label": "Turn the Glass"
+          }
+        ]
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.64",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!UKufm1FPU2m2CWkI"
+}

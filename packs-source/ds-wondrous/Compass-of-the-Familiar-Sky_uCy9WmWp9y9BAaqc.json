@@ -1,0 +1,70 @@
+{
+  "_id": "uCy9WmWp9y9BAaqc",
+  "name": "Compass of the Familiar Sky",
+  "img": "icons/svg/item-bag.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0.5,
+    "price": 4200,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Insight, Invested",
+    "description": "<p>Usage held in 1 hand; Weight ½ lb.</p>\n<p><em>The dial depicts constellations rather than compass points. The tiny silver needle is engraved with a single word in Somnic: home.</em></p>\n<p>While on a Dream Route whose destination you have previously visited, gain a +3-status bonus to the normal navigation check. You must have access to the route and know which destination you intend to reach. The compass cannot create a connection, navigate to an unconnected dream or move your physical body.</p>\n<p>On the sheet: +3 status is offered on dream-route navigation to a destination you have visited.</p>",
+    "slot": "",
+    "uses": 0,
+    "itemSize": "medium",
+    "itemLevel": 8,
+    "heldHands": 1,
+    "formulae": "",
+    "spellbookContainer": false,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "wondrous": {
+        "base": "",
+        "tier": "",
+        "slotInferred": false,
+        "activate": "",
+        "frequency": "",
+        "abilities": []
+      },
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Compass of the Familiar Sky",
+          "scope": "The normal navigation check on a Dream Route to a destination you have previously visited (Follow the Dream)",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill",
+              "specialist"
+            ]
+          },
+          "value": 3,
+          "type": "status"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.64",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!uCy9WmWp9y9BAaqc"
+}

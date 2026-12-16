@@ -1,0 +1,54 @@
+{
+  "_id": "wC05WCzA55UWsMsr",
+  "name": "Echo-Sunder",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 6000,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Invested, Invocation, Mental",
+    "description": "<p>Usage inscribed onto a melee weapon.</p>\n<p>Activate Contemplative (Reaction); Trigger you inflict a Critical Injury upon a creature with this weapon; Frequency 1/minute.</p>\n<p><em>A series of broken concentric circles runs down the weapon, ending abruptly at its striking surface.</em></p>\n<p>If the triggering creature is sustaining a spell with the Mental trait, it must make a Will save against the Level DC of the rune. On a Failure or worse it cannot Sustain that spell until the end of its next turn. Select one sustained Mental spell if it has several; the normal consequences of failing to sustain apply.</p>\n<p>On the sheet: After a Critical Injury, offered (Reaction, 1/minute): if the creature sustains a Mental spell, its Will save against the rune's Level DC; on a Failure it cannot Sustain that spell until the end of its next turn.</p>",
+    "slot": "",
+    "uses": 0,
+    "itemSize": "medium",
+    "itemLevel": 10,
+    "heldHands": 0,
+    "formulae": "",
+    "spellbookContainer": false,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "rune": {
+        "key": "dsEchoSunder",
+        "tier": 1,
+        "on": [
+          "weapon"
+        ],
+        "automation": "event"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.64",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!wC05WCzA55UWsMsr"
+}

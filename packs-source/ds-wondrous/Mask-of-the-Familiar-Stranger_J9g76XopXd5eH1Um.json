@@ -1,0 +1,62 @@
+{
+  "_id": "J9g76XopXd5eH1Um",
+  "name": "Mask of the Familiar Stranger",
+  "img": "icons/svg/item-bag.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0.5,
+    "price": 3000,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Illusion, Invested",
+    "description": "<p>Usage worn mask; Weight ½ lb.</p>\n<p>Activate Command (1 AP); Frequency 1/day.</p>\n<p><em>Its porcelain face is neither young nor old. Every observer is reminded of someone they once passed in a crowd.</em></p>\n<p>For 1 hour, the mask softens the visible details of your face, giving a +2-status bonus to Disguise checks made to appear as a generic member of a population rather than a specific person. This is an illusion; observers with grounds to disbelieve may use the normal Core procedure against the item's Level DC. On successful disbelief the observer sees the mask and your actual visible features. The item does not change ancestry, body shape, voice or credentials.</p>\n<p>On the sheet: its Use (Command 1 AP, 1/day) offers +2 status on Disguise as a generic member of a population for 1 hour.</p>",
+    "slot": "head",
+    "uses": 0,
+    "itemSize": "medium",
+    "itemLevel": 7,
+    "heldHands": 0,
+    "formulae": "",
+    "spellbookContainer": false,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "wondrous": {
+        "base": "",
+        "tier": "",
+        "slotInferred": true,
+        "activate": "Command (1 AP); Frequency 1/day",
+        "frequency": "",
+        "abilities": [
+          {
+            "kind": "use",
+            "automation": "dsB11:maskOfTheFamiliarStranger",
+            "activation": "Command (1 AP)",
+            "frequency": "1/day",
+            "label": "Familiar Stranger"
+          }
+        ]
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.64",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!J9g76XopXd5eH1Um"
+}

@@ -1,0 +1,54 @@
+{
+  "_id": "y3Mg98COZqv3D7XH",
+  "name": "Falling Feather",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 750,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Alteration, Invested",
+    "description": "<p>Usage inscribed onto armour.</p>\n<p>Activate Reaction; Trigger you would take falling damage; Frequency 1/hour.</p>\n<p><em>A single etched feather seems to turn in a breeze that cannot be felt.</em></p>\n<p>Reduce the distance used to calculate damage from the triggering fall by 20 feet, to a minimum of 0 feet. Apply this after any ability that changes the effective distance fallen. This rune does not alter horizontal movement or grant a Fly Speed.</p>\n<p>On the sheet: Its Activate button (Reaction, 1/hour) posts the reduction; the GM counts the fall 20 feet shorter.</p>",
+    "slot": "",
+    "uses": 0,
+    "itemSize": "medium",
+    "itemLevel": 4,
+    "heldHands": 0,
+    "formulae": "",
+    "spellbookContainer": false,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "rune": {
+        "key": "dsFallingFeather",
+        "tier": 1,
+        "on": [
+          "armour"
+        ],
+        "automation": "action"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.64",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!y3Mg98COZqv3D7XH"
+}

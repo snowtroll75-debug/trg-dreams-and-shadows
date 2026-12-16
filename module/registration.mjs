@@ -31,6 +31,8 @@ import { B9A_CHECK_REACTIONS, B9A_REACTION_STEPS } from "./block9a-workflow.mjs"
 import { B9B_REACTION_STEPS, b9bSwap } from "./block9b-workflow.mjs";
 import { registerExistingFeats } from "./existing-feats.mjs";
 import { B8_AUTOMATIONS, SKILL_SUBSTITUTIONS_B8, strikeRiderB8 } from "./block8-workflow.mjs";
+import { RUNES_B11, USES_B11, runeRegistration } from "./block11.mjs";
+import { B11_CHECK_REACTIONS, B11_REACTION_STEPS, ECHO_SUNDER, secondaryOfferB11, strikeRiderB11, useB11 } from "./block11-workflow.mjs";
 
 /** Racial and heritage Power Points per level (Somnari "+1"; Morasha "+0 to +1"). */
 export const RACIAL_PP = Object.freeze({ Somnari: 1, Morasha: 1 });
@@ -84,7 +86,7 @@ export function registerContent(api, moduleId) {
   // BLOCK 2a (0.2.0): the Dreamscape engine (Chapter 7), on core 3.721.46's seams.
   api.registerBasicActions?.(DREAM_ACTIONS.map((a) => ({ ...a })), moduleId);
   api.registerDamageRoute?.("ds-dream-form", DREAM_ROUTE, moduleId);
-  api.registerItemUseRefusal?.("ds-dream-form", (actor) => dreamItemRefusal(actor), moduleId);
+  api.registerItemUseRefusal?.("ds-dream-form", (actor, item) => dreamItemRefusal(actor, item), moduleId);
   api.registerReactionStep("ds-resist-shaping", RESIST_STEP, moduleId);
   // BLOCK 2b (0.3.0): Psychic Disturbances, on core 3.721.47's E1.
   api.registerCheckModifier?.("ds-mental-interference", (ctx) => mentalInterference(ctx), moduleId);
@@ -182,4 +184,15 @@ export function registerContent(api, moduleId) {
   // Oneiric Exchange moves the dream forms on the GM's client.
   for (const [name, run] of Object.entries(B9B_REACTION_STEPS)) api.registerReactionStep(name, run, moduleId);
   registerGMOp("b9bSwap", b9bSwap);
+  // BLOCK 11 (0.15.0): Chapter 9's magical items. The runes in the core's shape; the use buttons; the riders,
+  // the secondary damage and the critical's reaction; Bastion of the Waking Self and the Brooch on the check.
+  api.registerRunes(RUNES_B11.map(runeRegistration), moduleId);
+  for (const [key, u] of Object.entries(USES_B11)) {
+    api.registerItemAutomation(`dsB11:${key}`, { hint: `${u.label} (${u.activation}, ${u.frequency})`, use: (actor, item) => useB11(key, actor, item) }, moduleId);
+  }
+  api.registerStrikeRider?.("ds-block11", (ctx) => strikeRiderB11(ctx), moduleId);
+  api.registerStrikeSecondaryOffer?.("ds-block11", (ctx) => secondaryOfferB11(ctx), moduleId);
+  api.registerCriticalReaction?.("ds-echo-sunder", { ...ECHO_SUNDER }, moduleId);
+  for (const [key, spec] of Object.entries(B11_CHECK_REACTIONS)) api.registerCheckReaction(key, { ...spec }, moduleId);
+  for (const [name, run] of Object.entries(B11_REACTION_STEPS)) api.registerReactionStep(name, run, moduleId);
 }

@@ -138,7 +138,7 @@ const wf = strip(read("module/dreamscape-workflow.mjs"));
   ok("F13 the body's own blows only, by the core's token", /if \(!state \|\| state\.entry === "physical" \|\| !\(amount > 0\) \|\| routed\) return;/.test(wf) && /if \(tokenUuid && tokenUuid === state\.tokenUuid\) return;/.test(wf));
   ok("F13b one sleep, one lost rest", /if \(Array\.from\(actor\.effects \?\? \[\]\)\.some\(\(e\) => e\.flags\?\.\[SYSTEM_ID\]\?\.restDenied\)\) return;/.test(wf));
   ok("F14 dream-only conditions are marked while dreaming and removed on leaving", /setFlag\(MODULE_ID, DREAM_MADE_FLAG, true\)/.test(wf) && /getFlag\?\.\(MODULE_ID, DREAM_MADE_FLAG\)/.test(wf));
-  ok("F15 Resist Shaping is asked before the roll", wf.indexOf('title: "Resist Shaping"') > 0 && wf.indexOf('title: "Resist Shaping"') < wf.indexOf("const rollIt = () => helpers().rollCheck(")); // re-anchored at 0.13.0 (Block 9b's options)
+  ok("F15 Resist Shaping is asked before the roll", wf.indexOf('"Resist Shaping",') > 0 && wf.indexOf('"Resist Shaping",') < wf.indexOf("const rollIt = () => helpers().rollCheck(")); // re-anchored at 0.13.0 (Block 9b's options); at 0.15.0 (the Archivist's Last Word's title)
   ok("F16 Authority's +2 and Aelun's +1 on Shape the Dream", /label: "Dream Authority", value: 2, type: "circumstance"/.test(wf) && /label: "Aelun", value: 1, type: "racial"/.test(wf));
   ok("F17 Wakeful Mind's +2 on Wake Yourself and Backlash", (wf.match(/label: "Wakeful Mind", value: 2, type: "circumstance"/g) ?? []).length === 2);
   ok("F18 Wakeful Mind shortens the Fumble's lockout", /wakeful \? untilNextTurnEnd\(\) : \{ at: worldTime\(\) \+ 60 \}/.test(wf));

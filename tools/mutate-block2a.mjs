@@ -24,7 +24,7 @@ const MUTATIONS = [
   [W, "the route claims the body", "ctx?.tokenUuid && ctx.tokenUuid === s.tokenUuid", "ctx?.tokenUuid"],
   [W, "no rest denied on Dream Defeat", "if (state.entry === \"mental\") await denyRest(actor, \"Dream Defeat during this sleep\");", ""],
   [W, "ammunition deducted", "if (Number(next) < before) {", "if (false) {"],
-  [W, "Resist Shaping after the roll", "title: \"Resist Shaping\",", "titleX: \"Resist Shaping\","],
+  [W, "Resist Shaping after the roll", "\"Resist Shaping (The Archivist's Last Word)\" : \"Resist Shaping\",", "\"Resist Shaping (The Archivist's Last Word)\" : \"Resist ShapingX\","], // re-anchored at 0.15.0
   [W, "two rests lost", "if (Array.from(actor.effects ?? []).some((e) => e.flags?.[SYSTEM_ID]?.restDenied)) return;", ""],
   [W, "a routed blow tests the projection", "|| !(amount > 0) || routed) return;", "|| !(amount > 0)) return;"],
   [W, "a projecting body not Flat-Footed", "await helpers().applyConditionTagsTo(actor, [{ key: \"flatFooted\", label: \"Flat-Footed\" }]);", ""],

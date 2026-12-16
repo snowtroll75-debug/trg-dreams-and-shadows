@@ -40,9 +40,10 @@ import {
   onSpellSettledB9a, onSpellSustainedB9a, onTurnEndedB9a, onStrikeResolvedB9a, onEffectDeletedB9a, bindCardButtonsB9a
 } from "../module/block9a-workflow.mjs";
 import { onSpellSettledB9b, onSpellSustainedB9b, onEffectDeletedB9b, bindCardButtonsB9b } from "../module/block9b-workflow.mjs";
+import { onActionResolvedB11 } from "../module/block11-workflow.mjs";
 
 const MODULE_ID = "trg-dreams-and-shadows";
-export const REQUIRED_SYSTEM = "3.721.63";
+export const REQUIRED_SYSTEM = "3.721.64";
 
 Hooks.on("trgPrime.registerContent", (api) => registerContent(api, MODULE_ID));
 
@@ -192,3 +193,6 @@ Hooks.on("updateActor", (actor, changes) => {
   lastDreamScene.set(actor.id, now?.sceneId ?? null);
   if (now?.sceneId && now.sceneId !== before) onDreamStateChanged(actor, { sceneId: before }, now).catch(b7("a dreamer's entry"));
 });
+
+// BLOCK 11 (0.15.0): Chapter 9's magical items — a Feint arms False Edge, a Parry arms Lucid Guard.
+Hooks.on("trgPrimeActionResolved", (ctx) => { onActionResolvedB11(ctx).catch((err) => console.warn("Dreams & Shadows | Block 11 (an action's result)", err)); });

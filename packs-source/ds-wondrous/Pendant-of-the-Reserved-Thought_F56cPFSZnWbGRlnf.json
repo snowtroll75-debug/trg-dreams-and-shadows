@@ -1,0 +1,62 @@
+{
+  "_id": "F56cPFSZnWbGRlnf",
+  "name": "Pendant of the Reserved Thought",
+  "img": "icons/svg/item-bag.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 4200,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Invested, Mental, Warding",
+    "description": "<p>Usage worn.</p>\n<p>Activate Contemplative (1 minute); Frequency 1/day.</p>\n<p><em>A tiny, closed door is set beneath a lens of smoked quartz. When the pendant is activated, the door appears to have no handle.</em></p>\n<p>Select a single subject known to you, such as a person, conversation or journey. For 8 hours you gain a +3-resistance bonus to Will saves against effects that would directly extract thoughts or memories about that subject. This does not affect general Mental effects, ordinary interrogation, or effects that allow no saving throw. Only one subject may be protected at a time.</p>\n<p>On the sheet: its Use (Contemplative 1 minute, 1/day) offers +3 resistance on Will saves against extraction of the protected subject for 8 hours.</p>",
+    "slot": "",
+    "uses": 0,
+    "itemSize": "medium",
+    "itemLevel": 8,
+    "heldHands": 0,
+    "formulae": "",
+    "spellbookContainer": false,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "wondrous": {
+        "base": "",
+        "tier": "",
+        "slotInferred": false,
+        "activate": "Contemplative (1 minute); Frequency 1/day",
+        "frequency": "",
+        "abilities": [
+          {
+            "kind": "use",
+            "automation": "dsB11:pendantOfTheReservedThought",
+            "activation": "Contemplative (1 minute)",
+            "frequency": "1/day",
+            "label": "Reserve a Thought"
+          }
+        ]
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.64",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!F56cPFSZnWbGRlnf"
+}

@@ -1,0 +1,97 @@
+{
+  "_id": "9s9ryralZEODLMxP",
+  "name": "The Gutter King",
+  "img": "icons/svg/sword.svg",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "weight": 2,
+    "price": 975,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Agile, Exotic, Finesse, Goblin, Potency I, Serrated, Trip",
+    "description": "<p>Usage held weapon; Weight 2 lbs.</p>\n<p>Activate Contemplative (0 AP); Trigger you successfully Trip a creature using the weapon; Frequency 1/minute.</p>\n<p><em>This Gutterfang appears to have been rebuilt dozens of times. No two pieces of metal share the same colour, and Goblin craftsmen argue endlessly over which piece is the original.</em></p>\n<p>Statistics: Gutterfang; AB +1; Damage 1d6+1 S; Size S; FDC 10; Group Axe. Traits Agile, Exotic, Finesse, Goblin, Potency I, Serrated, Trip..</p>\n<p>After a successful Trip using the weapon, you may immediately Step 5 feet as part of this activation. This movement occurs after the Trip and does not grant a further attack.</p>\n<p>On the sheet: a Gutterfang with Potency I. After a successful Trip, its Use (0 AP, 1/minute) posts the Step; move the token by hand.</p>",
+    "attackBonus": 0,
+    "damage": "1d6",
+    "damageType": "slashing",
+    "baseDamage": 0,
+    "hands": 1,
+    "range": "",
+    "armourRending": 0,
+    "proficiency": "",
+    "fumbleDC": 10,
+    "attackMode": "melee",
+    "rangeIncrement": 0,
+    "group": "Axe",
+    "category": "Exotic",
+    "size": "small",
+    "itemLevel": 5,
+    "source": "Dreams & Shadows",
+    "quality": "standard",
+    "runes": "Potency I",
+    "superiorTraits": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "specificItem": {
+        "runes": [
+          {
+            "key": "potency",
+            "label": "Potency",
+            "tier": 1,
+            "printed": "Potency I"
+          }
+        ],
+        "runeText": "Potency I",
+        "traits": [
+          "Agile",
+          "Exotic",
+          "Finesse",
+          "Goblin",
+          "Potency I",
+          "Serrated",
+          "Trip"
+        ],
+        "quality": "standard",
+        "material": "",
+        "printedItemBonus": 1
+      },
+      "wondrous": {
+        "base": "",
+        "tier": "",
+        "slotInferred": false,
+        "activate": "Contemplative (0 AP); Trigger you successfully Trip a creature using the weapon; Frequency 1/minute",
+        "frequency": "",
+        "noInvestment": false,
+        "abilities": [
+          {
+            "kind": "use",
+            "automation": "dsB11:theGutterKing",
+            "activation": "Contemplative (0 AP)",
+            "frequency": "1/minute",
+            "label": "Gutter Step"
+          }
+        ]
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.64",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!9s9ryralZEODLMxP"
+}

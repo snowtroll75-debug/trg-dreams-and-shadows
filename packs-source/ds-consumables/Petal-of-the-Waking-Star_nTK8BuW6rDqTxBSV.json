@@ -1,0 +1,60 @@
+{
+  "_id": "nTK8BuW6rDqTxBSV",
+  "name": "Petal of the Waking Star",
+  "img": "icons/svg/item-bag.svg",
+  "type": "consumable",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 7500,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Consumable, Dream, Mental, Warding",
+    "description": "<p>Usage held in 1 hand.</p>\n<p>Activate 0 AP; Trigger you fail a Nightmare Backlash saving throw.</p>\n<p><em>A delicate white petal is preserved in a tiny crystal case. In dreams it appears to radiate the light of a morning sky.</em></p>\n<p>When you fail a Will save against Nightmare Backlash, immediately reroll that save and use the better of the two results. The petal is destroyed. You must have carried the petal before entry; this activation is permitted as the Backlash is resolved even if you cannot otherwise act. It does not cancel the initial Dream Defeat, remove a Trapped state or prevent loss of the benefits of sleep.</p>\n<p>On the sheet: kept in your inventory; a failed Nightmare Backlash save asks whether to crush it.</p>",
+    "uses": {
+      "value": 1,
+      "max": 1
+    },
+    "activation": "0 AP",
+    "itemLevel": 14,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "consumable": {
+        "kind": "other",
+        "costColumn": "consumable",
+        "hands": 1,
+        "traitOmitsConsumable": false,
+        "effect": {
+          "label": "Petal of the Waking Star",
+          "effects": [
+            {
+              "kind": "note",
+              "text": "Carried, not used: when you fail a Nightmare Backlash Will save, you are asked whether to crush it and reroll, keeping the better result. Using it here spends it for nothing."
+            }
+          ]
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.64",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!nTK8BuW6rDqTxBSV"
+}

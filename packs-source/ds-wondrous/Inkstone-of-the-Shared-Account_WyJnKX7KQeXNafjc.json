@@ -1,0 +1,62 @@
+{
+  "_id": "WyJnKX7KQeXNafjc",
+  "name": "Inkstone of the Shared Account",
+  "img": "icons/svg/item-bag.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 1,
+    "price": 750,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Insight, Invested",
+    "description": "<p>Usage held in 1 hand; Weight 1 lb.</p>\n<p>Activate Engage (10 minutes); Frequency 1/hour.</p>\n<p><em>The stone holds several shallow reservoirs; each tinted a different shade of blue. Writing prepared from it preserves the differences between individual accounts.</em></p>\n<p>After at least two willing creatures independently record accounts of the same event using ink prepared upon the stone, spend 10 minutes comparing their accounts. The stone highlights passages concerning the same observable detail that contradict one another. It does not decide which account is true, reveal intentional omissions or decode unfamiliar languages. Gain a +2-status bonus to the next Recall Knowledge check made to interpret these discrepancies within 1 hour.</p>\n<p>On the sheet: its Use (Engage 10 minutes, 1/hour) offers +2 status on the next Recall Knowledge to interpret the discrepancies within 1 hour.</p>",
+    "slot": "",
+    "uses": 0,
+    "itemSize": "medium",
+    "itemLevel": 4,
+    "heldHands": 1,
+    "formulae": "",
+    "spellbookContainer": false,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "wondrous": {
+        "base": "",
+        "tier": "",
+        "slotInferred": false,
+        "activate": "Engage (10 minutes); Frequency 1/hour",
+        "frequency": "",
+        "abilities": [
+          {
+            "kind": "use",
+            "automation": "dsB11:inkstoneOfTheSharedAccount",
+            "activation": "Engage (10 minutes)",
+            "frequency": "1/hour",
+            "label": "Compare the Accounts"
+          }
+        ]
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.64",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!WyJnKX7KQeXNafjc"
+}

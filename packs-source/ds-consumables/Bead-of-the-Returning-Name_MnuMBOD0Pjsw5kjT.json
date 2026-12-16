@@ -1,0 +1,86 @@
+{
+  "_id": "MnuMBOD0Pjsw5kjT",
+  "name": "Bead of the Returning Name",
+  "img": "icons/svg/item-bag.svg",
+  "type": "consumable",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 150,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Consumable, Dream, Warding",
+    "description": "<p>Usage held in 1 hand.</p>\n<p>Activate Engage (0 AP); Trigger immediately before attempting Wake Yourself.</p>\n<p><em>A little glass bead contains a tiny fragment of paper bearing a name known to the bearer.</em></p>\n<p>This consumable may be activated through Reflected Gear, consuming the physical bead. Crush the bead while Lucid in a mechanically significant Dreamscape entered through Mental or Projected Entry. Gain a +3-status bonus to the next Wake Yourself check or saving throw you make before the end of your next turn. The bead does not create an Exit or release a Trapped Mind. It is consumed whether the attempt succeeds or fails.</p>\n<p>On the sheet: crushed, +3 status is offered on your next Wake Yourself before the end of your next turn. May be used through Reflected Gear (the real bead is spent).</p>",
+    "uses": {
+      "value": 1,
+      "max": 1
+    },
+    "activation": "Engage (0 AP)",
+    "itemLevel": 4,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "consumable": {
+        "kind": "other",
+        "costColumn": "consumable",
+        "hands": 1,
+        "traitOmitsConsumable": false,
+        "effect": {
+          "label": "Bead of the Returning Name",
+          "duration": "1 round",
+          "effects": [
+            {
+              "kind": "conditional",
+              "label": "Bead of the Returning Name",
+              "target": "self",
+              "grants": [
+                {
+                  "kind": "modifier",
+                  "value": 3,
+                  "bonusType": "status",
+                  "label": "Bead of the Returning Name",
+                  "scope": "Your next Wake Yourself check or saving throw before the end of your next turn",
+                  "when": {
+                    "checkTypes": [
+                      "save",
+                      "skill"
+                    ]
+                  },
+                  "auto": false,
+                  "oneShot": true
+                }
+              ]
+            },
+            {
+              "kind": "note",
+              "text": "Crushed while Lucid in a Dreamscape entered through Mental or Projected Entry. It creates no Exit and releases no Trapped Mind; it is consumed either way."
+            }
+          ]
+        }
+      }
+    },
+    "trg-dreams-and-shadows": {
+      "reflectedGear": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.64",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!MnuMBOD0Pjsw5kjT"
+}

@@ -1,0 +1,834 @@
+{
+ "notes": {
+  "armourRunes": "Defensive runes are particularly prized by travellers whose enemies strike at consciousness, perception and the uncertain boundary between worlds. These runes use the normal potency and additional rune restrictions for armour and shields. The listed prices are the cost of the individual runes, not the total cost of the enchanted item.",
+  "weaponRunes": "The runes below favour deliberate openings, psychic effects and dream combat rather than brute strength. Apply the normal weapon potency and quality restrictions. A rune intended for a melee or thrown weapon cannot be applied to ammunition unless its entry explicitly permits it.",
+  "specificArmour": "The following suits of armour are based upon the equipment presented in Chapter 6. Their listed prices and levels describe the complete enchanted item. Their ordinary construction and non-magical properties remain unchanged. Each distinctive inherent magical ability occupies one additional rune slot and cannot be transferred separately.",
+  "specificWeapons": "The weapons below are complete enchanted items based upon Chapter 6 weapon designs. Each retains the normal weapon proficiency, size and mundane properties of its base weapon. Its listed AB and damage include its Potency rune. The distinctive inherent magical ability of each specific weapon counts as one additional rune for the purpose of rune capacity; it cannot be transferred separately.",
+  "wondrous": "Wondrous items are the tools, keepsakes and curiosities that do not fit comfortably into the other magical item categories. Many are intended to reward preparation and investigation, while others protect a character travelling through supernatural environments. They do not confer specialist skills or substitute for the ability to use the actions they modify.",
+  "consumables": "The enchantments in this section are expended upon activation. They are magical consumables rather than the alchemical poisons and mundane equipment presented in Chapter 6. Use the normal Core rules for potions, unguents and other consumables. Each price is for a single item or dose."
+ },
+ "armourRunes": [
+  {
+   "name": "ANCHORSTITCH",
+   "traits": "DREAM INVESTED WARDING",
+   "level": 5,
+   "price": 1250,
+   "usage": "inscribed onto armour",
+   "weight": "",
+   "activate": "",
+   "flavour": "A fine lattice of tiny knots appears along the lining. Each knot resembles a doorway seen from a different angle.",
+   "stats": "",
+   "paragraphs": [
+    "While wearing the invested armour, you gain a +2-resistance bonus to Will saves made to maintain Projected Entry when your physical body takes damage. The rune must be present on the physical armour worn by your body at the time of the interruption. It does not prevent the projection ending automatically if your body is reduced to 0 HP or can no longer sustain the projection."
+   ]
+  },
+  {
+   "name": "BASTION OF THE WAKING SELF",
+   "traits": "DREAM INVESTED MENTAL WARDING",
+   "level": 16,
+   "price": 80000,
+   "usage": "inscribed onto armour",
+   "weight": "",
+   "activate": "Contemplative (Reaction); Trigger the qualifying saving throw is resolved; Frequency 1/hour",
+   "flavour": "The inner lining bears the image of an empty fortress whose gates open towards the wearer. In dreams the fortress appears to be constructed from places they remember.",
+   "stats": "",
+   "paragraphs": [
+    "When you achieve a Partial result on a Will save against a Dream Law or an effect with the Mental trait within a Dreamscape, you may treat that result as a Success instead. You may use this rune through Reflected Gear. This does not apply to a Wake Yourself save, a Nightmare Backlash save or a saving throw whose effects cannot be modified."
+   ]
+  },
+  {
+   "name": "BORROWED OUTLINE",
+   "traits": "ILLUSION INVESTED",
+   "level": 6,
+   "price": 2000,
+   "usage": "inscribed onto armour",
+   "weight": "",
+   "activate": "Reaction; Trigger a creature within your melee reach misses you with a melee Strike; Frequency 1/minute",
+   "flavour": "The armour's edges appear to lag a fraction behind its wearer, like a poorly aligned reflection.",
+   "stats": "",
+   "paragraphs": [
+    "When the triggering attack misses you, you may immediately Step 5 feet. The movement must end in an unoccupied space you could normally reach. This is a real movement, not teleportation; it does not make you Hidden."
+   ]
+  },
+  {
+   "name": "ECHO DAMPENING",
+   "traits": "INVESTED MENTAL WARDING",
+   "level": 8,
+   "price": 4200,
+   "usage": "inscribed onto armour",
+   "weight": "",
+   "activate": "Contemplative (1 AP); Frequency 1/hour",
+   "flavour": "The rune resembles an ear surrounded by concentric waves, each smaller than the last. A faint hum accompanies its activation.",
+   "stats": "",
+   "paragraphs": [
+    "For 1 minute you ignore up to 2 points of circumstance penalties to Mental and Concentrate actions imposed by a Psychic Disturbance. You remain subject to all other effects of the disturbance. This does not remove Mental conditions or allow an action you are otherwise prohibited from taking."
+   ]
+  },
+  {
+   "name": "FALLING FEATHER",
+   "traits": "ALTERATION INVESTED",
+   "level": 4,
+   "price": 750,
+   "usage": "inscribed onto armour",
+   "weight": "",
+   "activate": "Reaction; Trigger you would take falling damage; Frequency 1/hour",
+   "flavour": "A single etched feather seems to turn in a breeze that cannot be felt.",
+   "stats": "",
+   "paragraphs": [
+    "Reduce the distance used to calculate damage from the triggering fall by 20 feet, to a minimum of 0 feet. Apply this after any ability that changes the effective distance fallen. This rune does not alter horizontal movement or grant a Fly Speed."
+   ]
+  },
+  {
+   "name": "MIRROR-BREAK WARD",
+   "traits": "INVESTED WARDING",
+   "level": 10,
+   "price": 5600,
+   "usage": "inscribed onto a shield",
+   "weight": "",
+   "activate": "Contemplative (1 AP); Frequency 1/minute",
+   "flavour": "The shield bears a pattern of fractured silver arcs which briefly realign whenever its bearer resists a deception.",
+   "stats": "",
+   "paragraphs": [
+    "While wielding the invested shield, when you are affected by an illusion allowing disbelief, you may attempt its normal Will saving throw or Sense Motive check to disbelieve it. Gain a +2-circumstance bonus to this check. You must already have grounds to attempt disbelief under the Core rules; the rune does not reveal the presence of an illusion."
+   ]
+  },
+  {
+   "name": "SEAMFAST",
+   "traits": "INVESTED TRANSLOCATION WARDING",
+   "level": 12,
+   "price": 16000,
+   "usage": "inscribed onto armour",
+   "weight": "",
+   "activate": "",
+   "flavour": "Two interlocking rings are engraved over the breast. Their junction darkens when magic attempts to move the wearer against their will.",
+   "stats": "",
+   "paragraphs": [
+    "When an effect with the Translocation trait would forcibly teleport you or carry you across a planar boundary and permits a saving throw, gain a +3-resistance bonus to that saving throw. Voluntary travel is unaffected. The rune does not grant a saving throw against an effect that normally allows none."
+   ]
+  },
+  {
+   "name": "SHADOW MOORING",
+   "traits": "INVESTED SHADOW WARDING",
+   "level": 9,
+   "price": 6000,
+   "usage": "inscribed onto armour",
+   "weight": "",
+   "activate": "Reaction; Trigger a Shadescape hazard or boundary effect would involuntarily move you; Frequency 1/minute",
+   "flavour": "The black design looks like a ship at anchor until viewed in a mirror, where it resembles a person standing beneath a tree.",
+   "stats": "",
+   "paragraphs": [
+    "When a Shadescape hazard or boundary effect would move you involuntarily, you may reduce that movement by up to 10 feet if it is movement through intervening space. This does not prevent teleportation, a change of plane or the collapse of the ground beneath you."
+   ]
+  },
+  {
+   "name": "SLEEPING SENTINEL",
+   "traits": "DREAM INVESTED WARDING",
+   "level": 3,
+   "price": 450,
+   "usage": "inscribed onto armour",
+   "weight": "",
+   "activate": "",
+   "flavour": "A closed eye rests beneath a tiny open eye on the inner surface of the armour.",
+   "stats": "",
+   "paragraphs": [
+    "When your physical body is naturally asleep while wearing this armour, you gain a +2-resistance bonus to saves against effects attempting to enter your dreams without your permission. This bonus applies only when the effect allows a saving throw. It does not detect intruders or alter the rules for sleeping in armour."
+   ]
+  }
+ ],
+ "weaponRunes": [
+  {
+   "name": "DREAMSEAM",
+   "traits": "DREAM INVESTED INVOCATION",
+   "level": 5,
+   "price": 900,
+   "usage": "inscribed onto a melee weapon",
+   "weight": "",
+   "activate": "",
+   "flavour": "The cutting-edge glimmers like a thin line of moonlight on water.",
+   "stats": "",
+   "paragraphs": [
+    "While you are Lucid within a mechanically significant Dreamscape, the first successful Strike you make each round against a Dream Echo inflicts an additional 1d6 mental damage. This is secondary damage and does not inflict a separate Critical Injury. It does not affect actual dreamers, intruders or natives merely because they are within a dream."
+   ]
+  },
+  {
+   "name": "ECHO-SUNDER",
+   "traits": "INVESTED INVOCATION MENTAL",
+   "level": 10,
+   "price": 6000,
+   "usage": "inscribed onto a melee weapon",
+   "weight": "",
+   "activate": "Contemplative (Reaction); Trigger you inflict a Critical Injury upon a creature with this weapon; Frequency 1/minute",
+   "flavour": "A series of broken concentric circles runs down the weapon, ending abruptly at its striking surface.",
+   "stats": "",
+   "paragraphs": [
+    "If the triggering creature is sustaining a spell with the Mental trait, it must make a Will save against the Level DC of the rune. On a Failure or worse it cannot Sustain that spell until the end of its next turn. Select one sustained Mental spell if it has several; the normal consequences of failing to sustain apply."
+   ]
+  },
+  {
+   "name": "FALSE EDGE",
+   "traits": "ILLUSION INVESTED",
+   "level": 4,
+   "price": 600,
+   "usage": "inscribed onto a melee weapon",
+   "weight": "",
+   "activate": "Contemplative (0 AP); Trigger you successfully Feint against a creature; Frequency 1/minute",
+   "flavour": "The weapon seems to possess two edges which briefly cross one another as it is moved.",
+   "stats": "",
+   "paragraphs": [
+    "After successfully using Feint against a creature within your melee reach, the next Strike with this weapon against that creature before the end of your turn gains +2 base damage. The benefit is expended on that Strike regardless of its result. It does not change the duration of Flat-Footed."
+   ]
+  },
+  {
+   "name": "FRACTURED TELL",
+   "traits": "ILLUSION INVESTED",
+   "level": 9,
+   "price": 4300,
+   "usage": "inscribed onto a melee weapon",
+   "weight": "",
+   "activate": "Contemplative (0 AP); Trigger you successfully Strike a qualifying creature; Frequency 1/minute",
+   "flavour": "The rune depicts the outline of a hand holding a blade that points in two directions at once.",
+   "stats": "",
+   "paragraphs": [
+    "After successfully making a melee Strike with this weapon against a creature that has successfully disbelieved one of your illusions during the last minute, you may impose a -2-circumstance penalty on its next Sense Motive check against your Feint before the end of your next turn. This does not restore a disbelieved illusion or make the target Flat-Footed automatically."
+   ]
+  },
+  {
+   "name": "HOLLOW RESONANCE",
+   "traits": "INVESTED INVOCATION MENTAL",
+   "level": 8,
+   "price": 3000,
+   "usage": "inscribed onto a melee weapon",
+   "weight": "",
+   "activate": "Contemplative (0 AP); Trigger you successfully Strike a creature with the weapon; Frequency 1/minute",
+   "flavour": "When struck against stone, the weapon rings with a note that seems to originate inside the listener's head.",
+   "stats": "",
+   "paragraphs": [
+    "The triggering Strike inflicts an additional 2d6 mental damage (basic Will against the rune's Level DC). The damage cannot inflict a separate Critical Injury."
+   ]
+  },
+  {
+   "name": "LUCID GUARD",
+   "traits": "DREAM INVESTED WARDING",
+   "level": 7,
+   "price": 2100,
+   "usage": "inscribed onto a melee weapon possessing Parry",
+   "weight": "",
+   "activate": "",
+   "flavour": "Tiny eyes engraved along the guard open whenever the wielder assumes a defensive stance.",
+   "stats": "",
+   "paragraphs": [
+    "While Lucid within a mechanically significant Dreamscape, after using the weapon's normal Parry action, gain a +2-circumstance bonus to your next Will save against an effect originating from a creature in that Dreamscape before the beginning of your next turn. This does not apply to Nightmare Backlash after leaving the Dreamscape."
+   ]
+  },
+  {
+   "name": "SEVERING THE ECHO",
+   "traits": "DREAM INVESTED INVOCATION",
+   "level": 17,
+   "price": 90000,
+   "usage": "inscribed onto a melee weapon",
+   "weight": "",
+   "activate": "Contemplative (0 AP); Trigger you successfully Strike a Dream Echo while Lucid; Frequency 1/minute",
+   "flavour": "An interrupted circle of silver runs along the blade. When it strikes a Dream Echo, the circle appears to close for a moment and then fractures again.",
+   "stats": "",
+   "paragraphs": [
+    "When the triggering Strike damages a Dream Echo within a mechanically significant Dreamscape, the Echo must make a Will saving throw against the rune's Level DC. On a Failure, the Echo takes an additional 4d10 mental damage and cannot regain HP until the beginning of your next turn. On a Fumble, the prohibition lasts for 1 minute instead. On a Partial or better, no additional effect occurs. This damage does not inflict a separate Critical Injury. The rune does not sever an Anchor or permanently destroy a Dream Echo that would normally reform. It can be activated through Reflected Gear."
+   ]
+  },
+  {
+   "name": "SHADOW RECKONING",
+   "traits": "INVESTED SHADOW INVOCATION",
+   "level": 13,
+   "price": 17000,
+   "usage": "inscribed onto a melee weapon",
+   "weight": "",
+   "activate": "Contemplative (0 AP); Trigger before rolling a Strike against a creature casting a discernible shadow; Frequency 1/minute",
+   "flavour": "The weapon casts a shadow of a far larger blade, even when the physical weapon is held perfectly still.",
+   "stats": "",
+   "paragraphs": [
+    "The triggering Strike ignores 5 points of the target's armour DR (including natural armour DR), in addition to any AR already possessed by the weapon. Apply only to that Strike. This cannot reduce DR below 0 and does not bypass other DR, resistance or immunity."
+   ]
+  },
+  {
+   "name": "STILLING NOTE",
+   "traits": "INVESTED WARDING",
+   "level": 6,
+   "price": 1400,
+   "usage": "inscribed onto a melee weapon",
+   "weight": "",
+   "activate": "Contemplative (0 AP); Trigger you successfully Strike a creature with the weapon; Frequency 1/hour",
+   "flavour": "A ring of pale musical notation decorates the hilt, ending in a single empty bar.",
+   "stats": "",
+   "paragraphs": [
+    "When the triggering Strike inflicts damage, the target must attempt a Fortitude save against the rune's Level DC. On Failure or worse, it cannot use actions with the Auditory trait until the beginning of your next turn. The rune does not silence other creatures, ambient sound or the weapon itself."
+   ]
+  }
+ ],
+ "specificArmour": [
+  {
+   "name": "COAT OF THE UNWRITTEN NAME",
+   "traits": "ILLUSION INVESTED WARDING",
+   "level": 6,
+   "price": 2400,
+   "usage": "worn armour",
+   "weight": "8 lbs",
+   "activate": "",
+   "flavour": "This Concealed Jack is lined with dozens of name labels, all blank. When a new identity is adopted, the lining briefly takes on colours associated with that role.",
+   "stats": "ACP 0; MAX DEX 7; DR 1; DB +1; HP 25; Speed 0. Traits Discreet, Potency I.",
+   "paragraphs": [
+    "After completing a successful Establish Cover action while wearing the coat, select that cover identity. Until your cover is abandoned or exposed, gain a +2-status bonus to Bluff and Disguise checks made to maintain that identity. You may have only one selected cover identity at a time. Additionally, once per hour you may change the visible colour and pattern of the coat as a Command (1 AP) activation. It does not change its size, protection or other clothing."
+   ]
+  },
+  {
+   "name": "HARNESS OF THE LAST LEDGE",
+   "traits": "ALTERATION INVESTED WARDING",
+   "level": 5,
+   "price": 1450,
+   "usage": "worn armour",
+   "weight": "9 lbs",
+   "activate": "Reaction; Trigger you begin falling; Frequency 1/hour",
+   "flavour": "This Scout Harness was fashioned for surveyors whose expeditions led into ruins where the floor could no longer be trusted. Its buckles resemble tiny, clasped hands.",
+   "stats": "ACP 0; MAX DEX 6; DR 1; DB +1; HP 30; Speed 0. Traits Potency I.",
+   "paragraphs": [
+    "Retain the Scout Harness's normal +1-item bonus to checks and saves to prevent a fall while attached to a rope or anchor. When you would fall, you may instead attempt to arrest that fall using the appropriate normal Core action and check, even if you have not yet secured a rope, provided a solid handhold lies within your reach. If the check fails you fall normally."
+   ]
+  },
+  {
+   "name": "MAIL OF THE SECOND WITNESS",
+   "traits": "INSIGHT INVESTED WARDING",
+   "level": 10,
+   "price": 8200,
+   "usage": "worn armour",
+   "weight": "18 lbs",
+   "activate": "Contemplative (Reaction); Trigger an attack targets you while you are Flat-Footed solely because you cannot perceive its source; Frequency 1/minute",
+   "flavour": "Two rows of fine silver rings are woven inside the Hidden Mail. Reflections of the wearer in these rings are always a little more alert than the wearer appears.",
+   "stats": "ACP -2; MAX DEX 5; DR 3; DB +2; HP 45; Speed 0. Traits Metal, Discreet, Potency II.",
+   "paragraphs": [
+    "When you would become Flat-Footed against a Strike solely because you failed to perceive the attacker, you may remove that instance of Flat-Footed for the triggering Strike. You remain subject to any other source of Flat-Footed and do not learn the attacker's location."
+   ]
+  },
+  {
+   "name": "SHIELD OF THE UNYIELDING IMAGE",
+   "traits": "ILLUSION INVESTED WARDING",
+   "level": 9,
+   "price": 4500,
+   "usage": "wielded shield",
+   "weight": "6 lbs",
+   "activate": "Contemplative (Reaction); Trigger a creature successfully Feints against you; Frequency 1/minute",
+   "flavour": "The polished surface of this Light Steel Shield shows its bearer standing motionless even while they move. Its rim is engraved with a circle of identical faces.",
+   "stats": "Light Steel Shield; DB 3; ACP -1; DR 0; HP 52. Traits Potency II.",
+   "paragraphs": [
+    "When a creature within your reach successfully Feints against you, you may use this ability to reduce the duration of the Flat-Footed condition imposed by that Feint to the end of the triggering creature's current turn. If the effect would end earlier, its original duration applies. No other instance of Flat-Footed is affected."
+   ]
+  }
+ ],
+ "specificWeapons": [
+  {
+   "name": "HUNTSMAN'S MOON",
+   "traits": "INSIGHT INVESTED",
+   "level": 7,
+   "price": 2250,
+   "usage": "held weapon",
+   "weight": "3 lbs",
+   "activate": "Contemplative (1 AP); Frequency 1/hour",
+   "flavour": "The polished curve of this Lynxaran Huntblade catches even the faintest moonlight. Its grip is worn smooth by generations of Felinaris travellers.",
+   "stats": "Lynxaran Huntblade; AB +1; Damage 1d8+1 S; Size M; FDC 8; Group Sword. Traits Exotic, Felinaris, Finesse, Keen, Potency I, Sweep.",
+   "paragraphs": [
+    "Select one creature whose physical trail you have successfully tracked within the last hour. For 10 minutes, the first successful Strike each round against that creature with this weapon inflicts +2 base damage. The effect ends if the creature leaves your plane. It does not reveal its location or grant the Ranger's Hunt Prey ability."
+   ]
+  },
+  {
+   "name": "ROOK'S DEBT",
+   "traits": "INVESTED INSIGHT",
+   "level": 6,
+   "price": 1450,
+   "usage": "held weapon",
+   "weight": "2 lbs",
+   "activate": "Contemplative (0 AP); Trigger you successfully make a thrown Strike with the weapon; Frequency 1/minute",
+   "flavour": "A copper coin bearing an unknown ruler's face has been set into the haft of this Roosthook. Corveth stories insist that the coin was once paid to a ferryman who carried travellers between the waking world and its shadow.",
+   "stats": "Roosthook; AB +1; Damage 1d6+1 P; Size S; FDC 8; Group Pick. Traits Agile, Corveth, Exotic, Finesse, Potency I, Thrown 20 ft, Trip.",
+   "paragraphs": [
+    "When you successfully Strike a creature with a thrown attack using the hook, you may designate that creature until the beginning of your next turn. If it voluntarily moves during this time, you gain a +2-circumstance bonus to your first Perception check to locate it before the end of your next turn, provided you could normally perceive it. The rune does not reveal invisible or otherwise imperceptible creatures."
+   ]
+  },
+  {
+   "name": "THE ARCHIVIST'S LAST WORD",
+   "traits": "DREAM INVESTED WARDING",
+   "level": 8,
+   "price": 3100,
+   "usage": "held weapon",
+   "weight": "5 lbs",
+   "activate": "Contemplative (Reaction); Trigger a creature you can perceive attempts a Fundamental alteration using Shape the Dream; Frequency 1/hour",
+   "flavour": "A Somnari Memory Staff engraved with the names of archivists who died defending their collections. The last band has been left empty.",
+   "stats": "Memory Staff; AB +1; Damage 1d8+1 B; Size M; FDC 10; Group Club. Traits Exotic, Parry, Potency I, Somnari, Trip, Versatile P.",
+   "paragraphs": [
+    "This ability may be activated through Reflected Gear. While Lucid in a Dreamscape, when a creature you can perceive attempts a Fundamental Shape the Dream alteration, you may use Resist Shaping even if you do not possess Dream Authority. Resolve the action normally. This does not give you Authority for any other purpose."
+   ]
+  },
+  {
+   "name": "THE GUTTER KING",
+   "traits": "ALTERATION INVESTED",
+   "level": 5,
+   "price": 975,
+   "usage": "held weapon",
+   "weight": "2 lbs",
+   "activate": "Contemplative (0 AP); Trigger you successfully Trip a creature using the weapon; Frequency 1/minute",
+   "flavour": "This Gutterfang appears to have been rebuilt dozens of times. No two pieces of metal share the same colour, and Goblin craftsmen argue endlessly over which piece is the original.",
+   "stats": "Gutterfang; AB +1; Damage 1d6+1 S; Size S; FDC 10; Group Axe. Traits Agile, Exotic, Finesse, Goblin, Potency I, Serrated, Trip.",
+   "paragraphs": [
+    "After a successful Trip using the weapon, you may immediately Step 5 feet as part of this activation. This movement occurs after the Trip and does not grant a further attack."
+   ]
+  },
+  {
+   "name": "VESPER'S THORN",
+   "traits": "INVESTED INVOCATION SHADOW",
+   "level": 9,
+   "price": 4450,
+   "usage": "held weapon",
+   "weight": "1 lb",
+   "activate": "Contemplative (0 AP); Trigger you successfully Strike a creature while satisfying the concealment requirement; Frequency 1/minute",
+   "flavour": "The narrow stiletto is a deep purple-black, except for its point which resembles the last sliver of light at sunset.",
+   "stats": "Stiletto; AB +1; Damage 1d4+1 P; Size T; FDC 6; Group Knife. Traits AR 1, Concealable, Deadly, Finesse, Potency I.",
+   "paragraphs": [
+    "Once per activation, after inflicting a successful Strike while Hidden from the target immediately before the attack, inflict an additional 2d6 mental damage. This is secondary damage and does not inflict a separate Critical Injury. The attack reveals you normally."
+   ]
+  }
+ ],
+ "wondrous": [
+  {
+   "name": "ABACUS OF IMPOSSIBLE DISTANCE",
+   "traits": "INSIGHT INVESTED",
+   "level": 5,
+   "price": 1250,
+   "usage": "held in 2 hands",
+   "weight": "1 lb",
+   "activate": "",
+   "flavour": "The beads of this brass abacus are carved with numbers on both sides, although the numbers do not always agree. Threshold surveyors use it when their measurements cease to make sense.",
+   "stats": "",
+   "paragraphs": [
+    "After spending 1 minute comparing two measurements you personally made within the last hour, the abacus indicates whether the discrepancy is greater than 5 feet. It cannot establish whether the cause is magic, a Dream Law, mismeasurement or deception. When its measurements directly assist a Find the Seam check, gain a +2-status bonus to that check. It does not detect boundaries independently."
+   ]
+  },
+  {
+   "name": "BELL OF THE EMPTY BED",
+   "traits": "DREAM INVESTED WARDING",
+   "level": 7,
+   "price": 3000,
+   "usage": "held in 1 hand",
+   "weight": "½ lb",
+   "activate": "Engage (1 AP); Frequency 1/hour",
+   "flavour": "This tiny bell makes no sound to waking ears. A sleeping creature hears it as a familiar voice calling from the next room.",
+   "stats": "",
+   "paragraphs": [
+    "Choose one willing creature within 30 feet whose physical body is asleep or maintaining Projected Entry. The creature hears the bell within its current Dreamscape if it has one; if Lucid, it may immediately attempt Wake Yourself using its Reaction. All Binding and Trapped Mind restrictions apply. A naturally sleeping creature not in a Dreamscape may simply wake. The item does not reveal the creature's dream contents or provide communication beyond the signal."
+   ]
+  },
+  {
+   "name": "BOTTLE OF THE LAST ECHO",
+   "traits": "INSIGHT INVESTED MENTAL",
+   "level": 6,
+   "price": 2000,
+   "usage": "held in 1 hand",
+   "weight": "½ lb",
+   "activate": "Engage (1 minute); Frequency 1/hour",
+   "flavour": "A single floating bead of silver hangs inside the empty glass bottle. It vibrates whenever a Psychic Disturbance produces audible manifestations nearby.",
+   "stats": "",
+   "paragraphs": [
+    "Hold the open bottle within an area where a Thought Echo is currently perceptible to you for 1 minute. The bottle stores up to 1 minute of the actual audible manifestation, which you can replay by opening it again (Engage 1 AP). It records neither private thoughts nor inaudible phenomena. A new recording replaces the old one. A stored recording can support Recall Knowledge or another appropriate investigation but grants no automatic bonus or resolution."
+   ]
+  },
+  {
+   "name": "BRACELET OF THE WAKING PULSE",
+   "traits": "DREAM INVESTED WARDING",
+   "level": 8,
+   "price": 4200,
+   "usage": "worn",
+   "weight": "-",
+   "activate": "0 AP; Trigger you take mental damage from Nightmare Backlash; Frequency 1/day",
+   "flavour": "The beads of this bracelet expand and contract in rhythm with the heartbeat of its wearer. In a Dreamscape, the pulse can be felt even when the wearer's physical body lies far away.",
+   "stats": "",
+   "paragraphs": [
+    "When you suffer Nightmare Backlash, reduce any mental damage it inflicts upon your waking body by 2d6 (minimum 0). You can activate this ability as part of suffering the damage even if you are unconscious; no Reaction is required. Other consequences, including Fatigued and Frightened, apply normally. The bracelet must have been invested and worn before entering the Dreamscape. This benefit does not prevent Dream Defeat or restore the lost benefits of sleep."
+   ]
+  },
+  {
+   "name": "BROOCH OF THE UNFINISHED SENTENCE",
+   "traits": "INVESTED MENTAL WARDING",
+   "level": 4,
+   "price": 750,
+   "usage": "worn",
+   "weight": "-",
+   "activate": "Contemplative (Reaction); Trigger the qualifying Fumble; Frequency 1/hour",
+   "flavour": "A small open book bears a line of script ending in a single silver comma. The clasp grows warm when the wearer's thoughts are interrupted.",
+   "stats": "",
+   "paragraphs": [
+    "Once per hour, when you Fumble a skill check with the Mental or Concentrate trait while subject to a circumstance penalty imposed by Mental Static, you may reroll the check and must use the new result. The penalty still applies. This does not alter a spellcasting check or a Chaos result."
+   ]
+  },
+  {
+   "name": "CANDLESTAND OF THE SECOND WATCH",
+   "traits": "INSIGHT INVESTED",
+   "level": 3,
+   "price": 450,
+   "usage": "held or placed",
+   "weight": "2 lbs",
+   "activate": "Engage (1 minute); Frequency 1/day",
+   "flavour": "The little brass stand supports two candles, one real and one carved from milky quartz. The stone candle appears to burn when the real one is lit.",
+   "stats": "",
+   "paragraphs": [
+    "Place the stand within a campsite you have successfully prepared using Secure Campsite. For 8 hours, a creature keeping watch within 15 feet of the stand gains a +2-status bonus to Perception checks made specifically to notice approaching creatures. The stand must hold a lit ordinary candle; extinguishing or moving it ends the benefit. It provides no alarm or additional sense."
+   ]
+  },
+  {
+   "name": "CLOAK OF THE EMPTY CORRIDOR",
+   "traits": "ILLUSION INVESTED SHADOW",
+   "level": 9,
+   "price": 6000,
+   "usage": "worn cloak",
+   "weight": "2 lbs",
+   "activate": "Command (1 AP); Frequency 1/hour",
+   "flavour": "The cloak's lining depicts a corridor whose vanishing point shifts as the wearer moves. Its outside is the colour of rain-darkened stone.",
+   "stats": "",
+   "paragraphs": [
+    "For 10 minutes, when you successfully Hide against a creature, you may leave behind an illusory silhouette of yourself in the space you occupied. It remains motionless for 1 round or until disbelieved. An observer that scrutinises it may disbelieve it using the Core rules against the item's Level DC. The silhouette neither occupies space nor grants cover or flanking. You must still Sneak normally; you can create only one silhouette per activation."
+   ]
+  },
+  {
+   "name": "COMPASS OF THE FAMILIAR SKY",
+   "traits": "INSIGHT INVESTED",
+   "level": 8,
+   "price": 4200,
+   "usage": "held in 1 hand",
+   "weight": "½ lb",
+   "activate": "",
+   "flavour": "The dial depicts constellations rather than compass points. The tiny silver needle is engraved with a single word in Somnic: home.",
+   "stats": "",
+   "paragraphs": [
+    "While on a Dream Route whose destination you have previously visited, gain a +3-status bonus to the normal navigation check. You must have access to the route and know which destination you intend to reach. The compass cannot create a connection, navigate to an unconnected dream or move your physical body."
+   ]
+  },
+  {
+   "name": "CROWN OF THE UNWRITTEN LAW",
+   "traits": "DREAM INVESTED MENTAL",
+   "level": 17,
+   "price": 120000,
+   "usage": "worn circlet",
+   "weight": "½ lb",
+   "activate": "Contemplative (2 AP); includes the Shape the Dream action; Frequency 1/day",
+   "flavour": "A band of tarnished silver carries small tablets engraved with laws that change according to the dreams of its bearer. The Somnari keep elaborate records of the circumstances in which such crowns have been recovered.",
+   "stats": "",
+   "paragraphs": [
+    "While Lucid in a mechanically significant Dreamscape, you may use Shape the Dream to attempt one Fundamental alteration that modifies an existing Dream Law even if you do not possess Dream Authority. Make the normal check, including the Stability and Fundamental modifiers. You do not receive the +2-circumstance bonus for Dream Authority unless you possess it independently; existing Authority may Resist Shaping. The alteration cannot create or destroy an Exit, sever an Anchor, grant Authority, or alter another creature's statistics. It lasts for no more than 1 minute even on a Critical. This ability may be activated through Reflected Gear."
+   ]
+  },
+  {
+   "name": "DREAMKEEPER'S THIMBLE",
+   "traits": "DREAM INSIGHT INVESTED",
+   "level": 3,
+   "price": 450,
+   "usage": "worn",
+   "weight": "-",
+   "activate": "Engage (1 minute); Frequency 1/day",
+   "flavour": "This narrow silver thimble bears tiny pinprick stars on its surface. The Somnari sometimes give them to apprentices learning to record dreams.",
+   "stats": "",
+   "paragraphs": [
+    "When you wake, you may spend 1 minute holding the thimble against a page and speaking an account of your dream. The page records your own spoken words in your chosen script that you know. You gain a +2-status bonus to one Interpret Dream check made from that page within 24 hours. The page records no undisclosed memories and cannot be used to establish objective truth."
+   ]
+  },
+  {
+   "name": "GLOVES OF THE PATIENT MECHANISM",
+   "traits": "INSIGHT INVESTED",
+   "level": 5,
+   "price": 1250,
+   "usage": "worn gloves",
+   "weight": "½ lb",
+   "activate": "",
+   "flavour": "Fine copper thread runs along the fingertips, forming patterns reminiscent of the interior of a clock.",
+   "stats": "",
+   "paragraphs": [
+    "When you spend at least 1 minute examining a mundane lock or mechanical device before attempting Pick a Lock or Disable Device, gain a +2-status bonus to the first such check against that object within the next 10 minutes. The gloves do not substitute for tools or training and do not reveal magical traps."
+   ]
+  },
+  {
+   "name": "INKSTONE OF THE SHARED ACCOUNT",
+   "traits": "INSIGHT INVESTED",
+   "level": 4,
+   "price": 750,
+   "usage": "held in 1 hand",
+   "weight": "1 lb",
+   "activate": "Engage (10 minutes); Frequency 1/hour",
+   "flavour": "The stone holds several shallow reservoirs; each tinted a different shade of blue. Writing prepared from it preserves the differences between individual accounts.",
+   "stats": "",
+   "paragraphs": [
+    "After at least two willing creatures independently record accounts of the same event using ink prepared upon the stone, spend 10 minutes comparing their accounts. The stone highlights passages concerning the same observable detail that contradict one another. It does not decide which account is true, reveal intentional omissions or decode unfamiliar languages. Gain a +2-status bonus to the next Recall Knowledge check made to interpret these discrepancies within 1 hour."
+   ]
+  },
+  {
+   "name": "LANTERN OF THE FAR THRESHOLD",
+   "traits": "INSIGHT INVESTED SCRYING",
+   "level": 9,
+   "price": 6000,
+   "usage": "held in 1 hand",
+   "weight": "3 lbs",
+   "activate": "Command (2 AP); Frequency 1/day",
+   "flavour": "A hinged shutter encloses a colourless flame which casts the shape of a narrow window rather than a pool of light.",
+   "stats": "",
+   "paragraphs": [
+    "The lantern produces the effect of Lantern Across the Seam (Chapter 8, PP 8) against one identified Thin or Open Shadescape Boundary within 30 feet. Use the item's level for any item-based check or DC. You may Sustain the effect for up to 1 minute under the normal Sustain rules. The lantern occupies one hand while the effect lasts."
+   ]
+  },
+  {
+   "name": "MASK OF THE FAMILIAR STRANGER",
+   "traits": "ILLUSION INVESTED",
+   "level": 7,
+   "price": 3000,
+   "usage": "worn mask",
+   "weight": "½ lb",
+   "activate": "Command (1 AP); Frequency 1/day",
+   "flavour": "Its porcelain face is neither young nor old. Every observer is reminded of someone they once passed in a crowd.",
+   "stats": "",
+   "paragraphs": [
+    "For 1 hour, the mask softens the visible details of your face, giving a +2-status bonus to Disguise checks made to appear as a generic member of a population rather than a specific person. This is an illusion; observers with grounds to disbelieve may use the normal Core procedure against the item's Level DC. On successful disbelief the observer sees the mask and your actual visible features. The item does not change ancestry, body shape, voice or credentials."
+   ]
+  },
+  {
+   "name": "ORRERY OF THE FRACTURED WORLDS",
+   "traits": "INSIGHT INVESTED SCRYING TRANSLOCATION",
+   "level": 19,
+   "price": 300000,
+   "usage": "held in 2 hands or placed",
+   "weight": "8 lbs",
+   "activate": "Contemplative (1 minute); Frequency 1/day",
+   "flavour": "A miniature black sun hangs within a cage of brass rings. Several rings rotate around points where no celestial body is visible. Threshold scholars believe that no two examples depict precisely the same set of worlds.",
+   "stats": "",
+   "paragraphs": [
+    "Place the orrery within 30 feet of an identified Shadescape Boundary and activate it. For 10 minutes you can observe the corresponding location on the opposite side through the orrery, to a distance of 60 feet from the counterpart. You can see and hear as though standing there; use your own senses, and apply normal light, concealment and cover. This works on Latent, Thin, Open and Breached Boundaries, but does not permit observation if the boundary has no corresponding location or an effect explicitly prevents cross-planar scrying. Once during the duration, you may attempt Find the Seam using the orrery's information as part of the normal action and gain a +4-status bonus. No passage or line of effect is established. Moving the orrery or leaving its immediate vicinity ends the effect."
+   ]
+  },
+  {
+   "name": "PENDANT OF THE RESERVED THOUGHT",
+   "traits": "INVESTED MENTAL WARDING",
+   "level": 8,
+   "price": 4200,
+   "usage": "worn",
+   "weight": "-",
+   "activate": "Contemplative (1 minute); Frequency 1/day",
+   "flavour": "A tiny, closed door is set beneath a lens of smoked quartz. When the pendant is activated, the door appears to have no handle.",
+   "stats": "",
+   "paragraphs": [
+    "Select a single subject known to you, such as a person, conversation or journey. For 8 hours you gain a +3-resistance bonus to Will saves against effects that would directly extract thoughts or memories about that subject. This does not affect general Mental effects, ordinary interrogation, or effects that allow no saving throw. Only one subject may be protected at a time."
+   ]
+  },
+  {
+   "name": "RING OF THE QUIET EXIT",
+   "traits": "INVESTED TRANSLOCATION WARDING",
+   "level": 13,
+   "price": 24000,
+   "usage": "worn ring",
+   "weight": "-",
+   "activate": "Contemplative (Reaction); Trigger you would arrive at a destination chosen by your own teleportation effect; Frequency 1/hour",
+   "flavour": "The ring appears as two incomplete silver circles that never quite meet. When the wearer is displaced, the circles briefly close.",
+   "stats": "",
+   "paragraphs": [
+    "If the triggering teleportation permits you to arrive in a chosen unoccupied space, you may arrive up to 10 feet from the original destination instead, on the same plane and within the effect's normal maximum range and targeting restrictions. You must be able to perceive the alternate space from the original destination. This cannot bypass a barrier that prevents teleportation or alter a compulsory destination."
+   ]
+  },
+  {
+   "name": "ROPE OF THE REMEMBERED CLIMB",
+   "traits": "ALTERATION INVESTED",
+   "level": 6,
+   "price": 2000,
+   "usage": "held or secured",
+   "weight": "5 lbs",
+   "activate": "Command (1 AP); Frequency 1/hour",
+   "flavour": "This 50-foot rope bears embroidered marks where previous climbers have grasped it. The marks shift to reflect the most recent ascent.",
+   "stats": "",
+   "paragraphs": [
+    "Once securely attached to an ordinary anchor, the rope remembers the route along which it was laid. For 1 hour, a creature climbing using the rope gains a +2-status bonus to Climbing checks to retrace that route. The rope cannot attach itself, extend across a void, bear more weight than an ordinary rope or continue functioning if its physical route is severed."
+   ]
+  },
+  {
+   "name": "SANDGLASS OF THE WAKING HOUR",
+   "traits": "DREAM INSIGHT INVESTED",
+   "level": 4,
+   "price": 750,
+   "usage": "held or placed",
+   "weight": "1 lb",
+   "activate": "Engage (1 AP); Frequency 1/day",
+   "flavour": "Sand flows through the glass even in dreams, but its upper chamber always seems to reflect a waking sky.",
+   "stats": "",
+   "paragraphs": [
+    "Activate the glass before entering a Dreamscape. It measures actual waking-world elapsed time for up to 8 hours. While represented as Reflected Gear it continues to show that elapsed time regardless of the Dreamscape's Distorted Time property. It does not measure subjective duration or grant extra actions, rest, healing or recovery cycles. The glass can display time only while you remain connected to your physical body through Mental or Projected Entry."
+   ]
+  },
+  {
+   "name": "SEAL OF THE CLOSED ARCHIVE",
+   "traits": "INSIGHT INVESTED WARDING",
+   "level": 11,
+   "price": 11000,
+   "usage": "held in 1 hand",
+   "weight": "½ lb",
+   "activate": "Engage (1 minute); Frequency 1/day",
+   "flavour": "The seal bears the image of an unlit archive window. It was devised for repositories that preserve testimony too dangerous to leave unguarded.",
+   "stats": "",
+   "paragraphs": [
+    "Place a magical mark upon a closed non-living container no larger than Medium. For 24 hours, if the container is opened, the mark permanently changes colour. If opened through a magical effect, it also records the broad tradition of that effect if one exists. This provides no remote alarm, does not stop opening and does not identify the opener. Only one container can bear your seal at a time."
+   ]
+  }
+ ],
+ "consumables": [
+  {
+   "name": "ASH OF THE KNOWN ROAD",
+   "traits": "CONSUMABLE INSIGHT",
+   "level": 2,
+   "price": 60,
+   "usage": "held in 1 hand",
+   "weight": "-",
+   "activate": "Engage (1 AP)",
+   "flavour": "Pale ash collected from ritual lamps is sealed in a small twist of paper. When scattered it arranges itself into the outline of a familiar landmark.",
+   "stats": "",
+   "paragraphs": [
+    "Scatter the ash while physically present on a route you have previously travelled. For 1 hour you gain a +2-status bonus to Sense Direction checks made to retrace that specific route. The ash does not reveal new routes or negate a supernatural alteration to geography."
+   ]
+  },
+  {
+   "name": "BEAD OF THE RETURNING NAME",
+   "traits": "CONSUMABLE DREAM WARDING",
+   "level": 4,
+   "price": 150,
+   "usage": "held in 1 hand",
+   "weight": "-",
+   "activate": "Engage (0 AP); Trigger immediately before attempting Wake Yourself",
+   "flavour": "A little glass bead contains a tiny fragment of paper bearing a name known to the bearer.",
+   "stats": "",
+   "paragraphs": [
+    "This consumable may be activated through Reflected Gear, consuming the physical bead. Crush the bead while Lucid in a mechanically significant Dreamscape entered through Mental or Projected Entry. Gain a +3-status bonus to the next Wake Yourself check or saving throw you make before the end of your next turn. The bead does not create an Exit or release a Trapped Mind. It is consumed whether the attempt succeeds or fails."
+   ]
+  },
+  {
+   "name": "DRAUGHT OF THE UNFRACTURED MIND",
+   "traits": "CONSUMABLE MENTAL WARDING",
+   "level": 6,
+   "price": 400,
+   "usage": "held in 1 hand",
+   "weight": "½ lb",
+   "activate": "Interact (1 AP)",
+   "flavour": "Silver motes drift through this clear potion and settle into a perfect circle once the liquid becomes still.",
+   "stats": "",
+   "paragraphs": [
+    "For 10 minutes, gain a +2-resistance bonus to Will saves against Mental effects originating from Psychic Disturbances. The potion does not prevent ordinary Mental spells or remove a disturbance."
+   ]
+  },
+  {
+   "name": "DUST OF THE SECOND SHADOW",
+   "traits": "CONSUMABLE INSIGHT SHADOW",
+   "level": 4,
+   "price": 150,
+   "usage": "held in 1 hand",
+   "weight": "-",
+   "activate": "Engage (2 AP)",
+   "flavour": "Fine silver dust traces the edges of any supernatural shadow it encounters.",
+   "stats": "",
+   "paragraphs": [
+    "Scatter the dust over a single 5-foot space within reach. For 1 minute, if that space contains an active Shadescape Boundary that produces visible shadow distortions, the dust highlights the already-present distortions. If you begin Find the Seam immediately after scattering the dust, the check takes 1 minute instead of 10 minutes and gains a +2-status bonus. It does not open or close a boundary or reveal its destination."
+   ]
+  },
+  {
+   "name": "GLASS OF A SINGLE MOMENT",
+   "traits": "CONSUMABLE INSIGHT",
+   "level": 3,
+   "price": 100,
+   "usage": "held in 1 hand",
+   "weight": "-",
+   "activate": "Engage (1 AP)",
+   "flavour": "A delicate lens set in wax cracks as soon as its power has been spent.",
+   "stats": "",
+   "paragraphs": [
+    "Select a visible object within 30 feet. Gain a +3-status bonus to a single Study Target check made against it within 1 minute. The lens provides no ability to perceive hidden features or store additional Studied Targets."
+   ]
+  },
+  {
+   "name": "OIL OF THE UNBROKEN THREAD",
+   "traits": "ALTERATION CONSUMABLE WARDING",
+   "level": 5,
+   "price": 250,
+   "usage": "held in 2 hands",
+   "weight": "½ lb",
+   "activate": "Engage (1 minute)",
+   "flavour": "A translucent oil contains a single fine filament that never breaks while the vial is sealed.",
+   "stats": "",
+   "paragraphs": [
+    "Apply to a mundane rope or climbing line no longer than 100 feet. For 1 hour it gains a +5-status bonus to its HP and a +2-status bonus to DR against physical damage. It does not improve its load capacity or restore existing damage. The bonuses expire normally even if the rope is represented as Reflected Gear."
+   ]
+  },
+  {
+   "name": "PETAL OF THE WAKING STAR",
+   "traits": "CONSUMABLE DREAM MENTAL WARDING",
+   "level": 14,
+   "price": 7500,
+   "usage": "held in 1 hand",
+   "weight": "-",
+   "activate": "0 AP; Trigger you fail a Nightmare Backlash saving throw",
+   "flavour": "A delicate white petal is preserved in a tiny crystal case. In dreams it appears to radiate the light of a morning sky.",
+   "stats": "",
+   "paragraphs": [
+    "When you fail a Will save against Nightmare Backlash, immediately reroll that save and use the better of the two results. The petal is destroyed. You must have carried the petal before entry; this activation is permitted as the Backlash is resolved even if you cannot otherwise act. It does not cancel the initial Dream Defeat, remove a Trapped state or prevent loss of the benefits of sleep."
+   ]
+  },
+  {
+   "name": "PHIAL OF LUCID GLASS",
+   "traits": "CONSUMABLE DREAM INSIGHT",
+   "level": 6,
+   "price": 400,
+   "usage": "held in 1 hand",
+   "weight": "½ lb",
+   "activate": "Interact (1 AP)",
+   "flavour": "A clear potion contains a floating shard of apparent glass which dissolves when the liquid is drunk.",
+   "stats": "",
+   "paragraphs": [
+    "For 8 hours, when you enter a supernatural Dreamscape and first attempt Test the Dream, gain a +4-status bonus to that check. The potion's effect ends after that first check, whether successful or not. This does not override a specific effect that prevents Lucidity or grant Dream Authority."
+   ]
+  },
+  {
+   "name": "POTION OF THE SECOND BREATH",
+   "traits": "CONSUMABLE DREAM WARDING",
+   "level": 8,
+   "price": 900,
+   "usage": "held in 1 hand",
+   "weight": "½ lb",
+   "activate": "Interact (1 AP)",
+   "flavour": "A pale blue potion tastes faintly of rain and cool morning air. Its label depicts a sleeper taking a deep breath.",
+   "stats": "",
+   "paragraphs": [
+    "The first time you suffer Nightmare Backlash during the next 8 hours, reduce its mental damage by 10 (minimum 0). The effect then ends. It does not prevent Dream Defeat, other Backlash consequences or the loss of sleep benefits."
+   ]
+  },
+  {
+   "name": "THREAD OF THE LAST DOOR",
+   "traits": "CONSUMABLE DREAM TRANSLOCATION",
+   "level": 10,
+   "price": 1800,
+   "usage": "held in 1 hand",
+   "weight": "-",
+   "activate": "Engage (1 AP)",
+   "flavour": "A short silver cord is knotted around a tiny wooden doorway. When used, the knot unties itself and the cord vanishes.",
+   "stats": "",
+   "paragraphs": [
+    "This consumable may be activated through Reflected Gear, consuming the physical cord. While Lucid in a Dreamscape, identify an existing functioning Exit you have personally reached in that Dreamscape. For 10 minutes, gain a +4-status bonus to checks to navigate back to that Exit. The cord cannot create or restore an Exit, bypass a Dream Law or reveal a route where none exists. It is consumed when activated, even if the Exit subsequently ceases to function."
+   ]
+  },
+  {
+   "name": "WAX OF THE TRUE IMPRESSION",
+   "traits": "CONSUMABLE INSIGHT",
+   "level": 2,
+   "price": 60,
+   "usage": "held in 2 hands",
+   "weight": "¼ lb",
+   "activate": "Engage (1 minute)",
+   "flavour": "The pale wax preserves the minute irregularities of a surface, including scratches too small to notice at first glance.",
+   "stats": "",
+   "paragraphs": [
+    "Press the wax against an accessible non-living surface no larger than 6 inches across. The resulting impression preserves visible physical features of the surface. Gain a +2-status bonus to one relevant Crafting or Culture check made to compare the impression with another physical example. It records no magical aura and cannot reproduce a seal's magical properties."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+  "_id": "KpHBanIWVvX3zO2O",
+  "name": "Thread of the Last Door",
+  "img": "icons/svg/item-bag.svg",
+  "type": "consumable",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 1800,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Consumable, Dream, Translocation",
+    "description": "<p>Usage held in 1 hand.</p>\n<p>Activate Engage (1 AP).</p>\n<p><em>A short silver cord is knotted around a tiny wooden doorway. When used, the knot unties itself and the cord vanishes.</em></p>\n<p>This consumable may be activated through Reflected Gear, consuming the physical cord. While Lucid in a Dreamscape, identify an existing functioning Exit you have personally reached in that Dreamscape. For 10 minutes, gain a +4-status bonus to checks to navigate back to that Exit. The cord cannot create or restore an Exit, bypass a Dream Law or reveal a route where none exists. It is consumed when activated, even if the Exit subsequently ceases to function.</p>\n<p>On the sheet: used, +4 status is offered on checks to navigate back to the Exit for 10 minutes. May be used through Reflected Gear (the real cord is spent).</p>",
+    "uses": {
+      "value": 1,
+      "max": 1
+    },
+    "activation": "Engage (1 AP)",
+    "itemLevel": 10,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "consumable": {
+        "kind": "other",
+        "costColumn": "consumable",
+        "hands": 1,
+        "traitOmitsConsumable": false,
+        "effect": {
+          "label": "Thread of the Last Door",
+          "duration": "10 minutes",
+          "effects": [
+            {
+              "kind": "conditional",
+              "label": "Thread of the Last Door",
+              "target": "self",
+              "grants": [
+                {
+                  "kind": "modifier",
+                  "value": 4,
+                  "bonusType": "status",
+                  "label": "Thread of the Last Door",
+                  "scope": "Checks to navigate back to the functioning Exit you identified in this Dreamscape",
+                  "when": {
+                    "checkTypes": [
+                      "skill",
+                      "specialist"
+                    ]
+                  },
+                  "auto": false,
+                  "oneShot": false
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "trg-dreams-and-shadows": {
+      "reflectedGear": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.64",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!KpHBanIWVvX3zO2O"
+}

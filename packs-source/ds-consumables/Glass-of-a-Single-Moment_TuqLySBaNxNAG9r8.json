@@ -1,0 +1,81 @@
+{
+  "_id": "TuqLySBaNxNAG9r8",
+  "name": "Glass of a Single Moment",
+  "img": "icons/svg/item-bag.svg",
+  "type": "consumable",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 100,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Consumable, Insight",
+    "description": "<p>Usage held in 1 hand.</p>\n<p>Activate Engage (1 AP).</p>\n<p><em>A delicate lens set in wax cracks as soon as its power has been spent.</em></p>\n<p>Select a visible object within 30 feet. Gain a +3-status bonus to a single Study Target check made against it within 1 minute. The lens provides no ability to perceive hidden features or store additional Studied Targets.</p>",
+    "uses": {
+      "value": 1,
+      "max": 1
+    },
+    "activation": "Engage (1 AP)",
+    "itemLevel": 3,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "consumable": {
+        "kind": "other",
+        "costColumn": "consumable",
+        "hands": 1,
+        "traitOmitsConsumable": false,
+        "effect": {
+          "label": "Glass of a Single Moment",
+          "duration": "1 minute",
+          "effects": [
+            {
+              "kind": "conditional",
+              "label": "Glass of a Single Moment",
+              "target": "self",
+              "grants": [
+                {
+                  "kind": "modifier",
+                  "value": 3,
+                  "bonusType": "status",
+                  "label": "Glass of a Single Moment",
+                  "scope": "One Study Target check against the visible object you selected within 30 feet",
+                  "when": {
+                    "checkTypes": [
+                      "skill"
+                    ],
+                    "actions": [
+                      "studyTarget"
+                    ]
+                  },
+                  "auto": false,
+                  "oneShot": true
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.64",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!TuqLySBaNxNAG9r8"
+}

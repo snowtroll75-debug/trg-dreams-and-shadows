@@ -1,0 +1,54 @@
+{
+  "_id": "Wle7zNffkSo5D145",
+  "name": "Lucid Guard",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 2100,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Dream, Invested, Warding",
+    "description": "<p>Usage inscribed onto a melee weapon possessing Parry.</p>\n<p><em>Tiny eyes engraved along the guard open whenever the wielder assumes a defensive stance.</em></p>\n<p>While Lucid within a mechanically significant Dreamscape, after using the weapon's normal Parry action, gain a +2-circumstance bonus to your next Will save against an effect originating from a creature in that Dreamscape before the beginning of your next turn. This does not apply to Nightmare Backlash after leaving the Dreamscape.</p>\n<p>On the sheet: While Lucid in a Dreamscape, after the weapon's Parry, +2 circumstance is offered on your next Will save against an effect from a creature in that Dreamscape before your next turn.</p>",
+    "slot": "",
+    "uses": 0,
+    "itemSize": "medium",
+    "itemLevel": 7,
+    "heldHands": 0,
+    "formulae": "",
+    "spellbookContainer": false,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "rune": {
+        "key": "dsLucidGuard",
+        "tier": 1,
+        "on": [
+          "weapon"
+        ],
+        "automation": "event"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.64",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!Wle7zNffkSo5D145"
+}

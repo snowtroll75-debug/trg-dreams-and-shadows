@@ -1,0 +1,88 @@
+{
+  "_id": "OVvlxV7HpUHYnBKI",
+  "name": "Shield of the Unyielding Image",
+  "img": "systems/trg-prime/assets/shields/light-steel-shield.png",
+  "type": "shield",
+  "system": {
+    "quantity": 1,
+    "weight": 6,
+    "price": 4500,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 52,
+      "max": 52
+    },
+    "traits": "Potency II",
+    "description": "<p>Usage wielded shield; Weight 6 lbs.</p>\n<p>Activate Contemplative (Reaction); Trigger a creature successfully Feints against you; Frequency 1/minute.</p>\n<p><em>The polished surface of this Light Steel Shield shows its bearer standing motionless even while they move. Its rim is engraved with a circle of identical faces.</em></p>\n<p>Statistics: Light Steel Shield; DB 3; ACP -1; DR 0; HP 52. Traits Potency II..</p>\n<p>When a creature within your reach successfully Feints against you, you may use this ability to reduce the duration of the Flat-Footed condition imposed by that Feint to the end of the triggering creature's current turn. If the effect would end earlier, its original duration applies. No other instance of Flat-Footed is affected.</p>\n<p>On the sheet: a Light Steel Shield with Potency II. Its Use (Reaction, 1/minute) posts the shortened Flat-Footed; adjust it by hand.</p>",
+    "dr": 0,
+    "hardness": 0,
+    "brokenThreshold": 0,
+    "proficiency": "",
+    "penalty": -1,
+    "defenceBonus": 1,
+    "category": "light",
+    "metal": true,
+    "itemLevel": 9,
+    "shieldBashDamage": "1d4",
+    "shieldBashFumbleDC": 6,
+    "shieldBashDamageType": "bludgeoning",
+    "quality": "standard",
+    "runes": "Potency II",
+    "superiorTraits": "",
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "specificItem": {
+        "runes": [
+          {
+            "key": "potency",
+            "label": "Potency",
+            "tier": 2,
+            "printed": "Potency II"
+          }
+        ],
+        "runeText": "Potency II",
+        "traits": [
+          "Potency II"
+        ],
+        "quality": "standard",
+        "material": "",
+        "printedItemBonus": 2
+      },
+      "wondrous": {
+        "base": "",
+        "tier": "",
+        "slotInferred": false,
+        "activate": "Contemplative (Reaction); Trigger a creature successfully Feints against you; Frequency 1/minute",
+        "frequency": "",
+        "noInvestment": false,
+        "abilities": [
+          {
+            "kind": "use",
+            "automation": "dsB11:shieldOfTheUnyieldingImage",
+            "activation": "Contemplative (Reaction)",
+            "frequency": "1/minute",
+            "label": "Unyielding Image"
+          }
+        ]
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.64",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!OVvlxV7HpUHYnBKI"
+}

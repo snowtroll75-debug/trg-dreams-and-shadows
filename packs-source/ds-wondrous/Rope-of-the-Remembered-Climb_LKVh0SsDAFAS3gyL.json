@@ -1,0 +1,62 @@
+{
+  "_id": "LKVh0SsDAFAS3gyL",
+  "name": "Rope of the Remembered Climb",
+  "img": "icons/svg/item-bag.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 5,
+    "price": 2000,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Alteration, Invested",
+    "description": "<p>Usage held or secured; Weight 5 lbs.</p>\n<p>Activate Command (1 AP); Frequency 1/hour.</p>\n<p><em>This 50-foot rope bears embroidered marks where previous climbers have grasped it. The marks shift to reflect the most recent ascent.</em></p>\n<p>Once securely attached to an ordinary anchor, the rope remembers the route along which it was laid. For 1 hour, a creature climbing using the rope gains a +2-status bonus to Climbing checks to retrace that route. The rope cannot attach itself, extend across a void, bear more weight than an ordinary rope or continue functioning if its physical route is severed.</p>\n<p>On the sheet: its Use (Command 1 AP, 1/hour) offers +2 status on Climbing to retrace the route for 1 hour.</p>",
+    "slot": "",
+    "uses": 0,
+    "itemSize": "medium",
+    "itemLevel": 6,
+    "heldHands": 1,
+    "formulae": "",
+    "spellbookContainer": false,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "wondrous": {
+        "base": "",
+        "tier": "",
+        "slotInferred": false,
+        "activate": "Command (1 AP); Frequency 1/hour",
+        "frequency": "",
+        "abilities": [
+          {
+            "kind": "use",
+            "automation": "dsB11:ropeOfTheRememberedClimb",
+            "activation": "Command (1 AP)",
+            "frequency": "1/hour",
+            "label": "Remember the Route"
+          }
+        ]
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.64",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!LKVh0SsDAFAS3gyL"
+}

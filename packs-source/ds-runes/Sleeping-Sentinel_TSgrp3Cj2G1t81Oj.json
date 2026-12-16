@@ -1,0 +1,54 @@
+{
+  "_id": "TSgrp3Cj2G1t81Oj",
+  "name": "Sleeping Sentinel",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 450,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Dream, Invested, Warding",
+    "description": "<p>Usage inscribed onto armour.</p>\n<p><em>A closed eye rests beneath a tiny open eye on the inner surface of the armour.</em></p>\n<p>When your physical body is naturally asleep while wearing this armour, you gain a +2-resistance bonus to saves against effects attempting to enter your dreams without your permission. This bonus applies only when the effect allows a saving throw. It does not detect intruders or alter the rules for sleeping in armour.</p>\n<p>On the sheet: +2 resistance is offered on saves against an effect entering your dreams without permission, while your body sleeps naturally in the armour.</p>",
+    "slot": "",
+    "uses": 0,
+    "itemSize": "medium",
+    "itemLevel": 3,
+    "heldHands": 0,
+    "formulae": "",
+    "spellbookContainer": false,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "rune": {
+        "key": "dsSleepingSentinel",
+        "tier": 1,
+        "on": [
+          "armour"
+        ],
+        "automation": "conditional"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.64",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!TSgrp3Cj2G1t81Oj"
+}

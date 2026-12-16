@@ -1,0 +1,54 @@
+{
+  "_id": "StC0t1LK56zoRDne",
+  "name": "Bracelet of the Waking Pulse",
+  "img": "icons/svg/item-bag.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 4200,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Dream, Invested, Warding",
+    "description": "<p>Usage worn.</p>\n<p>Activate 0 AP; Trigger you take mental damage from Nightmare Backlash; Frequency 1/day.</p>\n<p><em>The beads of this bracelet expand and contract in rhythm with the heartbeat of its wearer. In a Dreamscape, the pulse can be felt even when the wearer's physical body lies far away.</em></p>\n<p>When you suffer Nightmare Backlash, reduce any mental damage it inflicts upon your waking body by 2d6 (minimum 0). You can activate this ability as part of suffering the damage even if you are unconscious; no Reaction is required. Other consequences, including Fatigued and Frightened, apply normally. The bracelet must have been invested and worn before entering the Dreamscape. This benefit does not prevent Dream Defeat or restore the lost benefits of sleep.</p>\n<p>On the sheet: invested and worn before you entered the Dreamscape, Nightmare Backlash's mental damage to you is reduced by 2d6 once a day, on its own.</p>",
+    "slot": "",
+    "uses": 0,
+    "itemSize": "medium",
+    "itemLevel": 8,
+    "heldHands": 0,
+    "formulae": "",
+    "spellbookContainer": false,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "wondrous": {
+        "base": "",
+        "tier": "",
+        "slotInferred": false,
+        "activate": "0 AP; Trigger you take mental damage from Nightmare Backlash; Frequency 1/day",
+        "frequency": "",
+        "abilities": []
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.64",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!StC0t1LK56zoRDne"
+}

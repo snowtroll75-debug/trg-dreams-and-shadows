@@ -56,7 +56,7 @@ const MUTATIONS = [
   [B1, "Fortress's +2 dropped", "modifiers: [{ ...FORTRESS_ROW }], ", ""],
   [G, "Nine Lives unregistered", "api.registerDyingCheckOffer?.(\"ds-nine-lives\", (ctx) => nineLivesOffer(ctx), moduleId);", ""],
   [G, "Umbral Interposition unregistered", "api.registerDefenceOffer?.(\"Umbral Interposition\", { ...UMBRAL_OFFER }, moduleId);", ""],
-  [S, "the old core accepted", "export const REQUIRED_SYSTEM = \"3.721.63\";", "export const REQUIRED_SYSTEM = \"3.721.52\";"],
+  [S, "the old core accepted", "export const REQUIRED_SYSTEM = \"3.721.64\";", "export const REQUIRED_SYSTEM = \"3.721.52\";"],
   [S, "Blackwing Omen's hook unwired", "Hooks.on(\"trgPrimeInitiativeRolled\", (ctx) => { onInitiativeRolledB6(ctx)", "Hooks.on(\"trgPrimeInitiativeRolledX\", (ctx) => { onInitiativeRolledB6(ctx)"]
 ];
 const build = (json = true) => execFileSync(process.execPath, [path.join(ROOT, "tools/build-packs.mjs"), ...(json ? ["--json"] : [])], { stdio: "pipe" });

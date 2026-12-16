@@ -1,0 +1,54 @@
+{
+  "_id": "kDBdDLc6qcuKNUlC",
+  "name": "Shadow Mooring",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 6000,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Invested, Shadow, Warding",
+    "description": "<p>Usage inscribed onto armour.</p>\n<p>Activate Reaction; Trigger a Shadescape hazard or boundary effect would involuntarily move you; Frequency 1/minute.</p>\n<p><em>The black design looks like a ship at anchor until viewed in a mirror, where it resembles a person standing beneath a tree.</em></p>\n<p>When a Shadescape hazard or boundary effect would move you involuntarily, you may reduce that movement by up to 10 feet if it is movement through intervening space. This does not prevent teleportation, a change of plane or the collapse of the ground beneath you.</p>\n<p>On the sheet: Its Activate button (Reaction, 1/minute) posts the reduction; the movement is shortened by hand.</p>",
+    "slot": "",
+    "uses": 0,
+    "itemSize": "medium",
+    "itemLevel": 9,
+    "heldHands": 0,
+    "formulae": "",
+    "spellbookContainer": false,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "rune": {
+        "key": "dsShadowMooring",
+        "tier": 1,
+        "on": [
+          "armour"
+        ],
+        "automation": "action"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.64",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!kDBdDLc6qcuKNUlC"
+}

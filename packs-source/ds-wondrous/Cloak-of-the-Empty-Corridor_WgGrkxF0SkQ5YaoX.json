@@ -1,0 +1,62 @@
+{
+  "_id": "WgGrkxF0SkQ5YaoX",
+  "name": "Cloak of the Empty Corridor",
+  "img": "icons/svg/item-bag.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 2,
+    "price": 6000,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Illusion, Invested, Shadow",
+    "description": "<p>Usage worn cloak; Weight 2 lbs.</p>\n<p>Activate Command (1 AP); Frequency 1/hour.</p>\n<p><em>The cloak's lining depicts a corridor whose vanishing point shifts as the wearer moves. Its outside is the colour of rain-darkened stone.</em></p>\n<p>For 10 minutes, when you successfully Hide against a creature, you may leave behind an illusory silhouette of yourself in the space you occupied. It remains motionless for 1 round or until disbelieved. An observer that scrutinises it may disbelieve it using the Core rules against the item's Level DC. The silhouette neither occupies space nor grants cover or flanking. You must still Sneak normally; you can create only one silhouette per activation.</p>\n<p>On the sheet: its Use (Command 1 AP, 1/hour) marks the 10 minutes; the silhouette is the card's.</p>",
+    "slot": "shoulders",
+    "uses": 0,
+    "itemSize": "medium",
+    "itemLevel": 9,
+    "heldHands": 0,
+    "formulae": "",
+    "spellbookContainer": false,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "wondrous": {
+        "base": "",
+        "tier": "",
+        "slotInferred": true,
+        "activate": "Command (1 AP); Frequency 1/hour",
+        "frequency": "",
+        "abilities": [
+          {
+            "kind": "use",
+            "automation": "dsB11:cloakOfTheEmptyCorridor",
+            "activation": "Command (1 AP)",
+            "frequency": "1/hour",
+            "label": "Empty Corridor"
+          }
+        ]
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.64",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!WgGrkxF0SkQ5YaoX"
+}

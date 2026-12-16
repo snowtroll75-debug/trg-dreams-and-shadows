@@ -87,7 +87,7 @@ ok("W6 Nightmare Backlash: Roots of Remembrance's bonus", /modifiers\.push\(\.\.
 ok("W7 Dreamward Covenant after Dreamguard, holding at 1", /covenantHolds\(actor\)\) \{\n\s+await writeDreamHP\(actor, state, \{ hp: 1, temp: out\.temp \}\);/.test(DW) && DW.indexOf("dreamguardHolds(actor, state, profile)") < DW.indexOf("covenantHolds(actor)"));
 ok("W8 a spent reroll is marked or ends its spell", /if \(!\(eff\.getFlag\(MODULE_ID, "b9b"\)\?\.mods\?\.length\)\) await eff\.delete\(\);\n\s+else await eff\.update\(\{ \[`flags\.\$\{MODULE_ID\}\.b9b\.reroll\.spent`\]: true \}\);/.test(DW));
 ok("W9 Dream Forge's Shape: its scales, its bonus, no AP, capped by the spell", /const allowed = Array\.isArray\(opts\.scales\) \? opts\.scales : Object\.keys\(SCALES\);/.test(DW) && /if \(opts\.bonus\) modifiers\.push\(\{ label: opts\.label, value: opts\.bonus, type: "status" \}\);\n\s+const rollIt/.test(DW) && /await shapeTheDream\(actor, state, profile, \{ \.\.\.opts, apCost: "" \}\);/.test(DW) && /no longer than \$\{esc\(opts\.cap\)\}/.test(W + DW));
-ok("W10 Censer takes its points off Mental Interference", /let ignores = censerIgnores\(ctx\.actor\?\.effects\);/.test(SW) && /const value = censeredPenalty\(raw, ignores\);/.test(SW));
+ok("W10 Censer takes its points off Mental Interference", /let ignores = censerIgnores\(ctx\.actor\?\.effects\)( \+ echo)?;/.test(SW) /* 0.15.0: Echo Dampening's points join the Censer's */ && /const value = censeredPenalty\(raw, ignores\);/.test(SW));
 ok("W11 Dream Armour: the higher temporary Dream HP on entry, the granted points removed at the end", /await D\.setDreamTemp\(t, armourTemp\(s\.temp, granted\)\);/.test(W) && /await D\.setDreamTemp\(actor, armourEnds\(s\.temp, granted\)\);/.test(W));
 ok("W12 Eclipse ends unless a grip is Failure or worse; Sustain repeats the save once a round", /if \(!holds && castId\) \{\n\s+await h\(\)\.endSpellOf\(caster, castId\)/.test(W) && /if \(round !== null && rec\.lastRound === round\) return;/.test(W));
 ok("W13 Nightmare Rebuke's extra die at the basic save's rate", /const amount = Math\.floor\(roll\.total \* rate\);/.test(W) && /rebukeExtra\(\{ nightmare: hasProperty\(profile, "nightmare"\), authority: holdsAuthority\(profile, target\) \}\)/.test(W));
@@ -116,7 +116,7 @@ ok("W20 a creature must be in the dream by Mental or Projected Entry for the dre
 /* M — manifest and records */
 {
   const m = JSON.parse(read("module.json"));
-  ok("M1 0.13.0 on core 3.721.59 (0.14.0: 3.721.63), in both places", ["0.13.0", "0.14.0"].includes(m.version) && (m.version === "0.14.0" ? m.relationships.systems[0].compatibility.minimum === "3.721.63" : m.relationships.systems[0].compatibility.minimum === "3.721.59") && JSON.parse(read("package.json")).version === m.version && m.download.includes(`/v${m.version}/`)); // re-scoped at 0.14.0
+  ok("M1 0.13.0 on core 3.721.59 (0.14.0: 3.721.63), in both places", ["0.13.0", "0.14.0", "0.15.0"].includes(m.version) && (m.version === "0.15.0" ? m.relationships.systems[0].compatibility.minimum === "3.721.64" : m.version === "0.14.0" ? m.relationships.systems[0].compatibility.minimum === "3.721.63" : m.relationships.systems[0].compatibility.minimum === "3.721.59") && JSON.parse(read("package.json")).version === m.version && m.download.includes(`/v${m.version}/`)); // re-scoped at 0.14.0
   ok("M2 the release notes and the changelog", /Block 9b/.test(read("docs/releases/0.13.0.md")) && /## 0\.13\.0/.test(read("CHANGELOG.md")));
   ok("M3 Q10 is on record", /Q10 — Citadel of the Mind/.test(read("docs/blocks/BLOCK9_AUDIT.md")));
 }

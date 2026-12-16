@@ -1,0 +1,91 @@
+{
+  "_id": "GdW11W4OyjC7stdF",
+  "name": "Mail of the Second Witness",
+  "img": "icons/svg/shield.svg",
+  "type": "armour",
+  "system": {
+    "quantity": 1,
+    "weight": 18,
+    "price": 8200,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 45,
+      "max": 45
+    },
+    "traits": "Metal, Discreet, Potency II",
+    "description": "<p>Usage worn armour; Weight 18 lbs.</p>\n<p>Activate Contemplative (Reaction); Trigger an attack targets you while you are Flat-Footed solely because you cannot perceive its source; Frequency 1/minute.</p>\n<p><em>Two rows of fine silver rings are woven inside the Hidden Mail. Reflections of the wearer in these rings are always a little more alert than the wearer appears.</em></p>\n<p>Statistics: ACP -2; MAX DEX 5; DR 3; DB +2; HP 45; Speed 0. Traits Metal, Discreet, Potency II..</p>\n<p>When you would become Flat-Footed against a Strike solely because you failed to perceive the attacker, you may remove that instance of Flat-Footed for the triggering Strike. You remain subject to any other source of Flat-Footed and do not learn the attacker's location.</p>\n<p>On the sheet: Hidden Mail with Potency II. Its Use (Reaction, 1/minute) posts the removed Flat-Footed; adjust it by hand.</p>",
+    "category": "Medium",
+    "material": "Metal",
+    "isHelmet": false,
+    "dr": 3,
+    "hardness": 0,
+    "penalty": -2,
+    "proficiency": "",
+    "maxDexBonus": 5,
+    "speedPenalty": 0,
+    "itemLevel": 10,
+    "coversTorso": true,
+    "coversArms": false,
+    "coversLegs": false,
+    "source": "Dreams & Shadows",
+    "quality": "standard",
+    "runes": "Potency II",
+    "superiorTraits": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "specificItem": {
+        "runes": [
+          {
+            "key": "potency",
+            "label": "Potency",
+            "tier": 2,
+            "printed": "Potency II"
+          }
+        ],
+        "runeText": "Potency II",
+        "traits": [
+          "Metal",
+          "Discreet",
+          "Potency II"
+        ],
+        "quality": "standard",
+        "material": "",
+        "printedItemBonus": 2
+      },
+      "wondrous": {
+        "base": "",
+        "tier": "",
+        "slotInferred": false,
+        "activate": "Contemplative (Reaction); Trigger an attack targets you while you are Flat-Footed solely because you cannot perceive its source; Frequency 1/minute",
+        "frequency": "",
+        "noInvestment": false,
+        "abilities": [
+          {
+            "kind": "use",
+            "automation": "dsB11:mailOfTheSecondWitness",
+            "activation": "Contemplative (Reaction)",
+            "frequency": "1/minute",
+            "label": "Second Witness"
+          }
+        ]
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.64",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!GdW11W4OyjC7stdF"
+}

@@ -1,0 +1,62 @@
+{
+  "_id": "HM56poAbvZY1qARi",
+  "name": "Candlestand of the Second Watch",
+  "img": "icons/svg/item-bag.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 2,
+    "price": 450,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Insight, Invested",
+    "description": "<p>Usage held or placed; Weight 2 lbs.</p>\n<p>Activate Engage (1 minute); Frequency 1/day.</p>\n<p><em>The little brass stand supports two candles, one real and one carved from milky quartz. The stone candle appears to burn when the real one is lit.</em></p>\n<p>Place the stand within a campsite you have successfully prepared using Secure Campsite. For 8 hours, a creature keeping watch within 15 feet of the stand gains a +2-status bonus to Perception checks made specifically to notice approaching creatures. The stand must hold a lit ordinary candle; extinguishing or moving it ends the benefit. It provides no alarm or additional sense.</p>\n<p>On the sheet: its Use (Engage 1 minute, 1/day) offers +2 status on Perception to notice approaching creatures for 8 hours.</p>",
+    "slot": "",
+    "uses": 0,
+    "itemSize": "medium",
+    "itemLevel": 3,
+    "heldHands": 1,
+    "formulae": "",
+    "spellbookContainer": false,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "wondrous": {
+        "base": "",
+        "tier": "",
+        "slotInferred": false,
+        "activate": "Engage (1 minute); Frequency 1/day",
+        "frequency": "",
+        "abilities": [
+          {
+            "kind": "use",
+            "automation": "dsB11:candlestandOfTheSecondWatch",
+            "activation": "Engage (1 minute)",
+            "frequency": "1/day",
+            "label": "Set the Watch"
+          }
+        ]
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.64",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!HM56poAbvZY1qARi"
+}

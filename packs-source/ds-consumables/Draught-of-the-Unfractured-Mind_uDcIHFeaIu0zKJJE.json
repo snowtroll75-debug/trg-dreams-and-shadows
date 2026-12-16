@@ -1,0 +1,81 @@
+{
+  "_id": "uDcIHFeaIu0zKJJE",
+  "name": "Draught of the Unfractured Mind",
+  "img": "icons/svg/item-bag.svg",
+  "type": "consumable",
+  "system": {
+    "quantity": 1,
+    "weight": 0.5,
+    "price": 400,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Consumable, Mental, Warding",
+    "description": "<p>Usage held in 1 hand; Weight ½ lb.</p>\n<p>Activate Interact (1 AP).</p>\n<p><em>Silver motes drift through this clear potion and settle into a perfect circle once the liquid becomes still.</em></p>\n<p>For 10 minutes, gain a +2-resistance bonus to Will saves against Mental effects originating from Psychic Disturbances. The potion does not prevent ordinary Mental spells or remove a disturbance.</p>",
+    "uses": {
+      "value": 1,
+      "max": 1
+    },
+    "activation": "Interact (1 AP)",
+    "itemLevel": 6,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "consumable": {
+        "kind": "other",
+        "costColumn": "consumable",
+        "hands": 1,
+        "traitOmitsConsumable": false,
+        "effect": {
+          "label": "Draught of the Unfractured Mind",
+          "duration": "10 minutes",
+          "effects": [
+            {
+              "kind": "conditional",
+              "label": "Draught of the Unfractured Mind",
+              "target": "self",
+              "grants": [
+                {
+                  "kind": "modifier",
+                  "value": 2,
+                  "bonusType": "resistance",
+                  "label": "Draught of the Unfractured Mind",
+                  "scope": "Will saves against Mental effects originating from Psychic Disturbances",
+                  "when": {
+                    "checkTypes": [
+                      "save"
+                    ],
+                    "subjects": [
+                      "will"
+                    ]
+                  },
+                  "auto": false,
+                  "oneShot": false
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.64",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!uDcIHFeaIu0zKJJE"
+}

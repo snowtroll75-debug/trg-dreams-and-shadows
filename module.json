@@ -2,7 +2,7 @@
   "id": "trg-dreams-and-shadows",
   "title": "TRG Prime: Dreams & Shadows",
   "description": "The Dreams & Shadows sourcebook for TRG Prime: Corveth, Felinaris, Goblin and Somnari; the Dilettante, Explorer, Mindweaver, Nightblade and Vexblade; skill actions, feats, gear and poisons; the Dreamscape, Shadescape and psychic-disturbance rules; the Grimoire and magic items. Block 1 (book V1.4): Chapter 2's races, heritages, racial abilities and backgrounds, the nine background feats, the Dream trait and Chapter 4's skill actions. Block 2a (0.2.0): Chapter 7's Dreamscapes — dream forms with Dream HP, Lucidity, Test and Shape the Dream, Resist Shaping, Dream Laws, Wake Yourself, Dream Defeat, Nightmare Backlash, Exits and Follow the Dream.",
-  "version": "0.14.0",
+  "version": "0.15.0",
   "compatibility": {
     "minimum": "14",
     "verified": "14.367"
@@ -20,7 +20,7 @@
         "id": "trg-prime",
         "type": "system",
         "compatibility": {
-          "minimum": "3.721.63"
+          "minimum": "3.721.64"
         }
       }
     ]
@@ -139,6 +139,54 @@
       }
     },
     {
+      "name": "ds-runes",
+      "label": "Dreams & Shadows: Runes",
+      "path": "packs/ds-runes",
+      "type": "Item",
+      "system": "trg-prime",
+      "flags": {
+        "trg-prime": {
+          "extends": "runes"
+        }
+      }
+    },
+    {
+      "name": "ds-specific-items",
+      "label": "Dreams & Shadows: Specific Magical Items",
+      "path": "packs/ds-specific-items",
+      "type": "Item",
+      "system": "trg-prime",
+      "flags": {
+        "trg-prime": {
+          "extends": "specific-items"
+        }
+      }
+    },
+    {
+      "name": "ds-wondrous",
+      "label": "Dreams & Shadows: Wondrous Items",
+      "path": "packs/ds-wondrous",
+      "type": "Item",
+      "system": "trg-prime",
+      "flags": {
+        "trg-prime": {
+          "extends": "wondrous"
+        }
+      }
+    },
+    {
+      "name": "ds-consumables",
+      "label": "Dreams & Shadows: Magical Consumables",
+      "path": "packs/ds-consumables",
+      "type": "Item",
+      "system": "trg-prime",
+      "flags": {
+        "trg-prime": {
+          "extends": "consumables"
+        }
+      }
+    },
+    {
       "name": "ds-gear",
       "label": "Dreams & Shadows: Gear",
       "path": "packs/ds-gear",
@@ -205,6 +253,10 @@
         "ds-weapons",
         "ds-armour",
         "ds-alchemical",
+        "ds-runes",
+        "ds-specific-items",
+        "ds-wondrous",
+        "ds-consumables",
         "ds-gear",
         "ds-disturbances",
         "ds-journals"
@@ -217,5 +269,5 @@
     }
   },
   "manifest": "https://raw.githubusercontent.com/snowtroll75-debug/trg-dreams-and-shadows/main/module.json",
-  "download": "https://github.com/snowtroll75-debug/trg-dreams-and-shadows/releases/download/v0.14.0/trg-dreams-and-shadows.zip"
+  "download": "https://github.com/snowtroll75-debug/trg-dreams-and-shadows/releases/download/v0.15.0/trg-dreams-and-shadows.zip"
 }

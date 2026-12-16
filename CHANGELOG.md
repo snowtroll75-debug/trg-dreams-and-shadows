@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.15.0 — 16 December 2026: Block 11, Chapter 9's magical items
+
+Needs TRG Prime 3.721.64. Notes: `docs/releases/0.15.0.md`; audit and rulings: `docs/blocks/BLOCK11_AUDIT.md`.
+
+- 18 runes, 9 specific armours, shields and weapons, 20 wondrous items and 11 magical consumables, with their bonuses offered, their buttons spending their printed frequencies, and the Dreamscape's own rolls reading the dream items.
+
 ## 0.14.0 — 16 December 2026: Block 10, Chapter 6's gear
 
 Needs TRG Prime 3.721.63. Notes: `docs/releases/0.14.0.md`; audit and rulings: `docs/blocks/BLOCK10_AUDIT.md`.

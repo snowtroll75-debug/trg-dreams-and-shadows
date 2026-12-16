@@ -1,0 +1,82 @@
+{
+  "_id": "o1Ilmhcun5kdsYmQ",
+  "name": "The Archivist's Last Word",
+  "img": "icons/svg/sword.svg",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "weight": 5,
+    "price": 3100,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Exotic, Parry, Potency I, Somnari, Trip, Versatile P",
+    "description": "<p>Usage held weapon; Weight 5 lbs.</p>\n<p>Activate Contemplative (Reaction); Trigger a creature you can perceive attempts a Fundamental alteration using Shape the Dream; Frequency 1/hour.</p>\n<p><em>A Somnari Memory Staff engraved with the names of archivists who died defending their collections. The last band has been left empty.</em></p>\n<p>Statistics: Memory Staff; AB +1; Damage 1d8+1 B; Size M; FDC 10; Group Club. Traits Exotic, Parry, Potency I, Somnari, Trip, Versatile P..</p>\n<p>This ability may be activated through Reflected Gear. While Lucid in a Dreamscape, when a creature you can perceive attempts a Fundamental Shape the Dream alteration, you may use Resist Shaping even if you do not possess Dream Authority. Resolve the action normally. This does not give you Authority for any other purpose.</p>\n<p>On the sheet: a Memory Staff with Potency I. When a creature attempts a Fundamental Shape the Dream while you are Lucid, you are asked whether to Resist Shaping without Dream Authority (Reaction, 1/hour). May be used through Reflected Gear.</p>",
+    "attackBonus": 0,
+    "damage": "1d8",
+    "damageType": "bludgeoning",
+    "baseDamage": 0,
+    "hands": 1,
+    "range": "",
+    "armourRending": 0,
+    "proficiency": "",
+    "fumbleDC": 10,
+    "attackMode": "melee",
+    "rangeIncrement": 0,
+    "group": "Club",
+    "category": "Exotic",
+    "size": "medium",
+    "itemLevel": 8,
+    "source": "Dreams & Shadows",
+    "quality": "standard",
+    "runes": "Potency I",
+    "superiorTraits": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "specificItem": {
+        "runes": [
+          {
+            "key": "potency",
+            "label": "Potency",
+            "tier": 1,
+            "printed": "Potency I"
+          }
+        ],
+        "runeText": "Potency I",
+        "traits": [
+          "Exotic",
+          "Parry",
+          "Potency I",
+          "Somnari",
+          "Trip",
+          "Versatile P"
+        ],
+        "quality": "standard",
+        "material": "",
+        "printedItemBonus": 1
+      }
+    },
+    "trg-dreams-and-shadows": {
+      "reflectedGear": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.64",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!o1Ilmhcun5kdsYmQ"
+}

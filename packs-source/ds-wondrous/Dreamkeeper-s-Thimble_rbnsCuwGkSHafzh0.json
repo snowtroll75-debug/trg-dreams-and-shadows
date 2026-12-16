@@ -1,0 +1,62 @@
+{
+  "_id": "rbnsCuwGkSHafzh0",
+  "name": "Dreamkeeper's Thimble",
+  "img": "icons/svg/item-bag.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 450,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Dream, Insight, Invested",
+    "description": "<p>Usage worn.</p>\n<p>Activate Engage (1 minute); Frequency 1/day.</p>\n<p><em>This narrow silver thimble bears tiny pinprick stars on its surface. The Somnari sometimes give them to apprentices learning to record dreams.</em></p>\n<p>When you wake, you may spend 1 minute holding the thimble against a page and speaking an account of your dream. The page records your own spoken words in your chosen script that you know. You gain a +2-status bonus to one Interpret Dream check made from that page within 24 hours. The page records no undisclosed memories and cannot be used to establish objective truth.</p>\n<p>On the sheet: its Use (Engage 1 minute, 1/day) offers +2 status on one Interpret Dream check within 24 hours.</p>",
+    "slot": "",
+    "uses": 0,
+    "itemSize": "medium",
+    "itemLevel": 3,
+    "heldHands": 0,
+    "formulae": "",
+    "spellbookContainer": false,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "wondrous": {
+        "base": "",
+        "tier": "",
+        "slotInferred": false,
+        "activate": "Engage (1 minute); Frequency 1/day",
+        "frequency": "",
+        "abilities": [
+          {
+            "kind": "use",
+            "automation": "dsB11:dreamkeepersThimble",
+            "activation": "Engage (1 minute)",
+            "frequency": "1/day",
+            "label": "Record the Dream"
+          }
+        ]
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.64",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!rbnsCuwGkSHafzh0"
+}

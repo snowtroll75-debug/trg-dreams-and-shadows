@@ -1,0 +1,54 @@
+{
+  "_id": "7J4fpu06c6WtORFx",
+  "name": "Dreamseam",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 900,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Dream, Invested, Invocation",
+    "description": "<p>Usage inscribed onto a melee weapon.</p>\n<p><em>The cutting-edge glimmers like a thin line of moonlight on water.</em></p>\n<p>While you are Lucid within a mechanically significant Dreamscape, the first successful Strike you make each round against a Dream Echo inflicts an additional 1d6 mental damage. This is secondary damage and does not inflict a separate Critical Injury. It does not affect actual dreamers, intruders or natives merely because they are within a dream.</p>\n<p>On the sheet: While you are Lucid in a Dreamscape, your first hit each round on a Dream Echo is offered +1d6 mental (secondary; no separate Critical Injury).</p>",
+    "slot": "",
+    "uses": 0,
+    "itemSize": "medium",
+    "itemLevel": 5,
+    "heldHands": 0,
+    "formulae": "",
+    "spellbookContainer": false,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "rune": {
+        "key": "dsDreamseam",
+        "tier": 1,
+        "on": [
+          "weapon"
+        ],
+        "automation": "event"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.64",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!7J4fpu06c6WtORFx"
+}

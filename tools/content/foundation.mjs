@@ -13,6 +13,7 @@ import { FEATS_B7B } from "./block7b.mjs";
 import { FEATS_B7C } from "./block7c.mjs";
 import { FEATS_B8 } from "./block8.mjs";
 import { WEAPONS_B10, ARMOUR_B10, GEAR_B10, POISONS_B10 } from "./block10.mjs";
+import { RUNE_ITEMS_B11, SPECIFIC_ITEMS_B11, WONDROUS_B11, CONSUMABLES_B11 } from "./block11.mjs";
 
 /** `ds-abilities` holds the racial abilities (Block 1) and every class's abilities (Block 3 on). */
 const CLASS_ABILITIES = [...CLASS_ABILITIES_B3, ...CLASS_ABILITIES_B4, ...ABILITIES_B5, ...ABILITIES_B7A];
@@ -33,5 +34,10 @@ export const PACKS = [
   // BLOCK 10 (0.14.0): Chapter 6's weapons, armour and poisons.
   { name: "ds-weapons", extends: "weapons", docs: WEAPONS_B10 },
   { name: "ds-armour", extends: "armour", docs: ARMOUR_B10 },
-  { name: "ds-alchemical", extends: "alchemical", docs: POISONS_B10 }
+  { name: "ds-alchemical", extends: "alchemical", docs: POISONS_B10 },
+  // BLOCK 11 (0.15.0): Chapter 9's magical items.
+  { name: "ds-runes", extends: "runes", docs: RUNE_ITEMS_B11 },
+  { name: "ds-specific-items", extends: "specific-items", docs: SPECIFIC_ITEMS_B11 },
+  { name: "ds-wondrous", extends: "wondrous", docs: WONDROUS_B11 },
+  { name: "ds-consumables", extends: "consumables", docs: CONSUMABLES_B11 }
 ];

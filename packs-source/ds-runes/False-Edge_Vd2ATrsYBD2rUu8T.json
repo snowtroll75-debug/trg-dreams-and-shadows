@@ -1,0 +1,54 @@
+{
+  "_id": "Vd2ATrsYBD2rUu8T",
+  "name": "False Edge",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 600,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Illusion, Invested",
+    "description": "<p>Usage inscribed onto a melee weapon.</p>\n<p>Activate Contemplative (0 AP); Trigger you successfully Feint against a creature; Frequency 1/minute.</p>\n<p><em>The weapon seems to possess two edges which briefly cross one another as it is moved.</em></p>\n<p>After successfully using Feint against a creature within your melee reach, the next Strike with this weapon against that creature before the end of your turn gains +2 base damage. The benefit is expended on that Strike regardless of its result. It does not change the duration of Flat-Footed.</p>\n<p>On the sheet: After a successful Feint, offered (1/minute): your next Strike with this weapon against that creature before the end of your turn has +2 base damage, spent hit or miss.</p>",
+    "slot": "",
+    "uses": 0,
+    "itemSize": "medium",
+    "itemLevel": 4,
+    "heldHands": 0,
+    "formulae": "",
+    "spellbookContainer": false,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "rune": {
+        "key": "dsFalseEdge",
+        "tier": 1,
+        "on": [
+          "weapon"
+        ],
+        "automation": "event"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.64",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!Vd2ATrsYBD2rUu8T"
+}

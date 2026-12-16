@@ -95,7 +95,7 @@ equal("B5 the only name read differently", Object.entries(E.EXISTING_FEAT_READIN
 /* M — manifest and records */
 {
   const m = JSON.parse(read("module.json"));
-  ok("M1 0.11.1 on core 3.721.59 (or later), in both places", ["0.11.1", "0.12.0", "0.13.0", "0.14.0"].includes(m.version) && (m.version === "0.14.0" ? m.relationships.systems[0].compatibility.minimum === "3.721.63" : m.relationships.systems[0].compatibility.minimum === "3.721.59") && JSON.parse(read("package.json")).version === m.version);
+  ok("M1 0.11.1 on core 3.721.59 (or later), in both places", ["0.11.1", "0.12.0", "0.13.0", "0.14.0", "0.15.0"].includes(m.version) && (m.version === "0.15.0" ? m.relationships.systems[0].compatibility.minimum === "3.721.64" : m.version === "0.14.0" ? m.relationships.systems[0].compatibility.minimum === "3.721.63" : m.relationships.systems[0].compatibility.minimum === "3.721.59") && JSON.parse(read("package.json")).version === m.version);
   ok("M2 the release notes and the changelog", /Existing feats/i.test(read("docs/releases/0.11.1.md")) && /## 0\.11\.1/.test(read("CHANGELOG.md")));
 }
 

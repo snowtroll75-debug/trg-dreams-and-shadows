@@ -1,0 +1,54 @@
+{
+  "_id": "oRQC4SaYSXE2YdPi",
+  "name": "Anchorstitch",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 1250,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Dream, Invested, Warding",
+    "description": "<p>Usage inscribed onto armour.</p>\n<p><em>A fine lattice of tiny knots appears along the lining. Each knot resembles a doorway seen from a different angle.</em></p>\n<p>While wearing the invested armour, you gain a +2-resistance bonus to Will saves made to maintain Projected Entry when your physical body takes damage. The rune must be present on the physical armour worn by your body at the time of the interruption. It does not prevent the projection ending automatically if your body is reduced to 0 HP or can no longer sustain the projection.</p>\n<p>On the sheet: +2 resistance is added on its own to the Will save to keep Projected Entry when your body is struck, while the rune is on the armour your body wears.</p>",
+    "slot": "",
+    "uses": 0,
+    "itemSize": "medium",
+    "itemLevel": 5,
+    "heldHands": 0,
+    "formulae": "",
+    "spellbookContainer": false,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "rune": {
+        "key": "dsAnchorstitch",
+        "tier": 1,
+        "on": [
+          "armour"
+        ],
+        "automation": "event"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.64",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!oRQC4SaYSXE2YdPi"
+}

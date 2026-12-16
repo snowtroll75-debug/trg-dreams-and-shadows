@@ -1,0 +1,62 @@
+{
+  "_id": "28oDPFyWHOTVfHFl",
+  "name": "Bottle of the Last Echo",
+  "img": "icons/svg/item-bag.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0.5,
+    "price": 2000,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Insight, Invested, Mental",
+    "description": "<p>Usage held in 1 hand; Weight ½ lb.</p>\n<p>Activate Engage (1 minute); Frequency 1/hour.</p>\n<p><em>A single floating bead of silver hangs inside the empty glass bottle. It vibrates whenever a Psychic Disturbance produces audible manifestations nearby.</em></p>\n<p>Hold the open bottle within an area where a Thought Echo is currently perceptible to you for 1 minute. The bottle stores up to 1 minute of the actual audible manifestation, which you can replay by opening it again (Engage 1 AP). It records neither private thoughts nor inaudible phenomena. A new recording replaces the old one. A stored recording can support Recall Knowledge or another appropriate investigation but grants no automatic bonus or resolution.</p>\n<p>On the sheet: its Use (Engage 1 minute, 1/hour) records the Echo; replaying it is the card's.</p>",
+    "slot": "",
+    "uses": 0,
+    "itemSize": "medium",
+    "itemLevel": 6,
+    "heldHands": 1,
+    "formulae": "",
+    "spellbookContainer": false,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "wondrous": {
+        "base": "",
+        "tier": "",
+        "slotInferred": false,
+        "activate": "Engage (1 minute); Frequency 1/hour",
+        "frequency": "",
+        "abilities": [
+          {
+            "kind": "use",
+            "automation": "dsB11:bottleOfTheLastEcho",
+            "activation": "Engage (1 minute)",
+            "frequency": "1/hour",
+            "label": "Record a Thought Echo"
+          }
+        ]
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.64",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!28oDPFyWHOTVfHFl"
+}

@@ -1,0 +1,62 @@
+{
+  "_id": "Yvoqb13IBNmVuIZN",
+  "name": "Seal of the Closed Archive",
+  "img": "icons/svg/item-bag.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0.5,
+    "price": 11000,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Insight, Invested, Warding",
+    "description": "<p>Usage held in 1 hand; Weight ½ lb.</p>\n<p>Activate Engage (1 minute); Frequency 1/day.</p>\n<p><em>The seal bears the image of an unlit archive window. It was devised for repositories that preserve testimony too dangerous to leave unguarded.</em></p>\n<p>Place a magical mark upon a closed non-living container no larger than Medium. For 24 hours, if the container is opened, the mark permanently changes colour. If opened through a magical effect, it also records the broad tradition of that effect if one exists. This provides no remote alarm, does not stop opening and does not identify the opener. Only one container can bear your seal at a time.</p>\n<p>On the sheet: its Use (Engage 1 minute, 1/day) marks the 24-hour seal.</p>",
+    "slot": "",
+    "uses": 0,
+    "itemSize": "medium",
+    "itemLevel": 11,
+    "heldHands": 1,
+    "formulae": "",
+    "spellbookContainer": false,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "wondrous": {
+        "base": "",
+        "tier": "",
+        "slotInferred": false,
+        "activate": "Engage (1 minute); Frequency 1/day",
+        "frequency": "",
+        "abilities": [
+          {
+            "kind": "use",
+            "automation": "dsB11:sealOfTheClosedArchive",
+            "activation": "Engage (1 minute)",
+            "frequency": "1/day",
+            "label": "Seal a Container"
+          }
+        ]
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.64",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!Yvoqb13IBNmVuIZN"
+}

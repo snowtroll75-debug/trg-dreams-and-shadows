@@ -1,0 +1,81 @@
+{
+  "_id": "zwdVyWqKtQDAV6oo",
+  "name": "Phial of Lucid Glass",
+  "img": "icons/svg/item-bag.svg",
+  "type": "consumable",
+  "system": {
+    "quantity": 1,
+    "weight": 0.5,
+    "price": 400,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Consumable, Dream, Insight",
+    "description": "<p>Usage held in 1 hand; Weight ½ lb.</p>\n<p>Activate Interact (1 AP).</p>\n<p><em>A clear potion contains a floating shard of apparent glass which dissolves when the liquid is drunk.</em></p>\n<p>For 8 hours, when you enter a supernatural Dreamscape and first attempt Test the Dream, gain a +4-status bonus to that check. The potion's effect ends after that first check, whether successful or not. This does not override a specific effect that prevents Lucidity or grant Dream Authority.</p>",
+    "uses": {
+      "value": 1,
+      "max": 1
+    },
+    "activation": "Interact (1 AP)",
+    "itemLevel": 6,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "consumable": {
+        "kind": "other",
+        "costColumn": "consumable",
+        "hands": 1,
+        "traitOmitsConsumable": false,
+        "effect": {
+          "label": "Phial of Lucid Glass",
+          "duration": "8 hours",
+          "effects": [
+            {
+              "kind": "conditional",
+              "label": "Phial of Lucid Glass",
+              "target": "self",
+              "grants": [
+                {
+                  "kind": "modifier",
+                  "value": 4,
+                  "bonusType": "status",
+                  "label": "Phial of Lucid Glass",
+                  "scope": "Your first Test the Dream after entering a supernatural Dreamscape (the effect ends after it, successful or not)",
+                  "when": {
+                    "checkTypes": [
+                      "skill"
+                    ],
+                    "subjects": [
+                      "mentalFocus"
+                    ]
+                  },
+                  "auto": false,
+                  "oneShot": true
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.64",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!zwdVyWqKtQDAV6oo"
+}

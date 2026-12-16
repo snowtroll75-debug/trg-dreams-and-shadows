@@ -1,0 +1,73 @@
+{
+  "_id": "dGEcLdgxqBxSLZ3t",
+  "name": "Abacus of Impossible Distance",
+  "img": "icons/svg/item-bag.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 1,
+    "price": 1250,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Insight, Invested",
+    "description": "<p>Usage held in 2 hands; Weight 1 lb.</p>\n<p><em>The beads of this brass abacus are carved with numbers on both sides, although the numbers do not always agree. Threshold surveyors use it when their measurements cease to make sense.</em></p>\n<p>After spending 1 minute comparing two measurements you personally made within the last hour, the abacus indicates whether the discrepancy is greater than 5 feet. It cannot establish whether the cause is magic, a Dream Law, mismeasurement or deception. When its measurements directly assist a Find the Seam check, gain a +2-status bonus to that check. It does not detect boundaries independently.</p>\n<p>On the sheet: +2 status is offered on Find the Seam that the abacus assists; the 1-minute comparison is the card's.</p>",
+    "slot": "",
+    "uses": 0,
+    "itemSize": "medium",
+    "itemLevel": 5,
+    "heldHands": 2,
+    "formulae": "",
+    "spellbookContainer": false,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "wondrous": {
+        "base": "",
+        "tier": "",
+        "slotInferred": false,
+        "activate": "",
+        "frequency": "",
+        "abilities": []
+      },
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Abacus of Impossible Distance",
+          "scope": "Find the Seam that the abacus's measurements directly assist",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill",
+              "specialist"
+            ],
+            "actions": [
+              "dsFindTheSeam"
+            ]
+          },
+          "value": 2,
+          "type": "status"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.64",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!dGEcLdgxqBxSLZ3t"
+}

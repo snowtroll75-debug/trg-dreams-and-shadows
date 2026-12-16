@@ -1,0 +1,73 @@
+{
+  "_id": "v4z84zCz2XQZJkkA",
+  "name": "Gloves of the Patient Mechanism",
+  "img": "icons/svg/item-bag.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0.5,
+    "price": 1250,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Insight, Invested",
+    "description": "<p>Usage worn gloves; Weight ½ lb.</p>\n<p><em>Fine copper thread runs along the fingertips, forming patterns reminiscent of the interior of a clock.</em></p>\n<p>When you spend at least 1 minute examining a mundane lock or mechanical device before attempting Pick a Lock or Disable Device, gain a +2-status bonus to the first such check against that object within the next 10 minutes. The gloves do not substitute for tools or training and do not reveal magical traps.</p>\n<p>On the sheet: +2 status is offered on Pick a Lock and Disable Device after examining the mechanism.</p>",
+    "slot": "hands",
+    "uses": 0,
+    "itemSize": "medium",
+    "itemLevel": 5,
+    "heldHands": 0,
+    "formulae": "",
+    "spellbookContainer": false,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "wondrous": {
+        "base": "",
+        "tier": "",
+        "slotInferred": true,
+        "activate": "",
+        "frequency": "",
+        "abilities": []
+      },
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Gloves of the Patient Mechanism",
+          "scope": "The first Pick a Lock or Disable Device against a mundane lock or device within 10 minutes of examining it for at least 1 minute",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "actions": [
+              "pickLock",
+              "disableADevice"
+            ]
+          },
+          "value": 2,
+          "type": "status"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.64",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!v4z84zCz2XQZJkkA"
+}

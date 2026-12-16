@@ -1,0 +1,78 @@
+{
+  "_id": "lJL2Ze5SHJm8HkaW",
+  "name": "Vesper's Thorn",
+  "img": "icons/svg/sword.svg",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "weight": 1,
+    "price": 4450,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "AR 1, Concealable, Deadly, Finesse, Potency I",
+    "description": "<p>Usage held weapon; Weight 1 lb.</p>\n<p>Activate Contemplative (0 AP); Trigger you successfully Strike a creature while satisfying the concealment requirement; Frequency 1/minute.</p>\n<p><em>The narrow stiletto is a deep purple-black, except for its point which resembles the last sliver of light at sunset.</em></p>\n<p>Statistics: Stiletto; AB +1; Damage 1d4+1 P; Size T; FDC 6; Group Knife. Traits AR 1, Concealable, Deadly, Finesse, Potency I..</p>\n<p>Once per activation, after inflicting a successful Strike while Hidden from the target immediately before the attack, inflict an additional 2d6 mental damage. This is secondary damage and does not inflict a separate Critical Injury. The attack reveals you normally.</p>\n<p>On the sheet: a Stiletto with Potency I. A hit while you were Hidden from the target is offered +2d6 mental (1/minute; secondary, no separate Critical Injury).</p>",
+    "attackBonus": 0,
+    "damage": "1d4",
+    "damageType": "piercing",
+    "baseDamage": 0,
+    "hands": 1,
+    "range": "",
+    "armourRending": 1,
+    "proficiency": "",
+    "fumbleDC": 6,
+    "attackMode": "melee",
+    "rangeIncrement": 0,
+    "group": "Knife",
+    "category": "Simple",
+    "size": "tiny",
+    "itemLevel": 9,
+    "source": "Dreams & Shadows",
+    "quality": "standard",
+    "runes": "Potency I",
+    "superiorTraits": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "specificItem": {
+        "runes": [
+          {
+            "key": "potency",
+            "label": "Potency",
+            "tier": 1,
+            "printed": "Potency I"
+          }
+        ],
+        "runeText": "Potency I",
+        "traits": [
+          "AR 1",
+          "Concealable",
+          "Deadly",
+          "Finesse",
+          "Potency I"
+        ],
+        "quality": "standard",
+        "material": "",
+        "printedItemBonus": 1
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.64",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!lJL2Ze5SHJm8HkaW"
+}
