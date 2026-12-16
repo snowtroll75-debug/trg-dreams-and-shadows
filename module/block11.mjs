@@ -195,7 +195,7 @@ export const ANCHORSTITCH = Object.freeze({ label: "Anchorstitch", value: 2, typ
 /** Bracelet of the Waking Pulse: "reduce any mental damage it inflicts upon your waking body by 2d6 (minimum 0)", 1/day. */
 export const BRACELET = Object.freeze({ name: "Bracelet of the Waking Pulse", key: "dsBraceletOfTheWakingPulse", formula: "2d6", frequency: "daily" });
 /** Potion of the Second Breath: "the first time you suffer Nightmare Backlash during the next 8 hours, reduce its mental damage by 10". */
-export const SECOND_BREATH = Object.freeze({ name: "Potion of the Second Breath", reduce: 10 });
+export const SECOND_BREATH = Object.freeze({ name: "Potion of the Second Breath", reduce: 10, seconds: 8 * 3600 });
 /** Petal of the Waking Star: "reroll that save and use the better of the two results". */
 export const PETAL = Object.freeze({ name: "Petal of the Waking Star" });
 /** The Brooch: 1/hour. Bastion: 1/hour. Archivist's Last Word: 1/hour. */

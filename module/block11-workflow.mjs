@@ -189,8 +189,15 @@ export async function secondaryOfferB11(ctx = {}) {
   if (hollow && await ready(w, "dsHollowResonance", "1/minute")
     && await confirm("Hollow Resonance", `<p>Ring ${esc(t.name)} with Hollow Resonance? 2d6 mental, basic Will (DC ${levelDC(8)}). 1/minute.</p>`)) {
     await spend(w, "dsHollowResonance", "1/minute");
-    const out = await h().basicSaveHit({ caster: a, target: t, save: "will", dc: levelDC(8), label: "Hollow Resonance", formula: "2d6", type: "mental" });
-    lines.push(p(`<strong>Hollow Resonance:</strong> ${out?.line ?? "2d6 mental, basic Will."} No separate Critical Injury.`));
+    // A basic Will save, read by the core's own ladder; "this damage does not cause a separate Critical Injury",
+    // so the save's critical is not rolled (found in the live drive: the core's basicSaveHit rolls one).
+    const save = await h().rollCheck({ actor: t, type: "save", subject: "will", label: "Hollow Resonance — Will Save (basic)", dc: levelDC(8) });
+    const { basicSavingThrow } = await import("/systems/trg-prime/module/dice/resolution.mjs");
+    const bs = basicSavingThrow(String(save?.outcome?.degree?.key ?? "failure"), save?.outcome?.margin ?? null);
+    const rolled = (await new Roll("2d6").evaluate()).total;
+    const dealt = Math.floor(rolled * bs.damageMultiplier);
+    if (dealt > 0) await h().applyTypedDamage(t, { amount: dealt, type: "mental", sourceName: `${w.name} (Hollow Resonance)` });
+    lines.push(p(`<strong>Hollow Resonance:</strong> ${esc(t.name)} ${esc(save?.outcome?.degree?.label ?? "")} — ${dealt} mental (2d6 = ${rolled}${bs.damageMultiplier !== 1 ? ` × ${bs.damageMultiplier}` : ""}). No separate Critical Injury.`));
   }
   // SEVERING THE ECHO: a Dream Echo struck while Lucid makes a Will save; Failure +4d10 mental and no HP regained.
   if (ctx.melee && lucid && isNative(t) && await runeOn(w, "dsSeveringTheEcho", a) && await ready(w, "dsSeveringTheEcho", "1/minute")
@@ -261,6 +268,8 @@ const underMentalStatic = (actor, ctx) => disturbancesAround(actor)
 export const B11_CHECK_REACTIONS = Object.freeze({
   /** Bastion of the Waking Self: a Partial on a Will save in a Dreamscape, treated as a Success (Reaction, 1/hour). */
   "ds-bastion": {
+    // A Partial is put only to a reaction that asks for it (core 3.721.64).
+    partial: true,
     async after(ctx) {
       if (!bastionApplies({ type: ctx.type, subject: ctx.subject, degree: ctx.degree, inDreamscape: Boolean(dreamState(ctx.actor)), label: ctx.label })) return null;
       const found = await runeAnywhere(ctx.actor, "dsBastionOfTheWakingSelf");
@@ -366,6 +375,20 @@ export async function backlashDamageB11(actor, amount) {
   return { amount: backlashAfter(amount, reductions), lines };
 }
 
+/**
+ * THE POTION OF THE SECOND BREATH, DRUNK (found in the live drive): the core's consumable carries only
+ * its printed note, which places nothing, so the 8 hours are marked here when the drink settles.
+ * `backlashDamageB11` reads the mark and ends it.
+ */
+export async function onSpellSettledB11({ actor, spell } = {}) {
+  if (!actor?.isOwner || spell?.name !== SECOND_BREATH.name) return;
+  await actor.createEmbeddedDocuments("ActiveEffect", [{
+    name: SECOND_BREATH.name, img: "icons/svg/heal.svg", changes: [],
+    flags: { [SYSTEM_ID]: { spellEffect: true, spellEffectEnd: worldTime() + SECOND_BREATH.seconds }, [MODULE_ID]: { [B11_FLAG]: { key: "secondBreath" } } },
+    description: "The first Nightmare Backlash in these 8 hours deals 10 less mental damage (minimum 0); the effect then ends."
+  }]);
+}
+
 /** The Petal of the Waking Star: a failed Backlash save may be rerolled, the better result standing; the petal is spent. */
 export async function petalOfferB11(actor) {
   const petal = itemsOf(actor).find((i) => i.name === PETAL.name && Number(i.system?.quantity ?? 1) > 0);
@@ -385,7 +408,11 @@ export async function archivistResistB11(other) {
   return { item: staff, spend: () => spend(staff, ARCHIVIST.key, ARCHIVIST.frequency) };
 }
 
-/** Echo Dampening's minute: points of a disturbance's circumstance penalty ignored. */
-export function echoDampeningIgnoresB11(effects) {
-  return Array.from(effects ?? []).some((e) => !e.disabled && e.flags?.[SYSTEM_ID]?.runeTimer?.key === "dsEchoDampening") ? ECHO_DAMPENING_IGNORES : 0;
+/**
+ * Echo Dampening's minute: points of a disturbance's circumstance penalty ignored. The core keeps a declared
+ * rune action's minute as the rune switched on (`runeState`) on the armour that carries it (found in the live
+ * drive: not an effect on the actor).
+ */
+export function echoDampeningIgnoresB11(actor) {
+  return itemsOf(actor).some((i) => i.flags?.[SYSTEM_ID]?.runeState?.dsEchoDampening === true) ? ECHO_DAMPENING_IGNORES : 0;
 }

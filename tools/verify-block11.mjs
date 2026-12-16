@@ -151,15 +151,18 @@ equal("A1 9 armour runes, 9 weapon runes, 4 specific armours and shields, 5 spec
   ok("W7 the Petal on a failed Backlash save, the better result standing", /if \(failed\(degree\)\) \{\s*const petal = await petalOfferB11\(actor\);/.test(D) && /degree = bookDegree\(petal\.better\(degree, bookDegree\(again\?\.outcome\?\.degree\)\)\);/.test(D));
   ok("W8 the Crown allows a Fundamental change without Authority, and no Authority bonus", /const fundamental = authority \|\| opts\.fundamentalLaw === true;/.test(D) && /shapeRefusal\(profile, form\.scale, \{ authority: fundamental, lucid: state\.lucid \}\)/.test(D) && /const authorityBonus = authority && !eclipse\.noAuthorityBonus;/.test(D));
   ok("W9 the Archivist's Last Word resists a Fundamental change without Authority, and spends its hour", /SCALES\[form\.scale\]\?\.authorityOnly \? await archivistResistB11\(other\) : null;/.test(D) && /if \(archivist\) await archivist\.spend\(\);/.test(D));
-  ok("W10 Echo Dampening's points join the Censer's", /let ignores = censerIgnores\(ctx\.actor\?\.effects\) \+ echo;/.test(read("module/shadows-workflow.mjs")));
+  ok("W10 Echo Dampening's points join the Censer's, read off the rune switched on", /const echo = echoDampeningIgnoresB11\(ctx\.actor\);/.test(read("module/shadows-workflow.mjs")) && /let ignores = censerIgnores\(ctx\.actor\?\.effects\) \+ echo;/.test(read("module/shadows-workflow.mjs"))
+    && /itemsOf\(actor\)\.some\(\(i\) => i\.flags\?\.\[SYSTEM_ID\]\?\.runeState\?\.dsEchoDampening === true\) \? ECHO_DAMPENING_IGNORES : 0/.test(read("module/block11-workflow.mjs")));
   const WF = read("module/block11-workflow.mjs");
   ok("W11 every frequency is the core's world clock, spent on the item", /h\(\)\.runeFrequencyAllows\(await h\(\)\.runeMarkersOf\(item\), key, frequency, worldTime\(\)\)/.test(WF) && /h\(\)\.runeUseUpdates\(await h\(\)\.runeMarkersOf\(item\), key, frequency, worldTime\(\)\)/.test(WF));
-  ok("W12 Q4: Bastion is offered, uses the Reaction, and makes the Partial a Success", /step: "ds-b11-reaction"/.test(WF) && /return \{ degree: "success", label: "Bastion of the Waking Self"/.test(WF));
+  ok("W12 Q4: Bastion is asked on a Partial, is offered, uses the Reaction, and makes the Partial a Success", /"ds-bastion": \{\s*\/\/[^\n]*\n\s*partial: true,/.test(WF) && /step: "ds-b11-reaction"/.test(WF) && /return \{ degree: "success", label: "Bastion of the Waking Self"/.test(WF));
   ok("W13 the Brooch's reroll stands", /return \{ reroll: true, label: BROOCH\.name/.test(WF));
   ok("W14 Hollow Resonance is a basic Will against level 8's DC; Severing level 17; Stilling Note level 6 Fortitude; Echo-Sunder level 10",
-    /basicSaveHit\(\{ caster: a, target: t, save: "will", dc: levelDC\(8\), label: "Hollow Resonance", formula: "2d6", type: "mental" \}\)/.test(WF)
+    /subject: "will", label: "Hollow Resonance — Will Save \(basic\)", dc: levelDC\(8\)/.test(WF) && /const dealt = Math\.floor\(rolled \* bs\.damageMultiplier\);/.test(WF) && !/basicSaveHit\(/.test(WF)
     && /subject: "will", label: "Severing the Echo — Will Save", dc: levelDC\(17\)/.test(WF) && /subject: "fortitude", label: "Stilling Note — Fortitude Save", dc: levelDC\(6\)/.test(WF) && /label: "Echo-Sunder — Will Save", dc: levelDC\(10\)/.test(WF));
   ok("W15 Shadow Reckoning ignores 5 DR; False Edge and Huntsman's Moon +2 base damage", /ignoreDR: 5/.test(WF) && /label: "False Edge", baseDamage: 2/.test(WF) && /label: "Huntsman's Moon", baseDamage: 2/.test(WF));
+  ok("W17 the Potion's 8 hours are marked when it is drunk, and read by the Backlash", /if \(!actor\?\.isOwner \|\| spell\?\.name !== SECOND_BREATH\.name\) return;/.test(WF) && /spellEffectEnd: worldTime\(\) \+ SECOND_BREATH\.seconds/.test(WF) && M.SECOND_BREATH.seconds === 28800
+    && /Hooks\.on\("trgPrimeSpellSettled", \(ctx\) => \{ onSpellSettledB11\(ctx\)/.test(read("scripts/dreams-and-shadows.mjs")));
   ok("W16 the Feint and the Parry are heard", /Hooks\.on\("trgPrimeActionResolved", \(ctx\) => \{ onActionResolvedB11\(ctx\)/.test(read("scripts/dreams-and-shadows.mjs")));
 }
 

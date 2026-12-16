@@ -40,7 +40,10 @@ const MUTATIONS = [
   // W — the workflow
   [W, "Bastion makes a Failure", 'return { degree: "success", label: "Bastion of the Waking Self"', 'return { degree: "failure", label: "Bastion of the Waking Self"'],
   [W, "Shadow Reckoning ignores 2", "ignoreDR: 5,", "ignoreDR: 2,"],
-  [W, "Hollow Resonance against the wrong DC", 'save: "will", dc: levelDC(8), label: "Hollow Resonance"', 'save: "will", dc: levelDC(1), label: "Hollow Resonance"'],
+  [W, "the Potion never marked", "  if (!actor?.isOwner || spell?.name !== SECOND_BREATH.name) return;", "  return;"],
+  [W, "Bastion never told of a Partial", "    partial: true,\n    async after(ctx) {", "    async after(ctx) {"],
+  [W, "Hollow Resonance against the wrong DC", 'label: "Hollow Resonance — Will Save (basic)", dc: levelDC(8)', 'label: "Hollow Resonance — Will Save (basic)", dc: levelDC(1)'],
+  [W, "Hollow Resonance's save ignored", "    const dealt = Math.floor(rolled * bs.damageMultiplier);", "    const dealt = rolled;"],
   // D, SW, G — the engine and the registration
   [D, "Reflected Gear refuses the Crown", '  if (item?.flags?.[MODULE_ID]?.reflectedGear === true) return "";\n', ""],
   [D, "the Crown gives Authority's +2", "const authorityBonus = authority && !eclipse.noAuthorityBonus;", "const authorityBonus = fundamental && !eclipse.noAuthorityBonus;"],

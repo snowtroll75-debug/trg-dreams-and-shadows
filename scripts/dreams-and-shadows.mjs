@@ -40,7 +40,7 @@ import {
   onSpellSettledB9a, onSpellSustainedB9a, onTurnEndedB9a, onStrikeResolvedB9a, onEffectDeletedB9a, bindCardButtonsB9a
 } from "../module/block9a-workflow.mjs";
 import { onSpellSettledB9b, onSpellSustainedB9b, onEffectDeletedB9b, bindCardButtonsB9b } from "../module/block9b-workflow.mjs";
-import { onActionResolvedB11 } from "../module/block11-workflow.mjs";
+import { onActionResolvedB11, onSpellSettledB11 } from "../module/block11-workflow.mjs";
 
 const MODULE_ID = "trg-dreams-and-shadows";
 export const REQUIRED_SYSTEM = "3.721.64";
@@ -196,3 +196,5 @@ Hooks.on("updateActor", (actor, changes) => {
 
 // BLOCK 11 (0.15.0): Chapter 9's magical items — a Feint arms False Edge, a Parry arms Lucid Guard.
 Hooks.on("trgPrimeActionResolved", (ctx) => { onActionResolvedB11(ctx).catch((err) => console.warn("Dreams & Shadows | Block 11 (an action's result)", err)); });
+// BLOCK 11: the Potion of the Second Breath's 8 hours, marked when it is drunk.
+Hooks.on("trgPrimeSpellSettled", (ctx) => { onSpellSettledB11(ctx).catch((err) => console.warn("Dreams & Shadows | Block 11 (a drink settled)", err)); });

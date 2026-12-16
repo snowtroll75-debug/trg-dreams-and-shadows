@@ -87,7 +87,7 @@ export function mentalInterference(ctx) {
   // BLOCK 9b (0.13.0): Censer of Quiet Thought — "ignore up to 2 (4) points of penalties to Concentrate
   // or Mental actions imposed by a Psychic Disturbance", spent across them in turn.
   // BLOCK 11 (0.15.0): Echo Dampening's minute ignores up to 2 more.
-  const echo = echoDampeningIgnoresB11(ctx.actor?.effects);
+  const echo = echoDampeningIgnoresB11(ctx.actor);
   let ignores = censerIgnores(ctx.actor?.effects) + echo;
   const ignoredBy = echo && ignores > echo ? "Censer of Quiet Thought and Echo Dampening ignore" : echo ? "Echo Dampening ignores" : "Censer of Quiet Thought ignores";
   for (const { peril, profile } of disturbancesAround(ctx.actor)) {
