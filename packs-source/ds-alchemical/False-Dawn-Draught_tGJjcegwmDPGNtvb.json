@@ -1,0 +1,118 @@
+{
+  "_id": "tGJjcegwmDPGNtvb",
+  "name": "False Dawn Draught",
+  "img": "icons/svg/poison.svg",
+  "type": "consumable",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 85,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Alchemical Consumable Ingested Poison",
+    "description": "A copper-coloured draught that produces halos around light and brief flashes at the edge of vision. Victims often mistake these flashes for movement.\n\nIncubation 10 minutes; Duration 5 minutes; Stage 1 dazzled (1 minute); Stage 2 dazzled and sickened 1 (1 minute); Stage 3 confused (1 round) and sickened 1 (1 minute)",
+    "uses": 1,
+    "activation": "Interact (1 AP)",
+    "itemLevel": 3,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "consumable": {
+        "kind": "poison",
+        "costColumn": "alchemical",
+        "hands": 1,
+        "traitOmitsConsumable": false,
+        "affliction": {
+          "delivery": "ingested",
+          "incubation": "10 minutes",
+          "duration": "5 minutes",
+          "stages": [
+            {
+              "effect": "dazzled",
+              "interval": "1 minute",
+              "damage": "",
+              "conditions": [
+                {
+                  "key": "dazzled"
+                }
+              ],
+              "critical": false,
+              "conditionDuration": ""
+            },
+            {
+              "effect": "dazzled and sickened 1",
+              "interval": "1 minute",
+              "damage": "",
+              "conditions": [
+                {
+                  "key": "dazzled"
+                },
+                {
+                  "key": "sickened",
+                  "value": 1
+                }
+              ],
+              "critical": false,
+              "conditionDuration": ""
+            },
+            {
+              "effect": "confused (1 round) and sickened 1",
+              "interval": "1 minute",
+              "damage": "",
+              "conditions": [
+                {
+                  "key": "confused",
+                  "duration": "1 round"
+                },
+                {
+                  "key": "sickened",
+                  "value": 1
+                }
+              ],
+              "critical": false,
+              "conditionDuration": ""
+            }
+          ],
+          "outcomes": null,
+          "locks": []
+        }
+      },
+      "alchemical": {
+        "section": "Poison",
+        "higherLevel": "",
+        "reagent": "",
+        "terrain": "",
+        "stages": "Incubation 10 minutes; Duration 5 minutes; Stage 1 dazzled (1 minute); Stage 2 dazzled and sickened 1 (1 minute); Stage 3 confused (1 round) and sickened 1 (1 minute)",
+        "delivery": "ingested",
+        "baseLevel": 3,
+        "bomb": null,
+        "rangeIncrement": 0,
+        "scaling": null,
+        "printedPrice": 85,
+        "tablePrice": 85,
+        "offTable": false,
+        "priceRuling": null
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.63",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!tGJjcegwmDPGNtvb"
+}

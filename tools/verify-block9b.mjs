@@ -116,7 +116,7 @@ ok("W20 a creature must be in the dream by Mental or Projected Entry for the dre
 /* M — manifest and records */
 {
   const m = JSON.parse(read("module.json"));
-  ok("M1 0.13.0 on core 3.721.59, in both places", m.version === "0.13.0" && m.relationships.systems[0].compatibility.minimum === "3.721.59" && JSON.parse(read("package.json")).version === "0.13.0" && m.download.includes("/v0.13.0/"));
+  ok("M1 0.13.0 on core 3.721.59 (0.14.0: 3.721.63), in both places", ["0.13.0", "0.14.0"].includes(m.version) && (m.version === "0.14.0" ? m.relationships.systems[0].compatibility.minimum === "3.721.63" : m.relationships.systems[0].compatibility.minimum === "3.721.59") && JSON.parse(read("package.json")).version === m.version && m.download.includes(`/v${m.version}/`)); // re-scoped at 0.14.0
   ok("M2 the release notes and the changelog", /Block 9b/.test(read("docs/releases/0.13.0.md")) && /## 0\.13\.0/.test(read("CHANGELOG.md")));
   ok("M3 Q10 is on record", /Q10 — Citadel of the Mind/.test(read("docs/blocks/BLOCK9_AUDIT.md")));
 }

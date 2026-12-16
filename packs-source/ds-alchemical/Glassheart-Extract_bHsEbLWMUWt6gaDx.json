@@ -1,0 +1,112 @@
+{
+  "_id": "bHsEbLWMUWt6gaDx",
+  "name": "Glassheart Extract",
+  "img": "icons/svg/poison.svg",
+  "type": "consumable",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 350,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Alchemical Consumable Ingested Poison",
+    "description": "This clear extract leaves the drinker pale, breathless and painfully aware of every heartbeat. The weakness grows in violent waves.\n\nIncubation 1 minute; Duration 6 minutes; Stage 1 2d10 poison damage and weakened 1 (2 minutes); Stage 2 3d10 poison damage and weakened 1 (2 minutes); Stage 3 4d10 poison damage, weakened 2 and a poison critical (2 minutes)",
+    "uses": 1,
+    "activation": "Interact (1 AP)",
+    "itemLevel": 6,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "consumable": {
+        "kind": "poison",
+        "costColumn": "alchemical",
+        "hands": 1,
+        "traitOmitsConsumable": false,
+        "affliction": {
+          "delivery": "ingested",
+          "incubation": "1 minute",
+          "duration": "6 minutes",
+          "stages": [
+            {
+              "effect": "2d10 poison damage and weakened 1",
+              "interval": "2 minutes",
+              "damage": "2d10",
+              "conditions": [
+                {
+                  "key": "weakened",
+                  "value": 1
+                }
+              ],
+              "critical": false,
+              "conditionDuration": ""
+            },
+            {
+              "effect": "3d10 poison damage and weakened 1",
+              "interval": "2 minutes",
+              "damage": "3d10",
+              "conditions": [
+                {
+                  "key": "weakened",
+                  "value": 1
+                }
+              ],
+              "critical": false,
+              "conditionDuration": ""
+            },
+            {
+              "effect": "4d10 poison damage, weakened 2 and a poison critical",
+              "interval": "2 minutes",
+              "damage": "4d10",
+              "conditions": [
+                {
+                  "key": "weakened",
+                  "value": 2
+                }
+              ],
+              "critical": true,
+              "conditionDuration": ""
+            }
+          ],
+          "outcomes": null,
+          "locks": []
+        }
+      },
+      "alchemical": {
+        "section": "Poison",
+        "higherLevel": "",
+        "reagent": "",
+        "terrain": "",
+        "stages": "Incubation 1 minute; Duration 6 minutes; Stage 1 2d10 poison damage and weakened 1 (2 minutes); Stage 2 3d10 poison damage and weakened 1 (2 minutes); Stage 3 4d10 poison damage, weakened 2 and a poison critical (2 minutes)",
+        "delivery": "ingested",
+        "baseLevel": 6,
+        "bomb": null,
+        "rangeIncrement": 0,
+        "scaling": null,
+        "printedPrice": 350,
+        "tablePrice": 350,
+        "offTable": false,
+        "priceRuling": null
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.63",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!bHsEbLWMUWt6gaDx"
+}

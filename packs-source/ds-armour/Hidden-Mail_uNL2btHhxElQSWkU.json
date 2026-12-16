@@ -1,0 +1,49 @@
+{
+  "_id": "uNL2btHhxElQSWkU",
+  "name": "Hidden Mail",
+  "img": "icons/svg/shield.svg",
+  "type": "armour",
+  "system": {
+    "quantity": 1,
+    "weight": 18,
+    "price": 300,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 35,
+      "max": 35
+    },
+    "traits": "Metal, Discreet",
+    "description": "<p>Fine rings are stitched between layers of heavy cloth and leather, producing armour that looks like a thick coat until closely examined. Hidden mail is quieter and less restrictive than ordinary chain but offers less protection.</p>\n<p>Discreet armour is constructed to resemble ordinary clothing. Casual observation does not identify it as armour while it is fully covered. A creature deliberately inspecting the wearer can recognise it with a successful Perception check against the wearer’s Deception DC, or automatically through a thorough physical search. This property provides no bonus to Deception and has no effect once the armour is exposed by damage, removal of outer clothing or obvious combat use.</p>",
+    "category": "Medium",
+    "material": "Metal",
+    "isHelmet": false,
+    "dr": 3,
+    "hardness": 0,
+    "penalty": -2,
+    "proficiency": "",
+    "maxDexBonus": 5,
+    "speedPenalty": 0,
+    "itemLevel": 2,
+    "coversTorso": true,
+    "coversArms": false,
+    "coversLegs": false,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.63",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!uNL2btHhxElQSWkU"
+}

@@ -190,7 +190,7 @@ ok("W9 Umbral Interposition: +2 circumstance DB for one attack, then the conceal
 ok("W10 Shattered Mind casts a copy of the spell and removes it after", /h\(\)\.castSpell\(actor, copy\)/.test(W) && /deleteEmbeddedDocuments\("Item", \[copy\.id\]\)/.test(W));
 const S = read("scripts/dreams-and-shadows.mjs");
 // RE-SCOPED AT 0.8.0: 3.721.53 or later (Block 7a needs 3.721.54).
-ok("W11 the entry script requires core 3.721.53 or later and wires Block 6's hooks", /REQUIRED_SYSTEM = "3\.721\.5[3-9]"/.test(S)
+ok("W11 the entry script requires core 3.721.53 or later and wires Block 6's hooks", /REQUIRED_SYSTEM = "3\.721\.(?:5[3-9]|6[0-9])"/.test(S)
   && ["trgPrimeInitiativeRolled", "updateCombat", "trgPrimeTurnEnded", "createItem", "deleteItem", "deleteActiveEffect", "trgPrimeCheckResolved", "trgPrimeDailyPreparation"].every((hk) => new RegExp(`Hooks\\.on\\("${hk}", \\([^)]*\\) => \\{ on[A-Za-z]*B6`).test(S)));
 
 /* G — registration against a recording API */
@@ -215,7 +215,7 @@ ok("W11 the entry script requires core 3.721.53 or later and wires Block 6's hoo
 {
   const m = JSON.parse(read("module.json"));
   // RE-SCOPED AT 0.8.0: 0.7.0 on 3.721.53, or later.
-  ok("M1 0.7.0 on core 3.721.53 (or later), in both places", ((m.version === "0.7.0" && m.relationships.systems[0].compatibility.minimum === "3.721.53") || (m.version === "0.8.0" && m.relationships.systems[0].compatibility.minimum === "3.721.54") || (m.version === "0.8.1" && m.relationships.systems[0].compatibility.minimum === "3.721.56") || (["0.9.0", "0.9.1"].includes(m.version) && m.relationships.systems[0].compatibility.minimum === "3.721.57") || (m.version === "0.10.0" && m.relationships.systems[0].compatibility.minimum === "3.721.58") || (["0.11.0", "0.11.1", "0.12.0", "0.13.0"].includes(m.version) && m.relationships.systems[0].compatibility.minimum === "3.721.59")) && JSON.parse(read("package.json")).version === m.version);
+  ok("M1 0.7.0 on core 3.721.53 (or later), in both places", ((m.version === "0.7.0" && m.relationships.systems[0].compatibility.minimum === "3.721.53") || (m.version === "0.8.0" && m.relationships.systems[0].compatibility.minimum === "3.721.54") || (m.version === "0.8.1" && m.relationships.systems[0].compatibility.minimum === "3.721.56") || (["0.9.0", "0.9.1"].includes(m.version) && m.relationships.systems[0].compatibility.minimum === "3.721.57") || (m.version === "0.10.0" && m.relationships.systems[0].compatibility.minimum === "3.721.58") || (["0.11.0", "0.11.1", "0.12.0", "0.13.0"].includes(m.version) && m.relationships.systems[0].compatibility.minimum === "3.721.59") || (m.version === "0.14.0" && m.relationships.systems[0].compatibility.minimum === "3.721.63")) && JSON.parse(read("package.json")).version === m.version);
   ok("M2 the release notes and the changelog", fs.existsSync(path.join(ROOT, "docs/releases/0.7.0.md")) && /racial feats/i.test(read("docs/releases/0.7.0.md")) && /## 0\.7\.0/.test(read("CHANGELOG.md")));
   ok("M3 the rulings are on record", /Graham's rulings — 14 December 2026/.test(read("docs/blocks/BLOCK6_AUDIT.md")));
 }

@@ -1,0 +1,120 @@
+{
+  "_id": "Fyo2XSeDg8cH6kLD",
+  "name": "Heartstring Venom",
+  "img": "icons/svg/poison.svg",
+  "type": "consumable",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 1575,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Alchemical Consumable Injury Poison",
+    "description": "This crimson venom causes painful spasms through the chest and major muscle groups. Even survivors often describe the sensation as being pulled by invisible cords.\n\nIncubation Instant; Duration 4 rounds; Stage 1 6d6 poison damage and weakened 1 (1 round); Stage 2 7d6 poison damage, slowed 1 and weakened 2 (1 round); Stage 3 8d6 poison damage, slowed 2, weakened 2 and a poison critical (1 round)",
+    "uses": 1,
+    "activation": "Interact (2 AP)",
+    "itemLevel": 10,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "consumable": {
+        "kind": "poison",
+        "costColumn": "alchemical",
+        "hands": 2,
+        "traitOmitsConsumable": false,
+        "affliction": {
+          "delivery": "injury",
+          "incubation": "Instant",
+          "duration": "4 rounds",
+          "stages": [
+            {
+              "effect": "6d6 poison damage and weakened 1",
+              "interval": "1 round",
+              "damage": "6d6",
+              "conditions": [
+                {
+                  "key": "weakened",
+                  "value": 1
+                }
+              ],
+              "critical": false,
+              "conditionDuration": ""
+            },
+            {
+              "effect": "7d6 poison damage, slowed 1 and weakened 2",
+              "interval": "1 round",
+              "damage": "7d6",
+              "conditions": [
+                {
+                  "key": "slowed",
+                  "value": 1
+                },
+                {
+                  "key": "weakened",
+                  "value": 2
+                }
+              ],
+              "critical": false,
+              "conditionDuration": ""
+            },
+            {
+              "effect": "8d6 poison damage, slowed 2, weakened 2 and a poison critical",
+              "interval": "1 round",
+              "damage": "8d6",
+              "conditions": [
+                {
+                  "key": "slowed",
+                  "value": 2
+                },
+                {
+                  "key": "weakened",
+                  "value": 2
+                }
+              ],
+              "critical": true,
+              "conditionDuration": ""
+            }
+          ],
+          "outcomes": null,
+          "locks": []
+        }
+      },
+      "alchemical": {
+        "section": "Poison",
+        "higherLevel": "",
+        "reagent": "",
+        "terrain": "",
+        "stages": "Incubation Instant; Duration 4 rounds; Stage 1 6d6 poison damage and weakened 1 (1 round); Stage 2 7d6 poison damage, slowed 1 and weakened 2 (1 round); Stage 3 8d6 poison damage, slowed 2, weakened 2 and a poison critical (1 round)",
+        "delivery": "injury",
+        "baseLevel": 10,
+        "bomb": null,
+        "rangeIncrement": 0,
+        "scaling": null,
+        "printedPrice": 1575,
+        "tablePrice": 1575,
+        "offTable": false,
+        "priceRuling": null
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.63",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!Fyo2XSeDg8cH6kLD"
+}

@@ -177,7 +177,7 @@ const B3 = read("module", "block3-workflow.mjs");
   ok("W18 Echoes: a second use within 24 hours asks the Hard Exhaustion check", /if \(tiring\) await h\(\)\.rollExhaustionCheck\(a, \{ modifier: -2,/.test(WF));
   ok("W19 Delay Conflict: offered once per combat at Initiative", /if \(state\(actor\)\.delayCombat === c\.id\) return;\n\s*await setState\(actor, \{ delayCombat: c\.id \}\);/.test(WF));
   const S = read("scripts/dreams-and-shadows.mjs");
-  ok("W20 the entry script requires core 3.721.58 and wires Block 7c's hooks", /REQUIRED_SYSTEM = "3\.721\.5[89]"/.test(S)
+  ok("W20 the entry script requires core 3.721.58 and wires Block 7c's hooks", /REQUIRED_SYSTEM = "3\.721\.(?:5[89]|6[0-9])"/.test(S)
     && ["trgPrimeActionResolved", "trgPrimeActionAttempt", "trgPrimeStrikeResolved", "trgPrimeDailyPreparation", "trgPrimeInitiativeRolled", "trgPrimeSpellCast", "deleteActiveEffect"].every((hk) => new RegExp(`Hooks\\.on\\("${hk}", \\([^)]*\\) => \\{ on[A-Za-z]*B7c`).test(S))
     && /Hooks\.on\("renderChatMessageHTML", \(message, html\) => bindCardButtonsB7c\(message, html\)\);/.test(S));
   const names = Object.keys(W.B7C_AUTOMATIONS);
@@ -209,7 +209,7 @@ const B3 = read("module", "block3-workflow.mjs");
 /* M — manifest and records */
 {
   const m = JSON.parse(read("module.json"));
-  ok("M1 0.10.0 on core 3.721.58 (0.11.0 on 3.721.59), in both places", [["0.10.0", "3.721.58"], ["0.11.0", "3.721.59"], ["0.11.1", "3.721.59"], ["0.12.0", "3.721.59"], ["0.13.0", "3.721.59"]].some(([v, c]) => m.version === v && m.relationships.systems[0].compatibility.minimum === c && JSON.parse(read("package.json")).version === v)); // re-scoped at 0.11.0
+  ok("M1 0.10.0 on core 3.721.58 (0.11.0 on 3.721.59), in both places", [["0.10.0", "3.721.58"], ["0.11.0", "3.721.59"], ["0.11.1", "3.721.59"], ["0.12.0", "3.721.59"], ["0.13.0", "3.721.59"], ["0.14.0", "3.721.63"]].some(([v, c]) => m.version === v && m.relationships.systems[0].compatibility.minimum === c && JSON.parse(read("package.json")).version === v)); // re-scoped at 0.11.0
   ok("M2 the release notes and the changelog", /Block 7c/.test(read("docs/releases/0.10.0.md")) && /## 0\.10\.0/.test(read("CHANGELOG.md")));
   ok("M3 the readings are on record", /## 9\. Block 7c/.test(read("docs/blocks/BLOCK7_AUDIT.md")));
 }

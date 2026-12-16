@@ -1,0 +1,49 @@
+{
+  "_id": "F7yvkvevteSu7WAh",
+  "name": "Threshold Chalk",
+  "img": "icons/svg/item-bag.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 1,
+    "price": 5,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "",
+    "description": "<p>Ten sticks of hard mineral chalk mixed with graphite and reflective mica. After successfully locating a Dreamscape, Shadescape or other supernatural boundary with Find the Seam, you may spend 1 minute marking its observable intersection with the environment. For the next 24 hours, creatures using those marks gain a +2-circumstance bonus to checks made solely to relocate that same boundary. If the boundary moves or the marks are disturbed, the bonus is lost.</p>",
+    "slot": "",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "T",
+    "itemLevel": 0,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Goods",
+    "gearCategoryInferred": true,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!F7yvkvevteSu7WAh"
+}

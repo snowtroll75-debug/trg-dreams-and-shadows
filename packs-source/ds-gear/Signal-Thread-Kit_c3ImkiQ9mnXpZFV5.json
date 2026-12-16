@@ -1,0 +1,49 @@
+{
+  "_id": "c3ImkiQ9mnXpZFV5",
+  "name": "Signal Thread Kit",
+  "img": "icons/svg/item-bag.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0.5,
+    "price": 5,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "",
+    "description": "<p>Fifty feet of fine dark thread supplied with tiny bells, wax tabs and tension markers. Setting a simple warning line across a doorway, window or narrow passage takes 1 minute. A creature crossing the line must succeed at a Perception check against DC 15 to notice it before disturbing it. If disturbed, the thread provides an obvious visual or audible warning to a creature within 30 feet that is capable of perceiving the chosen signal.</p>",
+    "slot": "",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "T",
+    "itemLevel": 0,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Goods",
+    "gearCategoryInferred": true,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!c3ImkiQ9mnXpZFV5"
+}

@@ -1,0 +1,106 @@
+{
+  "_id": "SkqAR0rzYZy5wZ20",
+  "name": "Moonadder Venom",
+  "img": "icons/svg/poison.svg",
+  "type": "consumable",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 525,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Alchemical Consumable Injury Poison",
+    "description": "The venom of the silver-banded moonadder attacks the nerves controlling movement. The skin around a wound turns pale before stiffness sets in.\n\nIncubation Instant; Duration 4 rounds; Stage 1 4d6 poison damage (1 round); Stage 2 5d6 poison damage and slowed 1 (1 round); Stage 3 6d6 poison damage and paralyzed (1 round)",
+    "uses": 1,
+    "activation": "Interact (2 AP)",
+    "itemLevel": 7,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "consumable": {
+        "kind": "poison",
+        "costColumn": "alchemical",
+        "hands": 2,
+        "traitOmitsConsumable": false,
+        "affliction": {
+          "delivery": "injury",
+          "incubation": "Instant",
+          "duration": "4 rounds",
+          "stages": [
+            {
+              "effect": "4d6 poison damage",
+              "interval": "1 round",
+              "damage": "4d6",
+              "conditions": [],
+              "critical": false,
+              "conditionDuration": ""
+            },
+            {
+              "effect": "5d6 poison damage and slowed 1",
+              "interval": "1 round",
+              "damage": "5d6",
+              "conditions": [
+                {
+                  "key": "slowed",
+                  "value": 1
+                }
+              ],
+              "critical": false,
+              "conditionDuration": ""
+            },
+            {
+              "effect": "6d6 poison damage and paralyzed",
+              "interval": "1 round",
+              "damage": "6d6",
+              "conditions": [
+                {
+                  "key": "paralyzed"
+                }
+              ],
+              "critical": false,
+              "conditionDuration": ""
+            }
+          ],
+          "outcomes": null,
+          "locks": []
+        }
+      },
+      "alchemical": {
+        "section": "Poison",
+        "higherLevel": "",
+        "reagent": "",
+        "terrain": "",
+        "stages": "Incubation Instant; Duration 4 rounds; Stage 1 4d6 poison damage (1 round); Stage 2 5d6 poison damage and slowed 1 (1 round); Stage 3 6d6 poison damage and paralyzed (1 round)",
+        "delivery": "injury",
+        "baseLevel": 7,
+        "bomb": null,
+        "rangeIncrement": 0,
+        "scaling": null,
+        "printedPrice": 525,
+        "tablePrice": 525,
+        "offTable": false,
+        "priceRuling": null
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.63",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!SkqAR0rzYZy5wZ20"
+}

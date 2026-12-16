@@ -1,0 +1,113 @@
+{
+  "_id": "wRrZWUDT0psmwNVX",
+  "name": "Sleepwalker Ichor",
+  "img": "icons/svg/poison.svg",
+  "type": "consumable",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 525,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Alchemical Consumable Contact Poison",
+    "description": "This oily secretion produces a detached, half-awake state in which the victim reacts to the wrong stimulus and struggles to distinguish intention from action.\n\nIncubation 1 round; Duration 4 rounds; Stage 1 flat-footed and dazed 1 (1 round); Stage 2 confused (1 round); Stage 3 3d6 poison damage and confused (1 round)",
+    "uses": 1,
+    "activation": "Interact (2 AP)",
+    "itemLevel": 7,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "consumable": {
+        "kind": "poison",
+        "costColumn": "alchemical",
+        "hands": 1,
+        "traitOmitsConsumable": false,
+        "affliction": {
+          "delivery": "contact",
+          "incubation": "1 round",
+          "duration": "4 rounds",
+          "stages": [
+            {
+              "effect": "flat-footed and dazed 1",
+              "interval": "1 round",
+              "damage": "",
+              "conditions": [
+                {
+                  "key": "flatFooted"
+                },
+                {
+                  "key": "dazed",
+                  "value": 1
+                }
+              ],
+              "critical": false,
+              "conditionDuration": ""
+            },
+            {
+              "effect": "confused",
+              "interval": "1 round",
+              "damage": "",
+              "conditions": [
+                {
+                  "key": "confused"
+                }
+              ],
+              "critical": false,
+              "conditionDuration": ""
+            },
+            {
+              "effect": "3d6 poison damage and confused",
+              "interval": "1 round",
+              "damage": "3d6",
+              "conditions": [
+                {
+                  "key": "confused"
+                }
+              ],
+              "critical": false,
+              "conditionDuration": ""
+            }
+          ],
+          "outcomes": null,
+          "locks": []
+        }
+      },
+      "alchemical": {
+        "section": "Poison",
+        "higherLevel": "",
+        "reagent": "",
+        "terrain": "",
+        "stages": "Incubation 1 round; Duration 4 rounds; Stage 1 flat-footed and dazed 1 (1 round); Stage 2 confused (1 round); Stage 3 3d6 poison damage and confused (1 round)",
+        "delivery": "contact",
+        "baseLevel": 7,
+        "bomb": null,
+        "rangeIncrement": 0,
+        "scaling": null,
+        "printedPrice": 525,
+        "tablePrice": 525,
+        "offTable": false,
+        "priceRuling": null
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.63",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!wRrZWUDT0psmwNVX"
+}

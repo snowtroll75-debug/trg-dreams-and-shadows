@@ -1,0 +1,109 @@
+{
+  "_id": "MUTCTvx0DgAsnQKY",
+  "name": "Nightglass Sap",
+  "img": "icons/svg/poison.svg",
+  "type": "consumable",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 50,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Alchemical Consumable Injury Poison",
+    "description": "A blue-black sap that refracts light strangely in the vial. Victims complain that every bright edge splits into several moving images.\n\nIncubation 1 round; Duration 4 rounds; Stage 1 dazzled (1 round); Stage 2 1d6 poison damage and dazzled (1 round); Stage 3 1d6 poison damage and blinded (1 round)",
+    "uses": 1,
+    "activation": "Interact (2 AP)",
+    "itemLevel": 2,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "consumable": {
+        "kind": "poison",
+        "costColumn": "alchemical",
+        "hands": 2,
+        "traitOmitsConsumable": false,
+        "affliction": {
+          "delivery": "injury",
+          "incubation": "1 round",
+          "duration": "4 rounds",
+          "stages": [
+            {
+              "effect": "dazzled",
+              "interval": "1 round",
+              "damage": "",
+              "conditions": [
+                {
+                  "key": "dazzled"
+                }
+              ],
+              "critical": false,
+              "conditionDuration": ""
+            },
+            {
+              "effect": "1d6 poison damage and dazzled",
+              "interval": "1 round",
+              "damage": "1d6",
+              "conditions": [
+                {
+                  "key": "dazzled"
+                }
+              ],
+              "critical": false,
+              "conditionDuration": ""
+            },
+            {
+              "effect": "1d6 poison damage and blinded",
+              "interval": "1 round",
+              "damage": "1d6",
+              "conditions": [
+                {
+                  "key": "blinded"
+                }
+              ],
+              "critical": false,
+              "conditionDuration": ""
+            }
+          ],
+          "outcomes": null,
+          "locks": []
+        }
+      },
+      "alchemical": {
+        "section": "Poison",
+        "higherLevel": "",
+        "reagent": "",
+        "terrain": "",
+        "stages": "Incubation 1 round; Duration 4 rounds; Stage 1 dazzled (1 round); Stage 2 1d6 poison damage and dazzled (1 round); Stage 3 1d6 poison damage and blinded (1 round)",
+        "delivery": "injury",
+        "baseLevel": 2,
+        "bomb": null,
+        "rangeIncrement": 0,
+        "scaling": null,
+        "printedPrice": 50,
+        "tablePrice": 50,
+        "offTable": false,
+        "priceRuling": null
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.63",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!MUTCTvx0DgAsnQKY"
+}

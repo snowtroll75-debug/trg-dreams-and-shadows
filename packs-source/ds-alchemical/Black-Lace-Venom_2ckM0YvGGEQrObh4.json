@@ -1,0 +1,107 @@
+{
+  "_id": "2ckM0YvGGEQrObh4",
+  "name": "Black Lace Venom",
+  "img": "icons/svg/poison.svg",
+  "type": "consumable",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 85,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Alchemical Consumable Injury Poison",
+    "description": "Fine black threads form across the surface of this venom when exposed to air. It prevents wounds from sealing cleanly and turns small cuts into persistent bleeds.\n\nIncubation Instant; Duration 4 rounds; Stage 1 1d6 poison damage (1 round); Stage 2 1d6 poison damage and 1d4 bleed damage (1 round); Stage 3 2d6 poison damage and 1d6 bleed damage (1 round)",
+    "uses": 1,
+    "activation": "Interact (2 AP)",
+    "itemLevel": 3,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "consumable": {
+        "kind": "poison",
+        "costColumn": "alchemical",
+        "hands": 2,
+        "traitOmitsConsumable": false,
+        "affliction": {
+          "delivery": "injury",
+          "incubation": "Instant",
+          "duration": "4 rounds",
+          "stages": [
+            {
+              "effect": "1d6 poison damage",
+              "interval": "1 round",
+              "damage": "1d6",
+              "conditions": [],
+              "critical": false,
+              "conditionDuration": ""
+            },
+            {
+              "effect": "1d6 poison damage and 1d4 bleed damage",
+              "interval": "1 round",
+              "damage": "1d6",
+              "conditions": [
+                {
+                  "key": "bleeding",
+                  "value": "1d4"
+                }
+              ],
+              "critical": false,
+              "conditionDuration": ""
+            },
+            {
+              "effect": "2d6 poison damage and 1d6 bleed damage",
+              "interval": "1 round",
+              "damage": "2d6",
+              "conditions": [
+                {
+                  "key": "bleeding",
+                  "value": "1d6"
+                }
+              ],
+              "critical": false,
+              "conditionDuration": ""
+            }
+          ],
+          "outcomes": null,
+          "locks": []
+        }
+      },
+      "alchemical": {
+        "section": "Poison",
+        "higherLevel": "",
+        "reagent": "",
+        "terrain": "",
+        "stages": "Incubation Instant; Duration 4 rounds; Stage 1 1d6 poison damage (1 round); Stage 2 1d6 poison damage and 1d4 bleed damage (1 round); Stage 3 2d6 poison damage and 1d6 bleed damage (1 round)",
+        "delivery": "injury",
+        "baseLevel": 3,
+        "bomb": null,
+        "rangeIncrement": 0,
+        "scaling": null,
+        "printedPrice": 85,
+        "tablePrice": 85,
+        "offTable": false,
+        "priceRuling": null
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.63",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!2ckM0YvGGEQrObh4"
+}

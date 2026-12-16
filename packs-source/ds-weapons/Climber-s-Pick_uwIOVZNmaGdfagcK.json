@@ -1,0 +1,71 @@
+{
+  "_id": "uwIOVZNmaGdfagcK",
+  "name": "Climber's Pick",
+  "img": "icons/svg/sword.svg",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "weight": 2,
+    "price": 12,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "AR 1, Finesse",
+    "description": "<p>A compact climbing tool with a reinforced striking head. While wielding a climber’s pick in one hand, you gain a +1-item bonus to Climbing checks made against ice, fitted stone, masonry or similarly hard surfaces where the pick can bite. Using it as a weapon does not damage the tool unless the weapon itself is damaged.</p>",
+    "attackBonus": 0,
+    "damage": "1d6",
+    "damageType": "piercing",
+    "baseDamage": 0,
+    "hands": 1,
+    "range": "",
+    "armourRending": 1,
+    "proficiency": "",
+    "fumbleDC": 10,
+    "attackMode": "melee",
+    "rangeIncrement": 0,
+    "group": "Pick",
+    "category": "Martial",
+    "size": "small",
+    "itemLevel": 0,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Climber's Pick",
+          "scope": "Climbing against ice, fitted stone, masonry or similarly hard surfaces where the pick can bite (wielded in one hand)",
+          "auto": false,
+          "when": {
+            "actions": [
+              "climb"
+            ]
+          },
+          "value": 1,
+          "type": "item"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!uwIOVZNmaGdfagcK"
+}

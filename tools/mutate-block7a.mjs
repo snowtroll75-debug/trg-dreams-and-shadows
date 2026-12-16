@@ -66,7 +66,7 @@ const MUTATIONS = [
   [G, "Language Master not superseded", "api.registerSupersededFeats?.([\"Language Master\"], moduleId);", ""],
   [G, "Entity Possessed takes a pick", "api.registerFeatPickBonus?.(\"ds-entity-possessed\", (actor) => entityPossessedPicks(actor), moduleId);", ""],
   [G, "Mentalist opens no class", "\"Mentalist\": { classGrants: [\"Mindweaver\"], tierGrants: [\"Adept\"] }", "\"Mentalist\": {}"],
-  [S, "the old core accepted", "export const REQUIRED_SYSTEM = \"3.721.59\";", "export const REQUIRED_SYSTEM = \"3.721.53\";"],
+  [S, "the old core accepted", "export const REQUIRED_SYSTEM = \"3.721.63\";", "export const REQUIRED_SYSTEM = \"3.721.53\";"],
   [S, "the dream-entry hook unwired", "onDreamStateChanged(actor, { sceneId: before }, now)", "void 0"]
 ];
 const build = () => execFileSync(process.execPath, [path.join(ROOT, "tools/build-packs.mjs"), "--json"], { stdio: "pipe" });

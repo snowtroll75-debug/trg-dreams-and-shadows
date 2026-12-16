@@ -135,7 +135,7 @@ const R = await imp("module/block9a.mjs");
 /* M — manifest and records */
 {
   const m = JSON.parse(read("module.json"));
-  ok("M1 0.12.0 (or 0.13.0) on core 3.721.59, in both places", ["0.12.0", "0.13.0"].includes(m.version) && m.relationships.systems[0].compatibility.minimum === "3.721.59" && JSON.parse(read("package.json")).version === m.version && m.download.includes(`/v${m.version}/`)); // re-scoped at 0.13.0
+  ok("M1 0.12.0 (or 0.13.0) on core 3.721.59, in both places", ["0.12.0", "0.13.0", "0.14.0"].includes(m.version) && (m.version === "0.14.0" ? m.relationships.systems[0].compatibility.minimum === "3.721.63" : m.relationships.systems[0].compatibility.minimum === "3.721.59") && JSON.parse(read("package.json")).version === m.version && m.download.includes(`/v${m.version}/`)); // re-scoped at 0.13.0
   ok("M2 the release notes and the changelog", /Block 9a/.test(read("docs/releases/0.12.0.md")) && /## 0\.12\.0/.test(read("CHANGELOG.md")));
   ok("M3 the rulings are on record", /## 6\. Graham's rulings/.test(read("docs/blocks/BLOCK9_AUDIT.md")));
 }

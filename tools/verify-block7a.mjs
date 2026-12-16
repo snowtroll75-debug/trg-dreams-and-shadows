@@ -187,7 +187,7 @@ ok("W8 Share the Burden: a reaction (Focus), within 30 feet, never passed on aga
   ok("W13 every Use button is named for a 7a feat or ability", names.every((n) => [...C.FEATS_B7A, ...C.ABILITIES_B7A].some((d) => d.name.toLowerCase() === n)), names.filter((n) => ![...C.FEATS_B7A, ...C.ABILITIES_B7A].some((d) => d.name.toLowerCase() === n)).join(", "));
 }
 const S = read("scripts/dreams-and-shadows.mjs");
-ok("W14 the entry script requires core 3.721.54 (0.8.1: 3.721.56) and wires Block 7a's hooks", /REQUIRED_SYSTEM = "3\.721\.5[4-9]"/.test(S)
+ok("W14 the entry script requires core 3.721.54 (0.8.1: 3.721.56) and wires Block 7a's hooks", /REQUIRED_SYSTEM = "3\.721\.(?:5[4-9]|6[0-9])"/.test(S)
   && ["trgPrimeActionResolved", "updateCombat", "trgPrimeDailyPreparation", "createItem", "deleteItem", "deleteActiveEffect", "updateWorldTime", "updateToken"].every((hk) => new RegExp(`Hooks\\.on\\("${hk}", \\([^)]*\\) => \\{ on[A-Za-z]*B7a`).test(S))
   && /onDreamStateChanged\(actor, \{ sceneId: before \}, now\)/.test(S) && /bindCardButtonsB7a\(message, html\)/.test(S));
 
@@ -214,7 +214,7 @@ ok("W14 the entry script requires core 3.721.54 (0.8.1: 3.721.56) and wires Bloc
 /* M — manifest and records */
 {
   const m = JSON.parse(read("module.json"));
-  ok("M1 0.8.0 on core 3.721.54, 0.8.1 on 3.721.56 or 0.9.0 on 3.721.57, in both places", [["0.8.0", "3.721.54"], ["0.8.1", "3.721.56"], ["0.9.0", "3.721.57"], ["0.9.1", "3.721.57"], ["0.10.0", "3.721.58"], ["0.11.0", "3.721.59"], ["0.11.1", "3.721.59"], ["0.12.0", "3.721.59"], ["0.13.0", "3.721.59"]].some(([v, c]) => m.version === v && m.relationships.systems[0].compatibility.minimum === c && JSON.parse(read("package.json")).version === v));
+  ok("M1 0.8.0 on core 3.721.54, 0.8.1 on 3.721.56 or 0.9.0 on 3.721.57, in both places", [["0.8.0", "3.721.54"], ["0.8.1", "3.721.56"], ["0.9.0", "3.721.57"], ["0.9.1", "3.721.57"], ["0.10.0", "3.721.58"], ["0.11.0", "3.721.59"], ["0.11.1", "3.721.59"], ["0.12.0", "3.721.59"], ["0.13.0", "3.721.59"], ["0.14.0", "3.721.63"]].some(([v, c]) => m.version === v && m.relationships.systems[0].compatibility.minimum === c && JSON.parse(read("package.json")).version === v));
   ok("M3 0.8.1's notes and changelog (the Mental conditions)", /Mental/.test(read("docs/releases/0.8.1.md")) && /## 0\.8\.1/.test(read("CHANGELOG.md")));
   ok("M2 the release notes and the changelog", fs.existsSync(path.join(ROOT, "docs/releases/0.8.0.md")) && /archetype/i.test(read("docs/releases/0.8.0.md")) && /## 0\.8\.0/.test(read("CHANGELOG.md")));
   ok("M3 the rulings are on record", /Graham's rulings — 15 December 2026/.test(read("docs/blocks/BLOCK7_AUDIT.md")) && /Silent Ingress/.test(read("docs/blocks/BLOCK7_AUDIT.md")));

@@ -1,0 +1,67 @@
+{
+  "_id": "XvodIaOQakQ7Tsqf",
+  "name": "Threshold Surveyor's Frame",
+  "img": "icons/svg/item-bag.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 5,
+    "price": 75,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "",
+    "description": "<p>A collapsible frame containing calibrated strings, plumb weights, mirrored markers and measuring rods used to compare apparently impossible geometry. When you take the normal 10 minutes to use Find the Seam, you gain a +2-item bonus to the Occultism or substituted skill check. The frame cannot be used when the action has been shortened below 10 minutes and never detects a boundary on its own.</p>",
+    "slot": "",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "S",
+    "itemLevel": 1,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Goods",
+    "gearCategoryInferred": true,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Threshold Surveyor's Frame",
+          "scope": "Find the Seam taking its full 10 minutes",
+          "auto": false,
+          "when": {
+            "actions": [
+              "dsFindTheSeam"
+            ]
+          },
+          "value": 2,
+          "type": "item"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!XvodIaOQakQ7Tsqf"
+}

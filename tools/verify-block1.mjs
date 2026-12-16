@@ -172,7 +172,7 @@ const { registerContent } = await import(path.join(ROOT, "module/registration.mj
 registerContent(api, "trg-dreams-and-shadows");
 const called = (k) => calls.filter((c) => c[0] === k);
 equal("G1 the sourcebook", called("registerSourcebook").map((c) => c[2]), ["Dreams & Shadows"]);
-equal("G2 the Dream trait", called("registerTraits").map((c) => c[1]), [["Dream"]]);
+equal("G2 the Dream trait (and, from Block 10, Discreet)", called("registerTraits").map((c) => c[1]), [["Dream", "Discreet"]]); // re-scoped at 0.14.0
 equal("G3 Corven and Somnic", called("registerLanguage").map((c) => c[1]).sort(), ["Corven", "Somnic"]);
 equal("G4 Somnari and Morasha +1 PP per level", called("registerRacialPP").map((c) => [c[1], c[2]]), [["Somnari", 1], ["Morasha", 1]]);
 equal("G5 Korth +2 HP per level through registerPPGrant (Q4: no new core register needed)", called("registerPPGrant").filter((c) => c[1] === "Korth").map((c) => [c[1], c[2].perLevel, c[2].stat, c[2].types]), [["Korth", 2, "hp", ["heritage"]]]); // re-scoped at 0.6.0: Undying Training joins
@@ -240,7 +240,7 @@ const entry = fs.readFileSync(path.join(ROOT, "scripts/dreams-and-shadows.mjs"),
   const min = manifest.relationships.systems[0].compatibility.minimum, req = /REQUIRED_SYSTEM = "([^"]+)"/.exec(entry)?.[1];
   ok("H1 the core it needs, in the manifest and the entry point", min === req && atLeast(min, "3.721.42"), `${min} / ${req}`);
 }
-equal("H2 every Item pack federates with its core pack", manifest.packs.filter((p) => (p.type ?? "Item") === "Item").map((p) => [p.name, p.flags["trg-prime"].extends]).filter(([n]) => n !== "ds-classes" && n !== "ds-spells"), [["ds-races", "races"], ["ds-heritages", "heritages"], ["ds-abilities", "abilities"], ["ds-backgrounds", "backgrounds"], ["ds-feats", "feats"], ["ds-companions", "companions"], ["ds-gear", "gear"]]);
+equal("H2 every Item pack federates with its core pack", manifest.packs.filter((p) => (p.type ?? "Item") === "Item").map((p) => [p.name, p.flags["trg-prime"].extends]).filter(([n]) => n !== "ds-classes" && n !== "ds-spells"), [["ds-races", "races"], ["ds-heritages", "heritages"], ["ds-abilities", "abilities"], ["ds-backgrounds", "backgrounds"], ["ds-feats", "feats"], ["ds-companions", "companions"], ["ds-weapons", "weapons"], ["ds-armour", "armour"], ["ds-alchemical", "alchemical"], ["ds-gear", "gear"]]); // Block 10's three packs added at 0.14.0
 
 fs.rmSync(tmp, { recursive: true, force: true });
 if (failures.length) { console.log(`verify-block1: ${checks} checks — ${failures.length} FAILED`); for (const f of failures) console.log(`  ✗ ${f}`); process.exitCode = 1; }

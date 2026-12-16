@@ -1,0 +1,112 @@
+{
+  "_id": "lq2xGJrPvMxRJMrG",
+  "name": "Silkgrave Venom",
+  "img": "icons/svg/poison.svg",
+  "type": "consumable",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 215,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Alchemical Consumable Injury Poison",
+    "description": "Harvested from pale silk-spinning cave spiders, this venom hardens the muscles until movement becomes painful and finally impossible.\n\nIncubation Instant; Duration 4 rounds; Stage 1 2d10 poison damage and slowed 1 (1 round); Stage 2 3d10 poison damage and slowed 1 (1 round); Stage 3 3d10 poison damage, paralyzed (1 round) and a poison critical",
+    "uses": 1,
+    "activation": "Interact (2 AP)",
+    "itemLevel": 5,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "consumable": {
+        "kind": "poison",
+        "costColumn": "alchemical",
+        "hands": 2,
+        "traitOmitsConsumable": false,
+        "affliction": {
+          "delivery": "injury",
+          "incubation": "Instant",
+          "duration": "4 rounds",
+          "stages": [
+            {
+              "effect": "2d10 poison damage and slowed 1",
+              "interval": "1 round",
+              "damage": "2d10",
+              "conditions": [
+                {
+                  "key": "slowed",
+                  "value": 1
+                }
+              ],
+              "critical": false,
+              "conditionDuration": ""
+            },
+            {
+              "effect": "3d10 poison damage and slowed 1",
+              "interval": "1 round",
+              "damage": "3d10",
+              "conditions": [
+                {
+                  "key": "slowed",
+                  "value": 1
+                }
+              ],
+              "critical": false,
+              "conditionDuration": ""
+            },
+            {
+              "effect": "3d10 poison damage, paralyzed (1 round) and a poison critical",
+              "interval": "1 round",
+              "damage": "3d10",
+              "conditions": [
+                {
+                  "key": "paralyzed",
+                  "duration": "1 round"
+                }
+              ],
+              "critical": true,
+              "conditionDuration": ""
+            }
+          ],
+          "outcomes": null,
+          "locks": []
+        }
+      },
+      "alchemical": {
+        "section": "Poison",
+        "higherLevel": "",
+        "reagent": "",
+        "terrain": "",
+        "stages": "Incubation Instant; Duration 4 rounds; Stage 1 2d10 poison damage and slowed 1 (1 round); Stage 2 3d10 poison damage and slowed 1 (1 round); Stage 3 3d10 poison damage, paralyzed (1 round) and a poison critical",
+        "delivery": "injury",
+        "baseLevel": 5,
+        "bomb": null,
+        "rangeIncrement": 0,
+        "scaling": null,
+        "printedPrice": 215,
+        "tablePrice": 215,
+        "offTable": false,
+        "priceRuling": null
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.63",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!lq2xGJrPvMxRJMrG"
+}

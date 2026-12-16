@@ -1,0 +1,109 @@
+{
+  "_id": "tqhMTWyI8vZMo1hd",
+  "name": "Mirrorrot Paste",
+  "img": "icons/svg/poison.svg",
+  "type": "consumable",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 85,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Alchemical Consumable Contact Poison",
+    "description": "This silver-grey paste leaves no immediate pain but soon causes violent watering of the eyes and swimming reflections across every polished surface.\n\nIncubation 1 round; Duration 4 rounds; Stage 1 dazzled (1 round); Stage 2 1d6 poison damage and dazzled (1 round); Stage 3 1d6 poison damage and blinded (1 round)",
+    "uses": 1,
+    "activation": "Interact (2 AP)",
+    "itemLevel": 3,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "consumable": {
+        "kind": "poison",
+        "costColumn": "alchemical",
+        "hands": 1,
+        "traitOmitsConsumable": false,
+        "affliction": {
+          "delivery": "contact",
+          "incubation": "1 round",
+          "duration": "4 rounds",
+          "stages": [
+            {
+              "effect": "dazzled",
+              "interval": "1 round",
+              "damage": "",
+              "conditions": [
+                {
+                  "key": "dazzled"
+                }
+              ],
+              "critical": false,
+              "conditionDuration": ""
+            },
+            {
+              "effect": "1d6 poison damage and dazzled",
+              "interval": "1 round",
+              "damage": "1d6",
+              "conditions": [
+                {
+                  "key": "dazzled"
+                }
+              ],
+              "critical": false,
+              "conditionDuration": ""
+            },
+            {
+              "effect": "1d6 poison damage and blinded",
+              "interval": "1 round",
+              "damage": "1d6",
+              "conditions": [
+                {
+                  "key": "blinded"
+                }
+              ],
+              "critical": false,
+              "conditionDuration": ""
+            }
+          ],
+          "outcomes": null,
+          "locks": []
+        }
+      },
+      "alchemical": {
+        "section": "Poison",
+        "higherLevel": "",
+        "reagent": "",
+        "terrain": "",
+        "stages": "Incubation 1 round; Duration 4 rounds; Stage 1 dazzled (1 round); Stage 2 1d6 poison damage and dazzled (1 round); Stage 3 1d6 poison damage and blinded (1 round)",
+        "delivery": "contact",
+        "baseLevel": 3,
+        "bomb": null,
+        "rangeIncrement": 0,
+        "scaling": null,
+        "printedPrice": 85,
+        "tablePrice": 85,
+        "offTable": false,
+        "priceRuling": null
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.63",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!tqhMTWyI8vZMo1hd"
+}

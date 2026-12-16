@@ -1,0 +1,116 @@
+{
+  "_id": "VQzttpHwDwRQ590F",
+  "name": "Greywake Tonic",
+  "img": "icons/svg/poison.svg",
+  "type": "consumable",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 25,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Alchemical Consumable Ingested Poison",
+    "description": "Nearly tasteless when mixed with dark ale or bitter tea, this cloudy tonic produces heaviness, nausea and a powerful desire to sit down.\n\nIncubation 10 minutes; Duration 30 minutes; Stage 1 fatigued 1 (10 minutes); Stage 2 fatigued 2 (10 minutes); Stage 3 fatigued 2 and sickened 1 (10 minutes)",
+    "uses": 1,
+    "activation": "Interact (1 AP)",
+    "itemLevel": 1,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "consumable": {
+        "kind": "poison",
+        "costColumn": "alchemical",
+        "hands": 1,
+        "traitOmitsConsumable": false,
+        "affliction": {
+          "delivery": "ingested",
+          "incubation": "10 minutes",
+          "duration": "30 minutes",
+          "stages": [
+            {
+              "effect": "fatigued 1",
+              "interval": "10 minutes",
+              "damage": "",
+              "conditions": [
+                {
+                  "key": "fatigued",
+                  "value": 1
+                }
+              ],
+              "critical": false,
+              "conditionDuration": ""
+            },
+            {
+              "effect": "fatigued 2",
+              "interval": "10 minutes",
+              "damage": "",
+              "conditions": [
+                {
+                  "key": "fatigued",
+                  "value": 2
+                }
+              ],
+              "critical": false,
+              "conditionDuration": ""
+            },
+            {
+              "effect": "fatigued 2 and sickened 1",
+              "interval": "10 minutes",
+              "damage": "",
+              "conditions": [
+                {
+                  "key": "fatigued",
+                  "value": 2
+                },
+                {
+                  "key": "sickened",
+                  "value": 1
+                }
+              ],
+              "critical": false,
+              "conditionDuration": ""
+            }
+          ],
+          "outcomes": null,
+          "locks": []
+        }
+      },
+      "alchemical": {
+        "section": "Poison",
+        "higherLevel": "",
+        "reagent": "",
+        "terrain": "",
+        "stages": "Incubation 10 minutes; Duration 30 minutes; Stage 1 fatigued 1 (10 minutes); Stage 2 fatigued 2 (10 minutes); Stage 3 fatigued 2 and sickened 1 (10 minutes)",
+        "delivery": "ingested",
+        "baseLevel": 1,
+        "bomb": null,
+        "rangeIncrement": 0,
+        "scaling": null,
+        "printedPrice": 25,
+        "tablePrice": 25,
+        "offTable": false,
+        "priceRuling": null
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.63",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!VQzttpHwDwRQ590F"
+}

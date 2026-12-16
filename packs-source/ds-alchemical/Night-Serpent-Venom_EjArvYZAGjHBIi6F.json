@@ -1,0 +1,109 @@
+{
+  "_id": "EjArvYZAGjHBIi6F",
+  "name": "Night Serpent Venom",
+  "img": "icons/svg/poison.svg",
+  "type": "consumable",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 785,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Alchemical Consumable Injury Poison",
+    "description": "This dark blue venom attacks the optic nerves as aggressively as the blood. Victims see a rapidly narrowing tunnel of light before vision fails altogether.\n\nIncubation Instant; Duration 4 rounds; Stage 1 5d6 poison damage and dazzled (1 round); Stage 2 6d6 poison damage and blinded (1 round); Stage 3 7d6 poison damage, blinded and a poison critical (1 round)",
+    "uses": 1,
+    "activation": "Interact (2 AP)",
+    "itemLevel": 8,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "consumable": {
+        "kind": "poison",
+        "costColumn": "alchemical",
+        "hands": 2,
+        "traitOmitsConsumable": false,
+        "affliction": {
+          "delivery": "injury",
+          "incubation": "Instant",
+          "duration": "4 rounds",
+          "stages": [
+            {
+              "effect": "5d6 poison damage and dazzled",
+              "interval": "1 round",
+              "damage": "5d6",
+              "conditions": [
+                {
+                  "key": "dazzled"
+                }
+              ],
+              "critical": false,
+              "conditionDuration": ""
+            },
+            {
+              "effect": "6d6 poison damage and blinded",
+              "interval": "1 round",
+              "damage": "6d6",
+              "conditions": [
+                {
+                  "key": "blinded"
+                }
+              ],
+              "critical": false,
+              "conditionDuration": ""
+            },
+            {
+              "effect": "7d6 poison damage, blinded and a poison critical",
+              "interval": "1 round",
+              "damage": "7d6",
+              "conditions": [
+                {
+                  "key": "blinded"
+                }
+              ],
+              "critical": true,
+              "conditionDuration": ""
+            }
+          ],
+          "outcomes": null,
+          "locks": []
+        }
+      },
+      "alchemical": {
+        "section": "Poison",
+        "higherLevel": "",
+        "reagent": "",
+        "terrain": "",
+        "stages": "Incubation Instant; Duration 4 rounds; Stage 1 5d6 poison damage and dazzled (1 round); Stage 2 6d6 poison damage and blinded (1 round); Stage 3 7d6 poison damage, blinded and a poison critical (1 round)",
+        "delivery": "injury",
+        "baseLevel": 8,
+        "bomb": null,
+        "rangeIncrement": 0,
+        "scaling": null,
+        "printedPrice": 785,
+        "tablePrice": 785,
+        "offTable": false,
+        "priceRuling": null
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.63",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!EjArvYZAGjHBIi6F"
+}

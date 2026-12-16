@@ -72,7 +72,7 @@ const MUTATIONS = [
   [B1, "\"2 AP\" charged as nothing again", "  return m ? m[1] : printed;", "  return printed;"],
   [G, "Persuasive Linguist not registered", "  for (const [name, entries] of Object.entries(SKILL_SUBSTITUTIONS_B8)) api.registerSkillSubstitution(name, entries.map((e) => ({ ...e })), moduleId);\n", ""],
   [G, "the rider not registered", '  api.registerStrikeRider?.("ds-block8", (ctx) => strikeRiderB8(ctx), moduleId);\n', ""],
-  [S, "the old core accepted", "export const REQUIRED_SYSTEM = \"3.721.59\";", "export const REQUIRED_SYSTEM = \"3.721.58\";"],
+  [S, "the old core accepted", "export const REQUIRED_SYSTEM = \"3.721.63\";", "export const REQUIRED_SYSTEM = \"3.721.58\";"],
   [S, "the turn's end unwired", 'Hooks.on("trgPrimeTurnEnded", (ctx) => { onTurnEndedB8(ctx).catch(b8("Unmoving Shadow")); });\n', ""],
   [S, "the card buttons unbound", 'Hooks.on("renderChatMessageHTML", (message, html) => bindCardButtonsB8(message, html));', ""]
 ];

@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.14.0 — 16 December 2026: Block 10, Chapter 6's gear
+
+Needs TRG Prime 3.721.63. Notes: `docs/releases/0.14.0.md`; audit and rulings: `docs/blocks/BLOCK10_AUDIT.md`.
+
+- 11 weapons, 3 armours (and the Discreet trait), 20 pieces of gear and 50 poisons, every printed stage read into the core's afflictions.
+
 ## 0.13.0 — 16 December 2026: Block 9b, the Grimoire's Dream, Shadescape and Psychic Disturbance spells
 
 Needs TRG Prime 3.721.59. Notes: `docs/releases/0.13.0.md`; audit and rulings: `docs/blocks/BLOCK9_AUDIT.md` (Q10 for Citadel of the Mind).

@@ -66,7 +66,8 @@ export const CLASS_SKILL_GRANTS_B7A = Object.freeze([
   { name: "shadow ethereal", flag: "dsShadowEtherealSkill", label: "Shadow Ethereal", options: ["occultism", "stealth"] }
 ]);
 /** The Dream trait (Chapter 1). */
-export const TRAITS = Object.freeze(["Dream"]);
+// BLOCK 10 (0.14.0): Chapter 6's armour trait, Discreet (its rule is the armour's description, for the GM: audit F8).
+export const TRAITS = Object.freeze(["Dream", "Discreet"]);
 
 export function registerContent(api, moduleId) {
   if (!api || typeof api !== "object") throw new Error(`${moduleId}: TRG Prime module API missing`);

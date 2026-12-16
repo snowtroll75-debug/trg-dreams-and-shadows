@@ -244,7 +244,7 @@ const ride = async (a, more) => (await W.strikeRiderB7b(ctxOf(a, more))) ?? [];
     /if \(!await apSpend\(a, 1, label\)\) return false;/.test(WF) && /await h\(\)\.senseWeaknessEffectData\(\{ targetUuid: sw\.targetUuid, targetName: sw\.targetName, degree: "success", sharedBy: a\.name,\s*endsAtTurnStartOf: combat\(\) \? a\.uuid : ""/.test(WF));
   ok("W11 Predictive Defence's miss leaves the attacker Flat-Footed to you", /if \(ctx\.missed\) \{\n\s*await h\(\)\.createEffectsOn\(m, \[flatFootedToEffect\(m, ctx\.attacker, "Predictive Defence"\)\]\);/.test(WF));
   const S = read("scripts/dreams-and-shadows.mjs");
-  ok("W12 the entry script requires core 3.721.57 and wires Block 7b's hooks", /REQUIRED_SYSTEM = "3\.721\.5[7-9]"/.test(S)
+  ok("W12 the entry script requires core 3.721.57 and wires Block 7b's hooks", /REQUIRED_SYSTEM = "3\.721\.(?:5[7-9]|6[0-9])"/.test(S)
     && ["trgPrimeStrikeResolved", "trgPrimeTurnEnded", "createActiveEffect", "updateToken", "updateCombat", "updateActor", "trgPrimeDamageApplied", "trgPrimeSenseWeakness"].every((hk) => new RegExp(`Hooks\\.on\\("${hk}", \\([^)]*\\) => \\{ on[A-Za-z]*B7b`).test(S)));
   const names = Object.keys(W.B7B_AUTOMATIONS);
   ok("W13 every Use button is named for a 7b feat", names.every((n) => C.FEATS_B7B.some((d) => d.name.toLowerCase() === n)), names.join(", "));
@@ -271,7 +271,7 @@ const ride = async (a, more) => (await W.strikeRiderB7b(ctxOf(a, more))) ?? [];
 /* M — manifest and records */
 {
   const m = JSON.parse(read("module.json"));
-  ok("M1 0.9.1 on core 3.721.57 (0.10.0 on 3.721.58), in both places", [["0.9.1", "3.721.57"], ["0.10.0", "3.721.58"], ["0.11.0", "3.721.59"], ["0.11.1", "3.721.59"], ["0.12.0", "3.721.59"], ["0.13.0", "3.721.59"]].some(([v, c]) => m.version === v && m.relationships.systems[0].compatibility.minimum === c && JSON.parse(read("package.json")).version === v));
+  ok("M1 0.9.1 on core 3.721.57 (0.10.0 on 3.721.58), in both places", [["0.9.1", "3.721.57"], ["0.10.0", "3.721.58"], ["0.11.0", "3.721.59"], ["0.11.1", "3.721.59"], ["0.12.0", "3.721.59"], ["0.13.0", "3.721.59"], ["0.14.0", "3.721.63"]].some(([v, c]) => m.version === v && m.relationships.systems[0].compatibility.minimum === c && JSON.parse(read("package.json")).version === v));
   ok("M3 0.9.1's notes and changelog", /Silent Finish/.test(read("docs/releases/0.9.1.md")) && /## 0\.9\.1/.test(read("CHANGELOG.md")));
   ok("M2 the release notes and the changelog", /Block 7b/.test(read("docs/releases/0.9.0.md")) && /## 0\.9\.0/.test(read("CHANGELOG.md")));
   ok("M3 the rulings are on record", /## 8\. Block 7b — Graham's rulings, 15 December 2026/.test(read("docs/blocks/BLOCK7_AUDIT.md")) && /Per attacker/.test(read("docs/blocks/BLOCK7_AUDIT.md")));

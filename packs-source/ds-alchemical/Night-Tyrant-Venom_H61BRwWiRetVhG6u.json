@@ -1,0 +1,111 @@
+{
+  "_id": "H61BRwWiRetVhG6u",
+  "name": "Night Tyrant Venom",
+  "img": "icons/svg/poison.svg",
+  "type": "consumable",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 6560,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Alchemical Consumable Injury Poison",
+    "description": "A dense midnight venom prized by master assassins. It first slows the body, then arrests voluntary movement while continuing to attack the blood.\n\nIncubation Instant; Duration 4 rounds; Stage 1 6d6 poison damage and slowed 2 (1 round); Stage 2 8d6 poison damage and paralyzed (1 round); Stage 3 10d6 poison damage, paralyzed (1 round) and a poison critical",
+    "uses": 1,
+    "activation": "Interact (2 AP)",
+    "itemLevel": 14,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "consumable": {
+        "kind": "poison",
+        "costColumn": "alchemical",
+        "hands": 2,
+        "traitOmitsConsumable": false,
+        "affliction": {
+          "delivery": "injury",
+          "incubation": "Instant",
+          "duration": "4 rounds",
+          "stages": [
+            {
+              "effect": "6d6 poison damage and slowed 2",
+              "interval": "1 round",
+              "damage": "6d6",
+              "conditions": [
+                {
+                  "key": "slowed",
+                  "value": 2
+                }
+              ],
+              "critical": false,
+              "conditionDuration": ""
+            },
+            {
+              "effect": "8d6 poison damage and paralyzed",
+              "interval": "1 round",
+              "damage": "8d6",
+              "conditions": [
+                {
+                  "key": "paralyzed"
+                }
+              ],
+              "critical": false,
+              "conditionDuration": ""
+            },
+            {
+              "effect": "10d6 poison damage, paralyzed (1 round) and a poison critical",
+              "interval": "1 round",
+              "damage": "10d6",
+              "conditions": [
+                {
+                  "key": "paralyzed",
+                  "duration": "1 round"
+                }
+              ],
+              "critical": true,
+              "conditionDuration": ""
+            }
+          ],
+          "outcomes": null,
+          "locks": []
+        }
+      },
+      "alchemical": {
+        "section": "Poison",
+        "higherLevel": "",
+        "reagent": "",
+        "terrain": "",
+        "stages": "Incubation Instant; Duration 4 rounds; Stage 1 6d6 poison damage and slowed 2 (1 round); Stage 2 8d6 poison damage and paralyzed (1 round); Stage 3 10d6 poison damage, paralyzed (1 round) and a poison critical",
+        "delivery": "injury",
+        "baseLevel": 14,
+        "bomb": null,
+        "rangeIncrement": 0,
+        "scaling": null,
+        "printedPrice": 6560,
+        "tablePrice": 6560,
+        "offTable": false,
+        "priceRuling": null
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.63",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!H61BRwWiRetVhG6u"
+}

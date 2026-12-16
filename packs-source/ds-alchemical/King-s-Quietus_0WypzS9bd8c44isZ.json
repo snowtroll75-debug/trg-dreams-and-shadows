@@ -1,0 +1,120 @@
+{
+  "_id": "0WypzS9bd8c44isZ",
+  "name": "King's Quietus",
+  "img": "icons/svg/poison.svg",
+  "type": "consumable",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 2185,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Alchemical Consumable Ingested Poison",
+    "description": "A famous court poison with almost no colour or smell. Its delayed onset makes it difficult to connect the victim's collapse with the meal that caused it.\n\nIncubation 1 hour; Duration 15 minutes; Stage 1 5d10 poison damage and sickened 2 (5 minutes); Stage 2 6d10 poison damage, sickened 3 and weakened 1 (5 minutes); Stage 3 7d10 poison damage, sickened 3, weakened 2 and a poison critical (5 minutes)",
+    "uses": 1,
+    "activation": "Interact (1 AP)",
+    "itemLevel": 11,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "consumable": {
+        "kind": "poison",
+        "costColumn": "alchemical",
+        "hands": 1,
+        "traitOmitsConsumable": false,
+        "affliction": {
+          "delivery": "ingested",
+          "incubation": "1 hour",
+          "duration": "15 minutes",
+          "stages": [
+            {
+              "effect": "5d10 poison damage and sickened 2",
+              "interval": "5 minutes",
+              "damage": "5d10",
+              "conditions": [
+                {
+                  "key": "sickened",
+                  "value": 2
+                }
+              ],
+              "critical": false,
+              "conditionDuration": ""
+            },
+            {
+              "effect": "6d10 poison damage, sickened 3 and weakened 1",
+              "interval": "5 minutes",
+              "damage": "6d10",
+              "conditions": [
+                {
+                  "key": "sickened",
+                  "value": 3
+                },
+                {
+                  "key": "weakened",
+                  "value": 1
+                }
+              ],
+              "critical": false,
+              "conditionDuration": ""
+            },
+            {
+              "effect": "7d10 poison damage, sickened 3, weakened 2 and a poison critical",
+              "interval": "5 minutes",
+              "damage": "7d10",
+              "conditions": [
+                {
+                  "key": "sickened",
+                  "value": 3
+                },
+                {
+                  "key": "weakened",
+                  "value": 2
+                }
+              ],
+              "critical": true,
+              "conditionDuration": ""
+            }
+          ],
+          "outcomes": null,
+          "locks": []
+        }
+      },
+      "alchemical": {
+        "section": "Poison",
+        "higherLevel": "",
+        "reagent": "",
+        "terrain": "",
+        "stages": "Incubation 1 hour; Duration 15 minutes; Stage 1 5d10 poison damage and sickened 2 (5 minutes); Stage 2 6d10 poison damage, sickened 3 and weakened 1 (5 minutes); Stage 3 7d10 poison damage, sickened 3, weakened 2 and a poison critical (5 minutes)",
+        "delivery": "ingested",
+        "baseLevel": 11,
+        "bomb": null,
+        "rangeIncrement": 0,
+        "scaling": null,
+        "printedPrice": 2185,
+        "tablePrice": 2185,
+        "offTable": false,
+        "priceRuling": null
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.63",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!0WypzS9bd8c44isZ"
+}

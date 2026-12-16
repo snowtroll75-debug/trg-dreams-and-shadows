@@ -1,0 +1,49 @@
+{
+  "_id": "8LpAbzZWNNlJeOXH",
+  "name": "Trapmaker's Roll",
+  "img": "icons/svg/item-bag.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 5,
+    "price": 40,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "",
+    "description": "<p>Wire, springs, hooks, clamps, cord, nails and replaceable trigger pieces are packed into a heavy tool roll. It counts as a Snare Kit for constructing ordinary traps and snares in the field. It also contains enough expendable parts for ten uses of an ability that explicitly requires improvised trap components, such as Flick-Trap Improviser. Replacements cost 4 gp per use.</p>",
+    "slot": "",
+    "uses": {
+      "value": 10,
+      "max": 10
+    },
+    "itemSize": "S",
+    "itemLevel": 1,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Goods",
+    "gearCategoryInferred": true,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!8LpAbzZWNNlJeOXH"
+}

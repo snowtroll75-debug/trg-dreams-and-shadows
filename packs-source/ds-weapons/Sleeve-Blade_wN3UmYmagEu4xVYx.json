@@ -1,0 +1,53 @@
+{
+  "_id": "wN3UmYmagEu4xVYx",
+  "name": "Sleeve Blade",
+  "img": "icons/svg/sword.svg",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "weight": 0.5,
+    "price": 25,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Agile, Concealable, Finesse",
+    "description": "<p>A narrow dagger mounted in a spring-loaded bracer or concealed sleeve sheath. Drawing a properly fitted sleeve blade costs 0 AP once per round but doing so is still an Interact action for the purposes of reactions and other effects. Returning the blade to its concealed housing requires 1 AP.</p>",
+    "attackBonus": 0,
+    "damage": "1d4",
+    "damageType": "piercing",
+    "baseDamage": 0,
+    "hands": 1,
+    "range": "",
+    "armourRending": 0,
+    "proficiency": "",
+    "fumbleDC": 4,
+    "attackMode": "melee",
+    "rangeIncrement": 0,
+    "group": "Knife",
+    "category": "Martial",
+    "size": "tiny",
+    "itemLevel": 0,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!wN3UmYmagEu4xVYx"
+}

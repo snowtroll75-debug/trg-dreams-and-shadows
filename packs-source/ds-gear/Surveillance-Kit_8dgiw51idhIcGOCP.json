@@ -1,0 +1,67 @@
+{
+  "_id": "8dgiw51idhIcGOCP",
+  "name": "Surveillance Kit",
+  "img": "icons/svg/item-bag.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 5,
+    "price": 75,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "",
+    "description": "<p>A fitted case containing compact lenses, mirror plates, charcoal timing cards, sighting threads and a small collapsible viewing tube. When you remain in a fixed observation position for at least 10 minutes, you gain a +2-item bonus to Surveillance. The kit cannot be used while moving and provides no bonus to ordinary combat Perception.</p>",
+    "slot": "",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "S",
+    "itemLevel": 1,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Goods",
+    "gearCategoryInferred": true,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Surveillance Kit",
+          "scope": "Surveillance from a fixed position held at least 10 minutes",
+          "auto": false,
+          "when": {
+            "actions": [
+              "dsSurveillance"
+            ]
+          },
+          "value": 2,
+          "type": "item"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!8dgiw51idhIcGOCP"
+}

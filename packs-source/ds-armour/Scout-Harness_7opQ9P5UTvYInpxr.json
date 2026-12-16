@@ -1,0 +1,68 @@
+{
+  "_id": "7opQ9P5UTvYInpxr",
+  "name": "Scout Harness",
+  "img": "icons/svg/shield.svg",
+  "type": "armour",
+  "system": {
+    "quantity": 1,
+    "weight": 9,
+    "price": 140,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 25,
+      "max": 25
+    },
+    "traits": "-",
+    "description": "<p>A light leather fighting harness built around secure straps, climbing loops and distributed reinforcement. While wearing a scout harness, you gain a +1-item bonus to checks or saves made specifically to prevent a fall while attached to a rope, climbing line or fixed anchor. The harness does not provide a general bonus to Climbing.</p>",
+    "category": "Light",
+    "material": "",
+    "isHelmet": false,
+    "dr": 1,
+    "hardness": 0,
+    "penalty": 0,
+    "proficiency": "",
+    "maxDexBonus": 6,
+    "speedPenalty": 0,
+    "itemLevel": 1,
+    "coversTorso": true,
+    "coversArms": false,
+    "coversLegs": false,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Scout Harness",
+          "scope": "a check or save made specifically to prevent a fall while attached to a rope, climbing line or fixed anchor",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill",
+              "save"
+            ]
+          },
+          "value": 1,
+          "type": "item"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.63",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!7opQ9P5UTvYInpxr"
+}

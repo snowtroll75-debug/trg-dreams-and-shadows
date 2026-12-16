@@ -1,0 +1,115 @@
+{
+  "_id": "VQfJP9fFZQIBLSHC",
+  "name": "Memory Moth Dust",
+  "img": "icons/svg/poison.svg",
+  "type": "consumable",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 350,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Alchemical Consumable Inhaled Poison",
+    "description": "This grey powder causes brief lapses in short-term memory and attention. It does not erase memories, but victims may lose track of what they were doing from moment to moment.\n\nIncubation 1 round; Duration 4 rounds; Stage 1 dazed 1 (1 round); Stage 2 confused (1 round); Stage 3 confused (1 round) and dazed 2 (1 round)",
+    "uses": 1,
+    "activation": "Interact (2 AP)",
+    "itemLevel": 6,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "consumable": {
+        "kind": "poison",
+        "costColumn": "alchemical",
+        "hands": 1,
+        "traitOmitsConsumable": false,
+        "affliction": {
+          "delivery": "inhaled",
+          "incubation": "1 round",
+          "duration": "4 rounds",
+          "stages": [
+            {
+              "effect": "dazed 1",
+              "interval": "1 round",
+              "damage": "",
+              "conditions": [
+                {
+                  "key": "dazed",
+                  "value": 1
+                }
+              ],
+              "critical": false,
+              "conditionDuration": ""
+            },
+            {
+              "effect": "confused",
+              "interval": "1 round",
+              "damage": "",
+              "conditions": [
+                {
+                  "key": "confused"
+                }
+              ],
+              "critical": false,
+              "conditionDuration": ""
+            },
+            {
+              "effect": "confused (1 round) and dazed 2",
+              "interval": "1 round",
+              "damage": "",
+              "conditions": [
+                {
+                  "key": "confused",
+                  "duration": "1 round"
+                },
+                {
+                  "key": "dazed",
+                  "value": 2
+                }
+              ],
+              "critical": false,
+              "conditionDuration": ""
+            }
+          ],
+          "outcomes": null,
+          "locks": []
+        }
+      },
+      "alchemical": {
+        "section": "Poison",
+        "higherLevel": "",
+        "reagent": "",
+        "terrain": "",
+        "stages": "Incubation 1 round; Duration 4 rounds; Stage 1 dazed 1 (1 round); Stage 2 confused (1 round); Stage 3 confused (1 round) and dazed 2 (1 round)",
+        "delivery": "inhaled",
+        "baseLevel": 6,
+        "bomb": null,
+        "rangeIncrement": 0,
+        "scaling": null,
+        "printedPrice": 350,
+        "tablePrice": 350,
+        "offTable": false,
+        "priceRuling": null
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.63",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!VQfJP9fFZQIBLSHC"
+}

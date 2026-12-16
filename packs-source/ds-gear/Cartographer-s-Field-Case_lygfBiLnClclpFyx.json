@@ -1,0 +1,67 @@
+{
+  "_id": "lygfBiLnClclpFyx",
+  "name": "Cartographer's Field Case",
+  "img": "icons/svg/item-bag.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 3,
+    "price": 35,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "",
+    "description": "<p>A waterproof leather case containing folding rulers, compasses, charcoal, inks, waxed sheets, measuring cord and a rigid writing board. Maps and notes kept inside are protected from ordinary rain, spray and brief immersion. When you spend at least 10 minutes preparing or updating a map as part of Chart Route or similar exploration work, you gain a +1-item bonus to the check.</p>",
+    "slot": "",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "T",
+    "itemLevel": 0,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Goods",
+    "gearCategoryInferred": true,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Cartographer's Field Case",
+          "scope": "Chart Route after at least 10 minutes preparing or updating a map",
+          "auto": false,
+          "when": {
+            "actions": [
+              "dsChartRoute"
+            ]
+          },
+          "value": 1,
+          "type": "item"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!lygfBiLnClclpFyx"
+}

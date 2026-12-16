@@ -1,0 +1,116 @@
+{
+  "_id": "vEXrlJ7PZgFLG5VE",
+  "name": "Black Star Bile",
+  "img": "icons/svg/poison.svg",
+  "type": "consumable",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 6560,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Alchemical Consumable Contact Poison",
+    "description": "A tar-black alchemical bile harvested from rare deep predators and refined until a single smear can overwhelm the body's ability to purge it.\n\nIncubation 1 round; Duration 4 rounds; Stage 1 6d6 poison damage and sickened 3 (1 round); Stage 2 8d6 poison damage, sickened 4 and weakened 2 (1 round); Stage 3 10d6 poison damage, sickened 4 and a poison critical (1 round)",
+    "uses": 1,
+    "activation": "Interact (2 AP)",
+    "itemLevel": 14,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "consumable": {
+        "kind": "poison",
+        "costColumn": "alchemical",
+        "hands": 1,
+        "traitOmitsConsumable": false,
+        "affliction": {
+          "delivery": "contact",
+          "incubation": "1 round",
+          "duration": "4 rounds",
+          "stages": [
+            {
+              "effect": "6d6 poison damage and sickened 3",
+              "interval": "1 round",
+              "damage": "6d6",
+              "conditions": [
+                {
+                  "key": "sickened",
+                  "value": 3
+                }
+              ],
+              "critical": false,
+              "conditionDuration": ""
+            },
+            {
+              "effect": "8d6 poison damage, sickened 4 and weakened 2",
+              "interval": "1 round",
+              "damage": "8d6",
+              "conditions": [
+                {
+                  "key": "sickened",
+                  "value": 4
+                },
+                {
+                  "key": "weakened",
+                  "value": 2
+                }
+              ],
+              "critical": false,
+              "conditionDuration": ""
+            },
+            {
+              "effect": "10d6 poison damage, sickened 4 and a poison critical",
+              "interval": "1 round",
+              "damage": "10d6",
+              "conditions": [
+                {
+                  "key": "sickened",
+                  "value": 4
+                }
+              ],
+              "critical": true,
+              "conditionDuration": ""
+            }
+          ],
+          "outcomes": null,
+          "locks": []
+        }
+      },
+      "alchemical": {
+        "section": "Poison",
+        "higherLevel": "",
+        "reagent": "",
+        "terrain": "",
+        "stages": "Incubation 1 round; Duration 4 rounds; Stage 1 6d6 poison damage and sickened 3 (1 round); Stage 2 8d6 poison damage, sickened 4 and weakened 2 (1 round); Stage 3 10d6 poison damage, sickened 4 and a poison critical (1 round)",
+        "delivery": "contact",
+        "baseLevel": 14,
+        "bomb": null,
+        "rangeIncrement": 0,
+        "scaling": null,
+        "printedPrice": 6560,
+        "tablePrice": 6560,
+        "offTable": false,
+        "priceRuling": null
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.63",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!vEXrlJ7PZgFLG5VE"
+}

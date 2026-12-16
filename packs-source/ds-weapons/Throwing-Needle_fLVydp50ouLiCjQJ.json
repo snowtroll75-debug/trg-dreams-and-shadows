@@ -1,0 +1,53 @@
+{
+  "_id": "fLVydp50ouLiCjQJ",
+  "name": "Throwing Needle",
+  "img": "icons/svg/sword.svg",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "weight": 0.25,
+    "price": 5,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Agile, Concealable, Deadly, Thrown 20 ft",
+    "description": "<p>A hardened steel spike balanced for close-range throwing. Throwing needles are normally sold in sets and are easy to hide in clothing, hair or seams. They are weapons rather than ammunition and must be recovered normally after use.</p>",
+    "attackBonus": 0,
+    "damage": "1d3",
+    "damageType": "piercing",
+    "baseDamage": 0,
+    "hands": 1,
+    "range": "",
+    "armourRending": 0,
+    "proficiency": "",
+    "fumbleDC": 4,
+    "attackMode": "thrown",
+    "rangeIncrement": 0,
+    "group": "Dart",
+    "category": "Martial",
+    "size": "tiny",
+    "itemLevel": 0,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!fLVydp50ouLiCjQJ"
+}

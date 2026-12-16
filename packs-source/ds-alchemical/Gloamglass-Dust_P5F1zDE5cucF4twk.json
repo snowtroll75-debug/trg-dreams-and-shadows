@@ -1,0 +1,120 @@
+{
+  "_id": "P5F1zDE5cucF4twk",
+  "name": "Gloamglass Dust",
+  "img": "icons/svg/poison.svg",
+  "type": "consumable",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 785,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Alchemical Consumable Inhaled Poison",
+    "description": "Tiny dark crystals catch light like fragments of smoked glass. Once inhaled they trigger violent watering of the eyes and severe visual disorientation.\n\nIncubation Instant; Duration 4 rounds; Stage 1 dazzled and frightened 1 (1 round); Stage 2 blinded and frightened 1 (1 round); Stage 3 4d6 poison damage, blinded and confused (1 round)",
+    "uses": 1,
+    "activation": "Interact (2 AP)",
+    "itemLevel": 8,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "consumable": {
+        "kind": "poison",
+        "costColumn": "alchemical",
+        "hands": 1,
+        "traitOmitsConsumable": false,
+        "affliction": {
+          "delivery": "inhaled",
+          "incubation": "Instant",
+          "duration": "4 rounds",
+          "stages": [
+            {
+              "effect": "dazzled and frightened 1",
+              "interval": "1 round",
+              "damage": "",
+              "conditions": [
+                {
+                  "key": "dazzled"
+                },
+                {
+                  "key": "frightened",
+                  "value": 1
+                }
+              ],
+              "critical": false,
+              "conditionDuration": ""
+            },
+            {
+              "effect": "blinded and frightened 1",
+              "interval": "1 round",
+              "damage": "",
+              "conditions": [
+                {
+                  "key": "blinded"
+                },
+                {
+                  "key": "frightened",
+                  "value": 1
+                }
+              ],
+              "critical": false,
+              "conditionDuration": ""
+            },
+            {
+              "effect": "4d6 poison damage, blinded and confused",
+              "interval": "1 round",
+              "damage": "4d6",
+              "conditions": [
+                {
+                  "key": "blinded"
+                },
+                {
+                  "key": "confused"
+                }
+              ],
+              "critical": false,
+              "conditionDuration": ""
+            }
+          ],
+          "outcomes": null,
+          "locks": []
+        }
+      },
+      "alchemical": {
+        "section": "Poison",
+        "higherLevel": "",
+        "reagent": "",
+        "terrain": "",
+        "stages": "Incubation Instant; Duration 4 rounds; Stage 1 dazzled and frightened 1 (1 round); Stage 2 blinded and frightened 1 (1 round); Stage 3 4d6 poison damage, blinded and confused (1 round)",
+        "delivery": "inhaled",
+        "baseLevel": 8,
+        "bomb": null,
+        "rangeIncrement": 0,
+        "scaling": null,
+        "printedPrice": 785,
+        "tablePrice": 785,
+        "offTable": false,
+        "priceRuling": null
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.63",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!P5F1zDE5cucF4twk"
+}

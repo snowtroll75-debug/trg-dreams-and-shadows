@@ -1,0 +1,67 @@
+{
+  "_id": "Af08PKdGsOfCdWDq",
+  "name": "Forgery Case",
+  "img": "icons/svg/item-bag.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 4,
+    "price": 50,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "",
+    "description": "<p>A compact collection of inks, pens, scrapers, paper fibres, ageing compounds, blank seals and reference tools. You gain a +2-item bonus to checks made specifically to reproduce handwriting, inks, seals or the physical appearance of a document. It does not make false information more believable by itself and does not replace any feat or specialist knowledge required to produce a convincing forgery.</p>",
+    "slot": "",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "S",
+    "itemLevel": 1,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Goods",
+    "gearCategoryInferred": true,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Forgery Case",
+          "scope": "reproducing handwriting, inks, seals or a document's physical appearance",
+          "auto": false,
+          "when": {
+            "actions": [
+              "createForgery"
+            ]
+          },
+          "value": 2,
+          "type": "item"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Af08PKdGsOfCdWDq"
+}

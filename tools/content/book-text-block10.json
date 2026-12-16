@@ -1,0 +1,1110 @@
+{
+ "source": "TRG Prime: Dreams & Shadows V1.4, Chapter 6",
+ "weapons": [
+  {
+   "name": "Stiletto",
+   "category": "Simple",
+   "price": "18 gp",
+   "level": 0,
+   "damage": "1d4",
+   "damageType": "piercing",
+   "size": "T",
+   "fumbleDC": 6,
+   "weight": "1 lb",
+   "group": "Knife",
+   "traits": "AR 1, Concealable, Deadly, Finesse",
+   "description": [
+    "A stiletto is a narrow, rigid thrusting knife with very little cutting edge. Its long triangular or diamond-shaped point is designed to pass through gaps in armour, heavy clothing and the vulnerable spaces between ribs rather than inflict broad slashing wounds."
+   ]
+  },
+  {
+   "name": "Hook Knife",
+   "category": "Martial",
+   "price": "18 gp",
+   "level": 0,
+   "damage": "1d6",
+   "damageType": "slashing",
+   "size": "S",
+   "fumbleDC": 8,
+   "weight": "2 lbs",
+   "group": "Knife",
+   "traits": "Agile, Finesse, Trip",
+   "description": [
+    "A short inward-curving blade with an enlarged hook near the point. The weapon can catch straps, limbs and weapon hafts, making it particularly effective for trips without becoming as cumbersome as a larger hooked weapon."
+   ]
+  },
+  {
+   "name": "Climber's Pick",
+   "category": "Martial",
+   "price": "12 gp",
+   "level": 0,
+   "damage": "1d6",
+   "damageType": "piercing",
+   "size": "S",
+   "fumbleDC": 10,
+   "weight": "2 lbs",
+   "group": "Pick",
+   "traits": "AR 1, Finesse",
+   "description": [
+    "A compact climbing tool with a reinforced striking head. While wielding a climber’s pick in one hand, you gain a +1-item bonus to Climbing checks made against ice, fitted stone, masonry or similarly hard surfaces where the pick can bite. Using it as a weapon does not damage the tool unless the weapon itself is damaged."
+   ]
+  },
+  {
+   "name": "Sleeve Blade",
+   "category": "Martial",
+   "price": "25 gp",
+   "level": 0,
+   "damage": "1d4",
+   "damageType": "piercing",
+   "size": "T",
+   "fumbleDC": 4,
+   "weight": "½ lb",
+   "group": "Knife",
+   "traits": "Agile, Concealable, Finesse",
+   "description": [
+    "A narrow dagger mounted in a spring-loaded bracer or concealed sleeve sheath. Drawing a properly fitted sleeve blade costs 0 AP once per round but doing so is still an Interact action for the purposes of reactions and other effects. Returning the blade to its concealed housing requires 1 AP."
+   ]
+  },
+  {
+   "name": "Throwing Needle",
+   "category": "Martial",
+   "price": "5 gp",
+   "level": 0,
+   "damage": "1d3",
+   "damageType": "piercing",
+   "size": "T",
+   "fumbleDC": 4,
+   "weight": "¼ lb",
+   "group": "Dart",
+   "traits": "Agile, Concealable, Deadly, Thrown 20 ft",
+   "description": [
+    "A hardened steel spike balanced for close-range throwing. Throwing needles are normally sold in sets and are easy to hide in clothing, hair or seams. They are weapons rather than ammunition and must be recovered normally after use."
+   ]
+  },
+  {
+   "name": "Spring Baton",
+   "category": "Martial",
+   "price": "30 gp",
+   "level": 0,
+   "damage": "1d6",
+   "damageType": "bludgeoning",
+   "size": "S",
+   "fumbleDC": 8,
+   "weight": "2 lbs",
+   "group": "Club",
+   "traits": "Agile, Concealable, Finesse",
+   "description": [
+    "A nested metal or hardwood baton that extends with a sharp wrist movement. While collapsed it counts as a Tiny item for storage and concealment. Extending or collapsing it is part of the same Interact action used to draw or stow it."
+   ]
+  },
+  {
+   "name": "Gutterfang",
+   "category": "Exotic",
+   "price": "18 gp",
+   "level": 0,
+   "damage": "1d6",
+   "damageType": "slashing",
+   "size": "S",
+   "fumbleDC": 10,
+   "weight": "2 lbs",
+   "group": "Axe",
+   "traits": "Agile, Exotic, Finesse, Goblin, Serrated, Trip",
+   "description": [
+    "A Gutterfang is normally built around whatever suitable piece of metal first comes to hand: part of a broken sword, a damaged saw blade, a butcher's cleaver or a piece of machinery whose original purpose has become irrelevant. What makes the weapon a Gutterfang is its distinctive forward hook, short grip and viciously irregular cutting edge."
+   ]
+  },
+  {
+   "name": "Lynxaran Huntblade",
+   "category": "Exotic",
+   "price": "75 gp",
+   "level": 1,
+   "damage": "1d8",
+   "damageType": "slashing",
+   "size": "M",
+   "fumbleDC": 8,
+   "weight": "3 lbs",
+   "group": "Sword",
+   "traits": "Exotic, Felinaris, Finesse, Keen, Sweep",
+   "description": [
+    "The Huntblade takes its name from Lynxara, the ancient feline divinity whom Felinaris tradition associates with hunters and wanderers. Its blade curves forward slightly before sweeping back towards a narrow point, producing a profile reminiscent of an extended feline claw. The weapon is light enough for fast directional changes but possesses sufficient length and weight to inflict decisive wounds against larger prey."
+   ]
+  },
+  {
+   "name": "Memory Staff",
+   "category": "Exotic",
+   "price": "50 gp",
+   "level": 0,
+   "damage": "1d8",
+   "damageType": "bludgeoning",
+   "size": "M",
+   "fumbleDC": 10,
+   "weight": "5 lbs",
+   "group": "Club",
+   "traits": "Exotic, Parry, Somnari, Trip, Versatile P",
+   "description": [
+    "The weapon consists of a carefully balanced hardwood or metal-cored staff reinforced at both ends. One end terminates in a narrow metal spike, while the other is capped with a broader weighted head suitable for defensive strikes. Fine rings, grooves or engraved bands commonly run along its length."
+   ]
+  },
+  {
+   "name": "Roosthook",
+   "category": "Exotic",
+   "price": "30 gp",
+   "level": 0,
+   "damage": "1d6",
+   "damageType": "piercing",
+   "size": "S",
+   "fumbleDC": 8,
+   "weight": "2 lbs",
+   "group": "Pick",
+   "traits": "Agile, Exotic, Finesse, Corveth, Thrown 20 ft, Trip",
+   "description": [
+    "The weapon consists of a carefully balanced hardwood or metal-cored staff reinforced at both ends. One end terminates in a narrow metal spike, while the other is capped with a broader weighted head suitable for defensive strikes. Fine rings, grooves or engraved bands commonly run along its length."
+   ]
+  },
+  {
+   "name": "Weighted Scarf",
+   "category": "Exotic",
+   "price": "25 gp",
+   "level": 0,
+   "damage": "1d6",
+   "damageType": "bludgeoning",
+   "size": "M",
+   "fumbleDC": 16,
+   "weight": "2 lbs",
+   "group": "Flail",
+   "traits": "Concealable, Disarm, Exotic, Finesse, Trip",
+   "description": [
+    "A length of reinforced fabric with small weights sewn into its ends. It can be worn as ordinary clothing until used. The scarf remains a weapon while wielded and cannot simultaneously function as clothing or another worn item."
+   ]
+  }
+ ],
+ "armour": [
+  {
+   "name": "Concealed Jack",
+   "level": 1,
+   "price": "125 gp",
+   "acp": 0,
+   "maxDex": 7,
+   "dr": 1,
+   "hp": 20,
+   "speed": 0,
+   "weight": "8 lbs",
+   "traits": "Discreet",
+   "category": "Light",
+   "description": [
+    "A fitted leather or quilted jack reinforced only across the most vulnerable areas. It can be worn beneath a coat, robe or loose civilian clothing without obviously changing the wearer’s silhouette."
+   ]
+  },
+  {
+   "name": "Scout Harness",
+   "level": 1,
+   "price": "140 gp",
+   "acp": 0,
+   "maxDex": 6,
+   "dr": 1,
+   "hp": 25,
+   "speed": 0,
+   "weight": "9 lbs",
+   "traits": "",
+   "category": "Light",
+   "description": [
+    "A light leather fighting harness built around secure straps, climbing loops and distributed reinforcement. While wearing a scout harness, you gain a +1-item bonus to checks or saves made specifically to prevent a fall while attached to a rope, climbing line or fixed anchor. The harness does not provide a general bonus to Climbing."
+   ]
+  },
+  {
+   "name": "Hidden Mail",
+   "level": 2,
+   "price": "300 gp",
+   "acp": -2,
+   "maxDex": 5,
+   "dr": 3,
+   "hp": 35,
+   "speed": 0,
+   "weight": "18 lbs",
+   "traits": "Metal, Discreet",
+   "category": "Medium",
+   "description": [
+    "Fine rings are stitched between layers of heavy cloth and leather, producing armour that looks like a thick coat until closely examined. Hidden mail is quieter and less restrictive than ordinary chain but offers less protection."
+   ]
+  }
+ ],
+ "discreet": [
+  "Discreet armour is constructed to resemble ordinary clothing. Casual observation does not identify it as armour while it is fully covered. A creature deliberately inspecting the wearer can recognise it with a successful Perception check against the wearer’s Deception DC, or automatically through a thorough physical search. This property provides no bonus to Deception and has no effect once the armour is exposed by damage, removal of outer clothing or obvious combat use."
+ ],
+ "gear": [
+  {
+   "name": "Cartographer's Field Case",
+   "price": "35 gp",
+   "size": "T",
+   "level": 0,
+   "weight": "3 lbs",
+   "summary": "Durable mapmaking and survey supplies",
+   "description": [
+    "A waterproof leather case containing folding rulers, compasses, charcoal, inks, waxed sheets, measuring cord and a rigid writing board. Maps and notes kept inside are protected from ordinary rain, spray and brief immersion. When you spend at least 10 minutes preparing or updating a map as part of Chart Route or similar exploration work, you gain a +1-item bonus to the check."
+   ]
+  },
+  {
+   "name": "Cipher Wheel",
+   "price": "25 gp",
+   "size": "T",
+   "level": 0,
+   "weight": "1 lb",
+   "summary": "+2 to extended cipher work",
+   "description": [
+    "A set of rotating alphabets and substitution rings used to build or analyse mundane codes. When you spend at least 10 minutes creating or deciphering a cipher, the wheel grants a +2-item bonus to the relevant Linguistics check. It cannot solve a language, magical script or code whose key information is unavailable merely by being present."
+   ]
+  },
+  {
+   "name": "Dead-Drop Capsule",
+   "price": "5 gp",
+   "size": "T",
+   "level": 0,
+   "weight": "½ lb",
+   "summary": "Waterproof concealed message container",
+   "description": [
+    "A narrow waterproof tube disguised as a bolt, drain plug, candle core, loose brick insert or other innocuous object. A placed capsule is not noticed through casual observation. A deliberate Search resolves normally against the concealment of the location in which it was placed; the capsule itself provides no magical concealment."
+   ]
+  },
+  {
+   "name": "Dream Journal",
+   "price": "10 gp",
+   "size": "T",
+   "level": 0,
+   "weight": "1 lb",
+   "summary": "Preserves a detailed dream account",
+   "description": [
+    "A stitched notebook with rapid-entry pages, symbol keys and separate columns for sensory detail, sequence and remembered speech. If a creature records its dream within 10 minutes of waking, the journal counts as an accurate record for the purposes of Interpret Dream even if the creature later forgets minor details normally. The journal cannot preserve information the dreamer never consciously perceived."
+   ]
+  },
+  {
+   "name": "Dream Analyst's Case",
+   "price": "60 gp",
+   "size": "S",
+   "level": 1,
+   "weight": "4 lbs",
+   "summary": "+2 to Interpret Dream with a recorded account",
+   "description": [
+    "Reference cards, tracing paper, coloured threads, timing candles, comparative symbol sheets and transcription tools help an investigator separate recurring detail from embellishment. When using Interpret Dream from a detailed account or accurate record, you gain a +2-item bonus to the check. The case does not identify supernatural dreams by itself and cannot recover missing memories."
+   ]
+  },
+  {
+   "name": "False-Bottom Satchel",
+   "price": "12 gp",
+   "size": "S",
+   "level": 0,
+   "weight": "3 lbs",
+   "summary": "Concealed Tiny compartment",
+   "description": [
+    "This ordinary-looking satchel contains a carefully fitted concealed compartment capable of holding Tiny items with a combined weight of up to 2 lbs. Casual handling does not reveal the compartment. A deliberate search of the satchel requires a Perception check against DC 15; a thorough dismantling finds it automatically."
+   ]
+  },
+  {
+   "name": "Forgery Case",
+   "price": "50 gp",
+   "size": "S",
+   "level": 1,
+   "weight": "4 lbs",
+   "summary": "+2 to physical document forgery",
+   "description": [
+    "A compact collection of inks, pens, scrapers, paper fibres, ageing compounds, blank seals and reference tools. You gain a +2-item bonus to checks made specifically to reproduce handwriting, inks, seals or the physical appearance of a document. It does not make false information more believable by itself and does not replace any feat or specialist knowledge required to produce a convincing forgery."
+   ]
+  },
+  {
+   "name": "Folding Grapnel",
+   "price": "8 gp",
+   "size": "S",
+   "level": 0,
+   "weight": "3 lbs",
+   "summary": "Compact grappling hook",
+   "description": [
+    "A four-hook grappling head whose arms fold flat against the shaft. It functions as an ordinary grappling hook but occupies only Small size while stowed. Opening or closing the hooks is a 1 AP Interact action."
+   ]
+  },
+  {
+   "name": "Glass Cutter",
+   "price": "8 gp",
+   "size": "T",
+   "level": 0,
+   "weight": "½ lb",
+   "summary": "Quietly removes ordinary glass",
+   "description": [
+    "A diamond-edged or hardened-steel cutting tool fitted with an oil reservoir. After 1 minute of work, attempt Thievery against the Level DC of an ordinary glass window or pane. On a Success you remove a section large enough for a hand or Tiny object without breaking the pane; on a Critical you may remove a section large enough for a Small creature to pass through. A Failure leaves visible scoring, while a Fumble cracks or breaks the glass loudly. Reinforced, alchemical or magical glass may be unsuitable."
+   ]
+  },
+  {
+   "name": "Listening Cone",
+   "price": "3 gp",
+   "size": "T",
+   "level": 0,
+   "weight": "½ lb",
+   "summary": "+2 Perception through a barrier",
+   "description": [
+    "A collapsible brass or leather cone used against doors, floors and thin walls. When pressed against a barrier, it grants a +2-item bonus to Perception checks relying primarily on hearing through that barrier. It provides no benefit against a barrier too thick or dense for sound to pass through at all."
+   ]
+  },
+  {
+   "name": "Mirror Probe",
+   "price": "5 gp",
+   "size": "T",
+   "level": 0,
+   "weight": "½ lb",
+   "summary": "Observe around cover without exposing head",
+   "description": [
+    "A small, angled mirror on a jointed handle. You may use it to observe around a corner, over a ledge or through a narrow opening without exposing your head or upper body. Perception checks made entirely through the mirror suffer a -2-circumstance penalty because of the restricted view. Creatures can still notice the mirror itself where appropriate."
+   ]
+  },
+  {
+   "name": "Quick-Change Cloak",
+   "price": "15 gp",
+   "size": "S",
+   "level": 0,
+   "weight": "3 lbs",
+   "summary": "Rapidly changes clothing silhouette",
+   "description": [
+    "A reversible cloak with removable collar, hood, fasteners and weighted seams. Changing its visible configuration requires 1 AP. The cloak does not create a disguise by itself, but when clothing is the only element of an established cover identity that must change, the GM may allow the change without repeating the full Establish Cover action."
+   ]
+  },
+  {
+   "name": "Seal & Impression Kit",
+   "price": "20 gp",
+   "size": "T",
+   "level": 0,
+   "weight": "1 lb",
+   "summary": "Copies seals and impressions",
+   "description": [
+    "Soft wax, casting compound, tiny files and blank stamp faces allow a user to take an impression of a seal and later reproduce its physical shape. Taking an accurate impression requires 1 minute and access to the original. Reproducing a convincing working copy is normally part of a forgery check and gains no additional bonus beyond that provided by a Forgery Case."
+   ]
+  },
+  {
+   "name": "Signal Thread Kit",
+   "price": "5 gp",
+   "size": "T",
+   "level": 0,
+   "weight": "½ lb",
+   "summary": "Simple intrusion warning line",
+   "description": [
+    "Fifty feet of fine dark thread supplied with tiny bells, wax tabs and tension markers. Setting a simple warning line across a doorway, window or narrow passage takes 1 minute. A creature crossing the line must succeed at a Perception check against DC 15 to notice it before disturbing it. If disturbed, the thread provides an obvious visual or audible warning to a creature within 30 feet that is capable of perceiving the chosen signal."
+   ]
+  },
+  {
+   "name": "Silent Door Wedges",
+   "price": "1 gp",
+   "size": "T",
+   "level": 0,
+   "weight": "1 lb",
+   "summary": "Five padded wedges",
+   "description": [
+    "A set of five leather-faced wooden wedges. Placing or removing a wedge is a 1 AP Interact action. A wedged ordinary door cannot swing freely until the wedge is removed or the door is Forced Open. The padded faces prevent the normal scrape or clatter associated with a crude wedge."
+   ]
+  },
+  {
+   "name": "Surveillance Kit",
+   "price": "75 gp",
+   "size": "S",
+   "level": 1,
+   "weight": "5 lbs",
+   "summary": "+2 to Surveillance when stationary",
+   "description": [
+    "A fitted case containing compact lenses, mirror plates, charcoal timing cards, sighting threads and a small collapsible viewing tube. When you remain in a fixed observation position for at least 10 minutes, you gain a +2-item bonus to Surveillance. The kit cannot be used while moving and provides no bonus to ordinary combat Perception."
+   ]
+  },
+  {
+   "name": "Threshold Surveyor's Frame",
+   "price": "75 gp",
+   "size": "S",
+   "level": 1,
+   "weight": "5 lbs",
+   "summary": "+2 to full duration Find the Seam",
+   "description": [
+    "A collapsible frame containing calibrated strings, plumb weights, mirrored markers and measuring rods used to compare apparently impossible geometry. When you take the normal 10 minutes to use Find the Seam, you gain a +2-item bonus to the Occultism or substituted skill check. The frame cannot be used when the action has been shortened below 10 minutes and never detects a boundary on its own."
+   ]
+  },
+  {
+   "name": "Threshold Chalk",
+   "price": "5 gp",
+   "size": "T",
+   "level": 0,
+   "weight": "1 lb",
+   "summary": "Marks a located supernatural boundary",
+   "description": [
+    "Ten sticks of hard mineral chalk mixed with graphite and reflective mica. After successfully locating a Dreamscape, Shadescape or other supernatural boundary with Find the Seam, you may spend 1 minute marking its observable intersection with the environment. For the next 24 hours, creatures using those marks gain a +2-circumstance bonus to checks made solely to relocate that same boundary. If the boundary moves or the marks are disturbed, the bonus is lost."
+   ]
+  },
+  {
+   "name": "Trapmaker's Roll",
+   "price": "40 gp",
+   "size": "S",
+   "level": 1,
+   "weight": "5 lbs",
+   "summary": "Portable parts for improvised traps",
+   "description": [
+    "Wire, springs, hooks, clamps, cord, nails and replaceable trigger pieces are packed into a heavy tool roll. It counts as a Snare Kit for constructing ordinary traps and snares in the field. It also contains enough expendable parts for ten uses of an ability that explicitly requires improvised trap components, such as Flick-Trap Improviser. Replacements cost 4 gp per use."
+   ]
+  },
+  {
+   "name": "Waterproof Document Tube",
+   "price": "2 gp",
+   "size": "T",
+   "level": 0,
+   "weight": "1 lb",
+   "summary": "Protects papers from water and weather",
+   "description": [
+    "A wax-sealed leather or metal tube capable of holding rolled maps, warrants, letters or similar papers. Its contents remain dry through ordinary rain and immersion for up to 10 minutes. The tube floats while sealed unless loaded with unusually heavy objects."
+   ]
+  }
+ ],
+ "poisons": [
+  {
+   "name": "ASHEN HALO",
+   "traits": "ALCHEMICAL CONSUMABLE INHALED POISON",
+   "level": 9,
+   "price": "1,135 gp",
+   "usage": "held in 1 hand",
+   "activate": "Interact (2 AP)",
+   "description": [
+    "This pale ash forms a visible ring around lamps and candles before dispersing. Exposed creatures suffer burning eyes, nausea and violent coughing."
+   ],
+   "stages": "Incubation Instant; Duration 4 rounds; Stage 1 4d6 poison damage, sickened 2 and dazzled (1 round); Stage 2 5d6 poison damage, sickened 2 and blinded (1 round); Stage 3 6d6 poison damage, sickened 3, blinded and a poison critical (1 round)",
+   "bookNotes": []
+  },
+  {
+   "name": "ASSASSIN'S ECLIPSE",
+   "traits": "ALCHEMICAL CONSUMABLE INJURY POISON",
+   "level": 15,
+   "price": "9,625 gp",
+   "usage": "held in 2 hands",
+   "activate": "Interact (2 AP)",
+   "description": [
+    "A glossy violet poison carried only by the wealthiest killers. The victim's limbs fail in sequence before a final wave of venom overwhelms the body."
+   ],
+   "stages": "Incubation Instant; Duration 4 rounds; Stage 1 8d6 poison damage and slowed 2 (1 round); Stage 2 10d6 poison damage and paralyzed (1 round); Stage 3 12d6 poison damage, paralyzed (1 round), sickened 3 and a poison critical",
+   "bookNotes": [
+    "Design Note. These poisons deliberately use existing TRG Prime conditions and affliction procedures. Their names and descriptions are setting facing, but their mechanics remain compatible with the Core Rulebook and do not introduce a separate Dreams & Shadows poison subsystem."
+   ]
+  },
+  {
+   "name": "BLACK CHOIR AEROSOL",
+   "traits": "ALCHEMICAL CONSUMABLE INHALED POISON",
+   "level": 7,
+   "price": "525 gp",
+   "usage": "held in 1 hand",
+   "activate": "Interact (2 AP)",
+   "description": [
+    "A sooty aerosol that causes overlapping phantom tones and a racing pulse. Victims often hear imagined whispers beneath real voices."
+   ],
+   "stages": "Incubation Instant; Duration 4 rounds; Stage 1 frightened 1 and dazed 1 (1 round); Stage 2 frightened 2 and confused (1 round); Stage 3 2d6 poison damage, frightened 3 and confused (1 round)",
+   "bookNotes": []
+  },
+  {
+   "name": "BLACK LACE VENOM",
+   "traits": "ALCHEMICAL CONSUMABLE INJURY POISON",
+   "level": 3,
+   "price": "85 gp",
+   "usage": "held in 2 hands",
+   "activate": "Interact (2 AP)",
+   "description": [
+    "Fine black threads form across the surface of this venom when exposed to air. It prevents wounds from sealing cleanly and turns small cuts into persistent bleeds."
+   ],
+   "stages": "Incubation Instant; Duration 4 rounds; Stage 1 1d6 poison damage (1 round); Stage 2 1d6 poison damage and 1d4 bleed damage (1 round); Stage 3 2d6 poison damage and 1d6 bleed damage (1 round)",
+   "bookNotes": []
+  },
+  {
+   "name": "BLACK MIRROR TOXIN",
+   "traits": "ALCHEMICAL CONSUMABLE INGESTED POISON",
+   "level": 10,
+   "price": "1,575 gp",
+   "usage": "held in 1 hand",
+   "activate": "Interact (1 AP)",
+   "description": [
+    "A glossy black liquid that leaves the victim convinced every movement is being repeated just out of sight. The resulting panic quickly becomes disorientation."
+   ],
+   "stages": "Incubation 1 minute; Duration 5 minutes; Stage 1 frightened 2 and dazed 1 (1 minute); Stage 2 frightened 2 and confused (1 round); Stage 3 4d6 poison damage, frightened 3 and confused (1 round)",
+   "bookNotes": []
+  },
+  {
+   "name": "BLACK STAR BILE",
+   "traits": "ALCHEMICAL CONSUMABLE CONTACT POISON",
+   "level": 14,
+   "price": "6,560 gp",
+   "usage": "held in 1 hand",
+   "activate": "Interact (2 AP)",
+   "description": [
+    "A tar-black alchemical bile harvested from rare deep predators and refined until a single smear can overwhelm the body's ability to purge it."
+   ],
+   "stages": "Incubation 1 round; Duration 4 rounds; Stage 1 6d6 poison damage and sickened 3 (1 round); Stage 2 8d6 poison damage, sickened 4 and weakened 2 (1 round); Stage 3 10d6 poison damage, sickened 4 and a poison critical (1 round)",
+   "bookNotes": []
+  },
+  {
+   "name": "BLEAKROOT DISTILLATE",
+   "traits": "ALCHEMICAL CONSUMABLE INGESTED POISON",
+   "level": 7,
+   "price": "525 gp",
+   "usage": "held in 1 hand",
+   "activate": "Interact (1 AP)",
+   "description": [
+    "Distilled from the fibrous root of a marsh plant, this nearly flavourless toxin produces relentless nausea followed by profound physical weakness."
+   ],
+   "stages": "Incubation 10 minutes; Duration 6 minutes; Stage 1 3d10 poison damage and sickened 2 (2 minutes); Stage 2 4d10 poison damage, sickened 2 and weakened 1 (2 minutes); Stage 3 5d10 poison damage, sickened 3 and a poison critical (2 minutes)",
+   "bookNotes": []
+  },
+  {
+   "name": "CATSPAW RESIN",
+   "traits": "ALCHEMICAL CONSUMABLE INJURY POISON",
+   "level": 1,
+   "price": "25 gp",
+   "usage": "held in 2 hands",
+   "activate": "Interact (2 AP)",
+   "description": [
+    "This tacky amber resin numbs the extremities almost immediately. Cutpurses favour it when they want a victim clumsy rather than dead."
+   ],
+   "stages": "Incubation Instant; Duration 4 rounds; Stage 1 1d4 poison damage and flat-footed (1 round); Stage 2 1d6 poison damage and weakened 1 (1 round); Stage 3 1d6 poison damage, weakened 1 and flat-footed (1 round)",
+   "bookNotes": []
+  },
+  {
+   "name": "CLOSED-EYE DUST",
+   "traits": "ALCHEMICAL CONSUMABLE INHALED POISON",
+   "level": 4,
+   "price": "130 gp",
+   "usage": "held in 1 hand",
+   "activate": "Interact (2 AP)",
+   "description": [
+    "A chalk-white powder used by burglars and bounty hunters. Even brief exposure causes painful tearing and involuntary closure of the eyes."
+   ],
+   "stages": "Incubation Instant; Duration 4 rounds; Stage 1 dazzled (1 round); Stage 2 blinded (1 round); Stage 3 blinded and sickened 2 (1 round)",
+   "bookNotes": []
+  },
+  {
+   "name": "CROW'S MERCY",
+   "traits": "ALCHEMICAL CONSUMABLE INGESTED POISON",
+   "level": 6,
+   "price": "350 gp",
+   "usage": "held in 1 hand",
+   "activate": "Interact (1 AP)",
+   "description": [
+    "A black medicinal sedative used where restraint would be dangerous. In criminal hands it is equally effective for removing a conscious witness from a scene."
+   ],
+   "stages": "Incubation 1 minute; Duration 8 hours; Stage 1 fatigued 2 (1 hour); Stage 2 unconscious (1d4 hours); Stage 3 unconscious (2d4 hours). Ordinary noise or jostling does not wake a creature rendered unconscious by Crow's Mercy, though damage does so normally",
+   "bookNotes": []
+  },
+  {
+   "name": "DREAM-EATER DISTILLATE",
+   "traits": "ALCHEMICAL CONSUMABLE INGESTED POISON",
+   "level": 15,
+   "price": "9,625 gp",
+   "usage": "held in 1 hand",
+   "activate": "Interact (1 AP)",
+   "description": [
+    "Despite its name, this indigo-black distillate possesses no supernatural connection to dreams. It drives the nervous system into a profound toxic coma in which normal dreaming is suppressed."
+   ],
+   "stages": "Incubation 1 minute; Duration 1 hour; Stage 1 4d10 poison damage and dazed 2 (10 minutes); Stage 2 6d10 poison damage and unconscious (1d6 rounds); Stage 3 8d10 poison damage, unconscious (1d6 minutes) and a poison critical. Unconsciousness caused by this poison is not natural sleep",
+   "bookNotes": []
+  },
+  {
+   "name": "DREAMLESS DRAUGHT",
+   "traits": "ALCHEMICAL CONSUMABLE INGESTED POISON",
+   "level": 9,
+   "price": "1,135 gp",
+   "usage": "held in 1 hand",
+   "activate": "Interact (1 AP)",
+   "description": [
+    "A dark indigo sedative that suppresses normal dreaming as it drives the victim into a deep toxic coma. It is prized by those who fear being contacted through sleep."
+   ],
+   "stages": "Incubation 1 minute; Duration 12 hours; Stage 1 fatigued 2 (1 hour); Stage 2 unconscious (1d6 hours); Stage 3 unconscious (2d6 hours) and fatigued 2 after waking. This chemically induced unconsciousness does not count as natural sleep and does not by itself allow voluntary Dreamscape entry",
+   "bookNotes": []
+  },
+  {
+   "name": "ECHO POWDER",
+   "traits": "ALCHEMICAL CONSUMABLE INHALED POISON",
+   "level": 3,
+   "price": "85 gp",
+   "usage": "held in 1 hand",
+   "activate": "Interact (2 AP)",
+   "description": [
+    "A pale dust that irritates the inner ear. Sounds double, arrive late and then vanish into a dull internal ringing."
+   ],
+   "stages": "Incubation 1 round; Duration 4 rounds; Stage 1 deafened (1 round); Stage 2 deafened and dazed 1 (1 round); Stage 3 deafened and dazed 2 (1 round)",
+   "bookNotes": []
+  },
+  {
+   "name": "FALSE DAWN DRAUGHT",
+   "traits": "ALCHEMICAL CONSUMABLE INGESTED POISON",
+   "level": 3,
+   "price": "85 gp",
+   "usage": "held in 1 hand",
+   "activate": "Interact (1 AP)",
+   "description": [
+    "A copper-coloured draught that produces halos around light and brief flashes at the edge of vision. Victims often mistake these flashes for movement."
+   ],
+   "stages": "Incubation 10 minutes; Duration 5 minutes; Stage 1 dazzled (1 minute); Stage 2 dazzled and sickened 1 (1 minute); Stage 3 confused (1 round) and sickened 1 (1 minute)",
+   "bookNotes": []
+  },
+  {
+   "name": "FALSE MOON ELIXIR",
+   "traits": "ALCHEMICAL CONSUMABLE INGESTED POISON",
+   "level": 5,
+   "price": "215 gp",
+   "usage": "held in 1 hand",
+   "activate": "Interact (1 AP)",
+   "description": [
+    "This milky violet liquid produces vivid but entirely chemical hallucinations. Faces drift, distances stretch and familiar rooms briefly seem unfamiliar."
+   ],
+   "stages": "Incubation 10 minutes; Duration 5 minutes; Stage 1 dazed 1 (1 minute); Stage 2 confused (1 round) and dazed 1 (1 minute); Stage 3 confused (1 round) and sickened 2 (1 minute)",
+   "bookNotes": []
+  },
+  {
+   "name": "FOXGLOVE MIRAGE",
+   "traits": "ALCHEMICAL CONSUMABLE INGESTED POISON",
+   "level": 9,
+   "price": "1,135 gp",
+   "usage": "held in 1 hand",
+   "activate": "Interact (1 AP)",
+   "description": [
+    "A deep red alchemical cordial that produces vivid movement where none exists. The hallucinations are chemical rather than magical, but no less dangerous in a fight."
+   ],
+   "stages": "Incubation 10 minutes; Duration 5 minutes; Stage 1 dazed 2 (1 minute); Stage 2 2d6 poison damage and confused (1 round); Stage 3 4d6 poison damage, confused (1 round) and sickened 2 (1 minute)",
+   "bookNotes": []
+  },
+  {
+   "name": "GLASSHEART EXTRACT",
+   "traits": "ALCHEMICAL CONSUMABLE INGESTED POISON",
+   "level": 6,
+   "price": "350 gp",
+   "usage": "held in 1 hand",
+   "activate": "Interact (1 AP)",
+   "description": [
+    "This clear extract leaves the drinker pale, breathless and painfully aware of every heartbeat. The weakness grows in violent waves."
+   ],
+   "stages": "Incubation 1 minute; Duration 6 minutes; Stage 1 2d10 poison damage and weakened 1 (2 minutes); Stage 2 3d10 poison damage and weakened 1 (2 minutes); Stage 3 4d10 poison damage, weakened 2 and a poison critical (2 minutes)",
+   "bookNotes": []
+  },
+  {
+   "name": "GLOAMGLASS DUST",
+   "traits": "ALCHEMICAL CONSUMABLE INHALED POISON",
+   "level": 8,
+   "price": "785 gp",
+   "usage": "held in 1 hand",
+   "activate": "Interact (2 AP)",
+   "description": [
+    "Tiny dark crystals catch light like fragments of smoked glass. Once inhaled they trigger violent watering of the eyes and severe visual disorientation."
+   ],
+   "stages": "Incubation Instant; Duration 4 rounds; Stage 1 dazzled and frightened 1 (1 round); Stage 2 blinded and frightened 1 (1 round); Stage 3 4d6 poison damage, blinded and confused (1 round)",
+   "bookNotes": []
+  },
+  {
+   "name": "GRAVEBELL RESIN",
+   "traits": "ALCHEMICAL CONSUMABLE INGESTED POISON",
+   "level": 2,
+   "price": "50 gp",
+   "usage": "held in 1 hand",
+   "activate": "Interact (2 AP)",
+   "description": [
+    "This colourless resin is tapped from the bell-shaped gravebell flower. The victim's muscles ache as though after days of hard labour."
+   ],
+   "stages": "Incubation 1 round; Duration 4 rounds; Stage 1 weakened 1 (1 round); Stage 2 1d6 poison damage and weakened 1 (1 round); Stage 3 1d6 poison damage and weakened 2 (1 round)",
+   "bookNotes": []
+  },
+  {
+   "name": "GRAVEWING DUST",
+   "traits": "ALCHEMICAL CONSUMABLE INHALED POISON",
+   "level": 10,
+   "price": "1,575 gp",
+   "usage": "held in 1 hand",
+   "activate": "Interact (2 AP)",
+   "description": [
+    "Ground from the shed wing-cases of enormous carrion beetles, this black powder produces retching, tremors and rapidly spreading weakness."
+   ],
+   "stages": "Incubation Instant; Duration 4 rounds; Stage 1 5d6 poison damage and sickened 2 (1 round); Stage 2 6d6 poison damage and sickened 3 (1 round); Stage 3 7d6 poison damage, sickened 3, weakened 2 and a poison critical (1 round)",
+   "bookNotes": []
+  },
+  {
+   "name": "GREYWAKE TONIC",
+   "traits": "ALCHEMICAL CONSUMABLE INGESTED POISON",
+   "level": 1,
+   "price": "25 gp",
+   "usage": "held in 1 hand",
+   "activate": "Interact (1 AP)",
+   "description": [
+    "Nearly tasteless when mixed with dark ale or bitter tea, this cloudy tonic produces heaviness, nausea and a powerful desire to sit down."
+   ],
+   "stages": "Incubation 10 minutes; Duration 30 minutes; Stage 1 fatigued 1 (10 minutes); Stage 2 fatigued 2 (10 minutes); Stage 3 fatigued 2 and sickened 1 (10 minutes)",
+   "bookNotes": []
+  },
+  {
+   "name": "HEARTSTRING VENOM",
+   "traits": "ALCHEMICAL CONSUMABLE INJURY POISON",
+   "level": 10,
+   "price": "1,575 gp",
+   "usage": "held in 2 hands",
+   "activate": "Interact (2 AP)",
+   "description": [
+    "This crimson venom causes painful spasms through the chest and major muscle groups. Even survivors often describe the sensation as being pulled by invisible cords."
+   ],
+   "stages": "Incubation Instant; Duration 4 rounds; Stage 1 6d6 poison damage and weakened 1 (1 round); Stage 2 7d6 poison damage, slowed 1 and weakened 2 (1 round); Stage 3 8d6 poison damage, slowed 2, weakened 2 and a poison critical (1 round)",
+   "bookNotes": []
+  },
+  {
+   "name": "HOLLOWGUT TINCTURE",
+   "traits": "ALCHEMICAL CONSUMABLE INGESTED POISON",
+   "level": 4,
+   "price": "130 gp",
+   "usage": "held in 1 hand",
+   "activate": "Interact (1 AP)",
+   "description": [
+    "This bitter brown tincture produces violent cramping and an empty, sinking sensation in the abdomen that rapidly saps strength."
+   ],
+   "stages": "Incubation 10 minutes; Duration 6 minutes; Stage 1 2d6 poison damage and sickened 1 (2 minutes); Stage 2 2d6 poison damage and sickened 2 (2 minutes); Stage 3 3d6 poison damage, sickened 2 and weakened 1 (2 minutes)",
+   "bookNotes": []
+  },
+  {
+   "name": "INKCAP SMEAR",
+   "traits": "ALCHEMICAL CONSUMABLE CONTACT POISON",
+   "level": 1,
+   "price": "25 gp",
+   "usage": "held in 1 hand",
+   "activate": "Interact (2 AP)",
+   "description": [
+    "Made from a greasy black cave fungus, inkcap smear stains skin like old ink before the toxin begins to burn beneath it."
+   ],
+   "stages": "Incubation 1 round; Duration 4 rounds; Stage 1 1d4 poison damage and sickened 1 (1 round); Stage 2 1d6 poison damage and sickened 1 (1 round); Stage 3 1d6 poison damage and sickened 2 (1 round)",
+   "bookNotes": []
+  },
+  {
+   "name": "KING'S QUIETUS",
+   "traits": "ALCHEMICAL CONSUMABLE INGESTED POISON",
+   "level": 11,
+   "price": "2,185 gp",
+   "usage": "held in 1 hand",
+   "activate": "Interact (1 AP)",
+   "description": [
+    "A famous court poison with almost no colour or smell. Its delayed onset makes it difficult to connect the victim's collapse with the meal that caused it."
+   ],
+   "stages": "Incubation 1 hour; Duration 15 minutes; Stage 1 5d10 poison damage and sickened 2 (5 minutes); Stage 2 6d10 poison damage, sickened 3 and weakened 1 (5 minutes); Stage 3 7d10 poison damage, sickened 3, weakened 2 and a poison critical (5 minutes)",
+   "bookNotes": []
+  },
+  {
+   "name": "LANTERN SMOKE",
+   "traits": "ALCHEMICAL CONSUMABLE INHALED POISON",
+   "level": 5,
+   "price": "215 gp",
+   "usage": "held in 1 hand",
+   "activate": "Interact (2 AP)",
+   "description": [
+    "This yellow powder smoulders rather than burns, releasing a sharp smoke that sears the eyes and coats the tongue with metal."
+   ],
+   "stages": "Incubation Instant; Duration 4 rounds; Stage 1 2d6 poison damage and dazzled (1 round); Stage 2 2d6 poison damage and blinded (1 round); Stage 3 3d6 poison damage, blinded and sickened 2 (1 round)",
+   "bookNotes": []
+  },
+  {
+   "name": "LAST WHISPER",
+   "traits": "ALCHEMICAL CONSUMABLE INGESTED POISON",
+   "level": 13,
+   "price": "4,375 gp",
+   "usage": "held in 1 hand",
+   "activate": "Interact (1 AP)",
+   "description": [
+    "A thin colourless poison notorious for leaving its victims lucid just long enough to realise that something is terribly wrong before consciousness fails."
+   ],
+   "stages": "Incubation 10 minutes; Duration 6 minutes; Stage 1 5d10 poison damage and dazed 2 (2 minutes); Stage 2 6d10 poison damage and unconscious (1d4 rounds); Stage 3 8d10 poison damage, unconscious (1d6 rounds) and a poison critical",
+   "bookNotes": []
+  },
+  {
+   "name": "MEMORY MOTH DUST",
+   "traits": "ALCHEMICAL CONSUMABLE INHALED POISON",
+   "level": 6,
+   "price": "350 gp",
+   "usage": "held in 1 hand",
+   "activate": "Interact (2 AP)",
+   "description": [
+    "This grey powder causes brief lapses in short-term memory and attention. It does not erase memories, but victims may lose track of what they were doing from moment to moment."
+   ],
+   "stages": "Incubation 1 round; Duration 4 rounds; Stage 1 dazed 1 (1 round); Stage 2 confused (1 round); Stage 3 confused (1 round) and dazed 2 (1 round)",
+   "bookNotes": []
+  },
+  {
+   "name": "MIRRORROT PASTE",
+   "traits": "ALCHEMICAL CONSUMABLE CONTACT POISON",
+   "level": 3,
+   "price": "85 gp",
+   "usage": "held in 1 hand",
+   "activate": "Interact (2 AP)",
+   "description": [
+    "This silver-grey paste leaves no immediate pain but soon causes violent watering of the eyes and swimming reflections across every polished surface."
+   ],
+   "stages": "Incubation 1 round; Duration 4 rounds; Stage 1 dazzled (1 round); Stage 2 1d6 poison damage and dazzled (1 round); Stage 3 1d6 poison damage and blinded (1 round)",
+   "bookNotes": []
+  },
+  {
+   "name": "MIRROR WASP VENOM",
+   "traits": "ALCHEMICAL CONSUMABLE INJURY POISON",
+   "level": 13,
+   "price": "4,375 gp",
+   "usage": "held in 2 hands",
+   "activate": "Interact (2 AP)",
+   "description": [
+    "The venom of the mirrored wasp produces intense neurological misfires. Victims lash out at movement, reflections and sometimes empty space."
+   ],
+   "stages": "Incubation Instant; Duration 4 rounds; Stage 1 6d6 poison damage and confused (1 round); Stage 2 8d6 poison damage, confused (1 round) and a poison critical; Stage 3 10d6 poison damage, confused (1 round) and a poison critical",
+   "bookNotes": []
+  },
+  {
+   "name": "MOONADDER VENOM",
+   "traits": "ALCHEMICAL CONSUMABLE INJURY POISON",
+   "level": 7,
+   "price": "525 gp",
+   "usage": "held in 2 hands",
+   "activate": "Interact (2 AP)",
+   "description": [
+    "The venom of the silver-banded moonadder attacks the nerves controlling movement. The skin around a wound turns pale before stiffness sets in."
+   ],
+   "stages": "Incubation Instant; Duration 4 rounds; Stage 1 4d6 poison damage (1 round); Stage 2 5d6 poison damage and slowed 1 (1 round); Stage 3 6d6 poison damage and paralyzed (1 round)",
+   "bookNotes": []
+  },
+  {
+   "name": "NIGHTGLASS SAP",
+   "traits": "ALCHEMICAL CONSUMABLE INJURY POISON",
+   "level": 2,
+   "price": "50 gp",
+   "usage": "held in 2 hands",
+   "activate": "Interact (2 AP)",
+   "description": [
+    "A blue-black sap that refracts light strangely in the vial. Victims complain that every bright edge splits into several moving images."
+   ],
+   "stages": "Incubation 1 round; Duration 4 rounds; Stage 1 dazzled (1 round); Stage 2 1d6 poison damage and dazzled (1 round); Stage 3 1d6 poison damage and blinded (1 round)",
+   "bookNotes": []
+  },
+  {
+   "name": "NIGHT SERPENT VENOM",
+   "traits": "ALCHEMICAL CONSUMABLE INJURY POISON",
+   "level": 8,
+   "price": "785 gp",
+   "usage": "held in 2 hands",
+   "activate": "Interact (2 AP)",
+   "description": [
+    "This dark blue venom attacks the optic nerves as aggressively as the blood. Victims see a rapidly narrowing tunnel of light before vision fails altogether."
+   ],
+   "stages": "Incubation Instant; Duration 4 rounds; Stage 1 5d6 poison damage and dazzled (1 round); Stage 2 6d6 poison damage and blinded (1 round); Stage 3 7d6 poison damage, blinded and a poison critical (1 round)",
+   "bookNotes": []
+  },
+  {
+   "name": "NIGHT TYRANT VENOM",
+   "traits": "ALCHEMICAL CONSUMABLE INJURY POISON",
+   "level": 14,
+   "price": "6,560 gp",
+   "usage": "held in 2 hands",
+   "activate": "Interact (2 AP)",
+   "description": [
+    "A dense midnight venom prized by master assassins. It first slows the body, then arrests voluntary movement while continuing to attack the blood."
+   ],
+   "stages": "Incubation Instant; Duration 4 rounds; Stage 1 6d6 poison damage and slowed 2 (1 round); Stage 2 8d6 poison damage and paralyzed (1 round); Stage 3 10d6 poison damage, paralyzed (1 round) and a poison critical",
+   "bookNotes": []
+  },
+  {
+   "name": "NULLSLEEP EXTRACT",
+   "traits": "ALCHEMICAL CONSUMABLE CONTACT POISON",
+   "level": 10,
+   "price": "1,575 gp",
+   "usage": "held in 1 hand",
+   "activate": "Interact (2 AP)",
+   "description": [
+    "This cold clear oil deadens awareness on contact. Victims seem to fall asleep, but the state is a toxic shutdown rather than restful slumber."
+   ],
+   "stages": "Incubation 1 round; Duration 10 minutes; Stage 1 dazed 2 and fatigued 2 (1 minute); Stage 2 unconscious (1d6 rounds); Stage 3 unconscious (1d6 minutes). This unconsciousness is not natural sleep and does not by itself permit voluntary Dreamscape entry",
+   "bookNotes": []
+  },
+  {
+   "name": "PALE JUDGE VENOM",
+   "traits": "ALCHEMICAL CONSUMABLE INJURY POISON",
+   "level": 9,
+   "price": "1,135 gp",
+   "usage": "held in 2 hands",
+   "activate": "Interact (2 AP)",
+   "description": [
+    "A pearl-white venom whose effects arrive with frightening regularity: first stiffness, then immobility, then collapse."
+   ],
+   "stages": "Incubation Instant; Duration 4 rounds; Stage 1 5d10 poison damage and slowed 1 (1 round); Stage 2 6d10 poison damage and slowed 2 (1 round); Stage 3 7d10 poison damage, paralyzed (1 round) and a poison critical",
+   "bookNotes": []
+  },
+  {
+   "name": "QUIETBLOOD OIL",
+   "traits": "ALCHEMICAL CONSUMABLE CONTACT POISON",
+   "level": 5,
+   "price": "215 gp",
+   "usage": "held in 1 hand",
+   "activate": "Interact (2 AP)",
+   "description": [
+    "A clear oil that leaves the pulse strangely faint. Victims feel their limbs grow cold and heavy while their skin becomes waxen."
+   ],
+   "stages": "Incubation 1 round; Duration 4 rounds; Stage 1 weakened 1 (1 round); Stage 2 2d10 poison damage and weakened 2 (1 round); Stage 3 3d10 poison damage, weakened 2 and a poison critical",
+   "bookNotes": []
+  },
+  {
+   "name": "RED LANTERN VENOM",
+   "traits": "ALCHEMICAL CONSUMABLE INJURY POISON",
+   "level": 4,
+   "price": "130 gp",
+   "usage": "held in 2 hands",
+   "activate": "Interact (2 AP)",
+   "description": [
+    "A rust-red venom that accelerates the heart and floods the body with uncontrolled panic. Its victims often flee before understanding why."
+   ],
+   "stages": "Incubation Instant; Duration 4 rounds; Stage 1 2d6 poison damage and frightened 1 (1 round); Stage 2 2d6 poison damage and frightened 2 (1 round); Stage 3 3d6 poison damage, frightened 2 and a poison critical (1 round)",
+   "bookNotes": []
+  },
+  {
+   "name": "SHADOWMOTH DUST",
+   "traits": "ALCHEMICAL CONSUMABLE INHALED POISON",
+   "level": 2,
+   "price": "50 gp",
+   "usage": "held in 1 hand",
+   "activate": "Interact (2 AP)",
+   "description": [
+    "The powder is scraped from the wings of large dusk moths and hangs in the air like black flour. Exposure leaves depth and movement difficult to judge."
+   ],
+   "stages": "Incubation Instant; Duration 3 rounds; Stage 1 flat-footed (1 round); Stage 2 dazzled and flat-footed (1 round); Stage 3 1d6 poison damage, dazzled and flat-footed (1 round)",
+   "bookNotes": []
+  },
+  {
+   "name": "SILKGRAVE VENOM",
+   "traits": "ALCHEMICAL CONSUMABLE INJURY POISON",
+   "level": 5,
+   "price": "215 gp",
+   "usage": "held in 2 hands",
+   "activate": "Interact (2 AP)",
+   "description": [
+    "Harvested from pale silk-spinning cave spiders, this venom hardens the muscles until movement becomes painful and finally impossible."
+   ],
+   "stages": "Incubation Instant; Duration 4 rounds; Stage 1 2d10 poison damage and slowed 1 (1 round); Stage 2 3d10 poison damage and slowed 1 (1 round); Stage 3 3d10 poison damage, paralyzed (1 round) and a poison critical",
+   "bookNotes": []
+  },
+  {
+   "name": "SILVER SILENCE",
+   "traits": "ALCHEMICAL CONSUMABLE INGESTED POISON",
+   "level": 8,
+   "price": "785 gp",
+   "usage": "held in 1 hand",
+   "activate": "Interact (1 AP)",
+   "description": [
+    "A metallic-tasting liquid used by interrogators who want a captive disoriented and unable to trust their own hearing."
+   ],
+   "stages": "Incubation 1 minute; Duration 6 minutes; Stage 1 deafened and dazed 1 (2 minutes); Stage 2 deafened and dazed 2 (2 minutes); Stage 3 deafened, dazed 2 and weakened 2 (2 minutes)",
+   "bookNotes": []
+  },
+  {
+   "name": "SLEEPER'S HOOK",
+   "traits": "ALCHEMICAL CONSUMABLE INJURY POISON",
+   "level": 4,
+   "price": "130 gp",
+   "usage": "held in 2 hands",
+   "activate": "Interact (2 AP)",
+   "description": [
+    "Named for the hooked seedpod from which it is refined, this heavy oil interrupts muscular control before dragging the victim into sudden unconsciousness."
+   ],
+   "stages": "Incubation 1 round; Duration 6 rounds; Stage 1 slowed 1 (1 round); Stage 2 1d6 poison damage and slowed 1 (1 round); Stage 3 unconscious (1d4 rounds)",
+   "bookNotes": []
+  },
+  {
+   "name": "SLEEPWALKER ICHOR",
+   "traits": "ALCHEMICAL CONSUMABLE CONTACT POISON",
+   "level": 7,
+   "price": "525 gp",
+   "usage": "held in 1 hand",
+   "activate": "Interact (2 AP)",
+   "description": [
+    "This oily secretion produces a detached, half-awake state in which the victim reacts to the wrong stimulus and struggles to distinguish intention from action."
+   ],
+   "stages": "Incubation 1 round; Duration 4 rounds; Stage 1 flat-footed and dazed 1 (1 round); Stage 2 confused (1 round); Stage 3 3d6 poison damage and confused (1 round)",
+   "bookNotes": []
+  },
+  {
+   "name": "SOOTLACE",
+   "traits": "ALCHEMICAL CONSUMABLE INHALED POISON",
+   "level": 1,
+   "price": "25 gp",
+   "usage": "held in 1 hand",
+   "activate": "Interact (2 AP)",
+   "description": [
+    "A charcoal-grey powder packed into a paper twist. When cast into the air it clings to the eyes and throat, leaving dark tears and a rasping cough."
+   ],
+   "stages": "Incubation 1 round; Duration 3 rounds; Stage 1 dazzled (1 round); Stage 2 dazzled and sickened 1 (1 round); Stage 3 1d4 poison damage, dazzled and sickened 1 (1 round)",
+   "bookNotes": []
+  },
+  {
+   "name": "UMBER SCORPION VENOM",
+   "traits": "ALCHEMICAL CONSUMABLE INJURY POISON",
+   "level": 11,
+   "price": "2,185 gp",
+   "usage": "held in 2 hands",
+   "activate": "Interact (2 AP)",
+   "description": [
+    "The venom of the huge umber scorpion leaves a brown web of veins spreading from the wound as motor control rapidly fails."
+   ],
+   "stages": "Incubation Instant; Duration 4 rounds; Stage 1 6d10 poison damage and slowed 1 (1 round); Stage 2 7d10 poison damage and paralyzed (1 round); Stage 3 8d10 poison damage, paralyzed (1 round) and a poison critical",
+   "bookNotes": []
+  },
+  {
+   "name": "VEILBREAKER RESIN",
+   "traits": "ALCHEMICAL CONSUMABLE CONTACT POISON",
+   "level": 12,
+   "price": "3,060 gp",
+   "usage": "held in 1 hand",
+   "activate": "Interact (2 AP)",
+   "description": [
+    "A translucent resin that attacks several sensory nerves at once. Victims describe the world as retreating behind layers of cloth before sight and hearing begin to fail."
+   ],
+   "stages": "Incubation 1 round; Duration 4 rounds; Stage 1 4d10 poison damage, dazzled and deafened (1 round); Stage 2 5d10 poison damage, blinded and deafened (1 round); Stage 3 6d10 poison damage, blinded, deafened and a poison critical (1 round)",
+   "bookNotes": []
+  },
+  {
+   "name": "WHISPERLEAF CORDIAL",
+   "traits": "ALCHEMICAL CONSUMABLE INGESTED POISON",
+   "level": 2,
+   "price": "50 gp",
+   "usage": "held in 1 hand",
+   "activate": "Interact (1 AP)",
+   "description": [
+    "This pale green cordial is notorious in gambling dens and interrogation rooms. It leaves the drinker slow to follow conversation and desperate for rest."
+   ],
+   "stages": "Incubation 10 minutes; Duration 30 minutes; Stage 1 dazed 1 (10 minutes); Stage 2 dazed 1 and fatigued 1 (10 minutes); Stage 3 dazed 2 and fatigued 1 (10 minutes)",
+   "bookNotes": []
+  },
+  {
+   "name": "WIDOW'S LEDGER",
+   "traits": "ALCHEMICAL CONSUMABLE CONTACT POISON",
+   "level": 8,
+   "price": "785 gp",
+   "usage": "held in 1 hand",
+   "activate": "Interact (2 AP)",
+   "description": [
+    "Named for assassins who mark a victim's name before applying it, this colourless contact oil leaves the muscles weak and the pulse irregular."
+   ],
+   "stages": "Incubation 1 round; Duration 4 rounds; Stage 1 4d10 poison damage and weakened 1 (1 round); Stage 2 5d10 poison damage and weakened 2 (1 round); Stage 3 6d10 poison damage, weakened 2 and a poison critical",
+   "bookNotes": []
+  },
+  {
+   "name": "WIDOW QUEEN VENOM",
+   "traits": "ALCHEMICAL CONSUMABLE INJURY POISON",
+   "level": 12,
+   "price": "3,060 gp",
+   "usage": "held in 2 hands",
+   "activate": "Interact (2 AP)",
+   "description": [
+    "Taken from immense subterranean widow spiders, this dense purple venom produces profound weakness before locking the body rigid."
+   ],
+   "stages": "Incubation Instant; Duration 4 rounds; Stage 1 6d10 poison damage and weakened 2 (1 round); Stage 2 7d10 poison damage, slowed 2 and weakened 2 (1 round); Stage 3 8d10 poison damage, paralyzed (1 round) and a poison critical",
+   "bookNotes": []
+  },
+  {
+   "name": "WINTER WIDOW VENOM",
+   "traits": "ALCHEMICAL CONSUMABLE INJURY POISON",
+   "level": 6,
+   "price": "350 gp",
+   "usage": "held in 2 hands",
+   "activate": "Interact (2 AP)",
+   "description": [
+    "A translucent venom taken from frost-white hunting spiders. The bite site goes numb first, followed by a creeping heaviness through the entire body."
+   ],
+   "stages": "Incubation Instant; Duration 4 rounds; Stage 1 3d6 poison damage and slowed 1 (1 round); Stage 2 4d6 poison damage, slowed 1 and weakened 1 (1 round); Stage 3 5d6 poison damage, slowed 2 and a poison critical (1 round)",
+   "bookNotes": []
+  }
+ ]
+}

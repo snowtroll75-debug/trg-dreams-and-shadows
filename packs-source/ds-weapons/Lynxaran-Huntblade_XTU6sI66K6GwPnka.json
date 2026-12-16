@@ -1,0 +1,53 @@
+{
+  "_id": "XTU6sI66K6GwPnka",
+  "name": "Lynxaran Huntblade",
+  "img": "icons/svg/sword.svg",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "weight": 3,
+    "price": 75,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Exotic, Felinaris, Finesse, Keen, Sweep",
+    "description": "<p>The Huntblade takes its name from Lynxara, the ancient feline divinity whom Felinaris tradition associates with hunters and wanderers. Its blade curves forward slightly before sweeping back towards a narrow point, producing a profile reminiscent of an extended feline claw. The weapon is light enough for fast directional changes but possesses sufficient length and weight to inflict decisive wounds against larger prey.</p>",
+    "attackBonus": 0,
+    "damage": "1d8",
+    "damageType": "slashing",
+    "baseDamage": 0,
+    "hands": 1,
+    "range": "",
+    "armourRending": 0,
+    "proficiency": "",
+    "fumbleDC": 8,
+    "attackMode": "melee",
+    "rangeIncrement": 0,
+    "group": "Sword",
+    "category": "Exotic",
+    "size": "medium",
+    "itemLevel": 1,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!XTU6sI66K6GwPnka"
+}

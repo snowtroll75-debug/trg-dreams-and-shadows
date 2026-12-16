@@ -1,0 +1,122 @@
+{
+  "_id": "2VWa47X114qX0oAW",
+  "name": "Black Mirror Toxin",
+  "img": "icons/svg/poison.svg",
+  "type": "consumable",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 1575,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Alchemical Consumable Ingested Poison",
+    "description": "A glossy black liquid that leaves the victim convinced every movement is being repeated just out of sight. The resulting panic quickly becomes disorientation.\n\nIncubation 1 minute; Duration 5 minutes; Stage 1 frightened 2 and dazed 1 (1 minute); Stage 2 frightened 2 and confused (1 round); Stage 3 4d6 poison damage, frightened 3 and confused (1 round)",
+    "uses": 1,
+    "activation": "Interact (1 AP)",
+    "itemLevel": 10,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "consumable": {
+        "kind": "poison",
+        "costColumn": "alchemical",
+        "hands": 1,
+        "traitOmitsConsumable": false,
+        "affliction": {
+          "delivery": "ingested",
+          "incubation": "1 minute",
+          "duration": "5 minutes",
+          "stages": [
+            {
+              "effect": "frightened 2 and dazed 1",
+              "interval": "1 minute",
+              "damage": "",
+              "conditions": [
+                {
+                  "key": "frightened",
+                  "value": 2
+                },
+                {
+                  "key": "dazed",
+                  "value": 1
+                }
+              ],
+              "critical": false,
+              "conditionDuration": ""
+            },
+            {
+              "effect": "frightened 2 and confused",
+              "interval": "1 round",
+              "damage": "",
+              "conditions": [
+                {
+                  "key": "frightened",
+                  "value": 2
+                },
+                {
+                  "key": "confused"
+                }
+              ],
+              "critical": false,
+              "conditionDuration": ""
+            },
+            {
+              "effect": "4d6 poison damage, frightened 3 and confused",
+              "interval": "1 round",
+              "damage": "4d6",
+              "conditions": [
+                {
+                  "key": "frightened",
+                  "value": 3
+                },
+                {
+                  "key": "confused"
+                }
+              ],
+              "critical": false,
+              "conditionDuration": ""
+            }
+          ],
+          "outcomes": null,
+          "locks": []
+        }
+      },
+      "alchemical": {
+        "section": "Poison",
+        "higherLevel": "",
+        "reagent": "",
+        "terrain": "",
+        "stages": "Incubation 1 minute; Duration 5 minutes; Stage 1 frightened 2 and dazed 1 (1 minute); Stage 2 frightened 2 and confused (1 round); Stage 3 4d6 poison damage, frightened 3 and confused (1 round)",
+        "delivery": "ingested",
+        "baseLevel": 10,
+        "bomb": null,
+        "rangeIncrement": 0,
+        "scaling": null,
+        "printedPrice": 1575,
+        "tablePrice": 1575,
+        "offTable": false,
+        "priceRuling": null
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.63",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!2VWa47X114qX0oAW"
+}

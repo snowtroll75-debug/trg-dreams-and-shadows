@@ -1,0 +1,111 @@
+{
+  "_id": "oVhnUaP5GAq2ujqI",
+  "name": "Dreamless Draught",
+  "img": "icons/svg/poison.svg",
+  "type": "consumable",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 1135,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Alchemical Consumable Ingested Poison",
+    "description": "A dark indigo sedative that suppresses normal dreaming as it drives the victim into a deep toxic coma. It is prized by those who fear being contacted through sleep.\n\nIncubation 1 minute; Duration 12 hours; Stage 1 fatigued 2 (1 hour); Stage 2 unconscious (1d6 hours); Stage 3 unconscious (2d6 hours) and fatigued 2 after waking. This chemically induced unconsciousness does not count as natural sleep and does not by itself allow voluntary Dreamscape entry",
+    "uses": 1,
+    "activation": "Interact (1 AP)",
+    "itemLevel": 9,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "consumable": {
+        "kind": "poison",
+        "costColumn": "alchemical",
+        "hands": 1,
+        "traitOmitsConsumable": false,
+        "affliction": {
+          "delivery": "ingested",
+          "incubation": "1 minute",
+          "duration": "12 hours",
+          "stages": [
+            {
+              "effect": "fatigued 2",
+              "interval": "1 hour",
+              "damage": "",
+              "conditions": [
+                {
+                  "key": "fatigued",
+                  "value": 2
+                }
+              ],
+              "critical": false,
+              "conditionDuration": ""
+            },
+            {
+              "effect": "unconscious",
+              "interval": "1d6 hours",
+              "damage": "",
+              "conditions": [
+                {
+                  "key": "unconscious"
+                }
+              ],
+              "critical": false,
+              "conditionDuration": ""
+            },
+            {
+              "effect": "unconscious (2d6 hours) and fatigued 2 after waking",
+              "interval": "1d6 hours",
+              "damage": "",
+              "conditions": [
+                {
+                  "key": "unconscious",
+                  "duration": "2d6 hours"
+                }
+              ],
+              "critical": false,
+              "conditionDuration": ""
+            }
+          ],
+          "outcomes": null,
+          "locks": []
+        }
+      },
+      "alchemical": {
+        "section": "Poison",
+        "higherLevel": "",
+        "reagent": "",
+        "terrain": "",
+        "stages": "Incubation 1 minute; Duration 12 hours; Stage 1 fatigued 2 (1 hour); Stage 2 unconscious (1d6 hours); Stage 3 unconscious (2d6 hours) and fatigued 2 after waking. This chemically induced unconsciousness does not count as natural sleep and does not by itself allow voluntary Dreamscape entry",
+        "delivery": "ingested",
+        "baseLevel": 9,
+        "bomb": null,
+        "rangeIncrement": 0,
+        "scaling": null,
+        "printedPrice": 1135,
+        "tablePrice": 1135,
+        "offTable": false,
+        "priceRuling": null
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.63",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!oVhnUaP5GAq2ujqI"
+}

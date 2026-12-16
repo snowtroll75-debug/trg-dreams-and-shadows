@@ -42,7 +42,7 @@ import {
 import { onSpellSettledB9b, onSpellSustainedB9b, onEffectDeletedB9b, bindCardButtonsB9b } from "../module/block9b-workflow.mjs";
 
 const MODULE_ID = "trg-dreams-and-shadows";
-export const REQUIRED_SYSTEM = "3.721.59";
+export const REQUIRED_SYSTEM = "3.721.63";
 
 Hooks.on("trgPrime.registerContent", (api) => registerContent(api, MODULE_ID));
 

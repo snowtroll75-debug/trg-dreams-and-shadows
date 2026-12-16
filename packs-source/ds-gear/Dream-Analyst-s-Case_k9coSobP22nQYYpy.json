@@ -1,0 +1,67 @@
+{
+  "_id": "k9coSobP22nQYYpy",
+  "name": "Dream Analyst's Case",
+  "img": "icons/svg/item-bag.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 4,
+    "price": 60,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "",
+    "description": "<p>Reference cards, tracing paper, coloured threads, timing candles, comparative symbol sheets and transcription tools help an investigator separate recurring detail from embellishment. When using Interpret Dream from a detailed account or accurate record, you gain a +2-item bonus to the check. The case does not identify supernatural dreams by itself and cannot recover missing memories.</p>",
+    "slot": "",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "S",
+    "itemLevel": 1,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Goods",
+    "gearCategoryInferred": true,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Dream Analyst's Case",
+          "scope": "Interpret Dream from a detailed account or accurate record",
+          "auto": false,
+          "when": {
+            "actions": [
+              "dsInterpretDream"
+            ]
+          },
+          "value": 2,
+          "type": "item"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!k9coSobP22nQYYpy"
+}

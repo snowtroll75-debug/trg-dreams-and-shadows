@@ -1,0 +1,111 @@
+{
+  "_id": "sjrlKuUTCxzazKpL",
+  "name": "Last Whisper",
+  "img": "icons/svg/poison.svg",
+  "type": "consumable",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 4375,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Alchemical Consumable Ingested Poison",
+    "description": "A thin colourless poison notorious for leaving its victims lucid just long enough to realise that something is terribly wrong before consciousness fails.\n\nIncubation 10 minutes; Duration 6 minutes; Stage 1 5d10 poison damage and dazed 2 (2 minutes); Stage 2 6d10 poison damage and unconscious (1d4 rounds); Stage 3 8d10 poison damage, unconscious (1d6 rounds) and a poison critical",
+    "uses": 1,
+    "activation": "Interact (1 AP)",
+    "itemLevel": 13,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "consumable": {
+        "kind": "poison",
+        "costColumn": "alchemical",
+        "hands": 1,
+        "traitOmitsConsumable": false,
+        "affliction": {
+          "delivery": "ingested",
+          "incubation": "10 minutes",
+          "duration": "6 minutes",
+          "stages": [
+            {
+              "effect": "5d10 poison damage and dazed 2",
+              "interval": "2 minutes",
+              "damage": "5d10",
+              "conditions": [
+                {
+                  "key": "dazed",
+                  "value": 2
+                }
+              ],
+              "critical": false,
+              "conditionDuration": ""
+            },
+            {
+              "effect": "6d10 poison damage and unconscious",
+              "interval": "1d4 rounds",
+              "damage": "6d10",
+              "conditions": [
+                {
+                  "key": "unconscious"
+                }
+              ],
+              "critical": false,
+              "conditionDuration": ""
+            },
+            {
+              "effect": "8d10 poison damage, unconscious (1d6 rounds) and a poison critical",
+              "interval": "1d4 rounds",
+              "damage": "8d10",
+              "conditions": [
+                {
+                  "key": "unconscious",
+                  "duration": "1d6 rounds"
+                }
+              ],
+              "critical": true,
+              "conditionDuration": ""
+            }
+          ],
+          "outcomes": null,
+          "locks": []
+        }
+      },
+      "alchemical": {
+        "section": "Poison",
+        "higherLevel": "",
+        "reagent": "",
+        "terrain": "",
+        "stages": "Incubation 10 minutes; Duration 6 minutes; Stage 1 5d10 poison damage and dazed 2 (2 minutes); Stage 2 6d10 poison damage and unconscious (1d4 rounds); Stage 3 8d10 poison damage, unconscious (1d6 rounds) and a poison critical",
+        "delivery": "ingested",
+        "baseLevel": 13,
+        "bomb": null,
+        "rangeIncrement": 0,
+        "scaling": null,
+        "printedPrice": 4375,
+        "tablePrice": 4375,
+        "offTable": false,
+        "priceRuling": null
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.63",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!sjrlKuUTCxzazKpL"
+}

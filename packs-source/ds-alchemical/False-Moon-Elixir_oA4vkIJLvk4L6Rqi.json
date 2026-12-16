@@ -1,0 +1,120 @@
+{
+  "_id": "oA4vkIJLvk4L6Rqi",
+  "name": "False Moon Elixir",
+  "img": "icons/svg/poison.svg",
+  "type": "consumable",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 215,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Alchemical Consumable Ingested Poison",
+    "description": "This milky violet liquid produces vivid but entirely chemical hallucinations. Faces drift, distances stretch and familiar rooms briefly seem unfamiliar.\n\nIncubation 10 minutes; Duration 5 minutes; Stage 1 dazed 1 (1 minute); Stage 2 confused (1 round) and dazed 1 (1 minute); Stage 3 confused (1 round) and sickened 2 (1 minute)",
+    "uses": 1,
+    "activation": "Interact (1 AP)",
+    "itemLevel": 5,
+    "source": "Dreams & Shadows"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "consumable": {
+        "kind": "poison",
+        "costColumn": "alchemical",
+        "hands": 1,
+        "traitOmitsConsumable": false,
+        "affliction": {
+          "delivery": "ingested",
+          "incubation": "10 minutes",
+          "duration": "5 minutes",
+          "stages": [
+            {
+              "effect": "dazed 1",
+              "interval": "1 minute",
+              "damage": "",
+              "conditions": [
+                {
+                  "key": "dazed",
+                  "value": 1
+                }
+              ],
+              "critical": false,
+              "conditionDuration": ""
+            },
+            {
+              "effect": "confused (1 round) and dazed 1",
+              "interval": "1 minute",
+              "damage": "",
+              "conditions": [
+                {
+                  "key": "confused",
+                  "duration": "1 round"
+                },
+                {
+                  "key": "dazed",
+                  "value": 1
+                }
+              ],
+              "critical": false,
+              "conditionDuration": ""
+            },
+            {
+              "effect": "confused (1 round) and sickened 2",
+              "interval": "1 minute",
+              "damage": "",
+              "conditions": [
+                {
+                  "key": "confused",
+                  "duration": "1 round"
+                },
+                {
+                  "key": "sickened",
+                  "value": 2
+                }
+              ],
+              "critical": false,
+              "conditionDuration": ""
+            }
+          ],
+          "outcomes": null,
+          "locks": []
+        }
+      },
+      "alchemical": {
+        "section": "Poison",
+        "higherLevel": "",
+        "reagent": "",
+        "terrain": "",
+        "stages": "Incubation 10 minutes; Duration 5 minutes; Stage 1 dazed 1 (1 minute); Stage 2 confused (1 round) and dazed 1 (1 minute); Stage 3 confused (1 round) and sickened 2 (1 minute)",
+        "delivery": "ingested",
+        "baseLevel": 5,
+        "bomb": null,
+        "rangeIncrement": 0,
+        "scaling": null,
+        "printedPrice": 215,
+        "tablePrice": 215,
+        "offTable": false,
+        "priceRuling": null
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.63",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!oA4vkIJLvk4L6Rqi"
+}
