@@ -1,0 +1,87 @@
+{
+  "_id": "z6ukFNk8ujwaA5Bw",
+  "name": "Reflected Crossing",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, divinity, ethereal",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 10,
+    "castAP": 3,
+    "range": "touch",
+    "area": "",
+    "targets": "yourself",
+    "duration": "1 round",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Cross the identified Thin Boundary once as part of a Move before the end of your next turn; the GM rules whether it supports passage."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "One additional willing creature touching you can cross during the duration using its own Move action.",
+        "mods": {}
+      },
+      {
+        "ppCost": 4,
+        "text": "Increase the duration to 1 minute (S); each eligible creature may still cross only once.",
+        "mods": {
+          "durationText": "1 minute (S)"
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": true,
+      "focus": false
+    },
+    "traits": "Shadow, Translocation",
+    "description": "<p><strong>SHADOW TRANSLOCATION UTILITY</strong></p>\n<p><strong>Tradition</strong> arcane, divinity, ethereal</p>\n<p><strong>Cast</strong> 3 AP (material, somatic, verbal)</p>\n<p><strong>Range</strong> touch; Targets yourself</p>\n<p><strong>Duration</strong> 1 round</p>\n<p>You open a temporary passage at an existing Thin Shadescape Boundary whose exact intersection you have identified. The boundary must be capable of supporting physical passage, as determined by the GM. You may cross it once as part of a normal Move action before the end of your next turn. The spell does not create a boundary where none exists, defeat specific wards, select an unrelated destination or stabilise a Breach. Passage closes once all eligible creatures have crossed or the spell ends, whichever occurs first. If the boundary is magically sealed, counteract the seal separately before passage is possible.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> One additional willing creature touching you can cross during the duration using its own Move action.</p>\n<p><strong>+4 PP:</strong> Increase the duration to 1 minute (S); each eligible creature may still cross only once.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true,
+      "block9b": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!z6ukFNk8ujwaA5Bw"
+}

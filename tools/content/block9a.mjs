@@ -49,17 +49,17 @@ const describe = (name, notes) => {
   return `${md([`**${s.traitsLine}**`, ...s.lines].join("\n\n"))}${notes.length ? `\n${applied(notes)}` : ""}`;
 };
 
-const note = (text, extra = {}) => ({ kind: "note", text, ...extra });
-const cond = (condition, onSave, extra = {}) => ({ kind: "condition", target: "targets", condition, onSave, ...extra });
-const bonus = (slot, value, onSave, extra = {}) => ({ kind: "bonus", target: "targets", slot, bonusType: "status", value, ...(onSave ? { onSave } : {}), ...extra });
-const grant = (label, scope, value, when, { auto = true, oneShot = false, type = "status", target = "targets" } = {}) =>
+export const note = (text, extra = {}) => ({ kind: "note", text, ...extra });
+export const cond = (condition, onSave, extra = {}) => ({ kind: "condition", target: "targets", condition, onSave, ...extra });
+export const bonus = (slot, value, onSave, extra = {}) => ({ kind: "bonus", target: "targets", slot, bonusType: "status", value, ...(onSave ? { onSave } : {}), ...extra });
+export const grant = (label, scope, value, when, { auto = true, oneShot = false, type = "status", target = "targets" } = {}) =>
   ({ kind: "conditional", label, target, grants: [{ kind: "modifier", value, type, bonusType: type, label, scope, when, auto, ...(oneShot ? { oneShot: true } : {}) }] });
-const counteractRoll = (label, outcomes) => ({ kind: "counteractRoll", target: "targets", label, outcomes });
+export const counteractRoll = (label, outcomes) => ({ kind: "counteractRoll", target: "targets", label, outcomes });
 
 /** One Grimoire spell from its printed block, with the per-spell part supplied. */
-function grimoireSpell(name, spec = {}) {
+export function grimoireSpell(name, spec = {}) {
   const s = BOOK.spells[name];
-  if (!s) throw new Error(`Block 9a: "${name}" is not in book-text-block9.json`);
+  if (!s) throw new Error(`Block 9: "${name}" is not in book-text-block9.json`);
   const { castAP, components } = castLine(s.lines);
   const warps = warpsOf(s.lines).map((w, i) => ({ ...w, mods: { ...(spec.warpMods?.[i] ?? {}) } }));
   return spell({

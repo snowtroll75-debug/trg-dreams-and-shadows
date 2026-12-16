@@ -1,0 +1,89 @@
+{
+  "_id": "RA2hMmU3gxHhSbNg",
+  "name": "Eclipse of Authority",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, ethereal",
+    "category": "save",
+    "level": 0,
+    "ppCost": 10,
+    "castAP": 2,
+    "range": "60 feet",
+    "area": "",
+    "targets": "1 creature possessing Dream Authority in your current Dreamscape",
+    "duration": "1 minute (S)",
+    "defence": "Will",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Partial: no +2 from Dream Authority on Shape the Dream until the start of your next turn, then the spell ends. Failure or worse: nor Resist Shaping. Sustaining repeats the save."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "Increase the range to 120 feet.",
+        "mods": {
+          "rangeOverride": "120 feet"
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "Affect an additional eligible target within range; each saves separately.",
+        "mods": {
+          "extraTargets": 1
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": true,
+    "sustainType": "duration",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Dream, Enchantment, Mental",
+    "description": "<p><strong>DREAM ENCHANTMENT MENTAL SAVE</strong></p>\n<p><strong>Tradition</strong> arcane, ethereal</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 60-feet; <strong>Targets</strong> 1 creature possessing Dream Authority in your current Dreamscape.</p>\n<p><strong>Duration</strong> 1 minute (S)</p>\n<p><strong>Saving Throw</strong> Will</p>\n<p>You interrupt the target’s ability to impose its will upon a dream. On a Critical or Success the spell ends. On a Partial the target loses the +2-circumstance bonus granted by Dream Authority to Shape the Dream until the beginning of your next turn, then the spell ends. On a Failure or worse the target also cannot use Resist Shaping until the beginning of your next turn. The first time each round that you Sustain the Spell, the target repeats its saving throw; apply the new result until the beginning of your next turn. The target retains Dream Authority and may still attempt Fundamental alterations. This spell cannot remove an Anchor, change Stability or end the Dreamscape.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> Increase the range to 120 feet.</p>\n<p><strong>+4 PP:</strong> Affect an additional eligible target within range; each saves separately.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true,
+      "block9b": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!RA2hMmU3gxHhSbNg"
+}

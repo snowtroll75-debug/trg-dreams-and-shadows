@@ -145,7 +145,7 @@ ok("W2 Dream Shaper: the scale's modifier less 2, minimum 0", /Math\.max\(0, sca
   equal("W2b Dream Shaper through the real shapeDC", ["subtle", "practical", "major", "fundamental"].map((k) => shaped(k) - plain("subtle")), [0, 0, 3, 8]);
 }
 ok("W3 Oneiric Resolve on Wake Yourself and Nightmare Backlash", (DW.match(/if \(own\(actor, "Oneiric Resolve"\)\) modifiers\.push\(\{ label: "Oneiric Resolve", value: 2, type: "circumstance" \}\);/g) ?? []).length === 2);
-ok("W4 Lucid Instinct and Lucid Guide: a free Test the Dream with +2", /export async function freeTestTheDream\(actor, \{ label = "", value = 2, ignoreLock = false \} = \{\}\)/.test(DW) && /if \(extra\) modifiers\.push\(\{ label: extra\.label, value: extra\.value, type: "circumstance" \}\);/.test(DW) && /freeTestTheDream\(await fromUuid\(actorUuid\), \{ label, value: LUCID_BONUS, ignoreLock: Boolean\(ignoreLock\) \}\)/.test(W));
+ok("W4 Lucid Instinct and Lucid Guide: a free Test the Dream with +2", /export async function freeTestTheDream\(actor, \{ label = "", value = 2, ignoreLock = false \} = \{\}\)/.test(DW) && /if \(extra\?\.value\) modifiers\.push\(\{ label: extra\.label, value: extra\.value, type: extra\.type \?\? "circumstance" \}\);/.test(DW) && /freeTestTheDream\(await fromUuid\(actorUuid\), \{ label, value: LUCID_BONUS, ignoreLock: Boolean\(ignoreLock\) \}\)/.test(W));
 const B1 = read("module/block1-automations.mjs");
 ok("W5 Falseface and Supporting Papers on Establish Cover's card", /has\("Falseface"\)/.test(B1) && /has\("Supporting Papers"\)/.test(B1));
 const B3 = read("module/block3-workflow.mjs");
@@ -214,7 +214,7 @@ ok("W14 the entry script requires core 3.721.54 (0.8.1: 3.721.56) and wires Bloc
 /* M — manifest and records */
 {
   const m = JSON.parse(read("module.json"));
-  ok("M1 0.8.0 on core 3.721.54, 0.8.1 on 3.721.56 or 0.9.0 on 3.721.57, in both places", [["0.8.0", "3.721.54"], ["0.8.1", "3.721.56"], ["0.9.0", "3.721.57"], ["0.9.1", "3.721.57"], ["0.10.0", "3.721.58"], ["0.11.0", "3.721.59"], ["0.11.1", "3.721.59"], ["0.12.0", "3.721.59"]].some(([v, c]) => m.version === v && m.relationships.systems[0].compatibility.minimum === c && JSON.parse(read("package.json")).version === v));
+  ok("M1 0.8.0 on core 3.721.54, 0.8.1 on 3.721.56 or 0.9.0 on 3.721.57, in both places", [["0.8.0", "3.721.54"], ["0.8.1", "3.721.56"], ["0.9.0", "3.721.57"], ["0.9.1", "3.721.57"], ["0.10.0", "3.721.58"], ["0.11.0", "3.721.59"], ["0.11.1", "3.721.59"], ["0.12.0", "3.721.59"], ["0.13.0", "3.721.59"]].some(([v, c]) => m.version === v && m.relationships.systems[0].compatibility.minimum === c && JSON.parse(read("package.json")).version === v));
   ok("M3 0.8.1's notes and changelog (the Mental conditions)", /Mental/.test(read("docs/releases/0.8.1.md")) && /## 0\.8\.1/.test(read("CHANGELOG.md")));
   ok("M2 the release notes and the changelog", fs.existsSync(path.join(ROOT, "docs/releases/0.8.0.md")) && /archetype/i.test(read("docs/releases/0.8.0.md")) && /## 0\.8\.0/.test(read("CHANGELOG.md")));
   ok("M3 the rulings are on record", /Graham's rulings — 15 December 2026/.test(read("docs/blocks/BLOCK7_AUDIT.md")) && /Silent Ingress/.test(read("docs/blocks/BLOCK7_AUDIT.md")));

@@ -1,0 +1,91 @@
+{
+  "_id": "EqbrwutIeBqq7ret",
+  "name": "Roots of Remembrance",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "divinity, verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 4,
+    "castAP": "1 minute",
+    "range": "touch",
+    "area": "",
+    "targets": "1 willing creature",
+    "duration": "8 hours",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "+2 status (+4 with the second warp) to Wake Yourself while in a Dreamscape by Mental or Projected Entry, and to the Nightmare Backlash save after Dream Defeat: added by the module."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "Affect an additional willing creature.",
+        "mods": {
+          "extraTargets": 1
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "Increase both bonuses to +4.",
+        "mods": {
+          "unlocks": [
+            "dsRootsFour"
+          ]
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Dream, Mental, Warding",
+    "description": "<p><strong>DREAM MENTAL UTILITY WARDING</strong></p>\n<p><strong>Tradition</strong> divinity, verdant</p>\n<p><strong>Cast</strong> 1 minute (somatic, verbal)</p>\n<p><strong>Range</strong> touch; Targets 1 willing creature</p>\n<p><strong>Duration</strong> 8 hours</p>\n<p>You give the target a vivid image of a familiar place in waking reality. While within a Dreamscape through Mental or Projected Entry, it gains a +2-status bonus to Wake Yourself checks. If Dream Defeat expels it from a Dreamscape, it gains a +2-status bonus to any Nightmare Backlash saving throw arising from that defeat. The spell cannot end a Trapped state or create an Exit.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> Affect an additional willing creature.</p>\n<p><strong>+4 PP:</strong> Increase both bonuses to +4.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true,
+      "block9b": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!EqbrwutIeBqq7ret"
+}

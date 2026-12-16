@@ -1,0 +1,89 @@
+{
+  "_id": "VSB87orZ4fP7OFLS",
+  "name": "Oneiric Exchange",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, ethereal, verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 4,
+    "castAP": 2,
+    "range": "30 feet",
+    "area": "",
+    "targets": "2 willing creatures present through Mental or Projected Entry in your current Dreamscape",
+    "duration": "",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "The card swaps the targeted dream forms' tokens (teleportation). It fails if a space is unsuitable or a Dream Law forbids it: the GM's."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "Increase the range to 60 feet.",
+        "mods": {
+          "rangeOverride": "60 feet"
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "You may exchange the positions of three eligible creatures, assigning each to the space vacated by another.",
+        "mods": {
+          "extraTargets": 1
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Dream, Translocation",
+    "description": "<p><strong>DREAM TRANSLOCATION UTILITY</strong></p>\n<p><strong>Tradition</strong> arcane, verdant, ethereal</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 30 feet; <strong>Targets</strong> 2 willing creatures present through Mental or Projected Entry in your current Dreamscape</p>\n<p>You exchange the positions of two dream forms within the same Dreamscape. Both targets must be visible to you, be within range and be capable of occupying the other creature’s space. The exchange fails if either space is unsuitable or a Dream Law prohibits the movement. Neither target’s waking body moves; neither gains an Exit, a new Dream Connection or the ability to leave the Dreamscape. This is teleportation and follows the normal rules for translocation.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> Increase the range to 60 feet.</p>\n<p><strong>+4 PP:</strong> You may exchange the positions of three eligible creatures, assigning each to the space vacated by another.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true,
+      "block9b": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!VSB87orZ4fP7OFLS"
+}

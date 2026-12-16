@@ -1,0 +1,98 @@
+{
+  "_id": "Uyf8c7S8MsJGPvEx",
+  "name": "Still the Boundary",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, divinity, ethereal",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 16,
+    "castAP": "1 minute",
+    "range": "30 feet",
+    "area": "",
+    "targets": "1 identified Unstable Shadescape Boundary",
+    "duration": "10 minutes (S)",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "counteractRoll",
+        "target": "targets",
+        "label": "the magical effect responsible for the instability (the GM names it and its PP)",
+        "outcomes": {
+          "critical": "The chosen aspect holds as it was at casting.",
+          "success": "The chosen aspect holds as it was at casting.",
+          "failure": "The boundary does not change.",
+          "fumble": "The boundary does not change."
+        }
+      },
+      {
+        "kind": "note",
+        "text": "If the instability has no counteractable source, roll Occultism against the boundary hazard's DC (or its Level DC) instead."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "Attempt to steady a second aspect of the same boundary, using the same result.",
+        "mods": {}
+      },
+      {
+        "ppCost": 4,
+        "text": "Increase the duration to 1 hour (S).",
+        "mods": {
+          "durationText": "1 hour (S)"
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": true,
+    "sustainType": "duration",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": true,
+      "focus": false
+    },
+    "traits": "Translocation, Warding",
+    "description": "<p><strong>TRANSLOCATION UTILITY WARDING</strong></p>\n<p><strong>Tradition</strong> arcane, divinity, ethereal</p>\n<p><strong>Cast</strong> 1 minute (material, somatic, verbal)</p>\n<p><strong>Range</strong> 30 feet; <strong>Targets</strong> 1 identified Unstable Shadescape Boundary</p>\n<p><strong>Duration</strong> 10 minutes (S)</p>\n<p>You temporarily steady one fluctuating aspect of the boundary, selecting its crossing point, its currently functioning direction of passage or its current destination. Attempt a counteract check against the magical effect responsible for the instability, or, if it has no counter actable source, make an Occultism check against the boundary hazard’s DC (or Level DC if none is specified). On a Success or better the selected aspect remains as it was at casting for the duration; all other properties remain unchanged. This spell cannot open a Latent Boundary, grant physical passage at a Thin Boundary, stop a Breach from collapsing or override an explicit immunity to stabilisation. A failure does not change the boundary.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> Attempt to steady a second aspect of the same boundary, using the same result.</p>\n<p><strong>+4 PP:</strong> Increase the duration to 1 hour (S).</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true,
+      "block9b": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Uyf8c7S8MsJGPvEx"
+}

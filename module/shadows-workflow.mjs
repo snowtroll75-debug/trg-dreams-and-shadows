@@ -13,6 +13,7 @@
  * flag `trg-dreams-and-shadows.disturbance`. While its peril is suppressed,
  * disabled, resolved, broken or destroyed it does nothing.
  */
+import { censerIgnores, censeredPenalty } from "./block9b.mjs";
 import {
   normaliseBoundary, boundaryDC, seamReveals, normaliseDisturbance, interferenceFor, otherThoughtFires,
   risingHostility, immuneUntil, fadingDone, withinRadius, KINDS, BOUNDARY_STATES, DIRECTIONS, DISTURBANCE_TYPES, PERSISTENCE
@@ -82,9 +83,14 @@ export function disturbancesAround(actor) {
 /** Core seam E1: the Quiet Room's -2 to Concentrate and Mental actions within it. */
 export function mentalInterference(ctx) {
   const out = [];
+  // BLOCK 9b (0.13.0): Censer of Quiet Thought — "ignore up to 2 (4) points of penalties to Concentrate
+  // or Mental actions imposed by a Psychic Disturbance", spent across them in turn.
+  let ignores = censerIgnores(ctx.actor?.effects);
   for (const { peril, profile } of disturbancesAround(ctx.actor)) {
-    const value = interferenceFor(profile, ctx);
-    if (value) out.push({ label: `${peril.name} (Mental Interference)`, value, type: "circumstance" });
+    const raw = interferenceFor(profile, ctx);
+    const value = censeredPenalty(raw, ignores);
+    if (raw < 0) ignores = Math.max(0, ignores - (value - raw));
+    if (value) out.push({ label: `${peril.name} (Mental Interference${value !== raw ? `, Censer of Quiet Thought ignores ${value - raw}` : ""})`, value, type: "circumstance" });
   }
   return out;
 }

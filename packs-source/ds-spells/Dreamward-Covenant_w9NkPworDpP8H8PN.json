@@ -1,0 +1,89 @@
+{
+  "_id": "w9NkPworDpP8H8PN",
+  "name": "Dreamward Covenant",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, divinity, ethereal, verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 12,
+    "castAP": 3,
+    "range": "touch",
+    "area": "",
+    "targets": "1 willing creature present through Mental or Projected Entry in your current Dreamscape",
+    "duration": "10 minutes",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Once, if ordinary damage would drop its dream form to 0 Dream HP, the target is asked whether to use its Reaction to stay at 1 Dream HP; the spell then ends for it. Not against an outright lethal Critical Injury."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "Affect an additional eligible target; the protection is expended separately for each.",
+        "mods": {
+          "extraTargets": 1
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "Increase the duration to 1 hour.",
+        "mods": {
+          "durationText": "1 hour"
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Dream, Mental, Warding",
+    "description": "<p><strong>DREAM MENTAL UTILITY WARDING</strong></p>\n<p><strong>Tradition</strong> all</p>\n<p><strong>Cast</strong> 3 AP (somatic, verbal)</p>\n<p><strong>Range</strong> touch; <strong>Targets</strong> 1 willing creature present through Mental or Projected Entry in your current Dreamscape</p>\n<p><strong>Duration</strong> 10 minutes</p>\n<p>You bind the target’s dream form to a vivid affirmation of its waking identity. Once during the spell, if ordinary damage would reduce it to 0 Dream HP, it may use a Reaction to remain at 1 Dream HP instead. The spell then ends. This protection does not prevent Dream Defeat arising from an outright lethal Critical Injury, prevent a condition or other injury inflicted by the attack, protect physical HP or allow a target to survive the collapse of a Dreamscape. It ends if the target leaves the Dreamscape.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> Affect an additional eligible target; the protection is expended separately for each.</p>\n<p><strong>+4 PP:</strong> Increase the duration to 1 hour.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true,
+      "block9b": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!w9NkPworDpP8H8PN"
+}

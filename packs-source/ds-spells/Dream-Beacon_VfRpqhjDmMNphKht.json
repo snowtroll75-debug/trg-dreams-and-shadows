@@ -1,0 +1,89 @@
+{
+  "_id": "VfRpqhjDmMNphKht",
+  "name": "Dream Beacon",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, divinity, ethereal, verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 4,
+    "castAP": "1 minute",
+    "range": "touch",
+    "area": "",
+    "targets": "one small unattended object belonging to a willing dreamer, or an unattended object present in a Dreamscape",
+    "duration": "24 hours",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "A Dream Beacon (Chapter 7): +2 circumstance on appropriate navigation or search checks for that Dreamscape (tick it on the check)."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "Increase the duration to 7 days.",
+        "mods": {
+          "durationText": "7 days"
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "Increase the duration to 30 days instead.",
+        "mods": {
+          "durationText": "30 days"
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": true,
+      "focus": false
+    },
+    "traits": "Dream, Insight",
+    "description": "<p><strong>DREAM INSIGHT UTILITY</strong></p>\n<p><strong>Tradition</strong> all</p>\n<p><strong>Cast</strong> 1 minute (material, somatic, verbal)</p>\n<p><strong>Range</strong> touch; <strong>Targets</strong> one small unattended object belonging to a willing dreamer, or an unattended object present in a Dreamscape.</p>\n<p><strong>Duration</strong> 24 hours</p>\n<p>You attune the object to one known Dreamscape associated with the object or its owner. It becomes a Dream Beacon under Chapter 7, providing the normal +2 circumstance bonus on appropriate navigation or search checks. The object does not create a Dream Connection, grant passage, or reveal the location of the owner's waking body. Only one Dreamscape may be associated with a given object at a time.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> Increase the duration to 7 days.</p>\n<p><strong>+4 PP:</strong> Increase the duration to 30 days instead.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true,
+      "block9b": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!VfRpqhjDmMNphKht"
+}

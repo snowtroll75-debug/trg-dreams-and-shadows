@@ -1,0 +1,92 @@
+{
+  "_id": "haf8UZVMv0AgVAKC",
+  "name": "Censer of Quiet Thought",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "divinity, verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 6,
+    "castAP": 3,
+    "range": "touch",
+    "area": "10-foot emanation from a fixed point",
+    "targets": "",
+    "duration": "10 minutes (S)",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "The creatures you target (your choice, within the area) ignore up to 2 points (4 with the +4 PP warp) of a Psychic Disturbance's penalties to Concentrate or Mental actions: the card takes them off the Mental Interference row."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "Increase the radius by 5 feet (maximum 25 feet).",
+        "mods": {
+          "areaGrowth": 5,
+          "areaMax": 25
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "Ignore up to 4 points of the applicable penalties instead.",
+        "mods": {
+          "unlocks": [
+            "dsCenserFour"
+          ]
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": true,
+    "sustainType": "duration",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": true,
+      "focus": false
+    },
+    "traits": "Mental, Warding",
+    "description": "<p><strong>MENTAL UTILITY WARDING</strong></p>\n<p><strong>Tradition</strong> divinity, verdant</p>\n<p><strong>Cast</strong> 3 AP (material, somatic, verbal)</p>\n<p><strong>Range</strong> touch; <strong>Area</strong> 10-foot emanation from a fixed point</p>\n<p><strong>Duration</strong> 10 minutes (S)</p>\n<p>A faint haze settles over the area, dampening psychic interference rather than sound. Creatures of your choice within the area ignore up to 2 points of penalties to Concentrate or Mental actions imposed by a Psychic Disturbance. If the disturbance expressly prohibits an action, the spell does not permit it. It does not counteract the disturbance, alter its triggers or protect against ordinary spellcasting disruption.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> Increase the radius by 5 feet (maximum 25 feet).</p>\n<p><strong>+4 PP:</strong> Ignore up to 4 points of the applicable penalties instead.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true,
+      "block9b": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!haf8UZVMv0AgVAKC"
+}

@@ -1,0 +1,91 @@
+{
+  "_id": "BaQplNYggELbRD25",
+  "name": "Dream Armour",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, divinity, ethereal, verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 4,
+    "castAP": 2,
+    "range": "touch",
+    "area": "",
+    "targets": "1 willing creature present through Mental or Projected Entry in your current Dreamscape",
+    "duration": "1 minute",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Each eligible target gains 8 temporary Dream HP (12 with the first warp), applied to its dream form; they go when the spell ends or it leaves the Dreamscape."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "Increase the temporary Dream HP by 4.",
+        "mods": {
+          "unlocks": [
+            "dsArmourFour"
+          ]
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "Affect an additional eligible target.",
+        "mods": {
+          "extraTargets": 1
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Dream, Mental, Warding",
+    "description": "<p><strong>DREAM MENTAL UTILITY WARDING</strong></p>\n<p><strong>Tradition</strong> all</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> touch; <strong>Targets</strong> 1 willing creature present through Mental or Projected Entry in your current Dreamscape</p>\n<p><strong>Duration</strong> 1 minute</p>\n<p>Layers of familiar imagery surround the target’s dream form. It gains 8 temporary Dream HP for the duration, subject to the normal rules for temporary HP. These points protect only its Dream HP, cannot be transferred to physical HP and disappear when the spell ends, or the target leaves the Dreamscape. The spell does not prevent Dream Defeat caused by an outright lethal Critical Injury.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> Increase the temporary Dream HP by 4.</p>\n<p><strong>+2 PP:</strong> Affect an additional eligible target.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true,
+      "block9b": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!BaQplNYggELbRD25"
+}

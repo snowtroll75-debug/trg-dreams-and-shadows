@@ -1,0 +1,114 @@
+{
+  "_id": "9k1FQbrtwikLzgeJ",
+  "name": "Sanctuary of Sleep",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "divinity, ethereal, verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 8,
+    "castAP": "1 minute",
+    "range": "",
+    "area": "15-foot emanation centred on a fixed point you touch",
+    "targets": "",
+    "duration": "8 hours",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "conditional",
+        "label": "Sanctuary of Sleep",
+        "target": "targets",
+        "grants": [
+          {
+            "kind": "modifier",
+            "value": 2,
+            "type": "status",
+            "bonusType": "status",
+            "label": "Sanctuary of Sleep",
+            "scope": "Will saves against supernatural dream intrusion while sleeping in the ward",
+            "when": {
+              "checkTypes": [
+                "save"
+              ],
+              "subjects": [
+                "will"
+              ]
+            },
+            "auto": false
+          }
+        ]
+      },
+      {
+        "kind": "note",
+        "text": "Q6: the card posts a Counteract button for when an effect would establish an unwilling Dream Connection to a sleeper here (once per casting for each sleeper)."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "Increase the radius by 10 feet (maximum 45 feet).",
+        "mods": {
+          "areaGrowth": 10,
+          "areaMax": 45
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "Increase the status bonus to +4.",
+        "mods": {
+          "bonusValue": 2
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": true,
+      "focus": false
+    },
+    "traits": "Dream, Mental, Warding",
+    "description": "<p><strong>DREAM MENTAL UTILITY WARDING</strong></p>\n<p><strong>Tradition</strong> divinity, verdant, ethereal</p>\n<p><strong>Cast</strong> 1 minute (material, somatic, verbal)</p>\n<p><strong>Area</strong> 15-foot emanation centred on a fixed point you touch</p>\n<p><strong>Duration</strong> 8 hours</p>\n<p>Willing creatures sleeping within the ward gain a +2-status bonus to Will saves against supernatural dream intrusion. When an effect would establish an unwilling Dream Connection to one of those sleepers, you make a counteract check using this spell's PP and casting statistics. On success the connection fails to form. This occurs once per casting for each sleeper and does not close existing connections or prevent ordinary dreams. The ward does not block willing entry or physical attacks against sleepers.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> Increase the radius by 10 feet (maximum 45 feet).</p>\n<p><strong>+4 PP:</strong> Increase the status bonus to +4.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true,
+      "block9b": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!9k1FQbrtwikLzgeJ"
+}

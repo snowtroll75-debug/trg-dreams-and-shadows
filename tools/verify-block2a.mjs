@@ -138,7 +138,7 @@ const wf = strip(read("module/dreamscape-workflow.mjs"));
   ok("F13 the body's own blows only, by the core's token", /if \(!state \|\| state\.entry === "physical" \|\| !\(amount > 0\) \|\| routed\) return;/.test(wf) && /if \(tokenUuid && tokenUuid === state\.tokenUuid\) return;/.test(wf));
   ok("F13b one sleep, one lost rest", /if \(Array\.from\(actor\.effects \?\? \[\]\)\.some\(\(e\) => e\.flags\?\.\[SYSTEM_ID\]\?\.restDenied\)\) return;/.test(wf));
   ok("F14 dream-only conditions are marked while dreaming and removed on leaving", /setFlag\(MODULE_ID, DREAM_MADE_FLAG, true\)/.test(wf) && /getFlag\?\.\(MODULE_ID, DREAM_MADE_FLAG\)/.test(wf));
-  ok("F15 Resist Shaping is asked before the roll", wf.indexOf('title: "Resist Shaping"') > 0 && wf.indexOf('title: "Resist Shaping"') < wf.indexOf("label: `Shape the Dream — "));
+  ok("F15 Resist Shaping is asked before the roll", wf.indexOf('title: "Resist Shaping"') > 0 && wf.indexOf('title: "Resist Shaping"') < wf.indexOf("const rollIt = () => helpers().rollCheck(")); // re-anchored at 0.13.0 (Block 9b's options)
   ok("F16 Authority's +2 and Aelun's +1 on Shape the Dream", /label: "Dream Authority", value: 2, type: "circumstance"/.test(wf) && /label: "Aelun", value: 1, type: "racial"/.test(wf));
   ok("F17 Wakeful Mind's +2 on Wake Yourself and Backlash", (wf.match(/label: "Wakeful Mind", value: 2, type: "circumstance"/g) ?? []).length === 2);
   ok("F18 Wakeful Mind shortens the Fumble's lockout", /wakeful \? untilNextTurnEnd\(\) : \{ at: worldTime\(\) \+ 60 \}/.test(wf));
@@ -147,7 +147,7 @@ const wf = strip(read("module/dreamscape-workflow.mjs"));
   ok("F21 Q4: the change itself is the GM's", /The GM makes the change on the map\./.test(wf));
   ok("F22 tokens are made and removed on the GM's client", /export async function asGM\(op, data\) \{\s*if \(game\.user\.isGM\) return GM_OPS\[op\]\(data\);/.test(wf));
   // RE-SCOPED AT 0.8.0: Test the Dream's AP is "" for Block 7a's free test (Lucid Instinct, Lucid Guide), "1" otherwise.
-  ok("F22b a cancelled dialog refunds its AP", /await refundActionCost\(actor, apCost\);/.test(wf) && (wf.match(/, actor, "[12]"\);/g) ?? []).length === 1 && /actor, extra \? "" : "1"\);/.test(wf));
+  ok("F22b a cancelled dialog refunds its AP", /await refundActionCost\(actor, apCost\);/.test(wf) && (wf.match(/, actor, "[12]"\);/g) ?? []).length === 0 && /, actor, opts\.apCost \?\? "2"\);/.test(wf) && /actor, extra \? "" : "1"\);/.test(wf));
   ok("F23 a requirement refuses before AP is spent", /export function onActionAttempt\(attempt\)/.test(wf) && /Hooks\.on\("trgPrimeActionAttempt", \(attempt\) => onActionAttempt\(attempt\)\);/.test(read("scripts/dreams-and-shadows.mjs")));
   ok("F24 Dream Awareness: Lucid on entry, +1 on Discern and Follow", /Boolean\(own\(actor, "Dream Awareness"\)\)/.test(wf) && (wf.match(/label: "Dream Awareness", value: 1, type: "racial"/g) ?? []).length === 2);
   ok("F25 Lucid Awakening (Q8): any failed save in a Dreamscape", /if \(dreamscape\) return true;/.test(read("module/block1-automations.mjs")));

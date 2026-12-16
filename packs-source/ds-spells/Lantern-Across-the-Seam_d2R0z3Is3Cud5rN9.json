@@ -1,0 +1,87 @@
+{
+  "_id": "d2R0z3Is3Cud5rN9",
+  "name": "Lantern Across the Seam",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, divinity, ethereal",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 8,
+    "castAP": 2,
+    "range": "30 feet",
+    "area": "",
+    "targets": "1 identified Thin or Open Shadescape Boundary",
+    "duration": "1 minute (S)",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "You see the counterpart location as though standing there; use your own Perception. No passage, no line of effect."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "You may also hear sounds at the counterpart.",
+        "mods": {}
+      },
+      {
+        "ppCost": 4,
+        "text": "Increase the duration to 10 minutes (S).",
+        "mods": {
+          "durationText": "10 minutes (S)"
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": true,
+    "sustainType": "duration",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Insight, Scrying",
+    "description": "<p><strong>INSIGHT SCRYING UTILITY</strong></p>\n<p><strong>Tradition</strong> arcane, divinity, ethereal</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 30 feet; <strong>Targets</strong> 1 identified Thin or Open Shadescape Boundary</p>\n<p><strong>Duration</strong> 1 minute (S)</p>\n<p>A pale window reveals the immediately corresponding location on the other side of the selected boundary, to 30 feet from its counterpart. You perceive it visually as though standing at the counterpart; normal light, concealment and cover there apply. Use your own Perception modifier. This spell establishes no physical passage, does not grant line of effect across the boundary and cannot override a specific effect that prevents cross-planar observation.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> You may also hear sounds at the counterpart.</p>\n<p><strong>+4 PP:</strong> Increase the duration to 10 minutes (S).</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true,
+      "block9b": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!d2R0z3Is3Cud5rN9"
+}

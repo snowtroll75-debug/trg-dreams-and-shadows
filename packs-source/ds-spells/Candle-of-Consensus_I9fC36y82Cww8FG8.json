@@ -1,0 +1,106 @@
+{
+  "_id": "I9fC36y82Cww8FG8",
+  "name": "Candle of Consensus",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, divinity, ethereal, verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 4,
+    "castAP": 2,
+    "range": "30 feet",
+    "area": "",
+    "targets": "up to 3 willing creatures in your current Dreamscape",
+    "duration": "10 minutes",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "conditional",
+        "label": "Candle of Consensus",
+        "target": "targets",
+        "grants": [
+          {
+            "kind": "modifier",
+            "value": 2,
+            "type": "status",
+            "bonusType": "status",
+            "label": "Candle of Consensus",
+            "scope": "Aid to assist another affected Lucid creature with Shape the Dream",
+            "when": {
+              "actions": [
+                "aidAnother"
+              ]
+            },
+            "auto": false
+          }
+        ]
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "Affect up to 3 additional willing creatures.",
+        "mods": {
+          "extraTargets": 3
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "Increase the duration to 1 hour.",
+        "mods": {
+          "durationText": "1 hour"
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Dream, Mental",
+    "description": "<p><strong>DREAM MENTAL UTILITY</strong></p>\n<p><strong>Tradition</strong> all</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 30 feet; <strong>Targets</strong> up to 3 willing creatures in your current Dreamscape</p>\n<p><strong>Duration</strong> 10 minutes</p>\n<p>Each target sees a small flame hovering above its own hand. Whenever two or more affected Lucid creatures can perceive one another, one may use Aid to assist another with Shape the Dream without sharing the same language, provided both understand the intended alteration. The assisting creature gains a +2-status bonus to that Aid check. Only one affected creature may Aid each attempt; the spell grants neither Lucidity nor Dream Authority.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> Affect up to 3 additional willing creatures.</p>\n<p><strong>+4 PP:</strong> Increase the duration to 1 hour.</p>\n<p><em>Tick the +2 on the Aid check. Only one affected creature may Aid each attempt.</em></p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true,
+      "block9b": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!I9fC36y82Cww8FG8"
+}

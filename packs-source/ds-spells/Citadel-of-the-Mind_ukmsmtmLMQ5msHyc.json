@@ -1,0 +1,89 @@
+{
+  "_id": "ukmsmtmLMQ5msHyc",
+  "name": "Citadel of the Mind",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "divinity, ethereal",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 12,
+    "castAP": "1 minute",
+    "range": "self",
+    "area": "",
+    "targets": "",
+    "duration": "1 hour",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Q10: your Resist Shaping DC is 4 higher; once during the spell, if the shaper still succeeds against you, it must reroll and use the new result. It ends if you leave the Dreamscape."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "Increase the duration to 8 hours.",
+        "mods": {
+          "durationText": "8 hours"
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "Affect one additional willing creature within 30-feet that already possesses Dream Authority in the same Dreamscape.",
+        "mods": {
+          "extraTargets": 1
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": true,
+      "focus": false
+    },
+    "traits": "Dream, Mental, Warding",
+    "description": "<p><strong>DREAM MENTAL UTILITY WARDING</strong></p>\n<p><strong>Tradition</strong> divinity, ethereal</p>\n<p><strong>Cast</strong> 1 minute (material, somatic, verbal)</p>\n<p><strong>Range</strong> self</p>\n<p><strong>Duration</strong> 1 hour</p>\n<p>While Lucid within a Dreamscape where you already possess Dream Authority, your ability to Resist Shaping is strengthened. You gain a +4-status bonus to checks made as part of Resist Shaping. Once during the spell, if your Resist Shaping check fails, you may immediately reroll it and must use the new result. This spell does not grant Authority, alter Stability, or prohibit other creatures from attempting to Shape the Dream. It ends if you leave the Dreamscape.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> Increase the duration to 8 hours.</p>\n<p><strong>+4 PP:</strong> Affect one additional willing creature within 30-feet that already possesses Dream Authority in the same Dreamscape.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true,
+      "block9b": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!ukmsmtmLMQ5msHyc"
+}

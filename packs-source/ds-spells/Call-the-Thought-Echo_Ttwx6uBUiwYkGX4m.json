@@ -1,0 +1,91 @@
+{
+  "_id": "Ttwx6uBUiwYkGX4m",
+  "name": "Call the Thought Echo",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "divinity, ethereal",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 6,
+    "castAP": 2,
+    "range": "30 feet",
+    "area": "",
+    "targets": "1 identified Thought Echo",
+    "duration": "1 minute (S)",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "The card asks the echo's Level DC (the GM's) and rolls your Occultism against it; on a Success or better the echo responds as if its known trigger occurred."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "Gain a +2-status bonus to the Occultism check.",
+        "mods": {
+          "unlocks": [
+            "dsEchoBonus"
+          ]
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "Increase the range to 120 feet.",
+        "mods": {
+          "rangeOverride": "120 feet"
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": true,
+    "sustainType": "duration",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Mental",
+    "description": "<p><strong>MENTAL UTILITY</strong></p>\n<p><strong>Tradition</strong> divinity, ethereal</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 30 feet; <strong>Targets</strong> 1 identified Thought Echo</p>\n<p><strong>Duration</strong> 1 minute (S)</p>\n<p>You imitate the emotional or mental stimulus associated with one known trigger of a Thought Echo, allowing you to examine its response without reproducing the original event physically. You must have identified the trigger beforehand. If the Thought Echo has a Level, make an Occultism check against its Level DC; on a Success or better it responds exactly as if that known trigger occurred. The spell cannot compel an echo to answer questions, alter its contents, bypass any specific requirements for triggering it or create an echo where none exists. Any effects of a successfully triggered echo resolve normally.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> Gain a +2-status bonus to the Occultism check.</p>\n<p><strong>+4 PP:</strong> Increase the range to 120 feet.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true,
+      "block9b": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Ttwx6uBUiwYkGX4m"
+}

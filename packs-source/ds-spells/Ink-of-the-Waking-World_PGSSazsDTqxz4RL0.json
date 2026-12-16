@@ -1,0 +1,105 @@
+{
+  "_id": "PGSSazsDTqxz4RL0",
+  "name": "Ink of the Waking World",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, divinity, ethereal, verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 2,
+    "castAP": "1 minute",
+    "range": "touch",
+    "area": "",
+    "targets": "a willing creature and one blank page or journal",
+    "duration": "8 hours",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "conditional",
+        "label": "Ink of the Waking World",
+        "target": "targets",
+        "grants": [
+          {
+            "kind": "modifier",
+            "value": 2,
+            "type": "item",
+            "bonusType": "item",
+            "label": "Ink of the Waking World",
+            "scope": "one Interpret Dream check concerning the recorded dream",
+            "when": {
+              "actions": [
+                "dsInterpretDream"
+              ]
+            },
+            "auto": false,
+            "oneShot": true
+          }
+        ]
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "Affect an additional willing creature and page.",
+        "mods": {
+          "extraTargets": 1
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "The record may preserve up to three distinct scenes; each can support one separate Interpret Dream check.",
+        "mods": {}
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": true,
+      "focus": false
+    },
+    "traits": "Dream, Insight",
+    "description": "<p><strong>DREAM INSIGHT UTILITY</strong></p>\n<p><strong>Tradition</strong> all</p>\n<p><strong>Cast</strong> 1 minute (material, somatic, verbal)</p>\n<p><strong>Range</strong> touch; Targets a willing creature and one blank page or journal</p>\n<p><strong>Duration</strong> 8 hours</p>\n<p>The marked page records a brief symbolic account of the target's next dream when it awakens naturally. The target determines which remembered images, feelings or words are recorded; no hidden memories are disclosed. The record grants a +2-item bonus to one Interpret Dream check concerning the recorded dream and then becomes ordinary writing. The spell does not itself create a dream or determine whether it was prophetic.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> Affect an additional willing creature and page.</p>\n<p><strong>+2 PP:</strong> The record may preserve up to three distinct scenes; each can support one separate Interpret Dream check.</p>\n<p><em>With the second warp the record holds up to three scenes, each supporting one Interpret Dream check: tick the bonus once per scene.</em></p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true,
+      "block9b": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!PGSSazsDTqxz4RL0"
+}

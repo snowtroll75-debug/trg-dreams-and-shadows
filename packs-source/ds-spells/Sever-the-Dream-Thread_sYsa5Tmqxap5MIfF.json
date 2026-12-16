@@ -1,0 +1,94 @@
+{
+  "_id": "sYsa5Tmqxap5MIfF",
+  "name": "Sever the Dream Thread",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "divinity, ethereal",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 10,
+    "castAP": 2,
+    "range": "60 feet",
+    "area": "",
+    "targets": "1 willing creature or one Dream Connection you can perceive",
+    "duration": "",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "counteractRoll",
+        "target": "targets",
+        "label": "the effect maintaining or creating the Dream Connection (the GM names it and its PP)",
+        "outcomes": {
+          "critical": "The Connection closes; no further travel along it. The effect fails.",
+          "success": "The Connection closes; no further travel along it. The effect fails.",
+          "failure": "It proceeds normally.",
+          "fumble": "It proceeds normally."
+        }
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "Increase the range to 120 feet.",
+        "mods": {
+          "rangeOverride": "120 feet"
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "Attempt a separate counteract check against a second magical Dream Connection within range.",
+        "mods": {}
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Dream, Mental, Warding",
+    "description": "<p><strong>DREAM MENTAL UTILITY WARDING</strong></p>\n<p><strong>Tradition</strong> divinity, ethereal</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 60 feet; Targets 1 willing creature or one Dream Connection you can perceive</p>\n<p>Choose one ongoing magical effect that maintains a Dream Connection to the target or creates the selected Connection. Attempt a counteract check against that effect. On success the Connection closes and no further travel along it is possible. Existing travellers are not automatically expelled unless that effect is their only means of remaining in the Dreamscape. This does not destroy a Dreamscape Anchor, close a natural Dream Route or end a Trapped state by itself.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> Increase the range to 120 feet.</p>\n<p><strong>+4 PP:</strong> Attempt a separate counteract check against a second magical Dream Connection within range.</p>\n<p><em>With +4 PP, roll a second counteract against another magical Dream Connection in range (cast's card: roll again).</em></p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true,
+      "block9b": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!sYsa5Tmqxap5MIfF"
+}

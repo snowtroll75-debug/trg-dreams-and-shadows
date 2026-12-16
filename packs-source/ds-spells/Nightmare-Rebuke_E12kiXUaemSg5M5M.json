@@ -1,0 +1,84 @@
+{
+  "_id": "E12kiXUaemSg5M5M",
+  "name": "Nightmare Rebuke",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "divinity, ethereal",
+    "category": "save",
+    "level": 0,
+    "ppCost": 6,
+    "castAP": 2,
+    "range": "60 feet",
+    "area": "",
+    "targets": "1 creature within your current Dreamscape",
+    "duration": "",
+    "defence": "Basic Will",
+    "baseDamage": "1d8",
+    "damage": {
+      "formula": "3d8",
+      "type": "mental",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "Increase the base total damage by 1d8; the additional Nightmare damage is unchanged.",
+        "mods": {
+          "damageDice": "1d8"
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "Affect an additional creature within range.",
+        "mods": {
+          "extraTargets": 1
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Dream, Invocation, Mental",
+    "description": "<p><strong>DREAM INVOCATION MENTAL SAVE</strong></p>\n<p><strong>Tradition</strong> divinity, ethereal</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 60 feet; <strong>Targets</strong> 1 creature within your current Dreamscape</p>\n<p><strong>Base Damage</strong> 1d8</p>\n<p><strong>Saving Throw</strong> Basic Will</p>\n<p>You turn the oppressive imagery of a nightmare back upon its source. The target takes 3d8 mental damage (basic Will). If the Dreamscape possesses the Nightmare property and the target possesses Dream Authority, increase the damage by 1d8. This spell does not remove Nightmare, revoke Authority or transfer Dream HP damage to the waking body.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> Increase the base total damage by 1d8; the additional Nightmare damage is unchanged.</p>\n<p><strong>+4 PP:</strong> Affect an additional creature within range.</p>\n<p><em>In a Nightmare Dreamscape, against a target with Dream Authority, the card rolls the extra 1d8 mental at the basic save's rate.</em></p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true,
+      "block9b": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!E12kiXUaemSg5M5M"
+}

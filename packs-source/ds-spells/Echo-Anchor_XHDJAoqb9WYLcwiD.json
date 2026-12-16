@@ -1,0 +1,89 @@
+{
+  "_id": "XHDJAoqb9WYLcwiD",
+  "name": "Echo Anchor",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "divinity, ethereal",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 8,
+    "castAP": "1 minute",
+    "range": "touch",
+    "area": "",
+    "targets": "1 identified Passive Psychic Disturbance at a fixed location",
+    "duration": "1 hour",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "The disturbance's natural fading is suspended for the duration (the GM's: hold its Fading in the panel)."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "Increase the duration to 8 hours.",
+        "mods": {
+          "durationText": "8 hours"
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "Increase the duration to 24 hours instead.",
+        "mods": {
+          "durationText": "24 hours"
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": true,
+      "focus": false
+    },
+    "traits": "Insight, Warding",
+    "description": "<p><strong>INSIGHT UTILITY WARDING</strong></p>\n<p><strong>Tradition</strong> divinity, ethereal</p>\n<p><strong>Cast</strong> 1 minute (material, somatic, verbal)</p>\n<p><strong>Range</strong> touch; <strong>Targets</strong> 1 identified Passive Psychic Disturbance at a fixed location.</p>\n<p><strong>Duration</strong> 1 hour</p>\n<p>You temporarily preserve a Fading Psychic Imprint or Thought Echo in its present state. Its natural fading is suspended for the duration, allowing investigators to examine the existing impressions. This does not make a dormant imprint perceptible, restore lost information, change what the echo contains or prevent deliberate resolution of its source. If the disturbance would otherwise have ended through natural fading, it ends when this spell expires.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> Increase the duration to 8 hours.</p>\n<p><strong>+4 PP:</strong> Increase the duration to 24 hours instead.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true,
+      "block9b": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!XHDJAoqb9WYLcwiD"
+}

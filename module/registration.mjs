@@ -5,7 +5,7 @@
  */
 import { ACTIONS, GRANTED_ACTIONS } from "./block1-actions.mjs";
 import { B1_CHECK_REACTIONS, B1_REACTION_STEPS } from "./block1-automations.mjs";
-import { DREAM_ACTIONS, DREAM_ROUTE, RESIST_STEP, dreamItemRefusal } from "./dreamscape-workflow.mjs";
+import { DREAM_ACTIONS, DREAM_ROUTE, RESIST_STEP, dreamItemRefusal, registerGMOp } from "./dreamscape-workflow.mjs";
 import { RISING_HOSTILITY, mentalInterference } from "./shadows-workflow.mjs";
 import { B3_AUTOMATIONS, B3_REACTION_STEPS, B3_SKILL_SUBSTITUTIONS, CLASS_REGISTRATIONS_B3, artifactExpertPath } from "./block3-workflow.mjs";
 import { B4_AUTOMATIONS, CLASS_REGISTRATIONS_B4, SILENT_CASTER_OPTION, dilettantePicks } from "./block4-workflow.mjs";
@@ -28,6 +28,7 @@ import {
   LAY_FALSE_TRAIL, strikeRiderB7c, practisedAmateur, spellGateB7c, curiosityAccess, registerFlickTrapOp
 } from "./block7c-workflow.mjs";
 import { B9A_CHECK_REACTIONS, B9A_REACTION_STEPS } from "./block9a-workflow.mjs";
+import { B9B_REACTION_STEPS, b9bSwap } from "./block9b-workflow.mjs";
 import { registerExistingFeats } from "./existing-feats.mjs";
 import { B8_AUTOMATIONS, SKILL_SUBSTITUTIONS_B8, strikeRiderB8 } from "./block8-workflow.mjs";
 
@@ -175,4 +176,9 @@ export function registerContent(api, moduleId) {
   // and Shadow Reprisal's reaction step are here, the rest answers the spell hooks (scripts/dreams-and-shadows.mjs).
   for (const [key, spec] of Object.entries(B9A_CHECK_REACTIONS)) api.registerCheckReaction(key, { ...spec }, moduleId);
   for (const [name, run] of Object.entries(B9A_REACTION_STEPS)) api.registerReactionStep(name, run, moduleId);
+  // BLOCK 9b (0.13.0): the Grimoire's Dream, Shadescape and Disturbance spells. The dream actions read their effects
+  // (dreamscape-workflow.mjs); the yes-step answers their offers (Citadel, Thread of Return, Dreamward Covenant);
+  // Oneiric Exchange moves the dream forms on the GM's client.
+  for (const [name, run] of Object.entries(B9B_REACTION_STEPS)) api.registerReactionStep(name, run, moduleId);
+  registerGMOp("b9bSwap", b9bSwap);
 }

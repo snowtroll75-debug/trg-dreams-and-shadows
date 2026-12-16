@@ -1,0 +1,89 @@
+{
+  "_id": "KcAxjuinXOFOaarZ",
+  "name": "Familiar Anchor",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "divinity, ethereal, verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 4,
+    "castAP": 2,
+    "range": "self",
+    "area": "",
+    "targets": "",
+    "duration": "1 minute",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "The card rolls Occultism (or Dream Lore) against the Dreamscape DC and whispers the result to the GM: Critical, whether it is an Anchor and a clue; Success, whether it is; Partial, whether it seems significant."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "Gain a +2-status bonus to the check.",
+        "mods": {
+          "unlocks": [
+            "dsAnchorBonus"
+          ]
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "You may examine one additional candidate during the duration, using 2 AP (Concentrate) and making a separate check.",
+        "mods": {}
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Dream, Insight",
+    "description": "<p><strong>DREAM INSIGHT UTILITY</strong></p>\n<p><strong>Tradition</strong> divinity, ethereal, verdant</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Duration</strong> 1 minute</p>\n<p>While Lucid, you compare an object, creature, or location you can perceive in the Dreamscape with the patterns sustaining that dream. Choose one candidate and make an Occultism or Dream Lore check against the Dreamscape DC. Critical: you learn whether the candidate is an Anchor and one clue to the way it sustains the Dreamscape. Success: you learn whether it is an Anchor. Partial: you learn whether its presence appears significant, without confirmation. Failure or worse: no reliable information. This spell does not locate an unseen Anchor or reveal how to destroy one.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> Gain a +2-status bonus to the check.</p>\n<p><strong>+2 PP:</strong> You may examine one additional candidate during the duration, using 2 AP (Concentrate) and making a separate check.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true,
+      "block9b": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!KcAxjuinXOFOaarZ"
+}

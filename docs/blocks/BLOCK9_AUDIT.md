@@ -178,3 +178,7 @@ No core seam is expected: the core's spell vocabulary covers these spells. Three
   - Shadow Reprisal offered as a reaction;
   - rerolls offered on the check's card;
   - Grove Between Worlds' GM button.
+
+### Block 9b ruling (16 December 2026)
+
+- **Q10 — Citadel of the Mind.** Resist Shaping has no check of its own (the resister sets a DC of 10 + Mental Focus). Graham: **"DC +4, force reroll"**. The resister's Resist Shaping DC is 4 higher; once during the spell, if the shaper still succeeds against it, the shaper rerolls and must use the new result.

@@ -1,0 +1,111 @@
+{
+  "_id": "phiGAJvioyN9N33u",
+  "name": "Seamlight",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, divinity, ethereal, verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 4,
+    "castAP": 2,
+    "range": "60 feet",
+    "area": "15-foot burst",
+    "targets": "",
+    "duration": "1 minute (S)",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "conditional",
+        "label": "Seamlight",
+        "target": "self",
+        "grants": [
+          {
+            "kind": "modifier",
+            "value": 2,
+            "type": "status",
+            "bonusType": "status",
+            "label": "Seamlight",
+            "scope": "Find the Seam checks within the area",
+            "when": {
+              "actions": [
+                "dsFindTheSeam"
+              ]
+            },
+            "auto": true
+          }
+        ]
+      },
+      {
+        "kind": "note",
+        "text": "The GM says whether a supernatural boundary is present in the area."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "Increase the radius by 10 feet (maximum 45 feet).",
+        "mods": {
+          "areaGrowth": 10,
+          "areaMax": 45
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "Increase the duration to 10 minutes (S).",
+        "mods": {
+          "durationText": "10 minutes (S)"
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": true,
+    "sustainType": "duration",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Insight",
+    "description": "<p><strong>INSIGHT UTILITY</strong></p>\n<p><strong>Tradition</strong> all</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 60 feet; Area 15-foot burst</p>\n<p><strong>Duration</strong> 1 minute (S)</p>\n<p>Pale lines gather around an existing supernatural boundary within the area. You learn whether a boundary is present, but not its destination or method of passage. You gain a +2-status bonus to Find the Seam checks within the area. Latent boundaries still require a check to locate their precise intersection; concealed boundaries may require a successful counteract check before they are revealed. The spell cannot open, close or cross a boundary.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> Increase the radius by 10 feet (maximum 45 feet).</p>\n<p><strong>+2 PP:</strong> Increase the duration to 10 minutes (S).</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true,
+      "block9b": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!phiGAJvioyN9N33u"
+}

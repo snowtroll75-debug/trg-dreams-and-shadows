@@ -39,6 +39,7 @@ import {
 import {
   onSpellSettledB9a, onSpellSustainedB9a, onTurnEndedB9a, onStrikeResolvedB9a, onEffectDeletedB9a, bindCardButtonsB9a
 } from "../module/block9a-workflow.mjs";
+import { onSpellSettledB9b, onSpellSustainedB9b, onEffectDeletedB9b, bindCardButtonsB9b } from "../module/block9b-workflow.mjs";
 
 const MODULE_ID = "trg-dreams-and-shadows";
 export const REQUIRED_SYSTEM = "3.721.59";
@@ -176,6 +177,12 @@ Hooks.on("trgPrimeTurnEnded", (ctx) => { onTurnEndedB9a(ctx).catch(b9a("Shadow P
 Hooks.on("trgPrimeStrikeResolved", (ctx) => { onStrikeResolvedB9a(ctx).catch(b9a("Shadow Reprisal")); });
 Hooks.on("deleteActiveEffect", (effect) => { onEffectDeletedB9a(effect).catch(b9a("a Grimoire effect's end")); });
 Hooks.on("renderChatMessageHTML", (message, html) => bindCardButtonsB9a(message, html));
+// Block 9b (0.13.0): the Grimoire's Dream, Shadescape and Disturbance spells.
+const b9b = (what) => (err) => console.warn(`Dreams & Shadows | Block 9b (${what}) failed:`, err);
+Hooks.on("trgPrimeSpellSettled", (ctx) => { onSpellSettledB9b(ctx).catch(b9b("a dream spell's cast")); });
+Hooks.on("trgPrimeSpellSustained", (ctx) => { onSpellSustainedB9b(ctx).catch(b9b("Eclipse of Authority sustained")); });
+Hooks.on("deleteActiveEffect", (effect) => { onEffectDeletedB9b(effect).catch(b9b("Dream Armour's end")); });
+Hooks.on("renderChatMessageHTML", (message, html) => bindCardButtonsB9b(message, html));
 // A dreamer's entry: Dream Vigil's warning and Lucid Instinct's offer (the GM's client).
 const lastDreamScene = new Map();
 Hooks.on("updateActor", (actor, changes) => {

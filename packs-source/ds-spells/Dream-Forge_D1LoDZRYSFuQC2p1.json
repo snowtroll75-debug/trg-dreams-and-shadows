@@ -1,0 +1,91 @@
+{
+  "_id": "D1LoDZRYSFuQC2p1",
+  "name": "Dream Forge",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, ethereal, verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 8,
+    "castAP": 2,
+    "range": "30 feet",
+    "area": "",
+    "targets": "1 unattended space within your current Dreamscape",
+    "duration": "10 minutes",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "If you are Lucid, the card opens Shape the Dream as part of the cast: Practical (Major with +2 PP), +4 status, and the alteration lasts no longer than the spell."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "You may attempt a Major alteration instead, applying its normal scale modifier.",
+        "mods": {
+          "unlocks": [
+            "dsForgeMajor"
+          ]
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "Increase the maximum duration to 1 hour.",
+        "mods": {
+          "durationText": "1 hour"
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Dream, Mental",
+    "description": "<p><strong>DREAM MENTAL UTILITY</strong></p>\n<p><strong>Tradition</strong> arcane, verdant, ethereal</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 30 feet; <strong>Targets</strong> 1 unattended space within your current Dreamscape</p>\n<p><strong>Duration</strong> 10 minutes</p>\n<p>If you are Lucid, you may attempt Shape the Dream as part of casting to produce a mundane Level 0 tool or simple structure normally permitted by a Practical alteration. Apply the normal Dreamscape DC, Stability, and scale modifiers, but gain a +4-status bonus to the check. The result follows the normal degrees of Shape the Dream, except that a successful alteration cannot outlast this spell. A created object cannot be magical, consumable, charged or removed from the Dreamscape. This spell does not grant Dream Authority or permit forbidden alterations.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> You may attempt a Major alteration instead, applying its normal scale modifier.</p>\n<p><strong>+4 PP:</strong> Increase the maximum duration to 1 hour.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true,
+      "block9b": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!D1LoDZRYSFuQC2p1"
+}

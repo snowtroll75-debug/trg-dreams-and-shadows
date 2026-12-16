@@ -1,0 +1,106 @@
+{
+  "_id": "67UemzGsgDosGFYv",
+  "name": "Dream Cartography",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, divinity, ethereal, verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 2,
+    "castAP": "1 minute",
+    "range": "personal",
+    "area": "",
+    "targets": "",
+    "duration": "10 minutes",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "conditional",
+        "label": "Dream Cartography",
+        "target": "self",
+        "grants": [
+          {
+            "kind": "modifier",
+            "value": 2,
+            "type": "status",
+            "bonusType": "status",
+            "label": "Dream Cartography",
+            "scope": "checks to retrace your recorded route",
+            "when": {
+              "checkTypes": [
+                "skill"
+              ]
+            },
+            "auto": false
+          }
+        ]
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "Increase the duration to 1 hour.",
+        "mods": {
+          "durationText": "1 hour"
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "You may share the record with up to two willing creatures accompanying you, who receive the same benefit while within 30 feet of you.",
+        "mods": {
+          "extraTargets": 2
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Dream, Insight",
+    "description": "<p><strong>DREAM INSIGHT UTILITY</strong></p>\n<p><strong>Tradition</strong> all</p>\n<p><strong>Cast</strong> 1 minute (somatic, verbal)</p>\n<p><strong>Range</strong> personal</p>\n<p><strong>Duration</strong> 10 minutes</p>\n<p>While Lucid inside a Dreamscape, you preserve a symbolic record of the route you personally travel. For the duration you can distinguish locations you previously visited from unfamiliar but superficially identical locations, provided their identity has not been changed by Dream Shaping, Dream Laws or other supernatural effects. If such an effect makes the comparison uncertain, the GM grants a clue rather than a definite answer. You gain a +2-status bonus to checks to retrace your recorded route. The spell reveals no unexplored route or exit and ends when you leave the Dreamscape.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> Increase the duration to 1 hour.</p>\n<p><strong>+2 PP:</strong> You may share the record with up to two willing creatures accompanying you, who receive the same benefit while within 30 feet of you.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true,
+      "block9b": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!67UemzGsgDosGFYv"
+}

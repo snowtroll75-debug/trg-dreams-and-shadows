@@ -1,0 +1,91 @@
+{
+  "_id": "qb5k2R6or8y8bCfe",
+  "name": "Waking Bell",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, divinity, ethereal, verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 8,
+    "castAP": 2,
+    "range": "30 feet",
+    "area": "",
+    "targets": "1 willing creature present in your current Dreamscape via Mental or Projected Entry",
+    "duration": "",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Each target attempts Wake Yourself at once, for no AP; if not Lucid, it first attempts Test the Dream (+2 status on both with +4 PP)."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "Affect an additional eligible target.",
+        "mods": {
+          "extraTargets": 1
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "Grant affected targets a +2-status bonus to their checks made as part of this spell.",
+        "mods": {
+          "unlocks": [
+            "dsBellBonus"
+          ]
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Dream, Mental, Warding",
+    "description": "<p><strong>DREAM MENTAL UTILITY WARDING</strong></p>\n<p><strong>Tradition</strong> all</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 30 feet; Targets 1 willing creature present in your current Dreamscape via Mental or Projected Entry</p>\n<p>You sound a bell that resonates with waking consciousness. If the target is Lucid, it immediately attempts Wake Yourself as part of the spell, without spending AP. If not Lucid, it first attempts Test the Dream, and may then attempt Wake Yourself if it becomes Lucid. A Binding Dreamscape still requires its normal save; a Trapped Mind or explicitly prohibited exit is not automatically released. The spell cannot transport a physical entrant.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> Affect an additional eligible target.</p>\n<p><strong>+4 PP:</strong> Grant affected targets a +2-status bonus to their checks made as part of this spell.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true,
+      "block9b": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!qb5k2R6or8y8bCfe"
+}

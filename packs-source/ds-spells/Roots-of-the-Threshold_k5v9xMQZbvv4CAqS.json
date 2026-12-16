@@ -1,0 +1,87 @@
+{
+  "_id": "k5v9xMQZbvv4CAqS",
+  "name": "Roots of the Threshold",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "divinity, verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 10,
+    "castAP": 3,
+    "range": "touch",
+    "area": "",
+    "targets": "1 identified Shadescape Boundary Anchor that is a fixed object or natural feature",
+    "duration": "10 minutes (S)",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Q6: the card posts a Counteract button for when a magical effect would move or teleport the Anchor (once per round), using this spell's PP and your casting statistics."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "Increase the duration to 1 hour (S).",
+        "mods": {
+          "durationText": "1 hour (S)"
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "The protection can apply to one additional eligible Anchor within 30 feet of the first.",
+        "mods": {}
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": true,
+    "sustainType": "duration",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": true,
+      "focus": false
+    },
+    "traits": "Earth, Warding",
+    "description": "<p><strong>EARTH UTILITY WARDING</strong></p>\n<p><strong>Tradition</strong> divinity, verdant</p>\n<p><strong>Cast</strong> 3 AP (material, somatic, verbal)</p>\n<p><strong>Range</strong> touch; <strong>Targets</strong> 1 identified Shadescape Boundary Anchor that is a fixed object or natural feature</p>\n<p><strong>Duration</strong> 10 minutes (S)</p>\n<p>You bind the Anchor to its current physical location. If a magical effect would move or teleport the Anchor, you may attempt to counteract that effect using this spell’s PP and your casting statistics. On success the Anchor remains in place; on failure the effect proceeds normally. This protection applies only once per round. The spell cannot repair the Anchor, prevent its destruction, change the boundary’s state or halt an instability that does not involve relocation of the Anchor.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> Increase the duration to 1 hour (S).</p>\n<p><strong>+4 PP:</strong> The protection can apply to one additional eligible Anchor within 30 feet of the first.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true,
+      "block9b": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!k5v9xMQZbvv4CAqS"
+}

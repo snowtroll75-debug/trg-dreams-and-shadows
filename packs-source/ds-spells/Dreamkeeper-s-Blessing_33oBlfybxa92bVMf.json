@@ -1,0 +1,112 @@
+{
+  "_id": "33oBlfybxa92bVMf",
+  "name": "Dreamkeeper's Blessing",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "divinity, ethereal, verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 2,
+    "castAP": "1 minute",
+    "range": "touch",
+    "area": "",
+    "targets": "1 willing creature",
+    "duration": "8 hours",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "conditional",
+        "label": "Dreamkeeper's Blessing",
+        "target": "targets",
+        "grants": [
+          {
+            "kind": "modifier",
+            "value": 2,
+            "type": "status",
+            "bonusType": "status",
+            "label": "Dreamkeeper's Blessing",
+            "scope": "saves against Dream effects while sleeping or in a Dreamscape",
+            "when": {
+              "checkTypes": [
+                "save"
+              ],
+              "traits": [
+                "dream"
+              ]
+            },
+            "auto": true
+          }
+        ]
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "Affect an additional willing target.",
+        "mods": {
+          "extraTargets": 1
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "Increase the status bonuses to +3.",
+        "mods": {
+          "bonusValue": 1,
+          "unlocks": [
+            "dsBlessingThree"
+          ]
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Dream, Mental, Warding",
+    "description": "<p><strong>DREAM MENTAL UTILITY WARDING</strong></p>\n<p><strong>Tradition</strong> divinity, verdant, ethereal</p>\n<p><strong>Cast</strong> 1 minute (somatic, verbal)</p>\n<p><strong>Range</strong> touch; <strong>Targets</strong> 1 willing creature</p>\n<p><strong>Duration</strong> 8 hours</p>\n<p>A gentle ward accompanies the target into sleep. It gains a +2-status bonus to saving throws against effects with the Dream trait while sleeping or present in a Dreamscape. It also gains a +2-status bonus to its first Test the Dream check in each Dreamscape entered during the duration. The spell does not itself induce sleep, grant Dream Authority, or prevent Dream Defeat.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> Affect an additional willing target.</p>\n<p><strong>+4 PP:</strong> Increase the status bonuses to +3.</p>\n<p><em>The +2 (+3) on the first Test the Dream in each Dreamscape is added by the module.</em></p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true,
+      "block9b": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!33oBlfybxa92bVMf"
+}

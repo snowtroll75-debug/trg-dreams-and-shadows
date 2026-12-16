@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.13.0 — 16 December 2026: Block 9b, the Grimoire's Dream, Shadescape and Psychic Disturbance spells
+
+Needs TRG Prime 3.721.59. Notes: `docs/releases/0.13.0.md`; audit and rulings: `docs/blocks/BLOCK9_AUDIT.md` (Q10 for Citadel of the Mind).
+
+- The other 31 Grimoire spells. Their bonuses, rerolls, temporary Dream HP and grips reach Test the Dream, Shape the Dream, Resist Shaping, Discern Dream Law, Wake Yourself and Nightmare Backlash through the dream seams.
+
 ## 0.12.0 — 16 December 2026: Block 9a, the Grimoire's combat and general spells
 
 Needs TRG Prime 3.721.59. Notes: `docs/releases/0.12.0.md`; audit and rulings: `docs/blocks/BLOCK9_AUDIT.md`.

@@ -1,0 +1,89 @@
+{
+  "_id": "I3W80a7uEgSWe1Lk",
+  "name": "Grove Between Worlds",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "divinity, ethereal, verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 12,
+    "castAP": "10 minutes",
+    "range": "touch",
+    "area": "",
+    "targets": "yourself and up to 3 willing creatures touching a living tree",
+    "duration": "1 hour",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Q9: the card posts the GM a button, Open the Grove: a Stable Shared Dreamscape scene (a 100-foot grove, no combat, Subtle or Practical changes only), which you and the participants enter Lucid by Projected Entry, you holding Dream Authority."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "Affect up to two additional willing creatures.",
+        "mods": {
+          "extraTargets": 2
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "Increase the duration to 8 hours; this does not provide sleep or rest.",
+        "mods": {
+          "durationText": "8 hours"
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": true,
+      "focus": false
+    },
+    "traits": "Dream, Translocation",
+    "description": "<p><strong>DREAM TRANSLOCATION UTILITY</strong></p>\n<p><strong>Tradition</strong> divinity, verdant, ethereal</p>\n<p><strong>Cast</strong> 10 minutes (material, somatic, verbal)</p>\n<p><strong>Range</strong> touch; Targets yourself and up to 3 willing creatures touching a living tree</p>\n<p><strong>Duration</strong> 1 hour</p>\n<p>You create a Stable Shared Dreamscape, anchored to the tree and to yourself, consisting of a quiet grove no more than 100 feet across. Participants enter through Projected Entry, become Lucid, and can converse, plan and practice non-damaging activities. You possess Dream Authority but may only make Subtle or Practical changes. No combat, creation of exits, transfer of physical objects, healing of physical HP or recovery of expendable resources is possible within this Dreamscape. Any participant may Wake Yourself without a check. The spell ends if you withdraw, the tree dies or your physical body loses consciousness from an external cause. All participants return to physical awareness when it ends.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> Affect up to two additional willing creatures.</p>\n<p><strong>+4 PP:</strong> Increase the duration to 8 hours; this does not provide sleep or rest.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true,
+      "block9b": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!I3W80a7uEgSWe1Lk"
+}

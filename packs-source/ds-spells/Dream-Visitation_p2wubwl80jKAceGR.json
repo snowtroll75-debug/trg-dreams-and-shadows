@@ -1,0 +1,87 @@
+{
+  "_id": "p2wubwl80jKAceGR",
+  "name": "Dream Visitation",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "divinity, ethereal",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 6,
+    "castAP": "1 minute",
+    "range": "touch",
+    "area": "",
+    "targets": "1 willing naturally sleeping creature",
+    "duration": "10 minutes",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "If the target is in a Dreamscape, the card offers you Projected Entry into it. If not, the simple Stable scene is the GM's to set (no Authority, no shaping, no combat)."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "Increase the duration to 1 hour.",
+        "mods": {
+          "durationText": "1 hour"
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "Bring one additional willing creature touching you into the Dreamscape via Projected Entry.",
+        "mods": {}
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Dream, Mental, Translocation",
+    "description": "<p><strong>DREAM MENTAL TRANSLOCATION UTILITY</strong></p>\n<p><strong>Tradition</strong> divinity, ethereal</p>\n<p><strong>Cast</strong> 1 minute (somatic, verbal)</p>\n<p><strong>Range</strong> touch; <strong>Targets</strong> 1 willing naturally sleeping creature.</p>\n<p><strong>Duration</strong> 10 minutes</p>\n<p>Your consciousness enters the target's existing personal Dreamscape by Projected Entry. Your waking body remains behind and is unaware of its surroundings. The dreamer becomes aware of your arrival but gains no automatic Lucidity or Dream Authority. You may use Test the Dream normally. If the target is not in a supernatural Dreamscape, the spell instead creates a simple Stable shared scene anchored to the sleeping target; both participants may converse and leave freely, but neither gains Dream Authority or may use Shape the Dream there. No combat or memory extraction is possible in that simple scene. The spell ends if either participant wakes or returns to physical awareness, the Dreamscape collapses, or you suffer Dream Defeat. You cannot bring physical objects out of the dream.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> Increase the duration to 1 hour.</p>\n<p><strong>+4 PP:</strong> Bring one additional willing creature touching you into the Dreamscape via Projected Entry.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true,
+      "block9b": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!p2wubwl80jKAceGR"
+}

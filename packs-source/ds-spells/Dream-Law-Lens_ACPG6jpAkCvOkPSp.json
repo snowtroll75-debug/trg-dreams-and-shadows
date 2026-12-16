@@ -1,0 +1,89 @@
+{
+  "_id": "ACPG6jpAkCvOkPSp",
+  "name": "Dream Law Lens",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, divinity, ethereal, verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 6,
+    "castAP": 2,
+    "range": "self",
+    "area": "",
+    "targets": "",
+    "duration": "",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "If you are Lucid, the card opens Discern Dream Law at once, without the minute or the observation, with +2 status (+4 with the first warp)."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "Increase the status bonus to +4.",
+        "mods": {
+          "unlocks": [
+            "dsLensFour"
+          ]
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "On a Success or better, also learn whether the identified Law applies throughout the Dreamscape or only to the observed locality if the distinction is discernible.",
+        "mods": {}
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Dream, Insight",
+    "description": "<p><strong>DREAM INSIGHT UTILITY</strong></p>\n<p><strong>Tradition</strong> all</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p>While Lucid in a Dreamscape, you focus upon one recurring pattern you have personally observed. Immediately attempt Discern Dream Law without the normal 1-minute action cost or observation requirement, using Occultism or Dream Lore as normal. You gain a +2-status bonus to this check. You cannot use the spell to investigate the same pattern again until you observe meaningful new evidence. The spell does not alter, ignore, or disbelieve any Dream Law.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> Increase the status bonus to +4.</p>\n<p><strong>+4 PP:</strong> On a Success or better, also learn whether the identified Law applies throughout the Dreamscape or only to the observed locality if the distinction is discernible.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "block9": true,
+      "block9b": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.42",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!ACPG6jpAkCvOkPSp"
+}
