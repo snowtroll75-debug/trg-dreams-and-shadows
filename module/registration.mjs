@@ -27,6 +27,7 @@ import {
   B7C_AUTOMATIONS, B7C_CHECK_REACTIONS, B7C_REACTION_STEPS, REBUTTAL_OFFER, REBUTTAL_ALLY_OFFER, SKILL_SUBSTITUTIONS_B7C, DEGREE_UPGRADES_B7C,
   LAY_FALSE_TRAIL, strikeRiderB7c, practisedAmateur, spellGateB7c, curiosityAccess, registerFlickTrapOp
 } from "./block7c-workflow.mjs";
+import { registerExistingFeats } from "./existing-feats.mjs";
 import { B8_AUTOMATIONS, SKILL_SUBSTITUTIONS_B8, strikeRiderB8 } from "./block8-workflow.mjs";
 
 /** Racial and heritage Power Points per level (Somnari "+1"; Morasha "+0 to +1"). */
@@ -166,4 +167,7 @@ export function registerContent(api, moduleId) {
   api.registerStrikeRider?.("ds-block8", (ctx) => strikeRiderB8(ctx), moduleId);
   for (const [name, entries] of Object.entries(SKILL_SUBSTITUTIONS_B8)) api.registerSkillSubstitution(name, entries.map((e) => ({ ...e })), moduleId);
   for (const [name, entry] of Object.entries(B8_AUTOMATIONS)) api.registerFeatAutomation(name, entry, moduleId);
+  // CHAPTER 5's "EXISTING FEATS" (0.11.1; Graham's text of 16 December 2026): the core racial, archetype and class
+  // feats the book opens to its races and classes.
+  registerExistingFeats(api, moduleId);
 }

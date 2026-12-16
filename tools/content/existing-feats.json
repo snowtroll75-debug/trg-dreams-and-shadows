@@ -1,0 +1,145 @@
+{
+ "racial": {
+  "Corveth": [
+   "Exceptional Training",
+   "Expert of Aid",
+   "Focused Pursuit",
+   "Innate Teamwork",
+   "Master of Aid",
+   "Polygot Savant",
+   "Read the Room",
+   "Sure Footed",
+   "Swift Reflexes",
+   "Worldly"
+  ],
+  "Felinaris": [
+   "Animal Sense",
+   "Bestial Resilience",
+   "Ferocious Charge",
+   "Graceful Step",
+   "Innate Courage",
+   "Pack Instinct",
+   "Sure Footed",
+   "Swift Reflexes",
+   "Swift Stride"
+  ],
+  "Goblin": [
+   "Ambitious",
+   "Daring Fortune",
+   "Dramatic Luck",
+   "Exceptional Training",
+   "General Versatility",
+   "Incredible Tenacity",
+   "Luck of the Small Folk",
+   "Shadowborn Agility",
+   "Small Folk Rider (Rukkar)",
+   "Sure Footed",
+   "The Bigger They Are",
+   "Unyielding Tenacity"
+  ],
+  "Somnari": [
+   "Ageless Knowledge",
+   "Ethereal Trick",
+   "Focused Pursuit",
+   "Hidden Emotion",
+   "Innate Courage",
+   "Mental Fortress",
+   "Read the Room",
+   "Self Aware",
+   "Shadow Magi",
+   "Shadow Sense",
+   "Shadowy Guise"
+  ]
+ },
+ "archetype": {
+  "Dilettante": [
+   "Mastermind"
+  ],
+  "Explorer": [
+   "Mastermind"
+  ],
+  "Mindweaver": [
+   "Mastermind"
+  ],
+  "Nightblade": [
+   "Mastermind"
+  ],
+  "Vexblade": [
+   "Mastermind",
+   "Vanguard"
+  ]
+ },
+ "class": {
+  "Dilettante": [
+   "Assess Tracks",
+   "Combat Awareness",
+   "Distracting Strike",
+   "Fast Aim",
+   "Favoured Terrain",
+   "Guarded Move",
+   "Point Blank Shot",
+   "Precise Shot",
+   "Reactive Stance",
+   "Skirmish",
+   "Stance Mastery",
+   "Superior Evasion",
+   "Trackless Step",
+   "Wild Stride"
+  ],
+  "Explorer": [
+   "Assess Tracks",
+   "Combat Awareness",
+   "Fast Aim",
+   "Favoured Terrain",
+   "Guarded Move",
+   "Mobile Shot",
+   "Point Blank Shot",
+   "Precise Shot",
+   "Skirmish",
+   "Superior Evasion",
+   "Trackless Step",
+   "Wild Stride"
+  ],
+  "Mindweaver": [],
+  "Nightblade": [
+   "Combat Awareness",
+   "Disrupting Stance",
+   "Distracting Strike",
+   "Focused Strike",
+   "Guarded Move",
+   "Honed Reflexes",
+   "Lunge",
+   "Reactive Stance",
+   "Skirmish",
+   "Stance Mastery",
+   "Superior Evasion"
+  ],
+  "Vexblade": [
+   "Combat Awareness",
+   "Combat Grapple",
+   "Disrupting Stance",
+   "Distracting Strike",
+   "Double Stance",
+   "Duelling Dance",
+   "Duelling Parry",
+   "Duelling Riposte",
+   "Focused Strike",
+   "Guarded Move",
+   "Honed Reflexes",
+   "Lunge",
+   "Offensive Parry",
+   "Reactive Stance",
+   "Reverse Strike",
+   "Skirmish",
+   "Stance Mastery",
+   "Superior Evasion",
+   "Twin Parry",
+   "Twin Riposte"
+  ]
+ },
+ "notes": {
+  "class": {
+   "Mindweaver": "No additional class-specific feats. Mindweavers may already select feats with the Adept trait, subject to meeting the relevant prerequisites."
+  }
+ }
+}
