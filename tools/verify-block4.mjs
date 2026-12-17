@@ -166,7 +166,7 @@ equal("R7 the Dilettante's General picks: the column's running total at the leve
 /* M — manifest and records */
 {
   const m = JSON.parse(read("module.json"));
-  const num = (x) => String(x).split(".").map(Number).reduce((t, n) => t * 10000 + n, 0);
+  const num = (x) => String(x).split("-")[0].split(".").map(Number).reduce((t, n) => t * 10000 + n, 0); // a pre-release (1.0.0-rc.1) counts as its release (re-scoped at 1.0.0-rc.1)
   equal("M1 the version and the core", [num(m.version) >= num("0.5.0"), num(m.relationships.systems[0].compatibility.minimum) >= num("3.721.49"), m.relationships.systems[0].compatibility.minimum === /REQUIRED_SYSTEM = "([^"]+)"/.exec(read("scripts/dreams-and-shadows.mjs"))?.[1], JSON.parse(read("package.json")).version === m.version], [true, true, true, true]); // re-scoped at 0.6.0
   ok("M2 the release notes and the changelog", /Nightblade/.test(read("docs/releases/0.5.0.md")) && /## 0\.5\.0/.test(read("CHANGELOG.md")));
   ok("M3 the rulings are on record", /Q8\*\* Current Obsession is asked at daily preparation/.test(read("docs/blocks/BLOCK4_AUDIT.md")));

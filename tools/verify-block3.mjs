@@ -188,7 +188,7 @@ ok("R15b as printed", /You complete an action with the Movement trait/.test(book
 /* M — manifest and records */
 {
   const m = JSON.parse(read("module.json"));
-  const num = (x) => String(x).split(".").map(Number).reduce((t, n) => t * 10000 + n, 0);
+  const num = (x) => String(x).split("-")[0].split(".").map(Number).reduce((t, n) => t * 10000 + n, 0); // a pre-release (1.0.0-rc.1) counts as its release (re-scoped at 1.0.0-rc.1)
   ok("M1 the version and the core, at least Block 3's", num(m.version) >= num("0.4.0") && num(m.relationships.systems[0].compatibility.minimum) >= num("3.721.48") && m.relationships.systems[0].compatibility.minimum === /REQUIRED_SYSTEM = "([^"]+)"/.exec(read("scripts/dreams-and-shadows.mjs"))?.[1] && JSON.parse(read("package.json")).version === m.version); // re-scoped at 0.5.0
   equal("M2 the new classes pack; the abilities join ds-abilities", [m.packs.filter((p) => p.name === "ds-classes").map((p) => [p.type, p.flags["trg-prime"].extends]), m.packs.some((p) => /class-abilities/.test(p.name))], [[["Item", "classes"]], false]);
   ok("M3 the release notes and the changelog", /Explorer/.test(read("docs/releases/0.4.0.md")) && /## 0\.4\.0/.test(read("CHANGELOG.md")));

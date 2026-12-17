@@ -12,5 +12,5 @@
     "@foundryvtt/foundryvtt-cli": "^3.0.4",
     "classic-level": "^3.0.0"
   },
-  "version": "0.15.0"
+  "version": "1.0.0-rc.1"
 }

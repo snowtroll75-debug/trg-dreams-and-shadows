@@ -159,7 +159,7 @@ equal("C1 11 weapons, 3 armours, 20 pieces of gear, 50 poisons", [B.weapons.leng
 /* M — trait, manifest and records */
 {
   const m = JSON.parse(read("module.json"));
-  ok("M1 0.14.0 on core 3.721.63 (0.15.0: 3.721.64), in both places", [["0.14.0", "3.721.63"], ["0.15.0", "3.721.64"]].some(([v, c]) => m.version === v && m.relationships.systems[0].compatibility.minimum === c && JSON.parse(read("package.json")).version === v && m.download.includes(`/v${v}/`) && read("scripts/dreams-and-shadows.mjs").includes(`REQUIRED_SYSTEM = "${c}"`))); // re-scoped at 0.15.0
+  ok("M1 0.14.0 on core 3.721.63 (0.15.0: 3.721.64), in both places", [["0.14.0", "3.721.63"], ["0.15.0", "3.721.64"], ["1.0.0-rc.1", "3.721.64"]].some(([v, c]) => m.version === v && m.relationships.systems[0].compatibility.minimum === c && JSON.parse(read("package.json")).version === v && m.download.includes(`/v${v}/`) && read("scripts/dreams-and-shadows.mjs").includes(`REQUIRED_SYSTEM = "${c}"`))); // re-scoped at 0.15.0
   equal("M2 the three new packs federate with the core's, and sit in the module's folder", ["ds-weapons", "ds-armour", "ds-alchemical"].map((n) => [n, m.packs.find((p) => p.name === n)?.flags?.["trg-prime"]?.extends, m.packFolders[0].packs.includes(n)]), [["ds-weapons", "weapons", true], ["ds-armour", "armour", true], ["ds-alchemical", "alchemical", true]]);
   ok("M3 F8: Discreet is registered as a trait", /export const TRAITS = Object\.freeze\(\["Dream", "Discreet"\]\);/.test(read("module/registration.mjs")));
   ok("M4 the rulings are on record", /Q1:\*\* "Core seam: own durations"/.test(read("docs/blocks/BLOCK10_AUDIT.md")) && /Q4:\*\* "1 AP like the others"/.test(read("docs/blocks/BLOCK10_AUDIT.md")));

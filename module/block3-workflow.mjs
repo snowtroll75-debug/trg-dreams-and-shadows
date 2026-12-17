@@ -300,6 +300,18 @@ export const B3_AUTOMATIONS = Object.freeze({
     ownsFocusUse: true,
     hint: "0 AP, Focus: Hide after a move that passed within 5 feet of cover, concealment, Dim Light, Darkness, smoke or a crowd.",
     async use(actor) { return pressShadow(actor); }
+  },
+  // Block 12 (Graham, 17 December 2026): Echoes of Steel's Carnivaleur has
+  // an ability of the same name, a 2 AP action. The core picks a variant by
+  // the item's sourceClass and falls back to the classless one, so without
+  // this the Explorer's passive ran the Carnivaleur's action. Pressing Use
+  // on the Explorer's spends nothing and says how it works.
+  "mobile strike": {
+    sourceClass: "Explorer",
+    hint: "Explorer: applied automatically. After you Stride 10 feet or more on your turn, your first melee Strike treats its target as Flat-Footed. Nothing to press.",
+    async use(actor) {
+      return card(actor, "Mobile Strike", [`<p>${esc("Applied automatically: once you have Stridden at least 10 feet on your turn, your first melee Strike of that turn treats its target as Flat-Footed. No action and no AP.")}</p>`]);
+    }
   }
 });
 export const B3_REACTION_STEPS = Object.freeze({ "ds-false-opening": falseOpeningStep });

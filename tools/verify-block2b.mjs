@@ -129,7 +129,7 @@ const pack = (n) => fs.readdirSync(path.join(ROOT, "packs-source", n)).map((f) =
 /* M — manifest */
 {
   const m = JSON.parse(read("module.json"));
-  const num = (x) => String(x).split(".").map(Number).reduce((t, n) => t * 10000 + n, 0);
+  const num = (x) => String(x).split("-")[0].split(".").map(Number).reduce((t, n) => t * 10000 + n, 0); // a pre-release (1.0.0-rc.1) counts as its release (re-scoped at 1.0.0-rc.1)
   ok("M1 the version and the core, at least Block 2b's", num(m.version) >= num("0.3.0") && num(m.relationships.systems[0].compatibility.minimum) >= num("3.721.47") && m.relationships.systems[0].compatibility.minimum === /REQUIRED_SYSTEM = "([^"]+)"/.exec(read("scripts/dreams-and-shadows.mjs"))?.[1]);
   equal("M2 the two new packs", m.packs.filter((p) => ["ds-disturbances", "ds-journals"].includes(p.name)).map((p) => [p.name, p.type]), [["ds-disturbances", "Actor"], ["ds-journals", "JournalEntry"]]);
 }

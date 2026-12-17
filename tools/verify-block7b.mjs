@@ -271,7 +271,7 @@ const ride = async (a, more) => (await W.strikeRiderB7b(ctxOf(a, more))) ?? [];
 /* M — manifest and records */
 {
   const m = JSON.parse(read("module.json"));
-  ok("M1 0.9.1 on core 3.721.57 (0.10.0 on 3.721.58), in both places", [["0.9.1", "3.721.57"], ["0.10.0", "3.721.58"], ["0.11.0", "3.721.59"], ["0.11.1", "3.721.59"], ["0.12.0", "3.721.59"], ["0.13.0", "3.721.59"], ["0.14.0", "3.721.63"], ["0.15.0", "3.721.64"]].some(([v, c]) => m.version === v && m.relationships.systems[0].compatibility.minimum === c && JSON.parse(read("package.json")).version === v));
+  ok("M1 0.9.1 on core 3.721.57 (0.10.0 on 3.721.58), in both places", [["0.9.1", "3.721.57"], ["0.10.0", "3.721.58"], ["0.11.0", "3.721.59"], ["0.11.1", "3.721.59"], ["0.12.0", "3.721.59"], ["0.13.0", "3.721.59"], ["0.14.0", "3.721.63"], ["0.15.0", "3.721.64"], ["1.0.0-rc.1", "3.721.64"]].some(([v, c]) => m.version === v && m.relationships.systems[0].compatibility.minimum === c && JSON.parse(read("package.json")).version === v));
   ok("M3 0.9.1's notes and changelog", /Silent Finish/.test(read("docs/releases/0.9.1.md")) && /## 0\.9\.1/.test(read("CHANGELOG.md")));
   ok("M2 the release notes and the changelog", /Block 7b/.test(read("docs/releases/0.9.0.md")) && /## 0\.9\.0/.test(read("CHANGELOG.md")));
   ok("M3 the rulings are on record", /## 8\. Block 7b — Graham's rulings, 15 December 2026/.test(read("docs/blocks/BLOCK7_AUDIT.md")) && /Per attacker/.test(read("docs/blocks/BLOCK7_AUDIT.md")));
