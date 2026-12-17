@@ -10,11 +10,12 @@ const MJ = path.join(ROOT, "module.json");
 const CL = path.join(ROOT, "CHANGELOG.md");
 
 const MUTATIONS = [
-  [W, "the Explorer variant has no class (falls back like EoS's)", '    sourceClass: "Explorer",\n    hint: "Explorer: applied', '    hint: "Explorer: applied'],
-  [W, "the wrong class", '    sourceClass: "Explorer",\n    hint: "Explorer: applied', '    sourceClass: "Carnivaleur",\n    hint: "Explorer: applied'],
+  [W, "the Explorer variant has no class (falls back like EoS's)", '    sourceClass: "Explorer",\n    passive: true,\n    hint: "Explorer: applied', '    passive: true,\n    hint: "Explorer: applied'],
+  [W, "the wrong class", '    sourceClass: "Explorer",\n    passive: true,\n    hint: "Explorer: applied', '    sourceClass: "Carnivaleur",\n    passive: true,\n    hint: "Explorer: applied'],
   [W, "the entry removed", '  "mobile strike": {\n    sourceClass', '  "mobile strikeX": {\n    sourceClass'],
   [W, "pressing it spends AP", '    async use(actor) {\n      return card(actor, "Mobile Strike"', '    async use(actor) {\n      await actor.update?.({ "system.resources.ap.value": 0 });\n      return card(actor, "Mobile Strike"'],
   [W, "pressing it posts nothing", '      return card(actor, "Mobile Strike", [', '      return null && card(actor, "Mobile Strike", ['],
+  [W, "not declared passive (a Use button on the sheet)", "    passive: true,\n", ""],
   [W, "the hint not automatic", 'hint: "Explorer: applied automatically.', 'hint: "Explorer: 2 AP.'],
   [MJ, "the version left at 0.15.0", '"version": "1.0.0-rc.1"', '"version": "0.15.0"'],
   [CL, "no changelog entry", "## 1.0.0-rc.1", "## 1.0.0"]

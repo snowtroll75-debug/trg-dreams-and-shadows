@@ -20,7 +20,7 @@
         "id": "trg-prime",
         "type": "system",
         "compatibility": {
-          "minimum": "3.721.64"
+          "minimum": "3.721.65"
         }
       }
     ]

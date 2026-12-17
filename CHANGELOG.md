@@ -2,10 +2,10 @@
 
 ## 1.0.0-rc.1 — 17 December 2026: Block 12, the release candidate
 
-Needs TRG Prime 3.721.64. Notes: `docs/releases/1.0.0-rc.1.md`; audit and rulings: `docs/blocks/BLOCK12_AUDIT.md`.
+Needs TRG Prime 3.721.65. Notes: `docs/releases/1.0.0-rc.1.md`; audit and rulings: `docs/blocks/BLOCK12_AUDIT.md`.
 
 - Regression against the core, Eldritch Arts, Pillars of Faith, Echoes of Steel, Inner Tempest, the Codex and Fiends & Fables, and a check of the packaged release.
-- Fix: an Explorer's Mobile Strike no longer runs Echoes of Steel's Carnivaleur action of the same name.
+- Fix: an Explorer's Mobile Strike no longer runs Echoes of Steel's Carnivaleur action of the same name, and its sheet row shows the info control and the Explorer's own description (core 3.721.65).
 
 ## 0.15.0 — 16 December 2026: Block 11, Chapter 9's magical items
 

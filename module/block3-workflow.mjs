@@ -305,9 +305,12 @@ export const B3_AUTOMATIONS = Object.freeze({
   // an ability of the same name, a 2 AP action. The core picks a variant by
   // the item's sourceClass and falls back to the classless one, so without
   // this the Explorer's passive ran the Carnivaleur's action. Pressing Use
-  // on the Explorer's spends nothing and says how it works.
+  // on the Explorer's spends nothing and says how it works. `passive`
+  // (core 3.721.65, R-0127): the sheet shows the info control and this hint
+  // only, not a Use button or the Carnivaleur's hint.
   "mobile strike": {
     sourceClass: "Explorer",
+    passive: true,
     hint: "Explorer: applied automatically. After you Stride 10 feet or more on your turn, your first melee Strike treats its target as Flat-Footed. Nothing to press.",
     async use(actor) {
       return card(actor, "Mobile Strike", [`<p>${esc("Applied automatically: once you have Stridden at least 10 feet on your turn, your first melee Strike of that turn treats its target as Flat-Footed. No action and no AP.")}</p>`]);

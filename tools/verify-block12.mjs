@@ -30,16 +30,21 @@ const mine = calls.filter((c) => c[0] === "registerFeatAutomation" && c[1] === "
 equal("G1 one Mobile Strike entry, the Explorer's", mine.map((c) => c[2].sourceClass), ["Explorer"]);
 const entry = mine[0]?.[2];
 ok("G2 its hint says it is automatic", /applied automatically/i.test(entry?.hint ?? "") && /^Explorer:/.test(entry?.hint ?? ""));
+ok("G3 declared passive, so the sheet shows the info control (core 3.721.65)", entry?.passive === true);
 
 /* P — the core's own picker, with a classless entry like Echoes of Steel's */
 const core = await import(pathToFileURL(path.join(CORE, "module/module-api.mjs")).href);
 ok("P0 the core still exports its merge and picker", typeof core.mergeFeatAutomation === "function" && typeof core.pickFeatAutomationVariant === "function");
 const carnivaleur = { hint: "Mobile Strike (2 AP): …", use: async () => "carnivaleur", sourceClass: "" };
-const explorer = { hint: entry.hint, use: async () => "explorer", sourceClass: entry.sourceClass };
+const explorer = { hint: entry.hint, use: async () => "explorer", sourceClass: entry.sourceClass, passive: entry.passive };
 for (const [label, order] of [["EoS first", [carnivaleur, explorer]], ["D&S first", [explorer, carnivaleur]]]) {
   const merged = core.mergeFeatAutomation(order[0], order[1]);
   const pick = (cls) => core.pickFeatAutomationVariant(merged.variants, { system: { sourceClass: cls } })?.use();
   equal(`P1 (${label}) an Explorer gets the Explorer's; a Carnivaleur and a classless item get EoS's`, await Promise.all([pick("Explorer"), pick("Carnivaleur"), pick("")]), ["explorer", "carnivaleur", "carnivaleur"]);
+  if (typeof core.featAutomationVariantFor === "function") {
+    const sheet = (cls) => core.featAutomationVariantFor(merged, { system: { sourceClass: cls } });
+    equal(`P2 (${label}) the sheet's reading: the Explorer's is passive with its own hint; the Carnivaleur's is not`, [sheet("Explorer")?.hint === entry.hint, sheet("Explorer")?.passive === true, sheet("Carnivaleur")?.passive === true], [true, true, false]);
+  } else ok(`P2 (${label}) the core has featAutomationVariantFor (3.721.65)`, false);
 }
 
 /* U — the Use spends nothing */
@@ -60,7 +65,7 @@ for (const [label, order] of [["EoS first", [carnivaleur, explorer]], ["D&S firs
 /* M — manifest and records */
 {
   const m = JSON.parse(read("module.json"));
-  ok("M1 1.0.0-rc.1 on core 3.721.64, in both places", m.version === "1.0.0-rc.1" && m.relationships.systems[0].compatibility.minimum === "3.721.64" && JSON.parse(read("package.json")).version === m.version && m.download.includes(`/v${m.version}/`) && /REQUIRED_SYSTEM = "3\.721\.64"/.test(read("scripts/dreams-and-shadows.mjs")));
+  ok("M1 1.0.0-rc.1 on core 3.721.65, in both places", m.version === "1.0.0-rc.1" && m.relationships.systems[0].compatibility.minimum === "3.721.65" && JSON.parse(read("package.json")).version === m.version && m.download.includes(`/v${m.version}/`) && /REQUIRED_SYSTEM = "3\.721\.65"/.test(read("scripts/dreams-and-shadows.mjs")));
   ok("M2 no dependency on another module", !m.relationships.requires && !m.relationships.recommends && !m.esmodules?.some((e) => /^\.\.|modules\//.test(e)));
   ok("M3 the rulings are on record", ["Fix it in D&S", "Yes, test-only fix", "1.0.0-rc.1 first"].every((t) => read("docs/blocks/BLOCK12_AUDIT.md").includes(t)));
   ok("M4 the release notes and the changelog", /Mobile Strike/.test(read("docs/releases/1.0.0-rc.1.md")) && /## 1\.0\.0-rc\.1/.test(read("CHANGELOG.md")));

@@ -61,4 +61,4 @@ All modules active together: F&F 0.50.1, Alchemist Maps 1.0.1, D&S 0.15.0, EoS 0
 
 ## 7. Found while building
 
-- The core's sheet reads a feat automation by name only (`hasFeatAutomation(name)`, `featAutomationHint(name)`), so the Explorer's Mobile Strike still shows a Use button, and both classes see the two hints joined ("Carnivaleur hint / Explorer hint"). Pressing Use is now right for each class. Hiding the button and showing only the owner's hint needs the sheet to read the item's variant: a core change, not made (ask first).
+- The core's sheet reads a feat automation by name only (`hasFeatAutomation(name)`, `featAutomationHint(name)`), so the Explorer's Mobile Strike still shows a Use button, and both classes see the two hints joined ("Carnivaleur hint / Explorer hint"). Pressing Use is now right for each class. Hiding the button and showing only the owner's hint needs the sheet to read the item's variant. **Graham, 17 December 2026: "Yes make the sheet change"**: core 3.721.65 (R-0127) lets a variant declare `passive: true`, and the sheet reads the item's own variant. The Explorer's entry is passive; D&S needs 3.721.65.
