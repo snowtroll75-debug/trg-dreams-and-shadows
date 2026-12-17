@@ -169,7 +169,7 @@ equal("A1 9 armour runes, 9 weapon runes, 4 specific armours and shields, 5 spec
 /* M — manifest and records */
 {
   const m = JSON.parse(read("module.json"));
-  ok("M1 0.15.0 on core 3.721.64, in both places (1.0.0-rc.1 too)", [["0.15.0", "3.721.64"], ["1.0.0-rc.1", "3.721.65"]].some(([v, c]) => m.version === v && m.relationships.systems[0].compatibility.minimum === c && read("scripts/dreams-and-shadows.mjs").includes(`REQUIRED_SYSTEM = "${c}"`)) && JSON.parse(read("package.json")).version === m.version && m.download.includes(`/v${m.version}/`));
+  ok("M1 0.15.0 on core 3.721.64, in both places (1.0.0-rc.1 too)", [["0.15.0", "3.721.64"], ["1.0.0-rc.1", "3.721.65"], ["1.0.0", "3.721.65"]].some(([v, c]) => m.version === v && m.relationships.systems[0].compatibility.minimum === c && read("scripts/dreams-and-shadows.mjs").includes(`REQUIRED_SYSTEM = "${c}"`)) && JSON.parse(read("package.json")).version === m.version && m.download.includes(`/v${m.version}/`));
   equal("M2 the four new packs federate with the core's, and sit in the module's folder", ["ds-runes", "ds-specific-items", "ds-wondrous", "ds-consumables"].map((n) => [n, m.packs.find((p) => p.name === n)?.flags?.["trg-prime"]?.extends, m.packFolders[0].packs.includes(n)]),
     [["ds-runes", "runes", true], ["ds-specific-items", "specific-items", true], ["ds-wondrous", "wondrous", true], ["ds-consumables", "consumables", true]]);
   ok("M3 the rulings are on record", ["Core seam 3.721.64", "Use places a timed tick", "Button + card, move by hand", "Offered on the save"].every((t) => read("docs/blocks/BLOCK11_AUDIT.md").includes(t)));

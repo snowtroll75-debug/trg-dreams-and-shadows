@@ -17,7 +17,7 @@ const MUTATIONS = [
   [W, "pressing it posts nothing", '      return card(actor, "Mobile Strike", [', '      return null && card(actor, "Mobile Strike", ['],
   [W, "not declared passive (a Use button on the sheet)", "    passive: true,\n", ""],
   [W, "the hint not automatic", 'hint: "Explorer: applied automatically.', 'hint: "Explorer: 2 AP.'],
-  [MJ, "the version left at 0.15.0", '"version": "1.0.0-rc.1"', '"version": "0.15.0"'],
+  [MJ, "the version left at 0.15.0", '"version": "1.0.0"', '"version": "0.15.0"'],
   [CL, "no changelog entry", "## 1.0.0-rc.1", "## 1.0.0"]
 ];
 const run = () => { try { execFileSync(process.execPath, [path.join(ROOT, "tools/verify-block12.mjs")], { stdio: "pipe" }); return true; } catch { return false; } };

@@ -13,7 +13,7 @@ const G = path.join(ROOT, "module/registration.mjs");
 const MUTATIONS = [
   // C — the content
   [C, "½ lb read as nothing", '  if (/^½/.test(t)) return 0.5;\n', ""],
-  [C, "the Roosthook given the Memory Staff's text", 'export const NO_DESCRIPTION = Object.freeze(["Roosthook"]);', "export const NO_DESCRIPTION = Object.freeze([]);"],
+  [C, "the Roosthook given the Memory Staff's text", "export const SUPPLIED_DESCRIPTION = Object.freeze({\n  Roosthook:", "export const SUPPLIED_DESCRIPTION = Object.freeze({\n  RoosthookX:"],
   [C, "AR never read", 'const arOf = (traits) => Number((/\\bAR (\\d+)/.exec(traits) ?? [])[1] ?? 0);', "const arOf = () => 0;"],
   [C, "the needle a melee weapon", '  if (w.group === "Dart") doc.system.attackMode = "thrown";\n', ""],
   [C, "the Discreet rule on every armour", "...(/Discreet/.test(a.traits) ? BOOK_B10.discreet : [])", "...BOOK_B10.discreet"],

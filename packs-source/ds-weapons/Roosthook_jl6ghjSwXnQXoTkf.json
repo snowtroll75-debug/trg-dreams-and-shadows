@@ -14,7 +14,7 @@
       "max": 0
     },
     "traits": "Agile, Exotic, Finesse, Corveth, Thrown 20 ft, Trip",
-    "description": "",
+    "description": "<p>The Roosthook is a compact weapon of Corveth origin, developed from the hooked implements traditionally used by their builders and scavengers. Its distinctive head features a sharpened forward spike and a backward-curving hook, resembling the talon of a predatory bird. Light and exceptionally well-balanced, the weapon is particularly suited to combat upon rooftops, narrow walkways and elevated platforms, where its hooked design allows the wielder to catch an opponent’s limbs and pull them off balance. The Roosthook can also be thrown over short distances and is frequently employed as a practical tool for retrieving objects from otherwise inaccessible locations.</p>",
     "attackBonus": 0,
     "damage": "1d6",
     "damageType": "piercing",

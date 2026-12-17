@@ -8,7 +8,7 @@
  *
  * Audit and Graham's rulings (16 December 2026): docs/blocks/BLOCK10_AUDIT.md.
  *   Q1, Q2  core 3.721.63: a stage condition's own duration, a rolled value
- *   Q3      the Roosthook ships with its statistics only
+ *   Q3      the Roosthook ships with its statistics only (Graham supplied its text, 17 December 2026)
  *   Q4      Gravebell Resin activates with Interact (1 AP)
  */
 import fs from "node:fs";
@@ -40,8 +40,14 @@ const mod = (value, type, label, scope, when, extra = {}) => conditional({ kind:
 /* Weapons                                                              */
 /* ------------------------------------------------------------------ */
 
-/** Q3: the Roosthook's printed description is the Memory Staff's; it ships with its statistics only. */
-export const NO_DESCRIPTION = Object.freeze(["Roosthook"]);
+/**
+ * Q3: the Roosthook's printed description is the Memory Staff's. It shipped with
+ * its statistics only until Graham supplied its own text, 17 December 2026; that
+ * text, word for word, replaces the printed one.
+ */
+export const SUPPLIED_DESCRIPTION = Object.freeze({
+  Roosthook: ["The Roosthook is a compact weapon of Corveth origin, developed from the hooked implements traditionally used by their builders and scavengers. Its distinctive head features a sharpened forward spike and a backward-curving hook, resembling the talon of a predatory bird. Light and exceptionally well-balanced, the weapon is particularly suited to combat upon rooftops, narrow walkways and elevated platforms, where its hooked design allows the wielder to catch an opponent’s limbs and pull them off balance. The Roosthook can also be thrown over short distances and is frequently employed as a practical tool for retrieving objects from otherwise inaccessible locations."]
+});
 /** F5: what a weapon adds while wielded (a tick on the check). */
 const WEAPON_CONDITIONALS = {
   "Climber's Pick": [mod(1, "item", "Climber's Pick", "Climbing against ice, fitted stone, masonry or similarly hard surfaces where the pick can bite (wielded in one hand)", { actions: ["climb"] })]
@@ -50,7 +56,7 @@ const WEAPON_CONDITIONALS = {
 export const WEAPONS_B10 = BOOK_B10.weapons.map((w) => {
   const doc = weapon({
     name: w.name,
-    description: NO_DESCRIPTION.includes(w.name) ? "" : text(w.description),
+    description: text(SUPPLIED_DESCRIPTION[w.name] ?? w.description),
     price: gp(w.price), weight: pounds(w.weight), damage: w.damage, damageType: w.damageType,
     size: SIZES[w.size], fumbleDC: w.fumbleDC, group: w.group, category: w.category, traits: w.traits,
     itemLevel: w.level, armourRending: arOf(w.traits), img: "icons/svg/sword.svg"

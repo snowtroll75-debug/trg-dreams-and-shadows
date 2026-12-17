@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.0 — 17 December 2026: the full release
+
+Needs TRG Prime 3.721.65. Notes: `docs/releases/1.0.0.md`.
+
+- The Roosthook carries its own description, supplied by Graham (Block 10, Q3). It had shipped with its statistics only, because the book printed the Memory Staff's text in its place.
+- Otherwise as 1.0.0-rc.1: every chapter of the sourcebook, checked against the core and every companion module.
+
 ## 1.0.0-rc.1 — 17 December 2026: Block 12, the release candidate
 
 Needs TRG Prime 3.721.65. Notes: `docs/releases/1.0.0-rc.1.md`; audit and rulings: `docs/blocks/BLOCK12_AUDIT.md`.

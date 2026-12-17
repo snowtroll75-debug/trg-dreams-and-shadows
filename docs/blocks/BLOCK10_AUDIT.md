@@ -70,6 +70,6 @@ Scope: 11 weapons, 3 armours (and the new **Discreet** trait), 20 pieces of gear
 
 - **Q1:** "Core seam: own durations". Core 3.721.63 lets a stage's condition carry its own duration.
 - **Q2:** "Roll it, give Bleeding". The die is rolled when the stage takes hold and gives Bleeding of that value (same seam: a condition value may be a die).
-- **Q3:** "Stats only for now". The Roosthook ships with its statistics and no description until Graham supplies one.
+- **Q3:** "Stats only for now". The Roosthook ships with its statistics and no description until Graham supplies one. **Supplied 17 December 2026** (Dreams & Shadows 1.0.0): the Roosthook carries Graham's text word for word.
 - **Q4:** "1 AP like the others". Gravebell Resin activates with Interact (1 AP).
 - The readings F1–F9 stand.

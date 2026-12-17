@@ -49,7 +49,7 @@ All modules active together: F&F 0.50.1, Alchemist Maps 1.0.1, D&S 0.15.0, EoS 0
 
 ## 5. Open for 1.0.0
 
-- Version: 1.0.0, or a 1.0.0 release candidate first.
+- Version: 1.0.0, or a 1.0.0 release candidate first. (rc.1 published 17 December; **1.0.0** the same day, Graham: "1.0.0", once the Roosthook text was supplied.)
 - Content gap still open in the book: the Roosthook's description (Block 10, Q3: statistics only for now). (Explorer and Vexblade class wealth was supplied on 13 December and is registered.)
 - The two fixes above (Mobile Strike in D&S; EoS 12a regex in EoS).
 

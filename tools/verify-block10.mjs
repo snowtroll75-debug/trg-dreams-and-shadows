@@ -47,7 +47,8 @@ equal("C1 11 weapons, 3 armours, 20 pieces of gear, 50 poisons", [B.weapons.leng
   });
   ok("C3 every weapon carries its printed row (damage, type, size, FDC, weight, group, category, traits, level, price)", !bad.length, bad.map((w) => w.name).join(", "));
   equal("C4 AR from the traits; a dart is thrown first", C.WEAPONS_B10.map((w) => [w.name, w.system.armourRending, w.system.attackMode]).filter(([, ar, mode]) => ar || mode !== "melee"), [["Stiletto", 1, "melee"], ["Climber's Pick", 1, "melee"], ["Throwing Needle", 0, "thrown"]]);
-  equal("C5 Q3: the Roosthook ships with its statistics only", C.WEAPONS_B10.find((w) => w.name === "Roosthook").system.description, "");
+  { const d = C.WEAPONS_B10.find((w) => w.name === "Roosthook").system.description; // re-scoped at 1.0.0: Graham's text, 17 December 2026
+    ok("C5 Q3: the Roosthook carries the text Graham supplied, not the Memory Staff's", d.includes("compact weapon of Corveth origin") && d.includes("opponent’s limbs") && d.includes("otherwise inaccessible locations.") && !/hardwood or metal-cored staff/.test(d), d.slice(0, 80)); }
   ok("C6 every other weapon's description is the book's", C.WEAPONS_B10.filter((w) => w.name !== "Roosthook").every((w) => w.system.description === `<p>${B.weapons.find((b) => b.name === w.name).description.join("</p>\n<p>")}</p>`));
   ok("C7 weights read ½ and ¼ as numbers", C.pounds("½ lb") === 0.5 && C.pounds("¼ lb") === 0.25 && C.pounds("2 lbs") === 2 && C.gp("1,135 gp") === 1135);
 }
@@ -159,7 +160,7 @@ equal("C1 11 weapons, 3 armours, 20 pieces of gear, 50 poisons", [B.weapons.leng
 /* M — trait, manifest and records */
 {
   const m = JSON.parse(read("module.json"));
-  ok("M1 0.14.0 on core 3.721.63 (0.15.0: 3.721.64), in both places", [["0.14.0", "3.721.63"], ["0.15.0", "3.721.64"], ["1.0.0-rc.1", "3.721.65"]].some(([v, c]) => m.version === v && m.relationships.systems[0].compatibility.minimum === c && JSON.parse(read("package.json")).version === v && m.download.includes(`/v${v}/`) && read("scripts/dreams-and-shadows.mjs").includes(`REQUIRED_SYSTEM = "${c}"`))); // re-scoped at 0.15.0
+  ok("M1 0.14.0 on core 3.721.63 (0.15.0: 3.721.64), in both places", [["0.14.0", "3.721.63"], ["0.15.0", "3.721.64"], ["1.0.0-rc.1", "3.721.65"], ["1.0.0", "3.721.65"]].some(([v, c]) => m.version === v && m.relationships.systems[0].compatibility.minimum === c && JSON.parse(read("package.json")).version === v && m.download.includes(`/v${v}/`) && read("scripts/dreams-and-shadows.mjs").includes(`REQUIRED_SYSTEM = "${c}"`))); // re-scoped at 0.15.0
   equal("M2 the three new packs federate with the core's, and sit in the module's folder", ["ds-weapons", "ds-armour", "ds-alchemical"].map((n) => [n, m.packs.find((p) => p.name === n)?.flags?.["trg-prime"]?.extends, m.packFolders[0].packs.includes(n)]), [["ds-weapons", "weapons", true], ["ds-armour", "armour", true], ["ds-alchemical", "alchemical", true]]);
   ok("M3 F8: Discreet is registered as a trait", /export const TRAITS = Object\.freeze\(\["Dream", "Discreet"\]\);/.test(read("module/registration.mjs")));
   ok("M4 the rulings are on record", /Q1:\*\* "Core seam: own durations"/.test(read("docs/blocks/BLOCK10_AUDIT.md")) && /Q4:\*\* "1 AP like the others"/.test(read("docs/blocks/BLOCK10_AUDIT.md")));
