@@ -51,8 +51,10 @@ equal("C2 class skills as printed (a comma list)", mw.system.classSkills, "Cultu
 ok("C2b the printed line", DS.includes("Culture, Deception, Diplomacy, Intimidate, Linguistics, Mental Focus, Meditation, Occultism and Power Manipulation."));
 equal("C3 HP 6, skill points 4, Charisma, instinctive, two cantrips", [mw.system.hitPoints, mw.system.skillPoints, mw.system.magicalAbility, mw.system.cantripsKnown], [6, 4, "charisma", 2]);
 const tableRows = book.Mindweaver.table.map((r, i) => [i + 1, ...r.map((c) => Number(String(c).replace(/[^\d]/g, "")))]);
-equal("C4 the class table is the book's (no bonus feats column)", mw.system.progression.map((r) => [r.level, r.bab, r.bdb, r.fortitude, r.reflex, r.will, r.casterLevel, r.pp, r.bsb]), tableRows);
-ok("C4b bonus feats are null on every row", mw.system.progression.every((r) => r.bonusFeats === null));
+equal("C4 the class table is the book's (V1.4: no bonus feats column)", mw.system.progression.map((r) => [r.level, r.bab, r.bdb, r.fortitude, r.reflex, r.will, r.casterLevel, r.pp, r.bsb]), tableRows);
+equal("C4b a bonus feat at 5th, 10th, 15th and 20th (Graham, 28 December 2026)", mw.system.progression.map((r) => r.bonusFeats), [0, 0, 0, 0, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 4]);
+ok("C4c the class says so, in its text and beside its feats", /5th level and every 5 levels thereafter/.test(mw.flags["trg-prime"].bonusFeatsNote) && mw.system.description.includes(mw.flags["trg-prime"].bonusFeatsNote) && /BONUS FEATS/.test(mw.system.description));
+ok("C4d Undying's table leaves the bonus feats alone", docs("ds-abilities").find((d) => d.name === "Undying Training").flags["trg-prime"].progressionOverride.rows.every((r) => !("bonusFeats" in r)));
 equal("C5 the supplied class wealth", String(mw.system.wealth), suppliedWealth("CLASS WEALTH").Mindweaver);
 equal("C6 the repertoire schedule: one a level from 2nd, a swap every two from 3rd", mw.flags["trg-prime"].repertoire, { pickStep: 1, pickFrom: 2, swapStep: 2, swapFrom: 3 });
 equal("C7 Charisma minimum +2", mw.flags["trg-prime"].minimumAbilities, { charisma: 2 });
@@ -231,7 +233,7 @@ ok("W10 the entry script requires core 3.721.50 (3.721.53 from 0.7.0) and wires 
   const m = JSON.parse(read("module.json"));
   // 0.6.1 (the compendium folder, 14 Dec 2026) needs nothing newer from the core.
   // 0.7.0 (Block 6) needs core 3.721.53.
-  { const v = m.version; const min = m.relationships.systems[0].compatibility.minimum; ok("M1 0.6.0 or 0.6.1 on core 3.721.50 (0.7.0: 3.721.53), in both places", ((["0.6.0", "0.6.1"].includes(v) && min === "3.721.50") || (v === "0.7.0" && min === "3.721.53") || (v === "0.8.0" && min === "3.721.54") || (v === "0.8.1" && min === "3.721.56") || (["0.9.0", "0.9.1"].includes(v) && min === "3.721.57") || (v === "0.10.0" && min === "3.721.58") || (["0.11.0", "0.11.1", "0.12.0", "0.13.0"].includes(v) && min === "3.721.59") || (v === "0.14.0" && min === "3.721.63") || ((v === "0.15.0" && min === "3.721.64") || (["1.0.0-rc.1", "1.0.0"].includes(v) && min === "3.721.65"))) && JSON.parse(read("package.json")).version === v); }
+  { const v = m.version; const min = m.relationships.systems[0].compatibility.minimum; ok("M1 0.6.0 or 0.6.1 on core 3.721.50 (0.7.0: 3.721.53), in both places", ((["0.6.0", "0.6.1"].includes(v) && min === "3.721.50") || (v === "0.7.0" && min === "3.721.53") || (v === "0.8.0" && min === "3.721.54") || (v === "0.8.1" && min === "3.721.56") || (["0.9.0", "0.9.1"].includes(v) && min === "3.721.57") || (v === "0.10.0" && min === "3.721.58") || (["0.11.0", "0.11.1", "0.12.0", "0.13.0"].includes(v) && min === "3.721.59") || (v === "0.14.0" && min === "3.721.63") || ((v === "0.15.0" && min === "3.721.64") || (["1.0.0-rc.1", "1.0.0", "1.0.1"].includes(v) && min === "3.721.65"))) && JSON.parse(read("package.json")).version === v); }
   equal("M2 the spells pack federates with the core's", m.packs.filter((p) => p.name === "ds-spells").map((p) => [p.type, p.flags["trg-prime"].extends]), [["Item", "spells"]]);
   ok("M3 the release notes and the changelog", fs.existsSync(path.join(ROOT, "docs/releases/0.6.0.md")) && /Mindweaver/.test(read("docs/releases/0.6.0.md")) && /## 0\.6\.0/.test(read("CHANGELOG.md")));
   ok("M4 the rulings are on record", /Graham's rulings — 13 December 2026/.test(read("docs/blocks/BLOCK5_AUDIT.md")));

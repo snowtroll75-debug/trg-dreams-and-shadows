@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.1 — 28 December 2026: the Mindweaver's bonus feats
+
+Needs TRG Prime 3.721.65. Notes: `docs/releases/1.0.1.md`.
+
+- The Mindweaver gains a bonus class feat at 5th, 10th, 15th and 20th level (Graham, 28 December 2026: the rulebook is amended). It had none, as V1.4 of the book printed none.
+
 ## 1.0.0 — 17 December 2026: the full release
 
 Needs TRG Prime 3.721.65. Notes: `docs/releases/1.0.0.md`.

@@ -59,6 +59,10 @@ export const DEXTERITY_SKILLS = Object.freeze(["acrobatics", "climbing", "stealt
 /** The Mindweaver repertoire: a pick every level from 2nd, a swap at 3rd and every two levels. */
 export const MINDWEAVER_REPERTOIRE = Object.freeze({ pickStep: 1, pickFrom: 2, swapStep: 2, swapFrom: 3 });
 
+/** Bonus Class feats (1.0.1): Graham's ruling of 28 December 2026. The sentence follows the Nightblade's; the levels are his. */
+export const MINDWEAVER_BONUS_FEAT_LEVELS = Object.freeze([5, 10, 15, 20]);
+export const MINDWEAVER_BONUS_FEATS = "At 5th level and every 5 levels thereafter, you gain an additional Mindweaver or Adept class feat for which you meet the prerequisites.";
+
 /* ------------------------------------------------------------------ */
 /* The class                                                            */
 /* ------------------------------------------------------------------ */
@@ -81,15 +85,17 @@ export const CLASSES_B5 = [
     casterStyle: "instinctive",
     cantripsKnown: 2,
     wealth: wealthOf(CLASS_WEALTH, "Mindweaver"),
-    // No Bonus Feats column is printed: the core's column is null, not 0.
-    table: MW.table.map(([bab, bdb, fort, ref, will, cl, pp, bsb]) => [bab, bdb, fort, ref, will, null, cl, pp, bsb]),
+    // V1.4 printed no Bonus Feats column. Graham, 28 December 2026: a bonus feat at 5th, 10th, 15th and 20th level (the amended book).
+    table: MW.table.map(([bab, bdb, fort, ref, will, cl, pp, bsb], i) => [bab, bdb, fort, ref, will, MINDWEAVER_BONUS_FEAT_LEVELS.filter((level) => level <= i + 1).length, cl, pp, bsb]),
     description: md([
       ...clean(MW.sections.DESCRIPTION),
-      ...["CLASS SKILLS", "CLASS ABILITIES", "MAGICAL TRADITION", "CANTRIPS", "MAGICAL ABILITY SCORE", "SPECIALIST SPELLS"].flatMap((h) => [`**${h}**`, section(h)]),
+      `**CLASS SKILLS**`, section("CLASS SKILLS"), "**BONUS FEATS**", MINDWEAVER_BONUS_FEATS,
+      ...["CLASS ABILITIES", "MAGICAL TRADITION", "CANTRIPS", "MAGICAL ABILITY SCORE", "SPECIALIST SPELLS"].flatMap((h) => [`**${h}**`, section(h)]),
       "**PSYCHIC AWAKENING**", ...MW.awakeningIntro,
       `*${CANTRIP_EXCHANGE}*`
     ].join("\n\n")),
     flags: {
+      bonusFeatsNote: MINDWEAVER_BONUS_FEATS,
       magicalNote: [section("MAGICAL TRADITION"), section("CANTRIPS"), section("MAGICAL ABILITY SCORE")].join("\n\n"),
       minimumAbilities: { charisma: 2 },
       repertoire: { ...MINDWEAVER_REPERTOIRE }

@@ -19,7 +19,7 @@ Grades: **A** fully automated; **B** automated with a choice or a confirmation; 
 | Class skills | Culture, Deception, Diplomacy, Intimidate, Linguistics, Mental Focus, Meditation, Occultism, Power Manipulation (written as a comma list, as fixed in 0.5.0) |
 | Skill points / HP | 4 + Int / 6 + Con per level |
 | Table | BAB/BDB 0→10; Fort 3→22, Ref 0→19, Will 6→25; Caster Level 1→20; PP 4 a level (4→80); BSB 1→20 |
-| Bonus feats | None printed |
+| Bonus feats | None printed in V1.4. **From 1.0.1:** one at 5th, 10th, 15th and 20th level (Graham, 28 December 2026; the amended book) |
 | Magic | Pure instinctive Ethereal, Charisma. Two PP 2 Ethereal spells at 1st, **one more every level**; a swap at **3rd and every two levels**; two Ethereal cantrips plus the Awakening's bonus cantrip |
 
 The table agrees with its own text. The repertoire schedule differs from the core default (picks every level from 2nd; swaps from 3rd every two), and the core already reads a class's own schedule (`flags.trg-prime.repertoire = { pickStep: 1, pickFrom: 2, swapStep: 2, swapFrom: 3 }`, as Pillars of Faith's Healer does). No core change. Class wealth: none printed (open note, as for the other four classes).

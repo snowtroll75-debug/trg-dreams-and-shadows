@@ -97,7 +97,7 @@ Page 22 prints: "Charisma is your magical ability score for every spell gained t
 
 - **Class tables:**
   - All five tables are internally consistent with their Bonus Feats text: Dilettante every 3 levels, Explorer every 4, Nightblade every 5, Vexblade every 2.
-  - The Mindweaver has no class-feat progression. This matches the core Wizard (bonusFeats 0).
+  - The Mindweaver had no class-feat progression in V1.4. Amended 28 December 2026 (1.0.1): every 5 levels, as the core Wizard and the Nightblade.
   - The Mindweaver Undying table in the Appendix matches its text: Secondary BAB, BDB and BSB, and 3 PP per level.
 - **Grimoire:**
   - All 72 general spells match the Grimoire Quick Reference on name, PP and traditions.

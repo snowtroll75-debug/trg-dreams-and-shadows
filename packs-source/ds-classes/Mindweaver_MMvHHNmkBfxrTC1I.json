@@ -10,7 +10,7 @@
     "level": 0,
     "prerequisites": "",
     "active": true,
-    "description": "<p>Your mind does not merely interpret reality. It presses back.</p>\n<p>Mindweavers possess instinctive psychic abilities that allow thought, emotion and will to manifest as supernatural force. Some move objects without touching them. Some hear emotions as clearly as speech, impose commands directly upon another consciousness or glimpse the shape of events before they occur. Others discover something far less comfortable waiting behind their own thoughts.</p>\n<p>Unlike a Wizard, you do not learn magic from formulae. Unlike a Cleric or Druid, you do not receive it through faith or communion. Your Ethereal magic comes from the architecture of your own consciousness, awakened through discipline, trauma, alien influence, emotional sensitivity or an uncontrolled eruption of power.</p>\n<p>Mindweavers are the definitive pure Ethereal casters in TRG Prime. Their repertoire is narrower than the flexible preparation of a learned caster, but their spells are always available, and their Psychic Awakening gives each Mindweaver a strongly differentiated relationship with psychic power.</p>\n<p>You may want to play a Mindweaver if you enjoy instinctive full spellcasting, telepathy, telekinesis, mental effects, psychic resilience and a subclass that substantially changes the way your character experiences their power.</p>\n<p><strong>CLASS SKILLS</strong></p>\n<p>Culture, Deception, Diplomacy, Intimidate, Linguistics, Mental Focus, Meditation, Occultism and Power Manipulation.</p>\n<p><strong>CLASS ABILITIES</strong></p>\n<p>At 1st level, you must select a Psychic Awakening. You also gain the following abilities as a Mindweaver as you advance in levels.</p>\n<p><strong>MAGICAL TRADITION</strong></p>\n<p>You are a pure instinctive spellcaster and draw your spells from the Ethereal tradition.</p>\n<p>At 1st level, select any two PP 2 Ethereal spells and add them to your repertoire. Each time you gain a Mindweaver level, select one additional Ethereal spell that you are capable of casting and add it to your repertoire.</p>\n<p>At 3rd level and every two levels thereafter, you may exchange one spell in your repertoire for another Ethereal spell that you are capable of casting. Your Psychic Awakening also grants bonus spells that do not count against these selections.</p>\n<p><strong>CANTRIPS</strong></p>\n<p>You know two Ethereal cantrips, plus any bonus cantrip granted by your Psychic Awakening. Whenever you gain a level, you may exchange one normally selected cantrip for another Ethereal cantrip.</p>\n<p><strong>MAGICAL ABILITY SCORE</strong></p>\n<p>Charisma is your magical ability score. Add your Charisma modifier to your Spellcraft bonus and as a static bonus to your Power Points.</p>\n<p><strong>SPECIALIST SPELLS</strong></p>\n<p>Your Psychic Awakening grants a Specialist Spell at 1st level. Additional Mindweaver Specialist Spells may be selected through the Specialist Spell feat, subject to any Awakening traits or prerequisites.</p>\n<p><strong>PSYCHIC AWAKENING</strong></p>\n<p>Psionic potential does not awaken in the same way for every mind. At 1st level, select one Psychic Awakening: Illuminated, Outlander, Sensitive, Undying or Wilder. Your Awakening grants a bonus class skill, a unique ability, one Specialist Spell and a sequence of bonus spells that are added automatically to your repertoire. Bonus spells do not count against the spells you select through the Mindweaver class.</p>\n<p><em>To exchange a cantrip when you gain a level, remove it from the sheet and choose again from the Magic tab.</em></p>",
+    "description": "<p>Your mind does not merely interpret reality. It presses back.</p>\n<p>Mindweavers possess instinctive psychic abilities that allow thought, emotion and will to manifest as supernatural force. Some move objects without touching them. Some hear emotions as clearly as speech, impose commands directly upon another consciousness or glimpse the shape of events before they occur. Others discover something far less comfortable waiting behind their own thoughts.</p>\n<p>Unlike a Wizard, you do not learn magic from formulae. Unlike a Cleric or Druid, you do not receive it through faith or communion. Your Ethereal magic comes from the architecture of your own consciousness, awakened through discipline, trauma, alien influence, emotional sensitivity or an uncontrolled eruption of power.</p>\n<p>Mindweavers are the definitive pure Ethereal casters in TRG Prime. Their repertoire is narrower than the flexible preparation of a learned caster, but their spells are always available, and their Psychic Awakening gives each Mindweaver a strongly differentiated relationship with psychic power.</p>\n<p>You may want to play a Mindweaver if you enjoy instinctive full spellcasting, telepathy, telekinesis, mental effects, psychic resilience and a subclass that substantially changes the way your character experiences their power.</p>\n<p><strong>CLASS SKILLS</strong></p>\n<p>Culture, Deception, Diplomacy, Intimidate, Linguistics, Mental Focus, Meditation, Occultism and Power Manipulation.</p>\n<p><strong>BONUS FEATS</strong></p>\n<p>At 5th level and every 5 levels thereafter, you gain an additional Mindweaver or Adept class feat for which you meet the prerequisites.</p>\n<p><strong>CLASS ABILITIES</strong></p>\n<p>At 1st level, you must select a Psychic Awakening. You also gain the following abilities as a Mindweaver as you advance in levels.</p>\n<p><strong>MAGICAL TRADITION</strong></p>\n<p>You are a pure instinctive spellcaster and draw your spells from the Ethereal tradition.</p>\n<p>At 1st level, select any two PP 2 Ethereal spells and add them to your repertoire. Each time you gain a Mindweaver level, select one additional Ethereal spell that you are capable of casting and add it to your repertoire.</p>\n<p>At 3rd level and every two levels thereafter, you may exchange one spell in your repertoire for another Ethereal spell that you are capable of casting. Your Psychic Awakening also grants bonus spells that do not count against these selections.</p>\n<p><strong>CANTRIPS</strong></p>\n<p>You know two Ethereal cantrips, plus any bonus cantrip granted by your Psychic Awakening. Whenever you gain a level, you may exchange one normally selected cantrip for another Ethereal cantrip.</p>\n<p><strong>MAGICAL ABILITY SCORE</strong></p>\n<p>Charisma is your magical ability score. Add your Charisma modifier to your Spellcraft bonus and as a static bonus to your Power Points.</p>\n<p><strong>SPECIALIST SPELLS</strong></p>\n<p>Your Psychic Awakening grants a Specialist Spell at 1st level. Additional Mindweaver Specialist Spells may be selected through the Specialist Spell feat, subject to any Awakening traits or prerequisites.</p>\n<p><strong>PSYCHIC AWAKENING</strong></p>\n<p>Psionic potential does not awaken in the same way for every mind. At 1st level, select one Psychic Awakening: Illuminated, Outlander, Sensitive, Undying or Wilder. Your Awakening grants a bonus class skill, a unique ability, one Specialist Spell and a sequence of bonus spells that are added automatically to your repertoire. Bonus spells do not count against the spells you select through the Mindweaver class.</p>\n<p><em>To exchange a cantrip when you gain a level, remove it from the sheet and choose again from the Magic tab.</em></p>",
     "classType": "Adept",
     "keyAbilityScores": "Charisma (min +2), Intelligence, Wisdom",
     "classSkills": "Culture, Deception, Diplomacy, Intimidate, Linguistics, Mental Focus, Meditation, Occultism, Power Manipulation",
@@ -36,7 +36,7 @@
         "fortitude": 3,
         "reflex": 0,
         "will": 6,
-        "bonusFeats": null,
+        "bonusFeats": 0,
         "casterLevel": 1,
         "pp": 4,
         "bsb": 1
@@ -48,7 +48,7 @@
         "fortitude": 4,
         "reflex": 1,
         "will": 7,
-        "bonusFeats": null,
+        "bonusFeats": 0,
         "casterLevel": 2,
         "pp": 8,
         "bsb": 2
@@ -60,7 +60,7 @@
         "fortitude": 5,
         "reflex": 2,
         "will": 8,
-        "bonusFeats": null,
+        "bonusFeats": 0,
         "casterLevel": 3,
         "pp": 12,
         "bsb": 3
@@ -72,7 +72,7 @@
         "fortitude": 6,
         "reflex": 3,
         "will": 9,
-        "bonusFeats": null,
+        "bonusFeats": 0,
         "casterLevel": 4,
         "pp": 16,
         "bsb": 4
@@ -84,7 +84,7 @@
         "fortitude": 7,
         "reflex": 4,
         "will": 10,
-        "bonusFeats": null,
+        "bonusFeats": 1,
         "casterLevel": 5,
         "pp": 20,
         "bsb": 5
@@ -96,7 +96,7 @@
         "fortitude": 8,
         "reflex": 5,
         "will": 11,
-        "bonusFeats": null,
+        "bonusFeats": 1,
         "casterLevel": 6,
         "pp": 24,
         "bsb": 6
@@ -108,7 +108,7 @@
         "fortitude": 9,
         "reflex": 6,
         "will": 12,
-        "bonusFeats": null,
+        "bonusFeats": 1,
         "casterLevel": 7,
         "pp": 28,
         "bsb": 7
@@ -120,7 +120,7 @@
         "fortitude": 10,
         "reflex": 7,
         "will": 13,
-        "bonusFeats": null,
+        "bonusFeats": 1,
         "casterLevel": 8,
         "pp": 32,
         "bsb": 8
@@ -132,7 +132,7 @@
         "fortitude": 11,
         "reflex": 8,
         "will": 14,
-        "bonusFeats": null,
+        "bonusFeats": 1,
         "casterLevel": 9,
         "pp": 36,
         "bsb": 9
@@ -144,7 +144,7 @@
         "fortitude": 12,
         "reflex": 9,
         "will": 15,
-        "bonusFeats": null,
+        "bonusFeats": 2,
         "casterLevel": 10,
         "pp": 40,
         "bsb": 10
@@ -156,7 +156,7 @@
         "fortitude": 13,
         "reflex": 10,
         "will": 16,
-        "bonusFeats": null,
+        "bonusFeats": 2,
         "casterLevel": 11,
         "pp": 44,
         "bsb": 11
@@ -168,7 +168,7 @@
         "fortitude": 14,
         "reflex": 11,
         "will": 17,
-        "bonusFeats": null,
+        "bonusFeats": 2,
         "casterLevel": 12,
         "pp": 48,
         "bsb": 12
@@ -180,7 +180,7 @@
         "fortitude": 15,
         "reflex": 12,
         "will": 18,
-        "bonusFeats": null,
+        "bonusFeats": 2,
         "casterLevel": 13,
         "pp": 52,
         "bsb": 13
@@ -192,7 +192,7 @@
         "fortitude": 16,
         "reflex": 13,
         "will": 19,
-        "bonusFeats": null,
+        "bonusFeats": 2,
         "casterLevel": 14,
         "pp": 56,
         "bsb": 14
@@ -204,7 +204,7 @@
         "fortitude": 17,
         "reflex": 14,
         "will": 20,
-        "bonusFeats": null,
+        "bonusFeats": 3,
         "casterLevel": 15,
         "pp": 60,
         "bsb": 15
@@ -216,7 +216,7 @@
         "fortitude": 18,
         "reflex": 15,
         "will": 21,
-        "bonusFeats": null,
+        "bonusFeats": 3,
         "casterLevel": 16,
         "pp": 64,
         "bsb": 16
@@ -228,7 +228,7 @@
         "fortitude": 19,
         "reflex": 16,
         "will": 22,
-        "bonusFeats": null,
+        "bonusFeats": 3,
         "casterLevel": 17,
         "pp": 68,
         "bsb": 17
@@ -240,7 +240,7 @@
         "fortitude": 20,
         "reflex": 17,
         "will": 23,
-        "bonusFeats": null,
+        "bonusFeats": 3,
         "casterLevel": 18,
         "pp": 72,
         "bsb": 18
@@ -252,7 +252,7 @@
         "fortitude": 21,
         "reflex": 18,
         "will": 24,
-        "bonusFeats": null,
+        "bonusFeats": 3,
         "casterLevel": 19,
         "pp": 76,
         "bsb": 19
@@ -264,7 +264,7 @@
         "fortitude": 22,
         "reflex": 19,
         "will": 25,
-        "bonusFeats": null,
+        "bonusFeats": 4,
         "casterLevel": 20,
         "pp": 80,
         "bsb": 20
@@ -286,6 +286,7 @@
         "Focused Recovery": 1,
         "Psychic Awakening": 1
       },
+      "bonusFeatsNote": "At 5th level and every 5 levels thereafter, you gain an additional Mindweaver or Adept class feat for which you meet the prerequisites.",
       "magicalNote": "You are a pure instinctive spellcaster and draw your spells from the Ethereal tradition.\n\nAt 1st level, select any two PP 2 Ethereal spells and add them to your repertoire. Each time you gain a Mindweaver level, select one additional Ethereal spell that you are capable of casting and add it to your repertoire.\n\nAt 3rd level and every two levels thereafter, you may exchange one spell in your repertoire for another Ethereal spell that you are capable of casting. Your Psychic Awakening also grants bonus spells that do not count against these selections.\n\nYou know two Ethereal cantrips, plus any bonus cantrip granted by your Psychic Awakening. Whenever you gain a level, you may exchange one normally selected cantrip for another Ethereal cantrip.\n\nCharisma is your magical ability score. Add your Charisma modifier to your Spellcraft bonus and as a static bonus to your Power Points.",
       "minimumAbilities": {
         "charisma": 2

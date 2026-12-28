@@ -14,6 +14,8 @@ const S = path.join(ROOT, "scripts/dreams-and-shadows.mjs");
 const T = path.join(ROOT, "module/block5-text.mjs");
 /** Content mutations rebuild the packs' source before the check. */
 const MUTATIONS = [
+  [C, "a Mindweaver bonus feat at the wrong level", "Object.freeze([5, 10, 15, 20])", "Object.freeze([4, 10, 15, 20])"],
+  [C, "the bonus feats not said on the class", "      bonusFeatsNote: MINDWEAVER_BONUS_FEATS,\n", ""],
   [W, "row 13 skips skills already class skills", "const keys = Object.keys(actor.system?.skills ?? {});", "const keys = Object.entries(actor.system?.skills ?? {}).filter(([, sk]) => !sk?.isClassSkill).map(([k]) => k);"],
   [W, "the pick offers every spell in the pack", "index.filter((e) => NIGHTBLADE_PP1.includes(e.name) && !known.has(e.name))", "index.filter((e) => !known.has(e.name))"],
   [W, "the Nightblade's entry undeclared", "    sourceClass: \"Nightblade\",\n", ""],
