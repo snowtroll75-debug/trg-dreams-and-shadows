@@ -184,10 +184,10 @@ ok("W8 Share the Burden: a reaction (Focus), within 30 feet, never passed on aga
   ok("L4 Draw Out Affliction offers a poison, disease or curse, or a Mental condition by the core's trait (Graham's ruling, 15 December 2026), and no other condition", /const mental = \(e\) => Array\.from\(e\.statuses \?\? \[\]\)\.some\(\(s\) => h\(\)\.conditionHasTrait\?\.\(s, "mental"\)\);/.test(W)
     && /filter\(\(e\) => !e\.disabled && \(afflictionLike\(e\) \|\| mental\(e\)\)\)/.test(W) && !/e\.statuses\?\.size\)\)/.test(W));
   const names = Object.keys(M.B7A_AUTOMATIONS);
-  ok("W13 every Use button is named for a 7a feat or ability", names.every((n) => [...C.FEATS_B7A, ...C.ABILITIES_B7A].some((d) => d.name.toLowerCase() === n)), names.filter((n) => ![...C.FEATS_B7A, ...C.ABILITIES_B7A].some((d) => d.name.toLowerCase() === n)).join(", "));
+  ok("W13 every Use button is named for a 7a feat or ability", names.every((n) => [...C.FEATS_B7A, ...C.ABILITIES_B7A, ...C.ARCHETYPE_NAMES_B7.map((name) => ({ name }))].some((d) => d.name.toLowerCase() === n)), names.filter((n) => ![...C.FEATS_B7A, ...C.ABILITIES_B7A, ...C.ARCHETYPE_NAMES_B7.map((name) => ({ name }))].some((d) => d.name.toLowerCase() === n)).join(", "));
 }
 const S = read("scripts/dreams-and-shadows.mjs");
-ok("W14 the entry script requires core 3.721.54 (0.8.1: 3.721.56) and wires Block 7a's hooks", /REQUIRED_SYSTEM = "3\.721\.(?:5[4-9]|6[0-9])"/.test(S)
+ok("W14 the entry script requires core 3.721.54 (0.8.1: 3.721.56) and wires Block 7a's hooks", /REQUIRED_SYSTEM = "3\.721\.(?:5[4-9]|6[0-9]|109)"/.test(S)
   && ["trgPrimeActionResolved", "updateCombat", "trgPrimeDailyPreparation", "createItem", "deleteItem", "deleteActiveEffect", "updateWorldTime", "updateToken"].every((hk) => new RegExp(`Hooks\\.on\\("${hk}", \\([^)]*\\) => \\{ on[A-Za-z]*B7a`).test(S))
   && /onDreamStateChanged\(actor, \{ sceneId: before \}, now\)/.test(S) && /bindCardButtonsB7a\(message, html\)/.test(S));
 
@@ -203,6 +203,27 @@ ok("W14 the entry script requires core 3.721.54 (0.8.1: 3.721.56) and wires Bloc
     [["Dabbler", "Dilettante", "Adept/Expert"], ["Mentalist", "Mindweaver", "Adept"], ["Misdirector", "Vexblade", "Expert"], ["Pathfinder", "Explorer", "Expert/Martial"], ["Shadow Ethereal", "Nightblade", "Adept/Expert"]]);
   equal("G2 the class-skill grants", of("registerClassSkillGrant").map((c) => [c[1].name, c[1].flag, c[1].options.length]).filter(([n]) => ["dabbler", "mentalist", "misdirector", "pathfinder", "shadow ethereal"].includes(n)),
     [["dabbler", "dsDabblerSkill", 26], ["mentalist", "dsMentalistSkill", 4], ["misdirector", "dsMisdirectorSkill", 2], ["pathfinder", "dsPathfinderSkill", 5], ["shadow ethereal", "dsShadowEtherealSkill", 2]]);
+  // 1.0.2 (Graham, 28 December 2026): the archetypes that ask for a choice ask it.
+  const casting = Object.fromEntries(of("registerArchetypeCasting").map((c) => [c[1], c[2]]));
+  equal("G2b the cantrips are the core's archetype casting", Object.entries(casting).map(([n, s]) => [n, s.tradition, s.dailyCantrips]).sort(), [["Dabbler", "any", 1], ["Mentalist", "ethereal", 2]]);
+  const B = await imp("module/block7a-workflow.mjs");
+  const granted = of("registerClassSkillGrant").map((c) => c[1]);
+  equal("G2c every archetype with a class skill to choose asks for it", Object.entries(B.CHOICE_ARCHETYPES).map(([n, s]) => [n.toLowerCase(), s.flag]).sort(), granted.map((x) => [x.name, x.flag]).sort());
+  const before = [globalThis.game, globalThis.trgAsked]; const asked = [];
+  globalThis.game = { user: { id: "me" }, trgPrime: { modules: { helpers: { useClassSkillGrant: async (a, i) => asked.push(`skill:${i.name}`), runArchetypeCasting: async (a, i) => asked.push(`cantrips:${i.name}`) } } } };
+  const holder = { documentName: "Actor", type: "character", items: [] };
+  const taken = (name, more = {}) => ({ type: "feat", name, parent: holder, ...more });
+  for (const name of Object.keys(B.CHOICE_ARCHETYPES)) await B.B7A_AUTOMATIONS[name.toLowerCase()].use(holder, taken(name));
+  equal("G2d each has a Use that asks it, and the two casters' cantrips", asked.splice(0).sort(), ["cantrips:Dabbler", "cantrips:Mentalist", ...Object.keys(B.CHOICE_ARCHETYPES).map((n) => `skill:${n}`)].sort());
+  await B.onArchetypeTakenB7a(taken("Mentalist"), {}, "me");
+  equal("G2e and it is asked when taken", asked.splice(0), ["skill:Mentalist", "cantrips:Mentalist"]);
+  await B.onArchetypeTakenB7a(taken("Mentalist"), {}, "other"); await B.onArchetypeTakenB7a(taken("Sleuth"), {}, "me"); await B.onArchetypeTakenB7a(taken("Mentalist", { parent: { documentName: "Actor", type: "npc" } }), {}, "me");
+  equal("G2f of the one who took it, for a character, and only these", asked, []);
+  globalThis.game = before[0];
+  ok("G2g the hook is wired", /createItem[^\n]*onArchetypeTakenB7a\(/.test(read("scripts/dreams-and-shadows.mjs")) && /ready[^\n]*repairDailyCantripsB7a\(/.test(read("scripts/dreams-and-shadows.mjs")));
+  const old = { id: "s1", type: "spell", name: "Guidance", flags: { "trg-dreams-and-shadows": { dailyCantrip: "Mentalist" } } };
+  const fix = B.dailyCantripRepair(old, [{ id: "f1", type: "feat", name: "Mentalist" }]);
+  ok("G2h an older cantrip is no longer innate, and is the feat's", fix?.["system.innate"] === false && fix["flags.trg-prime.archetypeCantrip"].source === "mentalist" && fix["flags.trg-prime.grantedBy"].sourceId === "f1" && B.dailyCantripRepair(old, []) === null && B.dailyCantripRepair({ ...old, flags: {} }, []) === null);
   equal("G3 Language Master supersedes the core's (core 3.721.54)", of("registerSupersededFeats").map((c) => c[1]), [["Language Master"]]);
   ok("G4 Entity Possessed's free pick, Knife Fighter's weapon, Entity Control's offer, Share the Burden, the shadow's route",
     of("registerFeatPickBonus").some((c) => c[1] === "ds-entity-possessed") && of("registerWeaponEnhancement").some((c) => c[1] === "ds-knife-fighter")
@@ -214,7 +235,7 @@ ok("W14 the entry script requires core 3.721.54 (0.8.1: 3.721.56) and wires Bloc
 /* M — manifest and records */
 {
   const m = JSON.parse(read("module.json"));
-  ok("M1 0.8.0 on core 3.721.54, 0.8.1 on 3.721.56 or 0.9.0 on 3.721.57, in both places", [["0.8.0", "3.721.54"], ["0.8.1", "3.721.56"], ["0.9.0", "3.721.57"], ["0.9.1", "3.721.57"], ["0.10.0", "3.721.58"], ["0.11.0", "3.721.59"], ["0.11.1", "3.721.59"], ["0.12.0", "3.721.59"], ["0.13.0", "3.721.59"], ["0.14.0", "3.721.63"], ["0.15.0", "3.721.64"], ["1.0.0-rc.1", "3.721.65"], ["1.0.0", "3.721.65"], ["1.0.1", "3.721.65"]].some(([v, c]) => m.version === v && m.relationships.systems[0].compatibility.minimum === c && JSON.parse(read("package.json")).version === v));
+  ok("M1 0.8.0 on core 3.721.54, 0.8.1 on 3.721.56 or 0.9.0 on 3.721.57, in both places", [["0.8.0", "3.721.54"], ["0.8.1", "3.721.56"], ["0.9.0", "3.721.57"], ["0.9.1", "3.721.57"], ["0.10.0", "3.721.58"], ["0.11.0", "3.721.59"], ["0.11.1", "3.721.59"], ["0.12.0", "3.721.59"], ["0.13.0", "3.721.59"], ["0.14.0", "3.721.63"], ["0.15.0", "3.721.64"], ["1.0.0-rc.1", "3.721.65"], ["1.0.0", "3.721.65"], ["1.0.1", "3.721.65"], ["1.0.2", "3.721.109"]].some(([v, c]) => m.version === v && m.relationships.systems[0].compatibility.minimum === c && JSON.parse(read("package.json")).version === v));
   ok("M3 0.8.1's notes and changelog (the Mental conditions)", /Mental/.test(read("docs/releases/0.8.1.md")) && /## 0\.8\.1/.test(read("CHANGELOG.md")));
   ok("M2 the release notes and the changelog", fs.existsSync(path.join(ROOT, "docs/releases/0.8.0.md")) && /archetype/i.test(read("docs/releases/0.8.0.md")) && /## 0\.8\.0/.test(read("CHANGELOG.md")));
   ok("M3 the rulings are on record", /Graham's rulings — 15 December 2026/.test(read("docs/blocks/BLOCK7_AUDIT.md")) && /Silent Ingress/.test(read("docs/blocks/BLOCK7_AUDIT.md")));

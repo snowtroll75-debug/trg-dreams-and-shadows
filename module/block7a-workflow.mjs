@@ -971,37 +971,68 @@ async function thresholdReadiness(actor) {
 /* Daily preparation: Dabbler, Mentalist, Dream Vigil, Fallback         */
 /* ================================================================== */
 
-async function dailyCantrips(actor, label, count, tradition = null) {
-  const pack = globalThis.game?.packs?.get("trg-prime.spells");
-  if (!pack) return;
-  const old = Array.from(actor.items).filter((i) => i.getFlag(MODULE_ID, "dailyCantrip") === label).map((i) => i.id);
-  if (old.length) await actor.deleteEmbeddedDocuments("Item", old);
-  const index = await pack.getIndex({ fields: ["system.ppCost", "system.tradition"] });
-  const options = index.filter((e) => Number(e.system?.ppCost ?? 0) === 0 && (!tradition || String(e.system?.tradition ?? "").toLowerCase().includes(tradition)))
-    .map((e) => [e._id, `${e.name}${tradition ? "" : ` (${e.system?.tradition})`}`]).sort((a, b) => a[1].localeCompare(b[1]));
-  const made = [];
-  for (let i = 0; i < count; i += 1) {
-    const id = await h().chooseFromList(label, `Cantrip ${count > 1 ? `${i + 1} of ${count}` : ""}`.trim(), options.filter(([k]) => !made.includes(k)));
-    if (!id) break;
-    const data = (await pack.getDocument(id)).toObject();
-    delete data._id;
-    data.system.innate = true;
-    data.flags = { ...(data.flags ?? {}), [MODULE_ID]: { dailyCantrip: label }, [SYSTEM_ID]: { ...(data.flags?.[SYSTEM_ID] ?? {}), castingAbilityOverride: "spellcraft" } };
-    await actor.createEmbeddedDocuments("Item", [data]);
-    made.push(id);
+/**
+ * The archetypes that ask for something (1.0.2; Graham, 28 December 2026: the
+ * Mentalist "is not allowing the character to pick a class skill or spells").
+ * The class skill is the core's chooser, by the grant registered under the
+ * feat's name. The cantrips are the core's archetype casting (TRG Prime
+ * 3.721.109), as the Priest's: prepared on the Magic tab, cast with Spellcraft.
+ */
+export const CHOICE_ARCHETYPES = Object.freeze({
+  "Dabbler": { flag: "dsDabblerSkill", cantrips: true },
+  "Mentalist": { flag: "dsMentalistSkill", cantrips: true },
+  "Misdirector": { flag: "dsMisdirectorSkill" },
+  "Pathfinder": { flag: "dsPathfinderSkill" },
+  "Shadow Ethereal": { flag: "dsShadowEtherealSkill" }
+});
+async function useArchetypeChoices(actor, item) {
+  const spec = CHOICE_ARCHETYPES[item?.name];
+  if (!spec) return false;
+  await h().useClassSkillGrant(actor, item);
+  if (spec.cantrips) await h().runArchetypeCasting(actor, item);
+  return true;
+}
+/** createItem: asked when the feat is taken, on the client that took it. */
+export async function onArchetypeTakenB7a(item, options, userId) {
+  const actor = item?.parent;
+  if (globalThis.game?.user?.id !== userId || actor?.documentName !== "Actor" || actor.type !== "character") return false;
+  if (item.type !== "feat" || !Object.hasOwn(CHOICE_ARCHETYPES, item.name)) return false;
+  return useArchetypeChoices(actor, item);
+}
+
+/**
+ * PURE: the update that turns a cantrip prepared before 1.0.2 into the core's
+ * own kind, or null. Those were marked innate with the ability "spellcraft",
+ * which is none, so they were cast on ability + level.
+ */
+export function dailyCantripRepair(spell, feats = []) {
+  const label = spell?.flags?.[MODULE_ID]?.dailyCantrip;
+  if (spell?.type !== "spell" || !CHOICE_ARCHETYPES[label]?.cantrips) return null;
+  const feat = Array.from(feats).find((i) => i.type === "feat" && i.name === label);
+  if (!feat) return null;
+  return {
+    _id: spell.id, "system.innate": false, "system.prepared": true,
+    [`flags.${MODULE_ID}.dailyCantrip`]: "", [`flags.${SYSTEM_ID}.castingAbilityOverride`]: "",
+    [`flags.${SYSTEM_ID}.archetypeCantrip`]: { source: label.toLowerCase(), kind: "daily" },
+    [`flags.${SYSTEM_ID}.grantedBy`]: { sourceId: feat.id, sourceName: feat.name, requested: spell.name }
+  };
+}
+/** At ready, the acting Gamesmaster brings the older ones into step once. */
+export async function repairDailyCantripsB7a() {
+  const gm = globalThis.game?.users?.activeGM;
+  if (!gm || gm.id !== globalThis.game.user?.id) return;
+  for (const actor of globalThis.game.actors ?? []) {
+    const items = Array.from(actor.items);
+    const updates = items.map((i) => dailyCantripRepair(i, items)).filter(Boolean);
+    if (updates.length) await actor.updateEmbeddedDocuments("Item", updates);
   }
-  if (made.length) await card(actor, label, [p(`Until your next daily preparation: ${made.length} cantrip${made.length > 1 ? "s" : ""}, cast with your Spellcraft bonus.`)]);
 }
 
 export async function onDailyPreparationB7a({ actor } = {}) {
   if (!actor || !actsForB7(actor)) return;
-  if (own(actor, "Dabbler")) {
-    await dailyCantrips(actor, "Dabbler", 1);
-    const skills = Object.entries(actor.system?.skills ?? {}).map(([k, s]) => [k, s.label ?? k]);
-    const skill = await h().chooseFromList("Dabbler", "A class skill until your next daily preparation", skills);
-    if (skill) await actor.setFlag(SYSTEM_ID, "dsDabblerSkill", { skill });
-  }
-  if (own(actor, "Mentalist")) await dailyCantrips(actor, "Mentalist", 2, "ethereal");
+  // The cantrips are on the core's own daily preparation card, changed on the Magic tab. Dabbler's class skill is chosen again.
+  const dabbler = Array.from(actor.items).find((i) => i.type === "feat" && i.name === "Dabbler");
+  if (dabbler) await h().useClassSkillGrant(actor, dabbler);
   // Dream Vigil lasts until the warden's next daily preparation.
   for (const uuid of state(actor).vigil ?? []) {
     const t = await fromUuid(uuid).catch(() => null);
@@ -1116,6 +1147,11 @@ export function bindCardButtonsB7a(message, html) {
 
 const use = (hint, fn) => ({ hint, use: fn });
 export const B7A_AUTOMATIONS = Object.freeze({
+  "dabbler": use("Choose today's class skill, and prepare today's cantrip from any tradition.", (a, i) => useArchetypeChoices(a, i)),
+  "mentalist": use("Choose your class skill, and prepare today's two ethereal cantrips.", (a, i) => useArchetypeChoices(a, i)),
+  "misdirector": use("Choose your class skill: Acrobatics or Deception.", (a, i) => useArchetypeChoices(a, i)),
+  "pathfinder": use("Choose your class skill: Culture, Linguistics, Perception, Survival or Thievery.", (a, i) => useArchetypeChoices(a, i)),
+  "shadow ethereal": use("Choose your class skill: Occultism or Stealth.", (a, i) => useArchetypeChoices(a, i)),
   "dreamwalk": use("10 minutes: enter a touched, willing sleeper's dream, Lucid (Projected Entry).", (a) => dreamwalk(a)),
   "dream vigil": use("10 minutes: ward the targeted willing creature(s) until your next daily preparation.", (a) => dreamVigil(a)),
   "threshold sense": use("Sense the direction of active supernatural boundaries on this scene.", (a) => thresholdSense(a)),

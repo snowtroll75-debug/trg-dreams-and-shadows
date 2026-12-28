@@ -56,6 +56,11 @@ export const ARCHETYPES_B7A = Object.freeze({
   "Nightmare Warden": {}, "Pathfinder": { classGrants: ["Explorer"], tierGrants: ["Expert", "Martial"] }, "Seamwalker": {}, "Shadebound": {},
   "Shadow Ethereal": { classGrants: ["Nightblade"], tierGrants: ["Adept", "Expert"] }, "Sleuth": {}
 });
+/** Cantrips prepared each day (`registerArchetypeCasting`, TRG Prime 3.721.109). */
+export const ARCHETYPE_CASTING_B7A = Object.freeze({
+  "Mentalist": { tradition: "ethereal", dailyCantrips: 2, printed: "Each day during your daily preparation you may prepare and cast any two cantrips from the ethereal spell list. You cast these spells using your Spellcraft bonus." },
+  "Dabbler": { tradition: "any", dailyCantrips: 1, printed: "During your daily preparation, select one cantrip from any magical tradition. Until your next daily preparation, you may cast that cantrip using your Spellcraft bonus. The spell retains its normal magical tradition and traits." }
+});
 /** Class-skill choices (`registerClassSkillGrant`): Dabbler's is chosen again at each daily preparation. */
 export const CORE_SKILL_KEYS = Object.freeze(["acrobatics", "arcana", "artistry", "athletics", "climbing", "crafting", "culture", "deception", "diplomacy", "handleAnimal",
   "intimidate", "linguistics", "medicine", "meditation", "mentalFocus", "nature", "occultism", "perception", "perform", "planes", "powerManipulation", "religion",
@@ -125,6 +130,7 @@ export function registerContent(api, moduleId) {
   for (const [name, entry] of Object.entries(B6_AUTOMATIONS)) api.registerFeatAutomation(name, entry, moduleId);
   // BLOCK 7a (0.8.0): Chapter 5's archetypes and their class feats, on core 3.721.54 (superseded feats; held at 0 HP).
   for (const [name, spec] of Object.entries(ARCHETYPES_B7A)) api.registerArchetype(name, { ...spec, classGrants: [...(spec.classGrants ?? [])], tierGrants: [...(spec.tierGrants ?? [])] }, moduleId);
+  for (const [name, spec] of Object.entries(ARCHETYPE_CASTING_B7A)) api.registerArchetypeCasting?.(name, { ...spec }, moduleId);
   for (const grant of CLASS_SKILL_GRANTS_B7A) api.registerClassSkillGrant?.({ ...grant, options: [...grant.options] }, moduleId);
   api.registerSupersededFeats?.(["Language Master"], moduleId);
   api.registerFeatPickBonus?.("ds-entity-possessed", (actor) => entityPossessedPicks(actor), moduleId);

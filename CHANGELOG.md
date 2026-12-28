@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.2 — 28 December 2026: the archetypes that ask for a choice
+
+Needs TRG Prime 3.721.109. Notes: `docs/releases/1.0.2.md`.
+
+- Mentalist asks for its class skill and its two ethereal cantrips when it is taken, and has a Use button for both (Graham, 28 December 2026). Neither could be chosen: the class skill was never asked, and the cantrips only at daily preparation.
+- Its cantrips are cast with the Spellcraft bonus, as printed, and are prepared on the Magic tab as a Priest's are.
+- Dabbler, Misdirector, Pathfinder and Shadow Ethereal had the same missing question, and are fixed with it.
+
 ## 1.0.1 — 28 December 2026: the Mindweaver's bonus feats
 
 Needs TRG Prime 3.721.65. Notes: `docs/releases/1.0.1.md`.

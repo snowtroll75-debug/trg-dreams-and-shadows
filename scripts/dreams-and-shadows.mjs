@@ -22,7 +22,7 @@ import {
 } from "../module/block6-workflow.mjs";
 import {
   onActionResolvedB7a, onCombatTurnB7a, onDailyPreparationB7a, onItemChangedB7a, onEffectDeletedB7a, onWorldTimeB7a,
-  onTokenMovedB7a, onDreamStateChanged, bindCardButtonsB7a
+  onTokenMovedB7a, onDreamStateChanged, bindCardButtonsB7a, onArchetypeTakenB7a, repairDailyCantripsB7a
 } from "../module/block7a-workflow.mjs";
 import {
   onStrikeResolvedB7b, onTurnEndedB7b, onEffectCreatedB7b, onTokenMovedB7b, onCombatTurnB7b, onActorUpdatedB7b,
@@ -43,7 +43,7 @@ import { onSpellSettledB9b, onSpellSustainedB9b, onEffectDeletedB9b, bindCardBut
 import { onActionResolvedB11, onSpellSettledB11 } from "../module/block11-workflow.mjs";
 
 const MODULE_ID = "trg-dreams-and-shadows";
-export const REQUIRED_SYSTEM = "3.721.65";
+export const REQUIRED_SYSTEM = "3.721.109";
 
 Hooks.on("trgPrime.registerContent", (api) => registerContent(api, MODULE_ID));
 
@@ -132,6 +132,8 @@ Hooks.on("trgPrimeActionResolved", (ctx) => { onActionResolvedB7a(ctx).catch(b7(
 Hooks.on("updateCombat", (combat, changes) => { onCombatTurnB7a(combat, changes).catch(b7("Shared Reins")); });
 Hooks.on("trgPrimeDailyPreparation", (ctx) => { onDailyPreparationB7a(ctx).catch(b7("daily preparation")); });
 Hooks.on("createItem", (item, options, userId) => { onItemChangedB7a(item, options, userId).catch(b7("Eaveswalker or Shadebound")); });
+Hooks.on("createItem", (item, options, userId) => { onArchetypeTakenB7a(item, options, userId).catch(b7("an archetype's choices")); });
+Hooks.once("ready", () => { repairDailyCantripsB7a().catch(b7("older daily cantrips")); });
 Hooks.on("deleteItem", (item, options, userId) => { onItemChangedB7a(item, options, userId).catch(b7("Eaveswalker or Shadebound")); });
 Hooks.on("deleteActiveEffect", (effect) => { onEffectDeletedB7a(effect).catch(b7("Entity Control's temporary HP")); });
 Hooks.on("updateWorldTime", () => { onWorldTimeB7a().catch(b7("world time")); });
