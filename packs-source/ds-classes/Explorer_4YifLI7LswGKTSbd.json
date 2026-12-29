@@ -1,7 +1,7 @@
 {
   "_id": "4YifLI7LswGKTSbd",
   "name": "Explorer",
-  "img": "icons/svg/book.svg",
+  "img": "modules/trg-dreams-and-shadows/assets/class-portraits/explorer.png",
   "type": "class",
   "system": {
     "source": "Dreams & Shadows",
