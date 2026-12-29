@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.9 — 29 December 2026: heritage portraits
+
+- **The 20 heritages have their own portraits** (Graham, 29 December 2026): Aelun, Aerune, Corax, Corvi, Eidrin, Fruga, Gharvok, Idyiva, Korth, Mnethri, Moned, Morasha, Naruun, Nazhkir, Pica, Rukkar, Saline, Skavrik, Sylari and Zhulgrik. They were the grey figure.
+- A character who already has one takes the portrait when the GM opens the world on TRG Prime 3.721.129, or through Refresh Items on any version. Nothing else in any entry changed.
+
 ## 1.0.8 — 29 December 2026: archetype portraits
 
 - **The 17 archetypes have their own portraits** (Graham, 29 December 2026), on the feat that begins each: Counterwatcher, Dabbler, Dreamwalker, Eaveswalker, Entity Possessed, Falseface, Knife Fighter, Language Master, Lay Healer, Mentalist, Misdirector, Nightmare Warden, Pathfinder, Seamwalker, Shadebound, Shadow Ethereal and Sleuth. Shadow Ethereal has the picture supplied as Shadow Initiate, its printed name.

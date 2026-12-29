@@ -1,7 +1,7 @@
 {
   "_id": "HHFa8TynxWeTrZci",
   "name": "Sylari",
-  "img": "icons/svg/mystery-man.svg",
+  "img": "modules/trg-dreams-and-shadows/assets/heritages/sylari.png",
   "type": "heritage",
   "system": {
     "source": "Dreams & Shadows",

@@ -1,7 +1,7 @@
 {
   "_id": "GophV40tpIWMqZUY",
   "name": "Corvi",
-  "img": "icons/svg/mystery-man.svg",
+  "img": "modules/trg-dreams-and-shadows/assets/heritages/corvi.png",
   "type": "heritage",
   "system": {
     "source": "Dreams & Shadows",

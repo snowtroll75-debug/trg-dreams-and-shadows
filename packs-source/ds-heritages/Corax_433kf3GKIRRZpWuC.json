@@ -1,7 +1,7 @@
 {
   "_id": "433kf3GKIRRZpWuC",
   "name": "Corax",
-  "img": "icons/svg/mystery-man.svg",
+  "img": "modules/trg-dreams-and-shadows/assets/heritages/corax.png",
   "type": "heritage",
   "system": {
     "source": "Dreams & Shadows",
