@@ -1,7 +1,7 @@
 {
   "_id": "UGBmInBLbi8hYB01",
   "name": "Somnari",
-  "img": "icons/svg/mystery-man.svg",
+  "img": "modules/trg-dreams-and-shadows/assets/races/somnari.png",
   "type": "race",
   "system": {
     "source": "Dreams & Shadows",
