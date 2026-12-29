@@ -3,6 +3,7 @@
  * companion-module API. Data only, or functions from the block files;
  * checked against tools/content/block1.mjs by tools/verify-block1.mjs.
  */
+import { registerStandingDC } from "./casting-dc-rule.mjs";
 import { ACTIONS, GRANTED_ACTIONS } from "./block1-actions.mjs";
 import { B1_CHECK_REACTIONS, B1_REACTION_STEPS } from "./block1-automations.mjs";
 import { DREAM_ACTIONS, DREAM_ROUTE, RESIST_STEP, dreamItemRefusal, registerGMOp } from "./dreamscape-workflow.mjs";
@@ -162,7 +163,7 @@ export function registerContent(api, moduleId) {
   api.registerStrikeRider?.("ds-block7c", (ctx) => strikeRiderB7c(ctx), moduleId);
   for (const [key, spec] of Object.entries(B7C_CHECK_REACTIONS)) api.registerCheckReaction(key, { ...spec }, moduleId);
   api.registerCheckModifier?.("ds-practised-amateur", (ctx) => practisedAmateur(ctx), moduleId);
-  api.registerSpellCheckGate?.("ds-block7c", (ctx) => spellGateB7c(ctx), moduleId);
+  registerStandingDC(api, "ds-block7c", (ctx) => spellGateB7c(ctx), moduleId);
   api.registerSpecialistAccess?.("ds-specialist-curiosity", (actor, spell) => curiosityAccess(actor, spell), moduleId);
   api.registerDefenceOffer?.("Scholar's Rebuttal", { ...REBUTTAL_OFFER }, moduleId);
   api.registerDefenceOffer?.("Scholar's Rebuttal (ally)", { ...REBUTTAL_ALLY_OFFER }, moduleId);

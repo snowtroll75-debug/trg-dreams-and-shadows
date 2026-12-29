@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.4 — 29 December 2026: standing rules in the Casting DC
+
+Needs TRG Prime 3.721.109.
+
+- **Eclectic Cadence and Specialist Curiosity move the Casting DC itself** on TRG Prime 3.721.114, so the box before the cast shows them (Graham, 29 December 2026). They were the same amount turned round on the roll, and still are on an earlier core. No result changes.
+
 ## 1.0.3 — 29 December 2026: icons in rose
 
 Needs TRG Prime 3.721.109. TRG Prime 3.721.112 also gives them to the items characters already have.

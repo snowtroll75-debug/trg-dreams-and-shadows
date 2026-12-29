@@ -86,7 +86,7 @@ const MUTATIONS = [
   [C, "Treasure Nose any number of times", '    { usesPerDay: "1" }),\n  C("Trick Of The Trade"', '    {}),\n  C("Trick Of The Trade"'],
   // G, S — registration and hooks
   [G, "Practised Amateur not registered", '  api.registerCheckModifier?.("ds-practised-amateur", (ctx) => practisedAmateur(ctx), moduleId);\n', ""],
-  [G, "the spell gate not registered", '  api.registerSpellCheckGate?.("ds-block7c", (ctx) => spellGateB7c(ctx), moduleId);\n', ""],
+  [G, "the spell gate not registered", '  registerStandingDC(api, "ds-block7c", (ctx) => spellGateB7c(ctx), moduleId);\n', ""],
   [G, "Scholar's Rebuttal for allies not registered", '  api.registerDefenceOffer?.("Scholar\'s Rebuttal (ally)", { ...REBUTTAL_ALLY_OFFER }, moduleId);\n', ""],
   [G, "Lay False Trail not registered", "  api.registerSkillActions([{ ...LAY_FALSE_TRAIL, skills: [...LAY_FALSE_TRAIL.skills], outcomes: { ...LAY_FALSE_TRAIL.outcomes } }], moduleId);\n", ""],
   [S, "the old core accepted", "export const REQUIRED_SYSTEM = \"3.721.109\";", "export const REQUIRED_SYSTEM = \"3.721.57\";"],

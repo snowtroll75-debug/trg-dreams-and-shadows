@@ -196,7 +196,7 @@ const B3 = read("module", "block3-workflow.mjs");
   registerContent(api, "trg-dreams-and-shadows");
   const of = (n) => calls.filter((c) => c[0] === n);
   ok("G1 the strike rider, the check modifier, the spell gate and the specialist access", of("registerStrikeRider").some((c) => c[1] === "ds-block7c") && of("registerCheckModifier").some((c) => c[1] === "ds-practised-amateur")
-    && of("registerSpellCheckGate").some((c) => c[1] === "ds-block7c") && of("registerSpecialistAccess").some((c) => c[1] === "ds-specialist-curiosity"));
+    && of("registerCastingDCRule").some((c) => c[1] === "ds-block7c") && of("registerSpecialistAccess").some((c) => c[1] === "ds-specialist-curiosity"));
   equal("G2 the check reactions and defence offers", [of("registerCheckReaction").map((c) => c[1]).filter((k) => /story-for-every-battle|scholars-rebuttal/.test(k)), of("registerDefenceOffer").map((c) => c[1]).filter((n) => /Scholar/.test(n))],
     [["ds-story-for-every-battle", "ds-scholars-rebuttal"], ["Scholar's Rebuttal", "Scholar's Rebuttal (ally)"]]);
   equal("G3 Treasure Nose's Evaluate; the two Fumbles that are Failures", [of("registerSkillSubstitution").filter((c) => c[1] === "Treasure Nose").map((c) => c[2]), of("registerDegreeUpgrades").filter((c) => /Encyclopaedic|Researcher/.test(c[1])).map((c) => c[2][0].actionKey)],
@@ -212,7 +212,7 @@ const B3 = read("module", "block3-workflow.mjs");
 /* M — manifest and records */
 {
   const m = JSON.parse(read("module.json"));
-  ok("M1 0.10.0 on core 3.721.58 (0.11.0 on 3.721.59), in both places", [["0.10.0", "3.721.58"], ["0.11.0", "3.721.59"], ["0.11.1", "3.721.59"], ["0.12.0", "3.721.59"], ["0.13.0", "3.721.59"], ["0.14.0", "3.721.63"], ["0.15.0", "3.721.64"], ["1.0.0-rc.1", "3.721.65"], ["1.0.0", "3.721.65"], ["1.0.1", "3.721.65"], ["1.0.3", "3.721.109"]].some(([v, c]) => m.version === v && m.relationships.systems[0].compatibility.minimum === c && JSON.parse(read("package.json")).version === v)); // re-scoped at 0.11.0
+  ok("M1 0.10.0 on core 3.721.58 (0.11.0 on 3.721.59), in both places", [["0.10.0", "3.721.58"], ["0.11.0", "3.721.59"], ["0.11.1", "3.721.59"], ["0.12.0", "3.721.59"], ["0.13.0", "3.721.59"], ["0.14.0", "3.721.63"], ["0.15.0", "3.721.64"], ["1.0.0-rc.1", "3.721.65"], ["1.0.0", "3.721.65"], ["1.0.1", "3.721.65"], ["1.0.3", "3.721.109"], ["1.0.4", "3.721.109"]].some(([v, c]) => m.version === v && m.relationships.systems[0].compatibility.minimum === c && JSON.parse(read("package.json")).version === v)); // re-scoped at 0.11.0
   ok("M2 the release notes and the changelog", /Block 7c/.test(read("docs/releases/0.10.0.md")) && /## 0\.10\.0/.test(read("CHANGELOG.md")));
   ok("M3 the readings are on record", /## 9\. Block 7c/.test(read("docs/blocks/BLOCK7_AUDIT.md")));
 }
