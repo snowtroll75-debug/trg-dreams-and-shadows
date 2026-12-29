@@ -65,7 +65,7 @@ for (const [label, order] of [["EoS first", [carnivaleur, explorer]], ["D&S firs
 /* M — manifest and records */
 {
   const m = JSON.parse(read("module.json"));
-  ok("M1 1.0.0-rc.1 on core 3.721.65, in both places", ["1.0.0-rc.1", "1.0.0", "1.0.1", "1.0.3", "1.0.6"].includes(m.version) && ["3.721.65", "3.721.109"].includes(m.relationships.systems[0].compatibility.minimum) && JSON.parse(read("package.json")).version === m.version && m.download.includes(`/v${m.version}/`) && /REQUIRED_SYSTEM = "3\.721\.(65|109)"/.test(read("scripts/dreams-and-shadows.mjs")));
+  ok("M1 1.0.0-rc.1 on core 3.721.65, in both places", ["1.0.0-rc.1", "1.0.0", "1.0.1", "1.0.3", "1.0.7"].includes(m.version) && ["3.721.65", "3.721.109"].includes(m.relationships.systems[0].compatibility.minimum) && JSON.parse(read("package.json")).version === m.version && m.download.includes(`/v${m.version}/`) && /REQUIRED_SYSTEM = "3\.721\.(65|109)"/.test(read("scripts/dreams-and-shadows.mjs")));
   ok("M2 no dependency on another module", !m.relationships.requires && !m.relationships.recommends && !m.esmodules?.some((e) => /^\.\.|modules\//.test(e)));
   ok("M3 the rulings are on record", ["Fix it in D&S", "Yes, test-only fix", "1.0.0-rc.1 first"].every((t) => read("docs/blocks/BLOCK12_AUDIT.md").includes(t)));
   ok("M4 the release notes and the changelog", /Mobile Strike/.test(read("docs/releases/1.0.0-rc.1.md")) && /## 1\.0\.0-rc\.1/.test(read("CHANGELOG.md")));

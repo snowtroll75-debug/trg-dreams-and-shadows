@@ -1,7 +1,7 @@
 {
   "_id": "0x8E9OagT01ZaRIL",
   "name": "Locksmith",
-  "img": "icons/svg/book.svg",
+  "img": "modules/trg-dreams-and-shadows/assets/backgrounds/locksmith.png",
   "type": "background",
   "system": {
     "source": "Dreams & Shadows",

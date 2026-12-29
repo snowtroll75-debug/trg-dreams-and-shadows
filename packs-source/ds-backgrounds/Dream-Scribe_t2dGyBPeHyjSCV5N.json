@@ -1,7 +1,7 @@
 {
   "_id": "t2dGyBPeHyjSCV5N",
   "name": "Dream Scribe",
-  "img": "icons/svg/book.svg",
+  "img": "modules/trg-dreams-and-shadows/assets/backgrounds/dream-scribe.png",
   "type": "background",
   "system": {
     "source": "Dreams & Shadows",

@@ -30,6 +30,9 @@ const medallion = (kind) => `${BASE}/feats/${FEAT_ART.includes(kind) ? kind : "c
 /** The classes with a portrait of their own, Graham's (29 December 2026). */
 const PORTRAIT_CLASSES = Object.freeze(["Dilettante", "Explorer", "Mindweaver", "Nightblade", "Vexblade"]);
 
+/** Backgrounds no picture was supplied for (Graham's, 29 December 2026). */
+const NO_PORTRAIT = Object.freeze([]);
+
 /** The document's icon, or null for a kind this rule does not dress. */
 export function artFor(doc) {
   const category = String(doc?.system?.category ?? "").trim().toLowerCase();
@@ -43,6 +46,7 @@ export function artFor(doc) {
     return picture ? `${BASE}/classes/${picture}.png` : medallion(category);
   }
   if (doc?.type === "class" && PORTRAIT_CLASSES.includes(doc.name)) return `${BASE}/class-portraits/${doc.name.toLowerCase()}.png`;
+  if (doc?.type === "background" && !NO_PORTRAIT.includes(doc.name)) return `${BASE}/backgrounds/${doc.name.toLowerCase().replace(/[^a-z0-9]+/g, "-")}.png`;
   if (doc?.type === "race" && category === "race") return `${BASE}/races/${String(doc.name).toLowerCase()}.png`;
   return null;
 }

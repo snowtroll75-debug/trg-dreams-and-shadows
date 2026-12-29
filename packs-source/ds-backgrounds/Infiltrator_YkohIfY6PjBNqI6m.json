@@ -1,7 +1,7 @@
 {
   "_id": "YkohIfY6PjBNqI6m",
   "name": "Infiltrator",
-  "img": "icons/svg/book.svg",
+  "img": "modules/trg-dreams-and-shadows/assets/backgrounds/infiltrator.png",
   "type": "background",
   "system": {
     "source": "Dreams & Shadows",
