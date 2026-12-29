@@ -1,7 +1,7 @@
 {
   "_id": "sgblj5D46k7mmhp2",
   "name": "Eaveswalker",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-dreams-and-shadows/assets/feats/archetype.png",
   "type": "feat",
   "system": {
     "source": "Dreams & Shadows",

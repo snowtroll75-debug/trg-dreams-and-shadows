@@ -13,6 +13,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
+import { artFor } from "./content/art.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const CORE = process.env.TRG_PRIME_ROOT ?? path.resolve(ROOT, "..", "trpg-prime");
@@ -24,6 +25,8 @@ const read = (...p) => fs.readFileSync(path.join(ROOT, ...p), "utf8");
 const imp = (rel) => import(pathToFileURL(path.join(ROOT, rel)).href);
 const docs = (pack) => fs.readdirSync(path.join(ROOT, "packs-source", pack)).filter((f) => f.endsWith(".json")).map((f) => JSON.parse(read("packs-source", pack, f)));
 const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+// The pack builder gives each its icon (1.0.3).
+const dressed = (doc) => ({ ...doc, img: artFor(doc) ?? doc.img });
 const noKeys = (o) => JSON.parse(JSON.stringify(o, (k, v) => (k === "_key" ? undefined : v)));
 const plain = (html) => String(html).replace(/<[^>]+>/g, " ").replace(/&emsp;/g, " ").replace(/&amp;/g, "&").replace(/&#39;|&rsquo;|’/g, "'").replace(/&quot;/g, "\"").replace(/\s+/g, " ").replace(/ ([:,.;])/g, "$1").trim();
 
@@ -35,7 +38,7 @@ const F = (n) => feats.find((d) => d.name === n);
 const NAMES = ["Ambush Position", "Break Contact", "Crowd Ghost", "Eyes Behind You", "Ghost Entry", "Measured Dose", "Persuasive Linguist", "Poisoner's Hand",
   "Quiet Camp", "Refined Toxin", "Silent Hands", "Specialist Forgery", "Tail the Mark", "Under Their Nose", "Universal Speaker", "Unmoving Shadow"];
 equal("C1 the 16 feats, by name, in the book's order", C.FEATS_B8.map((d) => d.name), NAMES);
-ok("C2 the pack holds what the content builds", C.FEATS_B8.every((d) => Boolean(F(d.name)) && same(noKeys(F(d.name)), noKeys(d))), C.FEATS_B8.filter((d) => !F(d.name) || !same(noKeys(F(d.name)), noKeys(d))).map((d) => d.name).join(", "));
+ok("C2 the pack holds what the content builds", C.FEATS_B8.every((d) => Boolean(F(d.name)) && same(noKeys(F(d.name)), noKeys(dressed(d)))), C.FEATS_B8.filter((d) => !F(d.name) || !same(noKeys(F(d.name)), noKeys(dressed(d)))).map((d) => d.name).join(", "));
 {
   const built = ["Case the Site", "Dead Drop", "Dream Analyst", "Fine Mechanisms", "Mapmaker's Eye", "Prepared Expedition", "Rumour Network", "Seam Sense", "Wakeful Mind", "Tongue of Parlay"];
   const general = feats.filter((f) => f.system?.category === "General").map((f) => f.name).sort();
@@ -160,7 +163,7 @@ const W = await imp("module/block8-workflow.mjs");
 /* M — manifest and records */
 {
   const m = JSON.parse(read("module.json"));
-  ok("M1 0.11.0 (or 0.11.1) on core 3.721.59, in both places", ["0.11.0", "0.11.1", "0.12.0", "0.13.0", "0.14.0", "0.15.0", "1.0.0-rc.1", "1.0.0", "1.0.1", "1.0.2"].includes(m.version) && (["1.0.0-rc.1", "1.0.0", "1.0.1", "1.0.2"].includes(m.version) ? ["3.721.65", "3.721.109"].includes(m.relationships.systems[0].compatibility.minimum) : m.version === "0.15.0" ? m.relationships.systems[0].compatibility.minimum === "3.721.64" : m.version === "0.14.0" ? m.relationships.systems[0].compatibility.minimum === "3.721.63" : m.relationships.systems[0].compatibility.minimum === "3.721.59") && JSON.parse(read("package.json")).version === m.version && m.download.includes(`/v${m.version}/`)); // re-scoped at 0.11.1
+  ok("M1 0.11.0 (or 0.11.1) on core 3.721.59, in both places", ["0.11.0", "0.11.1", "0.12.0", "0.13.0", "0.14.0", "0.15.0", "1.0.0-rc.1", "1.0.0", "1.0.1", "1.0.3"].includes(m.version) && (["1.0.0-rc.1", "1.0.0", "1.0.1", "1.0.3"].includes(m.version) ? ["3.721.65", "3.721.109"].includes(m.relationships.systems[0].compatibility.minimum) : m.version === "0.15.0" ? m.relationships.systems[0].compatibility.minimum === "3.721.64" : m.version === "0.14.0" ? m.relationships.systems[0].compatibility.minimum === "3.721.63" : m.relationships.systems[0].compatibility.minimum === "3.721.59") && JSON.parse(read("package.json")).version === m.version && m.download.includes(`/v${m.version}/`)); // re-scoped at 0.11.1
   ok("M2 the release notes and the changelog", /Block 8/.test(read("docs/releases/0.11.0.md")) && /## 0\.11\.0/.test(read("CHANGELOG.md")));
   ok("M3 the rulings are on record", /## 6\. Graham's rulings/.test(read("docs/blocks/BLOCK8_AUDIT.md")));
 }

@@ -1,7 +1,7 @@
 {
   "_id": "mNjaO5q5ef9BYttF",
   "name": "Shadow Pin",
-  "img": "icons/svg/book.svg",
+  "img": "modules/trg-dreams-and-shadows/assets/spells/invocation.svg",
   "type": "spell",
   "system": {
     "tradition": "arcane, ethereal",

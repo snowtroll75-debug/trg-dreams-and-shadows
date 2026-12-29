@@ -1,7 +1,7 @@
 {
   "_id": "y5inaakZa2oKz0fU",
   "name": "Astral Weapon",
-  "img": "icons/svg/book.svg",
+  "img": "modules/trg-dreams-and-shadows/assets/spells/alteration.svg",
   "type": "spell",
   "system": {
     "tradition": "ethereal",

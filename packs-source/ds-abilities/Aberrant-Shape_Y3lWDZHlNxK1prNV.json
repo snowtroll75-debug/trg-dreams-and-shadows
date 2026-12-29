@@ -1,7 +1,7 @@
 {
   "_id": "Y3lWDZHlNxK1prNV",
   "name": "Aberrant Shape",
-  "img": "icons/svg/book.svg",
+  "img": "modules/trg-dreams-and-shadows/assets/classes/wizard.png",
   "type": "ability",
   "system": {
     "source": "Dreams & Shadows",

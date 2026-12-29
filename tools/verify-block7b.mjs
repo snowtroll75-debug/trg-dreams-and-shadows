@@ -13,6 +13,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
+import { artFor } from "./content/art.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const CORE = process.env.TRG_PRIME_ROOT ?? path.resolve(ROOT, "..", "trpg-prime");
@@ -26,8 +27,10 @@ const core = (rel) => import(pathToFileURL(path.join(CORE, rel)).href);
 const docs = (pack) => fs.readdirSync(path.join(ROOT, "packs-source", pack)).filter((f) => f.endsWith(".json")).map((f) => JSON.parse(read("packs-source", pack, f)));
 const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
 /** A pack document without its LevelDB keys, as 7a compares (the build adds `_key`). */
+// The pack builder gives each its icon (1.0.3).
+const dressed = (doc) => ({ ...doc, img: artFor(doc) ?? doc.img });
 const noKeys = (o) => JSON.parse(JSON.stringify(o, (k, v) => (k === "_key" ? undefined : v)));
-const samePacked = (doc, built) => Boolean(doc) && same(noKeys(doc), noKeys(built));
+const samePacked = (doc, built) => Boolean(doc) && same(noKeys(doc), noKeys(dressed(built)));
 
 /* C — the content as shipped */
 const C = await imp("tools/content/block7b.mjs");
@@ -271,7 +274,7 @@ const ride = async (a, more) => (await W.strikeRiderB7b(ctxOf(a, more))) ?? [];
 /* M — manifest and records */
 {
   const m = JSON.parse(read("module.json"));
-  ok("M1 0.9.1 on core 3.721.57 (0.10.0 on 3.721.58), in both places", [["0.9.1", "3.721.57"], ["0.10.0", "3.721.58"], ["0.11.0", "3.721.59"], ["0.11.1", "3.721.59"], ["0.12.0", "3.721.59"], ["0.13.0", "3.721.59"], ["0.14.0", "3.721.63"], ["0.15.0", "3.721.64"], ["1.0.0-rc.1", "3.721.65"], ["1.0.0", "3.721.65"], ["1.0.1", "3.721.65"], ["1.0.2", "3.721.109"]].some(([v, c]) => m.version === v && m.relationships.systems[0].compatibility.minimum === c && JSON.parse(read("package.json")).version === v));
+  ok("M1 0.9.1 on core 3.721.57 (0.10.0 on 3.721.58), in both places", [["0.9.1", "3.721.57"], ["0.10.0", "3.721.58"], ["0.11.0", "3.721.59"], ["0.11.1", "3.721.59"], ["0.12.0", "3.721.59"], ["0.13.0", "3.721.59"], ["0.14.0", "3.721.63"], ["0.15.0", "3.721.64"], ["1.0.0-rc.1", "3.721.65"], ["1.0.0", "3.721.65"], ["1.0.1", "3.721.65"], ["1.0.3", "3.721.109"]].some(([v, c]) => m.version === v && m.relationships.systems[0].compatibility.minimum === c && JSON.parse(read("package.json")).version === v));
   ok("M3 0.9.1's notes and changelog", /Silent Finish/.test(read("docs/releases/0.9.1.md")) && /## 0\.9\.1/.test(read("CHANGELOG.md")));
   ok("M2 the release notes and the changelog", /Block 7b/.test(read("docs/releases/0.9.0.md")) && /## 0\.9\.0/.test(read("CHANGELOG.md")));
   ok("M3 the rulings are on record", /## 8\. Block 7b — Graham's rulings, 15 December 2026/.test(read("docs/blocks/BLOCK7_AUDIT.md")) && /Per attacker/.test(read("docs/blocks/BLOCK7_AUDIT.md")));

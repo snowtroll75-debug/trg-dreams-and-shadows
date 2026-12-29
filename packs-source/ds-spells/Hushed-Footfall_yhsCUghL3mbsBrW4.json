@@ -1,7 +1,7 @@
 {
   "_id": "yhsCUghL3mbsBrW4",
   "name": "Hushed Footfall",
-  "img": "icons/svg/book.svg",
+  "img": "modules/trg-dreams-and-shadows/assets/spells/alteration.svg",
   "type": "spell",
   "system": {
     "tradition": "arcane, ethereal, verdant",

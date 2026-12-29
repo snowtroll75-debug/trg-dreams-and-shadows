@@ -1,7 +1,7 @@
 {
   "_id": "fUFavvDbl63xuqAC",
   "name": "Catch the Whisper",
-  "img": "icons/svg/book.svg",
+  "img": "modules/trg-dreams-and-shadows/assets/spells/insight.svg",
   "type": "spell",
   "system": {
     "tradition": "arcane, ethereal",

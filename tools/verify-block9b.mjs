@@ -13,6 +13,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
+import { artFor } from "./content/art.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 let checks = 0;
@@ -23,6 +24,8 @@ const read = (...p) => fs.readFileSync(path.join(ROOT, ...p), "utf8");
 const imp = (rel) => import(pathToFileURL(path.join(ROOT, rel)).href);
 const docs = (pack) => fs.readdirSync(path.join(ROOT, "packs-source", pack)).filter((f) => f.endsWith(".json")).map((f) => JSON.parse(read("packs-source", pack, f)));
 const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+// The pack builder gives each its icon (1.0.3).
+const dressed = (doc) => ({ ...doc, img: artFor(doc) ?? doc.img });
 const noKeys = (o) => JSON.parse(JSON.stringify(o, (k, v) => (k === "_key" ? undefined : v)));
 
 /* C — the content as shipped */
@@ -36,7 +39,7 @@ const rows = (n, kind) => (sys(n).effects ?? []).filter((e) => e.kind === kind);
 const NAMES = BOOK.order.filter((n) => !A.NAMES_B9A.includes(n) && n !== "Warp Space");
 equal("C1 the 31 spells, by name, in the book's order", C.NAMES_B9B, NAMES);
 equal("C2 31 of them", NAMES.length, 31);
-ok("C3 the pack holds what the content builds", C.SPELLS_B9B.every((d) => S(d.name) && same(noKeys(S(d.name)), noKeys(d))), C.SPELLS_B9B.filter((d) => !S(d.name) || !same(noKeys(S(d.name)), noKeys(d))).map((d) => d.name).join(", "));
+ok("C3 the pack holds what the content builds", C.SPELLS_B9B.every((d) => S(d.name) && same(noKeys(S(d.name)), noKeys(dressed(d)))), C.SPELLS_B9B.filter((d) => !S(d.name) || !same(noKeys(S(d.name)), noKeys(dressed(d)))).map((d) => d.name).join(", "));
 ok("C4 every one flagged block9 and block9b (the workflow's gate)", C.SPELLS_B9B.every((d) => d.flags?.["trg-prime"]?.block9 === true && d.flags?.["trg-prime"]?.block9b === true));
 ok("C5 the pack is Block 5's, 9a's and 9b's spells, nothing else", spells.length === 26 + 40 + 31, `${spells.length}`);
 ok("C6 the descriptions are the book's (every line of the printed block, in order)", C.SPELLS_B9B.every((d) => BOOK.spells[d.name].lines.filter((l) => !/^\*\*/.test(l) && !/^WARPING|^\*\*\+/.test(l)).slice(0, 1).every((l) => d.system.description.includes(l.slice(0, 40).replace(/'/g, "&#39;")) || d.system.description.includes(l.slice(0, 40)))));
@@ -116,7 +119,7 @@ ok("W20 a creature must be in the dream by Mental or Projected Entry for the dre
 /* M — manifest and records */
 {
   const m = JSON.parse(read("module.json"));
-  ok("M1 0.13.0 on core 3.721.59 (0.14.0: 3.721.63), in both places", ["0.13.0", "0.14.0", "0.15.0", "1.0.0-rc.1", "1.0.0", "1.0.1", "1.0.2"].includes(m.version) && (["1.0.0-rc.1", "1.0.0", "1.0.1", "1.0.2"].includes(m.version) ? ["3.721.65", "3.721.109"].includes(m.relationships.systems[0].compatibility.minimum) : m.version === "0.15.0" ? m.relationships.systems[0].compatibility.minimum === "3.721.64" : m.version === "0.14.0" ? m.relationships.systems[0].compatibility.minimum === "3.721.63" : m.relationships.systems[0].compatibility.minimum === "3.721.59") && JSON.parse(read("package.json")).version === m.version && m.download.includes(`/v${m.version}/`)); // re-scoped at 0.14.0
+  ok("M1 0.13.0 on core 3.721.59 (0.14.0: 3.721.63), in both places", ["0.13.0", "0.14.0", "0.15.0", "1.0.0-rc.1", "1.0.0", "1.0.1", "1.0.3"].includes(m.version) && (["1.0.0-rc.1", "1.0.0", "1.0.1", "1.0.3"].includes(m.version) ? ["3.721.65", "3.721.109"].includes(m.relationships.systems[0].compatibility.minimum) : m.version === "0.15.0" ? m.relationships.systems[0].compatibility.minimum === "3.721.64" : m.version === "0.14.0" ? m.relationships.systems[0].compatibility.minimum === "3.721.63" : m.relationships.systems[0].compatibility.minimum === "3.721.59") && JSON.parse(read("package.json")).version === m.version && m.download.includes(`/v${m.version}/`)); // re-scoped at 0.14.0
   ok("M2 the release notes and the changelog", /Block 9b/.test(read("docs/releases/0.13.0.md")) && /## 0\.13\.0/.test(read("CHANGELOG.md")));
   ok("M3 Q10 is on record", /Q10 — Citadel of the Mind/.test(read("docs/blocks/BLOCK9_AUDIT.md")));
 }

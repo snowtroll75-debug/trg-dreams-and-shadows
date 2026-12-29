@@ -1,7 +1,7 @@
 {
   "_id": "CfvQujXK7NghKEmx",
   "name": "Rumour Network",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-dreams-and-shadows/assets/feats/general.png",
   "type": "feat",
   "system": {
     "source": "Dreams & Shadows",

@@ -1,7 +1,7 @@
 {
   "_id": "rSWz8VdrESegRBJm",
   "name": "Dream Awareness",
-  "img": "icons/svg/aura.svg",
+  "img": "modules/trg-dreams-and-shadows/assets/feats/racial.png",
   "type": "ability",
   "system": {
     "source": "Dreams & Shadows",

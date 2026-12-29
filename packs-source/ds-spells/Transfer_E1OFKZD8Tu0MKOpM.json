@@ -1,7 +1,7 @@
 {
   "_id": "E1OFKZD8Tu0MKOpM",
   "name": "Transfer",
-  "img": "icons/svg/daze.svg",
+  "img": "modules/trg-dreams-and-shadows/assets/spells/soul.svg",
   "type": "spell",
   "system": {
     "tradition": "",

@@ -1,7 +1,7 @@
 {
   "_id": "uoU0Bt7e8Beb6rzl",
   "name": "Artifact Expert",
-  "img": "icons/svg/book.svg",
+  "img": "modules/trg-dreams-and-shadows/assets/classes/ranger.png",
   "type": "ability",
   "system": {
     "source": "Dreams & Shadows",

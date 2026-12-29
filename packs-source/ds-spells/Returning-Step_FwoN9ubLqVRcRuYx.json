@@ -1,7 +1,7 @@
 {
   "_id": "FwoN9ubLqVRcRuYx",
   "name": "Returning Step",
-  "img": "icons/svg/book.svg",
+  "img": "modules/trg-dreams-and-shadows/assets/spells/translocation.svg",
   "type": "spell",
   "system": {
     "tradition": "arcane, divinity, ethereal",

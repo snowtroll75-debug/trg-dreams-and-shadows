@@ -1,7 +1,7 @@
 {
   "_id": "wHAPt1gi0J3Ui72N",
   "name": "Choke",
-  "img": "icons/svg/book.svg",
+  "img": "modules/trg-dreams-and-shadows/assets/spells/invocation.svg",
   "type": "spell",
   "system": {
     "tradition": "ethereal",

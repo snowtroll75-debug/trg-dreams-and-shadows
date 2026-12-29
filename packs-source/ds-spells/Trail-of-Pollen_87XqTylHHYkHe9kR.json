@@ -1,7 +1,7 @@
 {
   "_id": "87XqTylHHYkHe9kR",
   "name": "Trail of Pollen",
-  "img": "icons/svg/book.svg",
+  "img": "modules/trg-dreams-and-shadows/assets/spells/alteration.svg",
   "type": "spell",
   "system": {
     "tradition": "verdant",

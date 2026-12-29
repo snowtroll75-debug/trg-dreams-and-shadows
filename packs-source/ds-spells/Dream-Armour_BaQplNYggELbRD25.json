@@ -1,7 +1,7 @@
 {
   "_id": "BaQplNYggELbRD25",
   "name": "Dream Armour",
-  "img": "icons/svg/book.svg",
+  "img": "modules/trg-dreams-and-shadows/assets/spells/warding.svg",
   "type": "spell",
   "system": {
     "tradition": "arcane, divinity, ethereal, verdant",

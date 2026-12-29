@@ -1,7 +1,7 @@
 {
   "_id": "E12kiXUaemSg5M5M",
   "name": "Nightmare Rebuke",
-  "img": "icons/svg/book.svg",
+  "img": "modules/trg-dreams-and-shadows/assets/spells/invocation.svg",
   "type": "spell",
   "system": {
     "tradition": "divinity, ethereal",

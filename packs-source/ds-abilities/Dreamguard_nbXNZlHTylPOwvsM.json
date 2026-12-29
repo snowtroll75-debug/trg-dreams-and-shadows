@@ -1,7 +1,7 @@
 {
   "_id": "nbXNZlHTylPOwvsM",
   "name": "Dreamguard",
-  "img": "icons/svg/aura.svg",
+  "img": "modules/trg-dreams-and-shadows/assets/feats/archetype.png",
   "type": "ability",
   "system": {
     "source": "Dreams & Shadows",

@@ -1,7 +1,7 @@
 {
   "_id": "o9AY0v4KIy5r3AFS",
   "name": "Echoes of the Forgotten",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-dreams-and-shadows/assets/feats/class.png",
   "type": "feat",
   "system": {
     "source": "Dreams & Shadows",

@@ -1,7 +1,7 @@
 {
   "_id": "2JETQdFsjm4H2Z5Q",
   "name": "Metamorphosis",
-  "img": "icons/svg/daze.svg",
+  "img": "modules/trg-dreams-and-shadows/assets/spells/alteration.svg",
   "type": "spell",
   "system": {
     "tradition": "",

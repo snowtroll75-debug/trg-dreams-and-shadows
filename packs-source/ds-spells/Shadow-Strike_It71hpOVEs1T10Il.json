@@ -1,7 +1,7 @@
 {
   "_id": "It71hpOVEs1T10Il",
   "name": "Shadow Strike",
-  "img": "icons/svg/daze.svg",
+  "img": "modules/trg-dreams-and-shadows/assets/spells/shadow.svg",
   "type": "spell",
   "system": {
     "tradition": "",

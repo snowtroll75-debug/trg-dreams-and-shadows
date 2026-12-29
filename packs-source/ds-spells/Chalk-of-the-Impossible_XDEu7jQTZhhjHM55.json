@@ -1,7 +1,7 @@
 {
   "_id": "XDEu7jQTZhhjHM55",
   "name": "Chalk of the Impossible",
-  "img": "icons/svg/book.svg",
+  "img": "modules/trg-dreams-and-shadows/assets/spells/insight.svg",
   "type": "spell",
   "system": {
     "tradition": "arcane, divinity, ethereal, verdant",

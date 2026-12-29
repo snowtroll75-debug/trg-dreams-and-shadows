@@ -1,7 +1,7 @@
 {
   "_id": "nQtwMn6AjM5Zen9j",
   "name": "Cloak of the Second Face",
-  "img": "icons/svg/book.svg",
+  "img": "modules/trg-dreams-and-shadows/assets/spells/shadow.svg",
   "type": "spell",
   "system": {
     "tradition": "arcane, ethereal",

@@ -1,7 +1,7 @@
 {
   "_id": "RXZ5ujEp0eY3GsAo",
   "name": "Cat's Claws",
-  "img": "icons/svg/aura.svg",
+  "img": "modules/trg-dreams-and-shadows/assets/feats/racial.png",
   "type": "ability",
   "system": {
     "source": "Dreams & Shadows",

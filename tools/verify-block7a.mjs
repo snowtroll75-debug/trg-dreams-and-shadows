@@ -16,6 +16,7 @@ import os from "node:os";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath, pathToFileURL } from "node:url";
+import { artFor } from "./content/art.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const CORE = process.env.TRG_PRIME_ROOT ?? path.resolve(ROOT, "..", "trpg-prime");
@@ -55,8 +56,10 @@ equal("C1 the 17 archetypes, as Archetype feats", archetypes.map((d) => d.name).
 equal("C2 the 14 abilities they grant, as Archetype abilities", abilities.filter((d) => d.system.category === "Archetype").map((d) => d.name).sort(),
   ["Bridge Tongue", "Casework", "Check the Tail", "Dream Vigil", "Dreamguard", "Dreamwalk", "Entity Control", "Never Break Character", "Pass the Seam", "Sense Injury", "Shadow Projection", "Silent Ingress", "Threshold Sense", "Turn the Watch"]);
 equal("C3 the 38 feats: 37 class feats and Tongue of Parlay", [C.FEATS_B7A.length, C.FEATS_B7A.filter((d) => d.system.category === "Class").length, F("Tongue of Parlay")?.system.category], [38, 37, "General"]);
+// The pack builder gives each its icon (1.0.3).
+const dressed = (doc) => ({ ...doc, img: artFor(doc) ?? doc.img });
 const noKeys = (v) => JSON.parse(JSON.stringify(v, (k, x) => (k === "_key" ? undefined : x)));
-const same = (doc, built) => Boolean(doc) && JSON.stringify(noKeys(doc)) === JSON.stringify(noKeys(built));
+const same = (doc, built) => Boolean(doc) && JSON.stringify(noKeys(doc)) === JSON.stringify(noKeys(dressed(built)));
 ok("C4 the pack holds what the content builds", [...C.ARCHETYPES_B7, ...C.FEATS_B7A].every((d) => same(F(d.name), d)) && C.ABILITIES_B7A.every((d) => same(A(d.name), d)));
 {
   const wrong = [];
@@ -235,7 +238,7 @@ ok("W14 the entry script requires core 3.721.54 (0.8.1: 3.721.56) and wires Bloc
 /* M — manifest and records */
 {
   const m = JSON.parse(read("module.json"));
-  ok("M1 0.8.0 on core 3.721.54, 0.8.1 on 3.721.56 or 0.9.0 on 3.721.57, in both places", [["0.8.0", "3.721.54"], ["0.8.1", "3.721.56"], ["0.9.0", "3.721.57"], ["0.9.1", "3.721.57"], ["0.10.0", "3.721.58"], ["0.11.0", "3.721.59"], ["0.11.1", "3.721.59"], ["0.12.0", "3.721.59"], ["0.13.0", "3.721.59"], ["0.14.0", "3.721.63"], ["0.15.0", "3.721.64"], ["1.0.0-rc.1", "3.721.65"], ["1.0.0", "3.721.65"], ["1.0.1", "3.721.65"], ["1.0.2", "3.721.109"]].some(([v, c]) => m.version === v && m.relationships.systems[0].compatibility.minimum === c && JSON.parse(read("package.json")).version === v));
+  ok("M1 0.8.0 on core 3.721.54, 0.8.1 on 3.721.56 or 0.9.0 on 3.721.57, in both places", [["0.8.0", "3.721.54"], ["0.8.1", "3.721.56"], ["0.9.0", "3.721.57"], ["0.9.1", "3.721.57"], ["0.10.0", "3.721.58"], ["0.11.0", "3.721.59"], ["0.11.1", "3.721.59"], ["0.12.0", "3.721.59"], ["0.13.0", "3.721.59"], ["0.14.0", "3.721.63"], ["0.15.0", "3.721.64"], ["1.0.0-rc.1", "3.721.65"], ["1.0.0", "3.721.65"], ["1.0.1", "3.721.65"], ["1.0.3", "3.721.109"]].some(([v, c]) => m.version === v && m.relationships.systems[0].compatibility.minimum === c && JSON.parse(read("package.json")).version === v));
   ok("M3 0.8.1's notes and changelog (the Mental conditions)", /Mental/.test(read("docs/releases/0.8.1.md")) && /## 0\.8\.1/.test(read("CHANGELOG.md")));
   ok("M2 the release notes and the changelog", fs.existsSync(path.join(ROOT, "docs/releases/0.8.0.md")) && /archetype/i.test(read("docs/releases/0.8.0.md")) && /## 0\.8\.0/.test(read("CHANGELOG.md")));
   ok("M3 the rulings are on record", /Graham's rulings — 15 December 2026/.test(read("docs/blocks/BLOCK7_AUDIT.md")) && /Silent Ingress/.test(read("docs/blocks/BLOCK7_AUDIT.md")));

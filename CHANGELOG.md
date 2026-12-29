@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.3 — 29 December 2026: icons in rose
+
+Needs TRG Prime 3.721.109. TRG Prime 3.721.112 also gives them to the items characters already have.
+
+- **Feats, spells and abilities show the core's own artwork in rose**, this book's hue, as Pillars of Faith's do in gold (Graham, 29 December 2026). Its 221 feats, 97 spells and 61 abilities had Foundry's plain symbols.
+- A class of this book borrows the core class picture nearest to it (`tools/content/art.mjs`). Nothing else in any entry changed.
+
 ## 1.0.2 — 28 December 2026: the archetypes that ask for a choice
 
 Needs TRG Prime 3.721.109. Notes: `docs/releases/1.0.2.md`.

@@ -1,7 +1,7 @@
 {
   "_id": "YqfrybMrhvVjVnoJ",
   "name": "Body",
-  "img": "icons/svg/daze.svg",
+  "img": "modules/trg-dreams-and-shadows/assets/spells/alteration.svg",
   "type": "spell",
   "system": {
     "tradition": "",

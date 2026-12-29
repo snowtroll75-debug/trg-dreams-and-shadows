@@ -1,7 +1,7 @@
 {
   "_id": "RabI8pjEd6R1zA0y",
   "name": "Void Sense",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-dreams-and-shadows/assets/feats/racial.png",
   "type": "feat",
   "system": {
     "source": "Dreams & Shadows",

@@ -1,7 +1,7 @@
 {
   "_id": "Jspym5L0X594sEMx",
   "name": "Shadow Spy",
-  "img": "icons/svg/daze.svg",
+  "img": "modules/trg-dreams-and-shadows/assets/spells/shadow.svg",
   "type": "spell",
   "system": {
     "tradition": "",

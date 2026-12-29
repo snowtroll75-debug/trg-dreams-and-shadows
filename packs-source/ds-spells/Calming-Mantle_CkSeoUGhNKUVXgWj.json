@@ -1,7 +1,7 @@
 {
   "_id": "CkSeoUGhNKUVXgWj",
   "name": "Calming Mantle",
-  "img": "icons/svg/daze.svg",
+  "img": "modules/trg-dreams-and-shadows/assets/spells/enchantment.svg",
   "type": "spell",
   "system": {
     "tradition": "",

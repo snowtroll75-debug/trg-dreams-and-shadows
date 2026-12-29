@@ -1,7 +1,7 @@
 {
   "_id": "PSvdupntFwc5Q1c5",
   "name": "Wingborn Glide",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-dreams-and-shadows/assets/feats/racial.png",
   "type": "feat",
   "system": {
     "source": "Dreams & Shadows",

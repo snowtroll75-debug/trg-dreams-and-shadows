@@ -1,7 +1,7 @@
 {
   "_id": "w9NkPworDpP8H8PN",
   "name": "Dreamward Covenant",
-  "img": "icons/svg/book.svg",
+  "img": "modules/trg-dreams-and-shadows/assets/spells/warding.svg",
   "type": "spell",
   "system": {
     "tradition": "arcane, divinity, ethereal, verdant",

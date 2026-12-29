@@ -1,7 +1,7 @@
 {
   "_id": "p2wubwl80jKAceGR",
   "name": "Dream Visitation",
-  "img": "icons/svg/book.svg",
+  "img": "modules/trg-dreams-and-shadows/assets/spells/translocation.svg",
   "type": "spell",
   "system": {
     "tradition": "divinity, ethereal",

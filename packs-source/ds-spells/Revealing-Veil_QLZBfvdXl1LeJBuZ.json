@@ -1,7 +1,7 @@
 {
   "_id": "QLZBfvdXl1LeJBuZ",
   "name": "Revealing Veil",
-  "img": "icons/svg/book.svg",
+  "img": "modules/trg-dreams-and-shadows/assets/spells/insight.svg",
   "type": "spell",
   "system": {
     "tradition": "arcane, ethereal",

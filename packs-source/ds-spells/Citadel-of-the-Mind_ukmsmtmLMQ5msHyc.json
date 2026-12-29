@@ -1,7 +1,7 @@
 {
   "_id": "ukmsmtmLMQ5msHyc",
   "name": "Citadel of the Mind",
-  "img": "icons/svg/book.svg",
+  "img": "modules/trg-dreams-and-shadows/assets/spells/warding.svg",
   "type": "spell",
   "system": {
     "tradition": "divinity, ethereal",

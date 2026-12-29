@@ -1,7 +1,7 @@
 {
   "_id": "IbcsZGNS9mWF3QeY",
   "name": "Thicket of False Paths",
-  "img": "icons/svg/book.svg",
+  "img": "modules/trg-dreams-and-shadows/assets/spells/shadow.svg",
   "type": "spell",
   "system": {
     "tradition": "arcane, verdant",

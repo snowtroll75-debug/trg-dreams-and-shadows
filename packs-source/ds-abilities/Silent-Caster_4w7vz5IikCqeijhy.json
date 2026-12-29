@@ -1,7 +1,7 @@
 {
   "_id": "4w7vz5IikCqeijhy",
   "name": "Silent Caster",
-  "img": "icons/svg/book.svg",
+  "img": "modules/trg-dreams-and-shadows/assets/classes/rogue.png",
   "type": "ability",
   "system": {
     "source": "Dreams & Shadows",

@@ -1,7 +1,7 @@
 {
   "_id": "mHAkBRlNuBW1phNj",
   "name": "Wayfarer's Notch",
-  "img": "icons/svg/book.svg",
+  "img": "modules/trg-dreams-and-shadows/assets/spells/insight.svg",
   "type": "spell",
   "system": {
     "tradition": "arcane, divinity, ethereal, verdant",

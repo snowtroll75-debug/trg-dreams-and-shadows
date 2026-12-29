@@ -1,7 +1,7 @@
 {
   "_id": "gLuGartg74y5tpoA",
   "name": "Shadow Jump",
-  "img": "icons/svg/daze.svg",
+  "img": "modules/trg-dreams-and-shadows/assets/spells/shadow.svg",
   "type": "spell",
   "system": {
     "tradition": "",

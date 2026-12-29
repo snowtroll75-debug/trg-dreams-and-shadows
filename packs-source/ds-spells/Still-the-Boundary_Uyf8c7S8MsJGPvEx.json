@@ -1,7 +1,7 @@
 {
   "_id": "Uyf8c7S8MsJGPvEx",
   "name": "Still the Boundary",
-  "img": "icons/svg/book.svg",
+  "img": "modules/trg-dreams-and-shadows/assets/spells/translocation.svg",
   "type": "spell",
   "system": {
     "tradition": "arcane, divinity, ethereal",

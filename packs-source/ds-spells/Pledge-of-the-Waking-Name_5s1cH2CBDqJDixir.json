@@ -1,7 +1,7 @@
 {
   "_id": "5s1cH2CBDqJDixir",
   "name": "Pledge of the Waking Name",
-  "img": "icons/svg/book.svg",
+  "img": "modules/trg-dreams-and-shadows/assets/spells/warding.svg",
   "type": "spell",
   "system": {
     "tradition": "divinity, ethereal",

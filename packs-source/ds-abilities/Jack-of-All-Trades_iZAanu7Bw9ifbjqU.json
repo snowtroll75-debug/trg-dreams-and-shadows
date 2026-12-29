@@ -1,7 +1,7 @@
 {
   "_id": "iZAanu7Bw9ifbjqU",
   "name": "Jack of All Trades",
-  "img": "icons/svg/book.svg",
+  "img": "modules/trg-dreams-and-shadows/assets/classes/bard.png",
   "type": "ability",
   "system": {
     "source": "Dreams & Shadows",

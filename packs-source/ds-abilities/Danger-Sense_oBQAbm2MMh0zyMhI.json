@@ -1,7 +1,7 @@
 {
   "_id": "oBQAbm2MMh0zyMhI",
   "name": "Danger Sense",
-  "img": "icons/svg/book.svg",
+  "img": "modules/trg-dreams-and-shadows/assets/classes/ranger.png",
   "type": "ability",
   "system": {
     "source": "Dreams & Shadows",

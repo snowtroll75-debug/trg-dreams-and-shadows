@@ -12,6 +12,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
+import { artFor } from "./content/art.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 let checks = 0;
@@ -22,6 +23,8 @@ const read = (...p) => fs.readFileSync(path.join(ROOT, ...p), "utf8");
 const imp = (rel) => import(pathToFileURL(path.join(ROOT, rel)).href);
 const docs = (pack) => fs.readdirSync(path.join(ROOT, "packs-source", pack)).filter((f) => f.endsWith(".json")).map((f) => JSON.parse(read("packs-source", pack, f)));
 const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+// The pack builder gives each its icon (1.0.3).
+const dressed = (doc) => ({ ...doc, img: artFor(doc) ?? doc.img });
 const noKeys = (o) => JSON.parse(JSON.stringify(o, (k, v) => (k === "_key" ? undefined : v)));
 const plain = (html) => String(html).replace(/<[^>]+>/g, " ").replace(/&amp;/g, "&").replace(/&#39;|&rsquo;|’/g, "'").replace(/&quot;/g, "\"").replace(/\s+/g, " ").replace(/ ([:,.;])/g, "$1").trim();
 
@@ -37,7 +40,7 @@ const NAMES = ["Agonising Anguish", "Animated Assault", "Anticipate Peril", "Ass
   "Recollect Detail", "Refracted Moment", "Resonant Fracture", "Returning Step", "Revealing Veil", "Shadow Pin", "Shadow Reprisal", "Shatter the False World", "Thicket of False Paths",
   "Trace of Passage", "Trail of Pollen", "Veil of the Archive", "Wayfarer's Notch", "Witness Seal"];
 equal("C1 the 40 spells, by name, in the book's order", C.SPELLS_B9A.map((d) => d.name), NAMES);
-ok("C2 the pack holds what the content builds", C.SPELLS_B9A.every((d) => S(d.name) && same(noKeys(S(d.name)), noKeys(d))), C.SPELLS_B9A.filter((d) => !S(d.name) || !same(noKeys(S(d.name)), noKeys(d))).map((d) => d.name).join(", "));
+ok("C2 the pack holds what the content builds", C.SPELLS_B9A.every((d) => S(d.name) && same(noKeys(S(d.name)), noKeys(dressed(d)))), C.SPELLS_B9A.filter((d) => !S(d.name) || !same(noKeys(S(d.name)), noKeys(dressed(d)))).map((d) => d.name).join(", "));
 equal("C3 the Grimoire's 72 = Block 9a's 40 + Warp Space (Block 5) + Block 9b's 31", [BOOK.order.length, BOOK.order.filter((n) => !NAMES.includes(n) && n !== "Warp Space").length], [72, 31]);
 ok("C4 each description carries the book's text, word for word", NAMES.every((n) => BOOK.spells[n].lines.every((l) => plain(sys(n).description).includes(plain(l.replace(/\*\*/g, ""))))),
   NAMES.filter((n) => !BOOK.spells[n].lines.every((l) => plain(sys(n).description).includes(plain(l.replace(/\*\*/g, ""))))).join(", "));
@@ -135,7 +138,7 @@ const R = await imp("module/block9a.mjs");
 /* M — manifest and records */
 {
   const m = JSON.parse(read("module.json"));
-  ok("M1 0.12.0 (or 0.13.0) on core 3.721.59, in both places", ["0.12.0", "0.13.0", "0.14.0", "0.15.0", "1.0.0-rc.1", "1.0.0", "1.0.1", "1.0.2"].includes(m.version) && (["1.0.0-rc.1", "1.0.0", "1.0.1", "1.0.2"].includes(m.version) ? ["3.721.65", "3.721.109"].includes(m.relationships.systems[0].compatibility.minimum) : m.version === "0.15.0" ? m.relationships.systems[0].compatibility.minimum === "3.721.64" : m.version === "0.14.0" ? m.relationships.systems[0].compatibility.minimum === "3.721.63" : m.relationships.systems[0].compatibility.minimum === "3.721.59") && JSON.parse(read("package.json")).version === m.version && m.download.includes(`/v${m.version}/`)); // re-scoped at 0.13.0
+  ok("M1 0.12.0 (or 0.13.0) on core 3.721.59, in both places", ["0.12.0", "0.13.0", "0.14.0", "0.15.0", "1.0.0-rc.1", "1.0.0", "1.0.1", "1.0.3"].includes(m.version) && (["1.0.0-rc.1", "1.0.0", "1.0.1", "1.0.3"].includes(m.version) ? ["3.721.65", "3.721.109"].includes(m.relationships.systems[0].compatibility.minimum) : m.version === "0.15.0" ? m.relationships.systems[0].compatibility.minimum === "3.721.64" : m.version === "0.14.0" ? m.relationships.systems[0].compatibility.minimum === "3.721.63" : m.relationships.systems[0].compatibility.minimum === "3.721.59") && JSON.parse(read("package.json")).version === m.version && m.download.includes(`/v${m.version}/`)); // re-scoped at 0.13.0
   ok("M2 the release notes and the changelog", /Block 9a/.test(read("docs/releases/0.12.0.md")) && /## 0\.12\.0/.test(read("CHANGELOG.md")));
   ok("M3 the rulings are on record", /## 6\. Graham's rulings/.test(read("docs/blocks/BLOCK9_AUDIT.md")));
 }

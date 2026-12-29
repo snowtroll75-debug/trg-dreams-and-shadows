@@ -1,7 +1,7 @@
 {
   "_id": "YA9K0m8hNDDev6v2",
   "name": "Consume Light",
-  "img": "icons/svg/daze.svg",
+  "img": "modules/trg-dreams-and-shadows/assets/spells/soul.svg",
   "type": "spell",
   "system": {
     "tradition": "",

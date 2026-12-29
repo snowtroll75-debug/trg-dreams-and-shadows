@@ -1,7 +1,7 @@
 {
   "_id": "v1Hz2xSUdCPOsOBr",
   "name": "Mental Thrust",
-  "img": "icons/svg/daze.svg",
+  "img": "modules/trg-dreams-and-shadows/assets/spells/invocation.svg",
   "type": "spell",
   "system": {
     "tradition": "",

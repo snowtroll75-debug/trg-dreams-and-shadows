@@ -1,7 +1,7 @@
 {
   "_id": "LSvodH0r4na9Pnys",
   "name": "Trick of the Trade",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-dreams-and-shadows/assets/feats/class.png",
   "type": "feat",
   "system": {
     "source": "Dreams & Shadows",

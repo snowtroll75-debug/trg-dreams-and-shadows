@@ -1,7 +1,7 @@
 {
   "_id": "GtoBlqH8B0w0s5oC",
   "name": "Shadow Projection",
-  "img": "icons/svg/aura.svg",
+  "img": "modules/trg-dreams-and-shadows/assets/feats/archetype.png",
   "type": "ability",
   "system": {
     "source": "Dreams & Shadows",

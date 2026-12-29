@@ -1,7 +1,7 @@
 {
   "_id": "1jV1ppfYAtAP06cJ",
   "name": "Psychic Crush",
-  "img": "icons/svg/daze.svg",
+  "img": "modules/trg-dreams-and-shadows/assets/spells/invocation.svg",
   "type": "spell",
   "system": {
     "tradition": "",

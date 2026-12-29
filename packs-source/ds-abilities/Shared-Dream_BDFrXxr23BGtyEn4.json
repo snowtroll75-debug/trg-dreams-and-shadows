@@ -1,7 +1,7 @@
 {
   "_id": "BDFrXxr23BGtyEn4",
   "name": "Shared Dream",
-  "img": "icons/svg/aura.svg",
+  "img": "modules/trg-dreams-and-shadows/assets/feats/racial.png",
   "type": "ability",
   "system": {
     "source": "Dreams & Shadows",

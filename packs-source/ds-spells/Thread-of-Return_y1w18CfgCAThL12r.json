@@ -1,7 +1,7 @@
 {
   "_id": "y1w18CfgCAThL12r",
   "name": "Thread of Return",
-  "img": "icons/svg/book.svg",
+  "img": "modules/trg-dreams-and-shadows/assets/spells/warding.svg",
   "type": "spell",
   "system": {
     "tradition": "arcane, divinity, ethereal, verdant",
