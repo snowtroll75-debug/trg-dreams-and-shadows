@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.8 — 29 December 2026: archetype portraits
+
+- **The 17 archetypes have their own portraits** (Graham, 29 December 2026), on the feat that begins each: Counterwatcher, Dabbler, Dreamwalker, Eaveswalker, Entity Possessed, Falseface, Knife Fighter, Language Master, Lay Healer, Mentalist, Misdirector, Nightmare Warden, Pathfinder, Seamwalker, Shadebound, Shadow Ethereal and Sleuth. Shadow Ethereal has the picture supplied as Shadow Initiate, its printed name.
+- Every other feat keeps this book's hue, as before.
+- A character who already has one takes the portrait when the GM opens the world on TRG Prime 3.721.128, or through Refresh Items on any version. Nothing else in any entry changed.
+
 ## 1.0.7 — 29 December 2026: background portraits
 
 - **9 backgrounds have their own portraits** (Graham, 29 December 2026): Cartographer, Cipher Courier, Dream Scribe, Dreamscarred, Expedition Quartermaster, Infiltrator, Information Broker, Locksmith and Threshold Surveyor. They were a plain book.
