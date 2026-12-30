@@ -3,6 +3,7 @@
  * companion-module API. Data only, or functions from the block files;
  * checked against tools/content/block1.mjs by tools/verify-block1.mjs.
  */
+import { registerContainers } from "./containers.mjs";
 import { registerStandingDC } from "./casting-dc-rule.mjs";
 import { ACTIONS, GRANTED_ACTIONS } from "./block1-actions.mjs";
 import { B1_CHECK_REACTIONS, B1_REACTION_STEPS } from "./block1-automations.mjs";
@@ -202,4 +203,6 @@ export function registerContent(api, moduleId) {
   api.registerCriticalReaction?.("ds-echo-sunder", { ...ECHO_SUNDER }, moduleId);
   for (const [key, spec] of Object.entries(B11_CHECK_REACTIONS)) api.registerCheckReaction(key, { ...spec }, moduleId);
   for (const [name, run] of Object.entries(B11_REACTION_STEPS)) api.registerReactionStep(name, run, moduleId);
+  // What holds things (TRG Prime 3.721.132).
+  registerContainers(api, moduleId);
 }

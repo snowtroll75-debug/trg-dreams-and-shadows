@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.10 — 30 December 2026: containers
+
+- **Four things now hold what the book says they hold:** the Dead-Drop Capsule (Tiny items), the Waterproof Document Tube (maps, letters, scrolls and similar papers), the False-Bottom Satchel (Tiny items, 2 lb in all) and the Cartographer's Field Case (Tiny items). Those that print no limit have none until a GM sets one.
+- These need TRG Prime 3.721.132. On an older version they are plain gear, as before. No entry in any compendium changed.
+
 ## 1.0.9 — 29 December 2026: heritage portraits
 
 - **The 20 heritages have their own portraits** (Graham, 29 December 2026): Aelun, Aerune, Corax, Corvi, Eidrin, Fruga, Gharvok, Idyiva, Korth, Mnethri, Moned, Morasha, Naruun, Nazhkir, Pica, Rukkar, Saline, Skavrik, Sylari and Zhulgrik. They were the grey figure.
